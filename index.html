@@ -1,1 +1,720 @@
-﻿<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Calm Feed</title><p>First edition coming soon.</p>
+<!doctype html>
+<html lang="en" data-slot="pm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sunday evening · Calm Feed</title>
+<meta name="description" content="A calm, twice-daily tech edition, ranked by a small model on an old phone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap">
+<link rel="stylesheet" href="static/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 24 A13 13 0 0 1 29 24' fill='none' stroke='%238A3F6C' stroke-width='2.5'/%3E%3Ccircle cx='9' cy='14' r='4' fill='%238A3F6C'/%3E%3C/svg%3E">
+<script>
+  // Theme: follows the edition (morning = light, evening = dark) unless the reader picked one.
+  (function () {
+    var t = localStorage.getItem("cf-theme");
+    var slot = document.documentElement.dataset.slot;
+    document.documentElement.dataset.theme = t || (slot === "pm" ? "dusk" : "dawn");
+    document.documentElement.classList.add("js");
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the edition</a>
+<header class="bar">
+  <a class="brand" href="index.html">Calm Feed</a>
+  <nav class="bar-links" aria-label="Site">
+    <a href="archive.html">Past editions</a>
+    <button class="theme" type="button" aria-label="Switch light or dark">
+      <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 14 A7 7 0 0 1 17 14" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="1" y1="14" x2="19" y2="14" stroke="currentColor" stroke-width="1.6"/><circle class="theme-dot" cx="6" cy="9" r="2.4" fill="currentColor"/></svg>
+      <span class="theme-label">Dusk</span>
+    </button>
+  </nav>
+</header>
+<header class="mast" data-sun="0.818">
+  <svg class="horizon" viewBox="0 0 600 130" role="img" aria-label="Sun position at 15:49">
+    <path class="arc-sky" d="M40 118 A260 104 0 0 1 560 118" pathLength="1"/>
+    <path class="arc-run" d="M40 118 A260 104 0 0 1 518.7 61.7" pathLength="1"/>
+    <line class="ground" x1="0" y1="118" x2="600" y2="118"/>
+    <circle class="sun-glow" cx="518.7" cy="61.7" r="22"/>
+    <circle class="sun" cx="518.7" cy="61.7" r="9"/>
+  </svg>
+  <h1 class="headline">Sunday evening</h1>
+  <p class="dek">6 December 2026. 43 picks from 747 new items, ranked at 15:49 by a small model on an old phone.</p>
+  <p class="progress" aria-live="polite"><span class="progress-n">0</span> of 43 read</p>
+</header>
+
+<div class="layout">
+  <nav class="rail" aria-label="Sections">
+    <ul>
+      <li><a href="#top">Top picks <span class="count">5</span></a></li>
+      <li><a href="#papers">Papers <span class="count">6</span></a></li>
+      <li><a href="#repos">Repos <span class="count">7</span></a></li>
+      <li><a href="#news">News <span class="count">8</span></a></li>
+      <li><a href="#hn">Hacker News <span class="count">6</span></a></li>
+      <li><a href="#videos">Videos <span class="count">5</span></a></li>
+      <li><a href="#blogs">Writing <span class="count">6</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="edition" data-edition="2026-12-06-pm">
+    <section id="top" class="section section-top" aria-labelledby="h-top">
+      <h2 id="h-top">Top picks</h2>
+      <ol class="items items-top">
+<li class="item" data-id="a3eaec4a91d5e0b9">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arxiv.org/abs/2612.05702" rel="noopener">A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement</a></h3>
+<p class="item-sum">Large language model (LLM) agents execute tasks autonomously through natural language reasoning, multi-agent collaboration, and tool integration. Their nondeterministic decisions and complex interactions can obscure the causes of failures in long execution trajectories, complicating diagnosis and…</p>    <div class="item-meta">
+      <span class="src">Junjie Wang et al.</span>
+        <span>arXiv cs.AI, cs.CL, cs.LG</span>
+<span>2 days ago</span>      <span class="fit" title="Match score 0.72">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="23147316c9d21cf3">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arxiv.org/abs/2612.05848" rel="noopener">Large Language Models for Computational Social Science</a></h3>
+<p class="item-sum">Large language models (LLMs) are transforming computational social science. This review examines how LLMs now serve four distinct research roles: subjects that simulate human behaviour, assistants that automate analysis, collaborators that generate hypotheses, and evaluators that audit and improve…</p>    <div class="item-meta">
+      <span class="src">Fengli Xu et al.</span>
+        <span>arXiv cs.CY, cs.AI, cs.CL</span>
+<span>2 days ago</span>      <span class="fit" title="Match score 0.72">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 99%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="6d1df5a3fb88012f">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/google-deepmind/formal-papers" rel="noopener">google-deepmind/formal-papers</a></h3>
+<p class="item-sum">Open collection of machine-checked mathematical and computer science formalizations in Lean 4</p>    <div class="item-meta">
+      <span class="src">google-deepmind</span>
+        <span>518 stars</span>
+<span>Lean</span>      <span class="fit" title="Match score 0.67">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 84%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="8549c3e437895052">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/openai/mcpfs" rel="noopener">OpenAI mcpfs: MCP Filesystem Tools</a></h3>
+    <div class="item-meta">
+      <span class="src">tosh</span>
+        <span>github.com</span>
+        <span>129 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50773105" rel="noopener">59 comments</a>
+<span>21h ago</span>      <span class="fit" title="Match score 0.66">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 82%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="bb45289142f59be4">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://microsoft.ai/news/mai-transcribe-2-5/" rel="noopener">MAI Transcribe 2.5: The new frontier of speech recognition</a></h3>
+    <div class="item-meta">
+      <span class="src">gmays</span>
+        <span>microsoft.ai</span>
+        <span>223 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50780836" rel="noopener">66 comments</a>
+<span>6h ago</span>      <span class="fit" title="Match score 0.66">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 80%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ol>
+    </section>
+
+    <section id="papers" class="section" aria-labelledby="h-papers">
+      <h2 id="h-papers">Papers</h2>
+      <ul class="items">
+<li class="item" data-id="64879868316a7ed8">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arxiv.org/abs/2612.06015" rel="noopener">CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows</a></h3>
+<p class="item-sum">Large language model (LLM) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-aided design and physics simulation. However, existing benchmarks remain fragmented, mostly testing single-turn shape generation without structural…</p>    <div class="item-meta">
+      <span class="src">Jiale Liu et al.</span>
+        <span>arXiv cs.AI</span>
+<span>2 days ago</span>      <span class="fit" title="Match score 0.70">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 92%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="a4ce02b704c7125a">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arxiv.org/abs/2612.05953" rel="noopener">TraceMetis: Towards Agent Comprehensibility</a></h3>
+<p class="item-sum">Large language model (LLM) agents now carry out tasks that span hundreds of steps over hours or days, and people increasingly review such runs only at milestones or after they finish. To trust a run, a reviewer must tell which subgoals the agent pursued, which attempts failed, why it changed…</p>    <div class="item-meta">
+      <span class="src">Zhao Zhang et al.</span>
+        <span>arXiv cs.AI, cs.HC, cs.SE</span>
+<span>2 days ago</span>      <span class="fit" title="Match score 0.68">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 88%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="c43ab0eeec66aced">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arxiv.org/abs/2612.05939" rel="noopener">ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning</a></h3>
+<p class="item-sum">Cognitive science shows that human visual memory binds observations to their sources for reliable decisions. In recent years, multimodal large language models (MLLMs) have approached human visual reasoning ability, but processing high-resolution images remains challenging. Existing agent methods…</p>    <div class="item-meta">
+      <span class="src">Ziwei Yan et al.</span>
+        <span>arXiv cs.AI</span>
+<span>2 days ago</span>      <span class="fit" title="Match score 0.67">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 84%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="a140d10e1722c9c0">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arxiv.org/abs/2612.06215" rel="noopener">On the use and limitations of large language models in historical scholarship</a></h3>
+<p class="item-sum">The integration of LLMs into historical research raises methodological and epistemological challenges. This analysis addresses five key issues: (1) hallucinations, (2) chrono-insensitivity, (3) informational presentism and Anglocentrism, (4) human alignment and content moderation, and (5) opacity…</p>    <div class="item-meta">
+      <span class="src">Holle Meding et al.</span>
+        <span>arXiv cs.CL, cs.AI</span>
+<span>2 days ago</span>      <span class="fit" title="Match score 0.66">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 82%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="4099a971360f3342">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arxiv.org/abs/2612.05780" rel="noopener">VALAA: Learning When to Trust Annotations in LLM-based Active Learning for Information Extraction</a></h3>
+<p class="item-sum">Collecting high-quality labeled data remains a major bottleneck in training supervised NLP models. LLM-based Active Learning (AL) offers a promising approach to this problem by reducing the need for human annotation. However, noisy labels generated by LLMs often limit performance gains…</p>    <div class="item-meta">
+      <span class="src">Salim Abdou Daoura et al.</span>
+        <span>arXiv cs.CL</span>
+<span>2 days ago</span>      <span class="fit" title="Match score 0.65">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 80%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="d05ddde5955647bd">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arxiv.org/abs/2612.05725" rel="noopener">SensiDiff: Distilling Structured Text Comparison into Encoder Models</a></h3>
+<p class="item-sum">Recent LLMs can compare and annotate different language versions of a text with high accuracy -- our evaluation shows that they can predict a diff-like data structure that visualizes differences between cross-lingual text versions. However, this process is too slow for real-time applications, which…</p>    <div class="item-meta">
+      <span class="src">Jannis Vamvas et al.</span>
+        <span>arXiv cs.CL</span>
+<span>2 days ago</span>      <span class="fit" title="Match score 0.65">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 80%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+    </section>
+    <section id="repos" class="section" aria-labelledby="h-repos">
+      <h2 id="h-repos">Repos</h2>
+      <ul class="items">
+<li class="item" data-id="afd21b521188b1fa">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/rinbayconra1977/mit-institute-free-ai-api" rel="noopener">rinbayconra1977/mit-institute-free-ai-api</a></h3>
+<p class="item-sum">Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever. — ai-api, ai-models, api-gateway, artificial-intelligence, chatbot, claude</p>    <div class="item-meta">
+      <span class="src">rinbayconra1977</span>
+        <span>1.3k stars</span>
+      <span class="fit" title="Match score 0.63">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 72%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="07fbc6a988e17e09">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/MiniMax-AI/MiniMax-M4" rel="noopener">MiniMax-AI/MiniMax-M4</a></h3>
+    <div class="item-meta">
+      <span class="src">MiniMax-AI</span>
+        <span>1.1k stars</span>
+      <span class="fit" title="Match score 0.61">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 68%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="2ff15f0498f92a83">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/okimesem1983/blender-ai-mcp-addon" rel="noopener">okimesem1983/blender-ai-mcp-addon</a></h3>
+<p class="item-sum">AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. — ai-agents, ai-assistant, blender…</p>    <div class="item-meta">
+      <span class="src">okimesem1983</span>
+        <span>1.3k stars</span>
+      <span class="fit" title="Match score 0.61">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 68%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="a92d542a723ca865">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/seeARMS/keystone" rel="noopener">seeARMS/keystone</a></h3>
+<p class="item-sum">A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. — ai-key, computer-vision, home-assistant, homelab, local-ai, nvr</p>    <div class="item-meta">
+      <span class="src">seeARMS</span>
+        <span>1.1k stars</span>
+<span>Python</span>      <span class="fit" title="Match score 0.61">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 67%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="3f341a6c49ce42e7">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/coytx/gora" rel="noopener">coytx/gora</a></h3>
+<p class="item-sum">A whole AI team. In one app, on your server. Made in Armenia and Russia.</p>    <div class="item-meta">
+      <span class="src">coytx</span>
+        <span>401 stars</span>
+<span>TypeScript</span>      <span class="fit" title="Match score 0.61">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 67%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="f0dbfd3ecda1f71f">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/RX-003/g1-multiline-research" rel="noopener">RX-003/g1-multiline-research</a></h3>
+<p class="item-sum">Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单</p>    <div class="item-meta">
+      <span class="src">RX-003</span>
+        <span>895 stars</span>
+<span>Python</span>      <span class="fit" title="Match score 0.61">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 67%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="9d6d0623ad2f1654">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/paoloanzn/ane-native" rel="noopener">paoloanzn/ane-native</a></h3>
+<p class="item-sum">Inference library for the Apple Neural Engine (ANE).</p>    <div class="item-meta">
+      <span class="src">paoloanzn</span>
+        <span>229 stars</span>
+<span>C++</span>      <span class="fit" title="Match score 0.60">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 64%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+    </section>
+    <section id="news" class="section" aria-labelledby="h-news">
+      <h2 id="h-news">News</h2>
+      <ul class="items">
+<li class="item" data-id="c0f74547f9da2f83">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" rel="noopener">OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</a></h3>
+<p class="item-sum">OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span>13h ago</span>      <span class="fit" title="Match score 0.59">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 60%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="957dc09d88bd6060">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation" rel="noopener">How to train your robot, with Odyssey CEO Oliver Cameron</a></h3>
+<p class="item-sum">We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span>19h ago</span>      <span class="fit" title="Match score 0.58">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 59%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="a8e188288676a6e5">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/" rel="noopener">Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</a></h3>
+<p class="item-sum">Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span>yesterday</span>      <span class="fit" title="Match score 0.56">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 53%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="106a5cc010a8b533">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer" rel="noopener">A great new app for saving almost anything</a></h3>
+<p class="item-sum">Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you&#39;re new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I&#39;ve been reading about Warren Buffett and…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span>21h ago</span>      <span class="fit" title="Match score 0.56">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 52%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="351e78428f2bab7c">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography" rel="noopener">OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</a></h3>
+<p class="item-sum">OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span>14h ago</span>      <span class="fit" title="Match score 0.56">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 51%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="ca89cf2c81f63ac7">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license" rel="noopener">Chamberlain is giving itself a permanent license to your data and may use it to train AI</a></h3>
+<p class="item-sum">Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span>yesterday</span>      <span class="fit" title="Match score 0.56">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 51%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="f70bfc3b4d3d87f3">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/" rel="noopener">Jensen Huang does not recall</a></h3>
+<p class="item-sum">Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span>17h ago</span>      <span class="fit" title="Match score 0.54">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 47%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="2e6e093cbd85081b">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/" rel="noopener">OpenAI’s annualized revenue reportedly hovers at $50B</a></h3>
+<p class="item-sum">Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span>yesterday</span>      <span class="fit" title="Match score 0.54">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 45%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+    </section>
+    <section id="hn" class="section" aria-labelledby="h-hn">
+      <h2 id="h-hn">Hacker News</h2>
+      <ul class="items">
+<li class="item" data-id="cdb8de4999933380">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" rel="noopener">Measuring model capabilities for pacing the frontier</a></h3>
+    <div class="item-meta">
+      <span class="src">georgehill</span>
+        <span>anthropic.com</span>
+        <span>184 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50765700" rel="noopener">92 comments</a>
+<span>yesterday</span>      <span class="fit" title="Match score 0.65">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 79%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="cb7ca2e39207f022">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" rel="noopener">The bitter lesson for agent memory</a></h3>
+    <div class="item-meta">
+      <span class="src">tosh</span>
+        <span>hatchery.build</span>
+        <span>331 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50779419" rel="noopener">111 comments</a>
+<span>10h ago</span>      <span class="fit" title="Match score 0.63">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 73%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="ebd7418920a06e2b">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://andonlabs.com/evals/mmm-bench" rel="noopener">Make Me a Million-Bench: a benchmark where AIs build companies in the real world</a></h3>
+    <div class="item-meta">
+      <span class="src">lukaspetersson</span>
+        <span>andonlabs.com</span>
+        <span>273 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50769052" rel="noopener">188 comments</a>
+<span>yesterday</span>      <span class="fit" title="Match score 0.62">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 71%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="aa9499f8a894dd9d">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off" rel="noopener">Fears over OpenAI missing revenue targets prompt tech sell-off</a></h3>
+    <div class="item-meta">
+      <span class="src">jcolot</span>
+        <span>theguardian.com</span>
+        <span>268 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50760716" rel="noopener">151 comments</a>
+<span>yesterday</span>      <span class="fit" title="Match score 0.62">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 69%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="ea90b789fa1575f2">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.anthropic.com/news/joint-statement-cryptography" rel="noopener">Joint statement from Anthropic and OpenAI on recent advances in cryptography</a></h3>
+<p class="item-sum">https://openai.com/index/joint-statement-recent-advances-cry...</p>    <div class="item-meta">
+      <span class="src">aghuang</span>
+        <span>anthropic.com</span>
+        <span>1.1k points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50775641" rel="noopener">743 comments</a>
+<span>16h ago</span>      <span class="fit" title="Match score 0.62">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 69%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="13c0ef7b9109b2e9">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/" rel="noopener">OpenAI&#39;s matrix multiplication paper solved a harder problem in computer science</a></h3>
+<p class="item-sum">https://archive.ph/vNsW4</p>    <div class="item-meta">
+      <span class="src">shinryuu</span>
+        <span>newscientist.com</span>
+        <span>244 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50767519" rel="noopener">52 comments</a>
+<span>yesterday</span>      <span class="fit" title="Match score 0.62">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 68%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+    </section>
+    <section id="videos" class="section" aria-labelledby="h-videos">
+      <h2 id="h-videos">Videos</h2>
+      <ul class="items">
+<li class="item has-thumb" data-id="709bb8ed9cf717ec">
+  <a class="thumb" href="https://www.youtube.com/watch?v=qDpU-JsDfz4" tabindex="-1" aria-hidden="true" rel="noopener"><img src="https://i.ytimg.com/vi/qDpU-JsDfz4/mqdefault.jpg" alt="" loading="lazy" width="160" height="90"></a>
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.youtube.com/watch?v=qDpU-JsDfz4" rel="noopener">DeepMind Just Showed Us What AI Was Made For</a></h3>
+    <div class="item-meta">
+      <span class="src">Two Minute Papers</span>
+<span>4 days ago</span>      <span class="fit" title="Match score 0.56">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 53%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item has-thumb" data-id="304bd1b6ebe0a9e1">
+  <a class="thumb" href="https://www.youtube.com/watch?v=jB7dhzsucMs" tabindex="-1" aria-hidden="true" rel="noopener"><img src="https://i.ytimg.com/vi/jB7dhzsucMs/mqdefault.jpg" alt="" loading="lazy" width="160" height="90"></a>
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.youtube.com/watch?v=jB7dhzsucMs" rel="noopener">I tried Amazon&#39;s new open-weight model... can it beat China?</a></h3>
+    <div class="item-meta">
+      <span class="src">Fireship</span>
+<span>yesterday</span>      <span class="fit" title="Match score 0.56">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 53%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item has-thumb" data-id="96db844f2d67bcfe">
+  <a class="thumb" href="https://www.youtube.com/watch?v=rQktQuQajV0" tabindex="-1" aria-hidden="true" rel="noopener"><img src="https://i.ytimg.com/vi/rQktQuQajV0/mqdefault.jpg" alt="" loading="lazy" width="160" height="90"></a>
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.youtube.com/watch?v=rQktQuQajV0" rel="noopener">Claude’s New Discovery Is Not What You Think</a></h3>
+    <div class="item-meta">
+      <span class="src">Two Minute Papers</span>
+<span>3 days ago</span>      <span class="fit" title="Match score 0.50">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 35%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item has-thumb" data-id="17c954b171eaa931">
+  <a class="thumb" href="https://www.youtube.com/watch?v=_uakNjlJ718" tabindex="-1" aria-hidden="true" rel="noopener"><img src="https://i.ytimg.com/vi/_uakNjlJ718/mqdefault.jpg" alt="" loading="lazy" width="160" height="90"></a>
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.youtube.com/watch?v=_uakNjlJ718" rel="noopener">Did AI just crack the 49 year old math that secures the internet?</a></h3>
+    <div class="item-meta">
+      <span class="src">Fireship</span>
+<span>3 days ago</span>      <span class="fit" title="Match score 0.50">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 34%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item has-thumb" data-id="5b5eed82d1f03abb">
+  <a class="thumb" href="https://www.youtube.com/shorts/jDa0PE8k-5o" tabindex="-1" aria-hidden="true" rel="noopener"><img src="https://i.ytimg.com/vi/jDa0PE8k-5o/mqdefault.jpg" alt="" loading="lazy" width="160" height="90"></a>
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.youtube.com/shorts/jDa0PE8k-5o" rel="noopener">The three fruits puzzle</a></h3>
+    <div class="item-meta">
+      <span class="src">3Blue1Brown</span>
+<span>5 days ago</span>      <span class="fit" title="Match score 0.43">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 15%"></span></span>
+        <span class="fit-label">For Computer Vision</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+    </section>
+    <section id="blogs" class="section" aria-labelledby="h-blogs">
+      <h2 id="h-blogs">Writing</h2>
+      <ul class="items">
+<li class="item" data-id="8e07f00720871b2d">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/" rel="noopener">Introducing MedGemma 2: Our most capable open model for health AI developers</a></h3>
+<p class="item-sum">Generative AI</p>    <div class="item-meta">
+      <span class="src">Google Research</span>
+<span>2 days ago</span>      <span class="fit" title="Match score 0.59">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 60%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="336fdff6cd8c2ad9">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://huggingface.co/blog/allenai/molmo3" rel="noopener">Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</a></h3>
+    <div class="item-meta">
+      <span class="src">Hugging Face</span>
+<span>2 days ago</span>      <span class="fit" title="Match score 0.59">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 60%"></span></span>
+        <span class="fit-label">For Computer Vision</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="71331debdae3ebbd">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models" rel="noopener">Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</a></h3>
+    <div class="item-meta">
+      <span class="src">Hugging Face</span>
+<span>5 days ago</span>      <span class="fit" title="Match score 0.58">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 59%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="acf7f483d482a221">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://openai.com/index/the-demand-for-frontier-intelligence" rel="noopener">The demand for frontier intelligence</a></h3>
+<p class="item-sum">OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</p>    <div class="item-meta">
+      <span class="src">OpenAI</span>
+<span>3 days ago</span>      <span class="fit" title="Match score 0.58">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 58%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="76d96e5b763d407a">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/" rel="noopener">Commitment tuning: Training reasoning models without annotated rationales</a></h3>
+<p class="item-sum">General Science</p>    <div class="item-meta">
+      <span class="src">Google Research</span>
+<span>yesterday</span>      <span class="fit" title="Match score 0.57">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 55%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="9be28865355161ec">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://openai.com/index/joint-statement-post-quantum-cryptography" rel="noopener">Joint statement on transition to post-quantum cryptography</a></h3>
+<p class="item-sum">Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.</p>    <div class="item-meta">
+      <span class="src">OpenAI</span>
+<span>4 days ago</span>      <span class="fit" title="Match score 0.57">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 55%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+    </section>
+
+    <footer class="end">
+      <p class="end-line">That’s everything for this evening.</p>
+      <p class="end-next">The next edition arrives tomorrow at 07:00.</p>
+      <div class="end-actions">
+        <button type="button" class="mark-all">Mark all as read</button>
+        <a href="archive.html">Browse past editions</a>
+      </div>
+      <nav class="pager" aria-label="Editions">
+      </nav>
+      <p class="colophon">Ranked with bge-small-en-v1.5-q8_0 running on a Samsung A71. Sources:
+arxiv, github, hackernews, youtube, blogs, news.      </p>
+    </footer>
+  </main>
+</div>
+<script src="static/app.js" defer></script>
+</body>
+</html>

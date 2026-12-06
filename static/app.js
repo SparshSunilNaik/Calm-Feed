@@ -1,0 +1,95 @@
+// Calm Feed: read marks, theme switch, section highlight, sunrise.
+(function () {
+  "use strict";
+  var root = document.documentElement;
+  root.classList.add("js");
+
+  // ---- Theme ---------------------------------------------------------------
+  var themeBtn = document.querySelector(".theme");
+  var themeLabel = document.querySelector(".theme-label");
+  function showTheme() {
+    var t = root.dataset.theme;
+    if (themeLabel) themeLabel.textContent = t === "dusk" ? "Dusk" : "Dawn";
+    if (themeBtn) themeBtn.setAttribute("aria-label", "Switch to " + (t === "dusk" ? "light" : "dark") + " theme");
+  }
+  showTheme();
+  if (themeBtn) themeBtn.addEventListener("click", function () {
+    var next = root.dataset.theme === "dusk" ? "dawn" : "dusk";
+    root.dataset.theme = next;
+    localStorage.setItem("cf-theme", next);
+    showTheme();
+  });
+
+  // ---- Read marks (stored only in this browser) ---------------------------
+  var KEY = "cf-read";
+  var read;
+  try { read = new Set(JSON.parse(localStorage.getItem(KEY) || "[]")); } catch (e) { read = new Set(); }
+  var items = Array.prototype.slice.call(document.querySelectorAll(".item[data-id]"));
+  var counter = document.querySelector(".progress-n");
+
+  function save() {
+    // keep the newest 3000 ids so storage never grows without bound
+    var arr = Array.from(read);
+    localStorage.setItem(KEY, JSON.stringify(arr.slice(-3000)));
+  }
+  function paint() {
+    var n = 0;
+    items.forEach(function (el) {
+      var r = read.has(el.dataset.id);
+      el.classList.toggle("is-read", r);
+      if (r) n++;
+    });
+    if (counter) counter.textContent = n;
+  }
+  function markFrom(target) {
+    var el = target.closest && target.closest(".item[data-id]");
+    if (el && !read.has(el.dataset.id)) { read.add(el.dataset.id); save(); paint(); }
+  }
+  document.addEventListener("click", function (e) { if (e.target.closest("a")) markFrom(e.target); });
+  document.addEventListener("auxclick", function (e) { if (e.button === 1 && e.target.closest("a")) markFrom(e.target); });
+
+  var markAll = document.querySelector(".mark-all");
+  if (markAll) markAll.addEventListener("click", function () {
+    items.forEach(function (el) { read.add(el.dataset.id); });
+    save(); paint();
+    markAll.textContent = "All marked as read";
+  });
+  paint();
+
+  // ---- Section rail highlight ---------------------------------------------
+  var links = {};
+  document.querySelectorAll(".rail a").forEach(function (a) { links[a.hash.slice(1)] = a; });
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting && links[en.target.id]) {
+          Object.keys(links).forEach(function (k) { links[k].classList.remove("is-here"); });
+          links[en.target.id].classList.add("is-here");
+        }
+      });
+    }, { rootMargin: "-20% 0px -70% 0px" });
+    document.querySelectorAll(".section").forEach(function (s) { io.observe(s); });
+  }
+
+  // ---- Sunrise: the dot travels along the arc to the edition's hour --------
+  var mast = document.querySelector(".mast[data-sun]");
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (mast && !reduce) {
+    var t = parseFloat(mast.dataset.sun);
+    var dots = mast.querySelectorAll(".sun, .sun-glow");
+    var start = null, dur = 1600;
+    var ease = function (x) { return 1 - Math.pow(1 - x, 3); };
+    var place = function (p) {
+      var th = Math.PI * (1 - p);
+      var x = 300 + 260 * Math.cos(th), y = 118 - 104 * Math.sin(th);
+      dots.forEach(function (d) { d.setAttribute("cx", x.toFixed(1)); d.setAttribute("cy", y.toFixed(1)); });
+    };
+    place(0);
+    requestAnimationFrame(function step(ts) {
+      if (start === null) start = ts;
+      var k = Math.min(1, (ts - start) / dur);
+      place(t * ease(k));
+      if (k < 1) requestAnimationFrame(step);
+    });
+  }
+})();

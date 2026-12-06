@@ -1,0 +1,808 @@
+{
+ "id": "2026-12-06-pm",
+ "sun_t": 0.818,
+ "sun_x": 518.7,
+ "sun_y": 61.7,
+ "slot": "pm",
+ "created": "2026-12-06T15:49:24.755125+05:30",
+ "weekday": "Sunday",
+ "date": "6 December 2026",
+ "time": "15:49",
+ "next": "tomorrow at 07:00",
+ "fetched": 747,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (77)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "a3eaec4a91d5e0b9",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement",
+   "url": "https://arxiv.org/abs/2612.05702",
+   "summary": "Large language model (LLM) agents execute tasks autonomously through natural language reasoning, multi-agent collaboration, and tool integration. Their nondeterministic decisions and complex interactions can obscure the causes of failures in long execution trajectories, complicating diagnosis and…",
+   "published": "2026-12-03T13:45:26+00:00",
+   "author": "Junjie Wang et al.",
+   "meta": {
+    "cats": [
+     "cs.AI",
+     "cs.CL",
+     "cs.LG"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.05702"
+   },
+   "score": 0.7245,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "23147316c9d21cf3",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Large Language Models for Computational Social Science",
+   "url": "https://arxiv.org/abs/2612.05848",
+   "summary": "Large language models (LLMs) are transforming computational social science. This review examines how LLMs now serve four distinct research roles: subjects that simulate human behaviour, assistants that automate analysis, collaborators that generate hypotheses, and evaluators that audit and improve…",
+   "published": "2026-12-03T14:52:54+00:00",
+   "author": "Fengli Xu et al.",
+   "meta": {
+    "cats": [
+     "cs.CY",
+     "cs.AI",
+     "cs.CL"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.05848"
+   },
+   "score": 0.721,
+   "interest": "LLMs & NLP",
+   "fit": 99
+  },
+  {
+   "id": "6d1df5a3fb88012f",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "google-deepmind/formal-papers",
+   "url": "https://github.com/google-deepmind/formal-papers",
+   "summary": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+   "published": "2026-12-04T17:14:54+00:00",
+   "author": "google-deepmind",
+   "meta": {
+    "stars": 518,
+    "lang": "Lean",
+    "topics": []
+   },
+   "score": 0.6703,
+   "interest": "ML Engineering",
+   "fit": 84
+  },
+  {
+   "id": "8549c3e437895052",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "OpenAI mcpfs: MCP Filesystem Tools",
+   "url": "https://github.com/openai/mcpfs",
+   "summary": "",
+   "published": "2026-12-05T13:06:08+00:00",
+   "author": "tosh",
+   "meta": {
+    "points": 129,
+    "comments": 59,
+    "discuss": "https://news.ycombinator.com/item?id=50773105",
+    "domain": "github.com"
+   },
+   "score": 0.664,
+   "interest": "ML Engineering",
+   "fit": 82
+  },
+  {
+   "id": "bb45289142f59be4",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "summary": "",
+   "published": "2026-12-06T04:03:56+00:00",
+   "author": "gmays",
+   "meta": {
+    "points": 223,
+    "comments": 66,
+    "discuss": "https://news.ycombinator.com/item?id=50780836",
+    "domain": "microsoft.ai"
+   },
+   "score": 0.6572,
+   "interest": "LLMs & NLP",
+   "fit": 80
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "64879868316a7ed8",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
+     "url": "https://arxiv.org/abs/2612.06015",
+     "summary": "Large language model (LLM) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-aided design and physics simulation. However, existing benchmarks remain fragmented, mostly testing single-turn shape generation without structural…",
+     "published": "2026-12-03T16:26:33+00:00",
+     "author": "Jiale Liu et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.06015"
+     },
+     "score": 0.6967,
+     "interest": "LLMs & NLP",
+     "fit": 92
+    },
+    {
+     "id": "a4ce02b704c7125a",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "TraceMetis: Towards Agent Comprehensibility",
+     "url": "https://arxiv.org/abs/2612.05953",
+     "summary": "Large language model (LLM) agents now carry out tasks that span hundreds of steps over hours or days, and people increasingly review such runs only at milestones or after they finish. To trust a run, a reviewer must tell which subgoals the agent pursued, which attempts failed, why it changed…",
+     "published": "2026-12-03T15:45:50+00:00",
+     "author": "Zhao Zhang et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.HC",
+       "cs.SE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.05953"
+     },
+     "score": 0.6824,
+     "interest": "LLMs & NLP",
+     "fit": 88
+    },
+    {
+     "id": "c43ab0eeec66aced",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning",
+     "url": "https://arxiv.org/abs/2612.05939",
+     "summary": "Cognitive science shows that human visual memory binds observations to their sources for reliable decisions. In recent years, multimodal large language models (MLLMs) have approached human visual reasoning ability, but processing high-resolution images remains challenging. Existing agent methods…",
+     "published": "2026-12-03T15:42:09+00:00",
+     "author": "Ziwei Yan et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.05939"
+     },
+     "score": 0.6712,
+     "interest": "LLMs & NLP",
+     "fit": 84
+    },
+    {
+     "id": "a140d10e1722c9c0",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "On the use and limitations of large language models in historical scholarship",
+     "url": "https://arxiv.org/abs/2612.06215",
+     "summary": "The integration of LLMs into historical research raises methodological and epistemological challenges. This analysis addresses five key issues: (1) hallucinations, (2) chrono-insensitivity, (3) informational presentism and Anglocentrism, (4) human alignment and content moderation, and (5) opacity…",
+     "published": "2026-12-03T18:24:04+00:00",
+     "author": "Holle Meding et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.06215"
+     },
+     "score": 0.6642,
+     "interest": "LLMs & NLP",
+     "fit": 82
+    },
+    {
+     "id": "4099a971360f3342",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "VALAA: Learning When to Trust Annotations in LLM-based Active Learning for Information Extraction",
+     "url": "https://arxiv.org/abs/2612.05780",
+     "summary": "Collecting high-quality labeled data remains a major bottleneck in training supervised NLP models. LLM-based Active Learning (AL) offers a promising approach to this problem by reducing the need for human annotation. However, noisy labels generated by LLMs often limit performance gains…",
+     "published": "2026-12-03T14:19:43+00:00",
+     "author": "Salim Abdou Daoura et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.05780"
+     },
+     "score": 0.6543,
+     "interest": "LLMs & NLP",
+     "fit": 80
+    },
+    {
+     "id": "d05ddde5955647bd",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "SensiDiff: Distilling Structured Text Comparison into Encoder Models",
+     "url": "https://arxiv.org/abs/2612.05725",
+     "summary": "Recent LLMs can compare and annotate different language versions of a text with high accuracy -- our evaluation shows that they can predict a diff-like data structure that visualizes differences between cross-lingual text versions. However, this process is too slow for real-time applications, which…",
+     "published": "2026-12-03T14:00:10+00:00",
+     "author": "Jannis Vamvas et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.05725"
+     },
+     "score": 0.6543,
+     "interest": "LLMs & NLP",
+     "fit": 80
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "afd21b521188b1fa",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "rinbayconra1977/mit-institute-free-ai-api",
+     "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+     "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever. — ai-api, ai-models, api-gateway, artificial-intelligence, chatbot, claude",
+     "published": "2026-12-04T15:01:52+00:00",
+     "author": "rinbayconra1977",
+     "meta": {
+      "stars": 1287,
+      "lang": "",
+      "topics": [
+       "ai-api",
+       "ai-models",
+       "api-gateway",
+       "artificial-intelligence"
+      ]
+     },
+     "score": 0.6273,
+     "interest": "LLMs & NLP",
+     "fit": 72
+    },
+    {
+     "id": "07fbc6a988e17e09",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "MiniMax-AI/MiniMax-M4",
+     "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+     "summary": "",
+     "published": "2026-12-03T07:05:26+00:00",
+     "author": "MiniMax-AI",
+     "meta": {
+      "stars": 1063,
+      "lang": "",
+      "topics": []
+     },
+     "score": 0.6147,
+     "interest": "ML Engineering",
+     "fit": 68
+    },
+    {
+     "id": "2ff15f0498f92a83",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "okimesem1983/blender-ai-mcp-addon",
+     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+     "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. — ai-agents, ai-assistant, blender…",
+     "published": "2026-12-04T15:18:15+00:00",
+     "author": "okimesem1983",
+     "meta": {
+      "stars": 1268,
+      "lang": "",
+      "topics": [
+       "ai-agents",
+       "ai-assistant",
+       "blender",
+       "blender-addon"
+      ]
+     },
+     "score": 0.6145,
+     "interest": "ML Engineering",
+     "fit": 68
+    },
+    {
+     "id": "a92d542a723ca865",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "seeARMS/keystone",
+     "url": "https://github.com/seeARMS/keystone",
+     "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. — ai-key, computer-vision, home-assistant, homelab, local-ai, nvr",
+     "published": "2026-12-01T19:40:17+00:00",
+     "author": "seeARMS",
+     "meta": {
+      "stars": 1126,
+      "lang": "Python",
+      "topics": [
+       "ai-key",
+       "computer-vision",
+       "home-assistant",
+       "homelab"
+      ]
+     },
+     "score": 0.6127,
+     "interest": "ML Engineering",
+     "fit": 67
+    },
+    {
+     "id": "3f341a6c49ce42e7",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "coytx/gora",
+     "url": "https://github.com/coytx/gora",
+     "summary": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+     "published": "2026-12-05T15:53:49+00:00",
+     "author": "coytx",
+     "meta": {
+      "stars": 401,
+      "lang": "TypeScript",
+      "topics": []
+     },
+     "score": 0.6119,
+     "interest": "ML Engineering",
+     "fit": 67
+    },
+    {
+     "id": "f0dbfd3ecda1f71f",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "RX-003/g1-multiline-research",
+     "url": "https://github.com/RX-003/g1-multiline-research",
+     "summary": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+     "published": "2026-12-03T15:07:52+00:00",
+     "author": "RX-003",
+     "meta": {
+      "stars": 895,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.6108,
+     "interest": "LLMs & NLP",
+     "fit": 67
+    },
+    {
+     "id": "9d6d0623ad2f1654",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "paoloanzn/ane-native",
+     "url": "https://github.com/paoloanzn/ane-native",
+     "summary": "Inference library for the Apple Neural Engine (ANE).",
+     "published": "2026-12-01T09:45:11+00:00",
+     "author": "paoloanzn",
+     "meta": {
+      "stars": 229,
+      "lang": "C++",
+      "topics": []
+     },
+     "score": 0.6001,
+     "interest": "ML Engineering",
+     "fit": 64
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "c0f74547f9da2f83",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+     "published": "2026-12-05T20:22:40+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.5882,
+     "interest": "Big Tech",
+     "fit": 60
+    },
+    {
+     "id": "957dc09d88bd6060",
+     "source": "The Verge",
+     "section": "news",
+     "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+     "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+     "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent…",
+     "published": "2026-12-05T15:00:00+00:00",
+     "author": "Nilay Patel",
+     "meta": {},
+     "score": 0.5839,
+     "interest": "Big Tech",
+     "fit": 59
+    },
+    {
+     "id": "a8e188288676a6e5",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+     "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+     "published": "2026-12-04T18:52:15+00:00",
+     "author": "Russell Brandom",
+     "meta": {},
+     "score": 0.5626,
+     "interest": "Big Tech",
+     "fit": 53
+    },
+    {
+     "id": "106a5cc010a8b533",
+     "source": "The Verge",
+     "section": "news",
+     "title": "A great new app for saving almost anything",
+     "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+     "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and…",
+     "published": "2026-12-05T13:00:00+00:00",
+     "author": "David Pierce",
+     "meta": {},
+     "score": 0.5607,
+     "interest": "Big Tech",
+     "fit": 52
+    },
+    {
+     "id": "351e78428f2bab7c",
+     "source": "The Verge",
+     "section": "news",
+     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed…",
+     "published": "2026-12-05T19:49:32+00:00",
+     "author": "Terrence O’Brien",
+     "meta": {},
+     "score": 0.5576,
+     "interest": "Big Tech",
+     "fit": 51
+    },
+    {
+     "id": "ca89cf2c81f63ac7",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+     "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+     "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027…",
+     "published": "2026-12-04T23:32:35+00:00",
+     "author": "Sean Hollister",
+     "meta": {},
+     "score": 0.5568,
+     "interest": "Big Tech",
+     "fit": 51
+    },
+    {
+     "id": "f70bfc3b4d3d87f3",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Jensen Huang does not recall",
+     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+     "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+     "published": "2026-12-05T16:45:11+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.5439,
+     "interest": "Big Tech",
+     "fit": 47
+    },
+    {
+     "id": "2e6e093cbd85081b",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+     "published": "2026-12-05T00:14:47+00:00",
+     "author": "Julie Bort",
+     "meta": {},
+     "score": 0.5369,
+     "interest": "Big Tech",
+     "fit": 45
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "cdb8de4999933380",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Measuring model capabilities for pacing the frontier",
+     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+     "summary": "",
+     "published": "2026-12-04T19:32:35+00:00",
+     "author": "georgehill",
+     "meta": {
+      "points": 184,
+      "comments": 92,
+      "discuss": "https://news.ycombinator.com/item?id=50765700",
+      "domain": "anthropic.com"
+     },
+     "score": 0.6515,
+     "interest": "LLMs & NLP",
+     "fit": 79
+    },
+    {
+     "id": "cb7ca2e39207f022",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The bitter lesson for agent memory",
+     "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+     "summary": "",
+     "published": "2026-12-06T00:06:28+00:00",
+     "author": "tosh",
+     "meta": {
+      "points": 331,
+      "comments": 111,
+      "discuss": "https://news.ycombinator.com/item?id=50779419",
+      "domain": "hatchery.build"
+     },
+     "score": 0.633,
+     "interest": "LLMs & NLP",
+     "fit": 73
+    },
+    {
+     "id": "ebd7418920a06e2b",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+     "url": "https://andonlabs.com/evals/mmm-bench",
+     "summary": "",
+     "published": "2026-12-05T01:02:50+00:00",
+     "author": "lukaspetersson",
+     "meta": {
+      "points": 273,
+      "comments": 188,
+      "discuss": "https://news.ycombinator.com/item?id=50769052",
+      "domain": "andonlabs.com"
+     },
+     "score": 0.6236,
+     "interest": "ML Engineering",
+     "fit": 71
+    },
+    {
+     "id": "aa9499f8a894dd9d",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+     "summary": "",
+     "published": "2026-12-04T13:52:04+00:00",
+     "author": "jcolot",
+     "meta": {
+      "points": 268,
+      "comments": 151,
+      "discuss": "https://news.ycombinator.com/item?id=50760716",
+      "domain": "theguardian.com"
+     },
+     "score": 0.6198,
+     "interest": "Big Tech",
+     "fit": 69
+    },
+    {
+     "id": "ea90b789fa1575f2",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "summary": "https://openai.com/index/joint-statement-recent-advances-cry...",
+     "published": "2026-12-05T17:22:31+00:00",
+     "author": "aghuang",
+     "meta": {
+      "points": 1106,
+      "comments": 743,
+      "discuss": "https://news.ycombinator.com/item?id=50775641",
+      "domain": "anthropic.com"
+     },
+     "score": 0.6194,
+     "interest": "Big Tech",
+     "fit": 69
+    },
+    {
+     "id": "13c0ef7b9109b2e9",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+     "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+     "summary": "https://archive.ph/vNsW4",
+     "published": "2026-12-04T22:01:24+00:00",
+     "author": "shinryuu",
+     "meta": {
+      "points": 244,
+      "comments": 52,
+      "discuss": "https://news.ycombinator.com/item?id=50767519",
+      "domain": "newscientist.com"
+     },
+     "score": 0.6159,
+     "interest": "ML Engineering",
+     "fit": 68
+    }
+   ]
+  },
+  {
+   "key": "videos",
+   "label": "Videos",
+   "items": [
+    {
+     "id": "709bb8ed9cf717ec",
+     "source": "Two Minute Papers",
+     "section": "videos",
+     "title": "DeepMind Just Showed Us What AI Was Made For",
+     "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+     "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The WeatherNext 3 paper is available here: https://deepmind.google/science/weathernext/ 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible: Adam…",
+     "published": "2026-12-02T09:36:15+00:00",
+     "author": "Two Minute Papers",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/qDpU-JsDfz4/mqdefault.jpg"
+     },
+     "score": 0.5629,
+     "interest": "ML Engineering",
+     "fit": 53
+    },
+    {
+     "id": "304bd1b6ebe0a9e1",
+     "source": "Fireship",
+     "section": "videos",
+     "title": "I tried Amazon's new open-weight model... can it beat China?",
+     "url": "https://www.youtube.com/watch?v=jB7dhzsucMs",
+     "summary": "Exa gives your agents the largest index of public and private data. Get $50 in free API credits: https://exa.ai/fireship Amazon just dropped Ergo, a 1.1 trillion parameter open-weight coding model built to give enterprises an American alternative to Chinese models like Kimi…",
+     "published": "2026-12-04T16:48:06+00:00",
+     "author": "Fireship",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/jB7dhzsucMs/mqdefault.jpg"
+     },
+     "score": 0.5629,
+     "interest": "Big Tech",
+     "fit": 53
+    },
+    {
+     "id": "96db844f2d67bcfe",
+     "source": "Two Minute Papers",
+     "section": "videos",
+     "title": "Claude’s New Discovery Is Not What You Think",
+     "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+     "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf…",
+     "published": "2026-12-03T09:52:34+00:00",
+     "author": "Two Minute Papers",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/rQktQuQajV0/mqdefault.jpg"
+     },
+     "score": 0.5016,
+     "interest": "ML Engineering",
+     "fit": 35
+    },
+    {
+     "id": "17c954b171eaa931",
+     "source": "Fireship",
+     "section": "videos",
+     "title": "Did AI just crack the 49 year old math that secures the internet?",
+     "url": "https://www.youtube.com/watch?v=_uakNjlJ718",
+     "summary": "See how much your codebases and other assets could be worth here: https://datavendor.ai/?utm_source=youtube&utm_medium=paid_video&utm_campaign=fireship_sponsorship&utm_content=video_description The internet spent last weekend convinced Anthropic had secretly cracked RSA. Let's…",
+     "published": "2026-12-02T19:53:19+00:00",
+     "author": "Fireship",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/_uakNjlJ718/mqdefault.jpg"
+     },
+     "score": 0.497,
+     "interest": "Big Tech",
+     "fit": 34
+    },
+    {
+     "id": "5b5eed82d1f03abb",
+     "source": "3Blue1Brown",
+     "section": "videos",
+     "title": "The three fruits puzzle",
+     "url": "https://www.youtube.com/shorts/jDa0PE8k-5o",
+     "summary": "Artwork by Claire Vermillion, animations by Aaron Gostein Part of a series of monthly puzzlers: https://momath.org/mindbenders/",
+     "published": "2026-11-30T21:30:49+00:00",
+     "author": "3Blue1Brown",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/jDa0PE8k-5o/mqdefault.jpg"
+     },
+     "score": 0.4328,
+     "interest": "Computer Vision",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "8e07f00720871b2d",
+     "source": "Google Research",
+     "section": "blogs",
+     "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+     "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+     "summary": "Generative AI",
+     "published": "2026-12-03T17:11:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5871,
+     "interest": "LLMs & NLP",
+     "fit": 60
+    },
+    {
+     "id": "336fdff6cd8c2ad9",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+     "url": "https://huggingface.co/blog/allenai/molmo3",
+     "summary": "",
+     "published": "2026-12-03T15:55:32+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5869,
+     "interest": "Computer Vision",
+     "fit": 60
+    },
+    {
+     "id": "71331debdae3ebbd",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+     "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+     "summary": "",
+     "published": "2026-11-30T15:10:01+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5847,
+     "interest": "LLMs & NLP",
+     "fit": 59
+    },
+    {
+     "id": "acf7f483d482a221",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "The demand for frontier intelligence",
+     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+     "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+     "published": "2026-12-02T20:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5798,
+     "interest": "LLMs & NLP",
+     "fit": 58
+    },
+    {
+     "id": "76d96e5b763d407a",
+     "source": "Google Research",
+     "section": "blogs",
+     "title": "Commitment tuning: Training reasoning models without annotated rationales",
+     "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+     "summary": "General Science",
+     "published": "2026-12-04T16:05:12+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5694,
+     "interest": "LLMs & NLP",
+     "fit": 55
+    },
+    {
+     "id": "9be28865355161ec",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+     "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+     "published": "2026-12-02T08:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5685,
+     "interest": "Big Tech",
+     "fit": 55
+    }
+   ]
+  }
+ ]
+}
