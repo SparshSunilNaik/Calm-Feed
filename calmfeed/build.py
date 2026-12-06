@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import math
+import random
 import shutil
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -50,6 +51,19 @@ def _env() -> Environment:
 
 
 # --- edition data -------------------------------------------------------------
+def stars(seed: str, sun_x: float, sun_y: float, n: int = 46) -> list[list[float]]:
+    """A deterministic little star field for the masthead sky (dusk theme only)."""
+    rng = random.Random(seed)
+    out = []
+    while len(out) < n:
+        x, y = rng.uniform(-200, 800), rng.uniform(-60, 108)
+        if (x - sun_x) ** 2 + (y - sun_y) ** 2 < 70 ** 2:
+            continue                      # keep the sun's neighbourhood clear
+        out.append([round(x, 1), round(y, 1), round(rng.uniform(0.5, 1.3), 2),
+                    round(rng.uniform(0.25, 0.8), 2)])
+    return out
+
+
 def edition_to_json(ed: dict, cfg: dict) -> dict:
     local: datetime = ed["local"]
     slot = "am" if local.hour < 13 else "pm"
@@ -73,9 +87,17 @@ def edition_to_json(ed: dict, cfg: dict) -> dict:
     theta = math.pi * (1 - t)
     sun_x, sun_y = 300 + 260 * math.cos(theta), 118 - 104 * math.sin(theta)
 
+    # When the next edition is due (07:00 / 19:00 local), for the countdown.
+    if slot == "am":
+        nxt_dt = local.replace(hour=19, minute=0, second=0, microsecond=0)
+    else:
+        nxt_dt = (local + timedelta(days=1)).replace(hour=7, minute=0, second=0, microsecond=0)
+
     return {
         "id": ed["id"],
         "sun_t": round(t, 3), "sun_x": round(sun_x, 1), "sun_y": round(sun_y, 1),
+        "next_iso": nxt_dt.isoformat(),
+        "stars": stars(ed["id"], sun_x, sun_y),
         "slot": slot,
         "created": local.isoformat(),
         "weekday": local.strftime("%A"),
@@ -130,6 +152,13 @@ def build_site(ed: dict | None, cfg: dict) -> Path:
     common = {"site": cfg["site"], "editions": ordered}
 
     for i, e in enumerate(ordered):
+        if "stars" not in e and "sun_x" in e:            # backfill older editions
+            e["stars"] = stars(e["id"], e["sun_x"], e["sun_y"])
+        if "next_iso" not in e:
+            c = datetime.fromisoformat(e["created"])
+            e["next_iso"] = (c.replace(hour=19, minute=0, second=0, microsecond=0) if e["slot"] == "am"
+                             else (c + timedelta(days=1)).replace(hour=7, minute=0, second=0,
+                                                                  microsecond=0)).isoformat()
         (site / "data" / f"{e['id']}.json").write_text(
             json.dumps(e, ensure_ascii=False, indent=1), encoding="utf-8")
         ctx = dict(common, e=e, newer=ordered[i - 1] if i else None,

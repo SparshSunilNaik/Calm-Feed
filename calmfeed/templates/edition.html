@@ -8,6 +8,15 @@
 {% block body %}
 <header class="mast" data-sun="{{ e.sun_t }}">
   <svg class="horizon" viewBox="0 0 600 130" role="img" aria-label="Sun position at {{ e.time }}">
+    <defs>
+      <radialGradient id="sky-glow" cx="{{ e.sun_x }}" cy="{{ e.sun_y }}" r="440" gradientUnits="userSpaceOnUse">
+        <stop offset="0" class="glow-0"/>
+        <stop offset="0.35" class="glow-1"/>
+        <stop offset="1" class="glow-2"/>
+      </radialGradient>
+    </defs>
+    <rect class="sky" x="-1400" y="-400" width="3400" height="518" fill="url(#sky-glow)"/>
+    {% if e.stars %}<g class="stars">{% for s in e.stars %}<circle cx="{{ s[0] }}" cy="{{ s[1] }}" r="{{ s[2] }}" opacity="{{ s[3] }}"/>{% endfor %}</g>{% endif %}
     <path class="arc-sky" d="M40 118 A260 104 0 0 1 560 118" pathLength="1"/>
     <path class="arc-run" d="M40 118 A260 104 0 0 1 {{ e.sun_x }} {{ e.sun_y }}" pathLength="1"/>
     <line class="ground" x1="0" y1="118" x2="600" y2="118"/>
@@ -16,7 +25,10 @@
   </svg>
   <h1 class="headline">{{ e.weekday }} {{ part }}</h1>
   <p class="dek">{{ e.date }}. {{ ns.total }} picks from {{ e.fetched }} new items, ranked at {{ e.time }} by a small model on an old phone.</p>
-  <p class="progress" aria-live="polite"><span class="progress-n">0</span> of {{ ns.total }} read</p>
+  <div class="status-line">
+    <p class="progress" aria-live="polite"><span class="progress-n">0</span> of {{ ns.total }} read</p>
+    {% if e.next_iso and latest %}<p class="countdown" data-next="{{ e.next_iso }}">Next edition {{ e.next }}</p>{% endif %}
+  </div>
 </header>
 
 <div class="layout">
@@ -33,7 +45,7 @@
     <section id="top" class="section section-top" aria-labelledby="h-top">
       <h2 id="h-top">Top picks</h2>
       <ol class="items items-top">
-        {% for i in e.top %}{{ item(i, e.created, ranked=true) }}{% endfor %}
+        {% for i in e.top %}{{ item(i, e.created, lead=loop.first) }}{% endfor %}
       </ol>
     </section>
 
@@ -47,6 +59,14 @@
     {% endfor %}
 
     <footer class="end">
+      <svg class="sunset" viewBox="0 0 120 40" aria-hidden="true">
+        <defs><clipPath id="above"><rect x="0" y="0" width="120" height="30"/></clipPath></defs>
+        <circle class="sunset-glow" cx="60" cy="34" r="22" clip-path="url(#above)"/>
+        <circle class="sunset-sun" cx="60" cy="34" r="9" clip-path="url(#above)"/>
+        <line x1="0" y1="30" x2="120" y2="30"/>
+        <line x1="22" y1="35" x2="98" y2="35" class="faint"/>
+        <line x1="40" y1="39" x2="80" y2="39" class="faint"/>
+      </svg>
       <p class="end-line">That’s everything for this {{ part }}.</p>
       <p class="end-next">The next edition arrives {{ e.next }}.</p>
       <div class="end-actions">

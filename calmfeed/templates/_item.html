@@ -1,5 +1,5 @@
-{% macro item(i, created, ranked=false) %}
-<li class="item{% if i.section == 'videos' and i.meta.thumb %} has-thumb{% endif %}" data-id="{{ i.id }}">
+{% macro item(i, created, lead=false) %}
+<li class="item{% if lead %} lead{% endif %}{% if i.section == 'videos' and i.meta.thumb %} has-thumb{% endif %}" data-id="{{ i.id }}">
   {% if i.section == 'videos' and i.meta.thumb %}
   <a class="thumb" href="{{ i.url }}" tabindex="-1" aria-hidden="true" rel="noopener"><img src="{{ i.meta.thumb }}" alt="" loading="lazy" width="160" height="90"></a>
   {% endif %}

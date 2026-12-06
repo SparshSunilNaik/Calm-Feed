@@ -17,6 +17,10 @@
   --rule: #DCDFE6;
   --accent: #8A3F6C;
   --accent-soft: rgb(138 63 108 / 0.13);
+  /* first light: rose at the sun, apricot haze, fading to mist */
+  --glow-0: rgb(226 150 172 / 0.55);
+  --glow-1: rgb(244 196 170 / 0.30);
+  --star: transparent;
 }
 
 [data-theme="dusk"] {
@@ -27,7 +31,13 @@
   --rule: #2A3350;
   --accent: #F0B44C;
   --accent-soft: rgb(240 180 76 / 0.16);
+  /* lamp-light: amber at the sun, a violet afterglow, then night */
+  --glow-0: rgb(240 180 76 / 0.30);
+  --glow-1: rgb(120 92 170 / 0.16);
+  --star: #DCE3F5;
 }
+
+::selection { background: var(--accent-soft); color: var(--ink); }
 
 *, *::before, *::after { box-sizing: border-box; }
 
@@ -35,6 +45,7 @@ html { -webkit-text-size-adjust: 100%; scroll-padding-top: 1.5rem; }
 
 body {
   margin: 0;
+  overflow-x: clip;                 /* the sky glow bleeds past the column */
   background: var(--bg);
   color: var(--ink);
   font: 400 1rem/1.55 var(--sans);
@@ -63,6 +74,8 @@ a { color: inherit; }
 
 /* ---- Top bar ------------------------------------------------------------ */
 .bar {
+  position: relative;
+  z-index: 2;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -129,7 +142,14 @@ a { color: inherit; }
   height: auto;
   margin-bottom: 0.75rem;
   overflow: visible;
+  pointer-events: none;
 }
+.glow-0 { stop-color: var(--glow-0); }
+.glow-1 { stop-color: var(--glow-1); }
+.glow-2 { stop-color: var(--bg); stop-opacity: 0; }
+.sky { transition: opacity 400ms ease; }
+.stars circle { fill: var(--star); }
+.mast > :not(.horizon) { position: relative; }   /* text sits above the glow */
 .arc-sky { fill: none; stroke: var(--rule); stroke-width: 1.5; stroke-dasharray: 0.006 0.012; }
 .arc-run {
   fill: none;
@@ -159,11 +179,16 @@ a { color: inherit; }
   color: var(--muted);
 }
 
-.progress {
-  margin: 1.5rem 0 0;
+.status-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 2rem;
+  margin-top: 1.5rem;
   font-size: 0.875rem;
   color: var(--muted);
 }
+.progress, .countdown { margin: 0; }
+.countdown { font-variant-numeric: tabular-nums; }
 .progress-n { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
 
 /* ---- Section rail ------------------------------------------------------- */
@@ -290,6 +315,25 @@ a { color: inherit; }
 }
 .items-top .item-title { font-size: 1.4375rem; }
 
+/* The lead: today's single most relevant thing, set like a front page. */
+.items-top .item.lead { padding: 1.5rem 0 2rem 0; }
+.items-top .item.lead::before { content: none; }
+.items-top .lead .item-title {
+  font-size: clamp(1.9rem, 4.4vw, 2.5rem);
+  font-weight: 400;
+  font-variation-settings: "opsz" 60;
+  line-height: 1.12;
+  letter-spacing: -0.018em;
+  text-wrap: balance;
+}
+.items-top .lead .item-sum {
+  margin-top: 0.75rem;
+  font-size: 1.125rem;
+  -webkit-line-clamp: 4;
+}
+.items-top .lead .read-mark { top: 2.1rem; }
+.items-top .lead { counter-increment: none; }   /* the lead stands alone; the rest read 1, 2, 3… */
+
 /* Video thumbnails */
 .has-thumb { display: grid; grid-template-columns: 10rem 1fr; gap: 1.25rem; align-items: start; }
 .thumb img {
@@ -332,6 +376,18 @@ a { color: inherit; }
   padding: 3rem 0 4rem;
   border-top: 1px solid var(--rule);
 }
+.sunset {
+  display: block;
+  width: 7.5rem;
+  height: auto;
+  margin-bottom: 1.5rem;
+  overflow: visible;
+}
+.sunset line { stroke: var(--muted); stroke-width: 1; }
+.sunset .faint { opacity: 0.35; }
+.sunset-sun { fill: var(--accent); }
+.sunset-glow { fill: var(--accent-soft); }
+
 .end-line {
   margin: 0;
   font: 300 clamp(1.9rem, 5vw, 2.6rem)/1.1 var(--serif);
