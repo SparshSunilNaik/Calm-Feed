@@ -83,11 +83,11 @@ calm-feed/                  (public GitHub repo — no secrets in it)
 
 | # | Phase | Where | Done when |
 |---|---|---|---|
-| 1 | Create GitHub repo, enable Pages (`gh-pages`) | PC | Empty site live at `https://<user>.github.io/calm-feed` |
-| 2 | Fetchers for all 6 sources | PC | `python -m calmfeed fetch` prints items from each source |
-| 3 | Embeddings + ranking | PC | Ranked list with "why picked" looks sensible |
-| 4 | HTML site generator | PC | Nice-looking edition opens locally |
-| 5 | Publish to GitHub Pages | PC | First real edition online 🎉 |
+| 1 | ✅ Create GitHub repo, enable Pages (`gh-pages`) | PC | Empty site live at `https://<user>.github.io/calm-feed` |
+| 2 | ✅ Fetchers for all 6 sources | PC | `python -m calmfeed fetch` prints items from each source |
+| 3 | ✅ Embeddings + ranking | PC | Ranked list with "why picked" looks sensible |
+| 4 | ✅ HTML site generator | PC | Nice-looking edition opens locally |
+| 5 | ✅ Publish to GitHub Pages | PC | First real edition online 🎉 |
 | 6 | Phone setup: USB → scrcpy → Termux (F-Droid) → Python, git, llama.cpp | A71 | `python -m calmfeed run` works on the phone |
 | 7 | Deploy key (push access to this repo only) + cron 07:00/19:00 + wake-lock + Termux:Boot | A71 | Editions appear automatically twice a day |
 | 8 | Polish: archive, read marks, failure alert, logs | both | Runs for a week without babysitting |
