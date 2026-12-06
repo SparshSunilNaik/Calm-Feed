@@ -1,0 +1,99 @@
+﻿# Calm Feed configuration
+site:
+  title: Calm Feed
+  base_url: https://sparshsunilnaik.github.io/Calm-Feed/
+  timezone: Asia/Kolkata
+  keep_editions: 60          # older editions are pruned from the site
+
+# What I care about. Each interest is embedded once; items are scored by similarity.
+interests:
+  - name: LLMs & NLP
+    text: >
+      Large language models, transformers, LLM agents and tool use, retrieval augmented
+      generation, prompting, fine-tuning, RLHF, reasoning models, tokenization, NLP research.
+  - name: Computer Vision
+    text: >
+      Computer vision, image and video models, object detection, segmentation, diffusion
+      models, image generation, vision transformers, multimodal vision-language models.
+  - name: ML Engineering
+    text: >
+      Machine learning engineering and MLOps, model training infrastructure, inference
+      optimization, quantization, GPUs, model serving, distributed training, ML tooling,
+      evaluation, data pipelines, open source AI frameworks.
+  - name: Big Tech
+    text: >
+      Big technology company news: Google, Microsoft, Apple, Meta, Amazon, Nvidia, OpenAI,
+      Anthropic. Product launches, AI announcements, acquisitions, chips, regulation,
+      major industry moves.
+
+# How many items each section shows per edition.
+sections:
+  papers:  {label: Papers,  quota: 8}
+  repos:   {label: Repos,   quota: 8}
+  news:    {label: News,    quota: 10}
+  hn:      {label: Hacker News, quota: 8}
+  videos:  {label: Videos,  quota: 6}
+  blogs:   {label: Writing, quota: 6}
+top_picks: 5                 # best items overall, shown first
+min_score: 0.0               # drop anything below this similarity
+lookback_hours: 72           # ignore items older than this
+
+sources:
+  arxiv:
+    section: papers
+    categories: [cs.CL, cs.CV, cs.LG, cs.AI]
+    max_results: 200
+
+  github:
+    section: repos
+    created_within_days: 7
+    min_stars: 25
+    max_results: 60
+
+  hackernews:
+    section: hn
+    min_points: 80
+
+  youtube:
+    section: videos
+    channels:
+      Two Minute Papers: UCbfYPyITQ-7l4upoX8nvctg
+      Andrej Karpathy: UCXUPKJO5MZQN11PqgIvyuvQ
+      Yannic Kilcher: UCZHmQk67mSJgfCCTn7xBfew
+      3Blue1Brown: UCYO_jab_esuFRV4b17AJtAw
+      Fireship: UCsBjURrPoezykLs9EqgamOA
+      AI Explained: UCNJ1Ymd5yFuUPtn21xtRbbw
+
+  blogs:
+    section: blogs
+    feeds:
+      Hugging Face: https://huggingface.co/blog/feed.xml
+      OpenAI: https://openai.com/news/rss.xml
+      Google DeepMind: https://deepmind.google/blog/rss.xml
+      Google Research: https://research.google/blog/rss/
+      Simon Willison: https://simonwillison.net/atom/everything/
+      Lilian Weng: https://lilianweng.github.io/index.xml
+      Sebastian Raschka: https://magazine.sebastianraschka.com/feed
+      Chip Huyen: https://huyenchip.com/feed.xml
+
+  news:
+    section: news
+    feeds:
+      The Verge: https://www.theverge.com/rss/index.xml
+      TechCrunch: https://techcrunch.com/feed/
+      Ars Technica: https://feeds.arstechnica.com/arstechnica/technology-lab
+      MIT Tech Review: https://www.technologyreview.com/topic/artificial-intelligence/feed
+
+# Embedding backend: llama.cpp server, started on demand.
+embed:
+  backend: llamacpp          # llamacpp | keyword
+  server_bin: bin/llama-server          # relative to repo root; on Termux just "llama-server"
+  model: models/bge-small-en-v1.5-q8_0.gguf
+  port: 8089
+  batch_size: 32
+  query_prefix: "Represent this sentence for searching relevant passages: "
+
+paths:
+  state_db: state/state.db
+  site_dir: site
+  publish_dir: .publish
