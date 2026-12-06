@@ -28,12 +28,12 @@ interests:
 
 # How many items each section shows per edition.
 sections:
-  papers:  {label: Papers,  quota: 8}
-  repos:   {label: Repos,   quota: 8}
-  news:    {label: News,    quota: 10}
-  hn:      {label: Hacker News, quota: 8}
-  videos:  {label: Videos,  quota: 6}
-  blogs:   {label: Writing, quota: 6}
+  papers:  {label: Papers,  quota: 8,  lookback_hours: 72}
+  repos:   {label: Repos,   quota: 8,  lookback_hours: 192}
+  news:    {label: News,    quota: 10, lookback_hours: 48}
+  hn:      {label: Hacker News, quota: 8, lookback_hours: 48}
+  videos:  {label: Videos,  quota: 6,  lookback_hours: 168}
+  blogs:   {label: Writing, quota: 6,  lookback_hours: 168}
 top_picks: 5                 # best items overall, shown first
 min_score: 0.0               # drop anything below this similarity
 lookback_hours: 72           # ignore items older than this
@@ -47,7 +47,7 @@ sources:
   github:
     section: repos
     created_within_days: 7
-    min_stars: 25
+    min_stars: 60
     max_results: 60
 
   hackernews:

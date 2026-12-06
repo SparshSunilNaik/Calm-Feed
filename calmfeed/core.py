@@ -21,8 +21,16 @@ _session: requests.Session | None = None
 def http() -> requests.Session:
     global _session
     if _session is None:
+        from requests.adapters import HTTPAdapter
+        from urllib3.util.retry import Retry
+
         _session = requests.Session()
         _session.headers["User-Agent"] = USER_AGENT
+        retry = Retry(total=3, backoff_factor=1.5, status_forcelist=(429, 500, 502, 503, 504),
+                      allowed_methods=("GET",))
+        adapter = HTTPAdapter(max_retries=retry, pool_maxsize=16)
+        _session.mount("https://", adapter)
+        _session.mount("http://", adapter)
     return _session
 
 
