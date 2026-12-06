@@ -71,18 +71,34 @@
     document.querySelectorAll(".section").forEach(function (s) { io.observe(s); });
   }
 
+  // ---- Countdown to the next edition ---------------------------------------
+  var cd = document.querySelector(".countdown[data-next]");
+  if (cd) {
+    var due = new Date(cd.dataset.next).getTime();
+    var tick = function () {
+      var m = Math.round((due - Date.now()) / 60000);
+      if (m <= 0) { cd.textContent = "A new edition is due. Refresh to see it."; return; }
+      var h = Math.floor(m / 60), mm = m % 60;
+      cd.textContent = "Next edition in " + (h ? h + "h " : "") + mm + "m";
+      setTimeout(tick, 30000);
+    };
+    tick();
+  }
+
   // ---- Sunrise: the dot travels along the arc to the edition's hour --------
   var mast = document.querySelector(".mast[data-sun]");
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (mast && !reduce) {
     var t = parseFloat(mast.dataset.sun);
     var dots = mast.querySelectorAll(".sun, .sun-glow");
+    var glow = mast.querySelector("#sky-glow");
     var start = null, dur = 1600;
     var ease = function (x) { return 1 - Math.pow(1 - x, 3); };
     var place = function (p) {
       var th = Math.PI * (1 - p);
       var x = 300 + 260 * Math.cos(th), y = 118 - 104 * Math.sin(th);
       dots.forEach(function (d) { d.setAttribute("cx", x.toFixed(1)); d.setAttribute("cy", y.toFixed(1)); });
+      if (glow) { glow.setAttribute("cx", x.toFixed(1)); glow.setAttribute("cy", y.toFixed(1)); }  // the sky follows the sun
     };
     place(0);
     requestAnimationFrame(function step(ts) {
