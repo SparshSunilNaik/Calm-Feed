@@ -56,8 +56,10 @@ def main(command: str, cfg: dict, args) -> int:
         return 0
 
     from .build import build_site
-    from .publish import publish
+    from .publish import ensure_checkout, publish
 
+    if command == "run" and not args.no_publish:
+        ensure_checkout(cfg)          # pull the archive before rebuilding it
     site_dir = build_site(ed, cfg)
     print(f"built edition {ed['id']} → {site_dir}")
     if command == "run" and not args.no_publish:

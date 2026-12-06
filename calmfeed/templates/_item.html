@@ -1,0 +1,30 @@
+{% macro item(i, created, ranked=false) %}
+<li class="item{% if i.section == 'videos' and i.meta.thumb %} has-thumb{% endif %}" data-id="{{ i.id }}">
+  {% if i.section == 'videos' and i.meta.thumb %}
+  <a class="thumb" href="{{ i.url }}" tabindex="-1" aria-hidden="true" rel="noopener"><img src="{{ i.meta.thumb }}" alt="" loading="lazy" width="160" height="90"></a>
+  {% endif %}
+  <div class="item-body">
+    <h3 class="item-title"><a href="{{ i.url }}" rel="noopener">{{ i.title }}</a></h3>
+    {% if i.summary and i.section != 'videos' %}<p class="item-sum">{{ i.summary }}</p>{% endif %}
+    <div class="item-meta">
+      <span class="src">{{ i.source if i.source not in ('GitHub', 'arXiv', 'Hacker News') or not i.author else i.author }}</span>
+      {% if i.source == 'GitHub' %}
+        <span>{{ i.meta.stars|compact }} stars</span>
+        {% if i.meta.lang %}<span>{{ i.meta.lang }}</span>{% endif %}
+      {% elif i.source == 'Hacker News' %}
+        <span>{{ i.meta.domain }}</span>
+        <span>{{ i.meta.points|compact }} points</span>
+        <a class="discuss" href="{{ i.meta.discuss }}" rel="noopener">{{ i.meta.comments|compact }} comments</a>
+      {% elif i.source == 'arXiv' %}
+        <span>arXiv {{ (i.meta.cats or [])|join(', ') }}</span>
+      {% endif %}
+      {% if i.published and i.source != 'GitHub' %}<span>{{ i.published|ago(created) }}</span>{% endif %}
+      <span class="fit" title="Match score {{ '%.2f'|format(i.score) }}">
+        <span class="fit-bar" aria-hidden="true"><span style="width: {{ i.fit }}%"></span></span>
+        <span class="fit-label">For {{ i.interest }}</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+{% endmacro %}

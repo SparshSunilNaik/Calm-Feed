@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% set slot = editions[0].slot %}
+{% block title %}Past editions · {{ site.title }}{% endblock %}
+{% block body %}
+<header class="mast mast-small">
+  <h1 class="headline">Past editions</h1>
+  <p class="dek">The last {{ editions|length }} editions. Older ones are cleared automatically.</p>
+</header>
+<main id="main" class="archive">
+  {% set ns = namespace(month="") %}
+  {% for e in editions %}
+    {% set month = e.date.split(' ', 1)[1] %}
+    {% if month != ns.month %}
+      {% if not loop.first %}</ul>{% endif %}
+      <h2>{{ month }}</h2>
+      <ul class="archive-list">
+      {% set ns.month = month %}
+    {% endif %}
+    <li class="archive-row slot-{{ e.slot }}">
+      <a href="{{ root }}e/{{ e.id }}.html">
+        <span class="a-day">{{ e.weekday }} {{ e.date.split(' ')[0] }}</span>
+        <span class="a-slot">{{ "Morning" if e.slot == "am" else "Evening" }}</span>
+        <span class="a-lead">{{ e.top[0].title if e.top else "" }}</span>
+      </a>
+    </li>
+    {% if loop.last %}</ul>{% endif %}
+  {% endfor %}
+</main>
+{% endblock %}

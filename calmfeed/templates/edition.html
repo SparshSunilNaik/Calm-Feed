@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% from "_item.html" import item %}
+{% set slot = e.slot %}
+{% set part = "morning" if e.slot == "am" else "evening" %}
+{% set ns = namespace(total=e.top|length) %}
+{% for s in e.sections %}{% set ns.total = ns.total + s['items']|length %}{% endfor %}
+{% block title %}{{ e.weekday }} {{ part }} · {{ site.title }}{% endblock %}
+{% block body %}
+<header class="mast" data-sun="{{ e.sun_t }}">
+  <svg class="horizon" viewBox="0 0 600 130" role="img" aria-label="Sun position at {{ e.time }}">
+    <path class="arc-sky" d="M40 118 A260 104 0 0 1 560 118" pathLength="1"/>
+    <path class="arc-run" d="M40 118 A260 104 0 0 1 {{ e.sun_x }} {{ e.sun_y }}" pathLength="1"/>
+    <line class="ground" x1="0" y1="118" x2="600" y2="118"/>
+    <circle class="sun-glow" cx="{{ e.sun_x }}" cy="{{ e.sun_y }}" r="22"/>
+    <circle class="sun" cx="{{ e.sun_x }}" cy="{{ e.sun_y }}" r="9"/>
+  </svg>
+  <h1 class="headline">{{ e.weekday }} {{ part }}</h1>
+  <p class="dek">{{ e.date }}. {{ ns.total }} picks from {{ e.fetched }} new items, ranked at {{ e.time }} by a small model on an old phone.</p>
+  <p class="progress" aria-live="polite"><span class="progress-n">0</span> of {{ ns.total }} read</p>
+</header>
+
+<div class="layout">
+  <nav class="rail" aria-label="Sections">
+    <ul>
+      <li><a href="#top">Top picks <span class="count">{{ e.top|length }}</span></a></li>
+      {% for s in e.sections %}
+      <li><a href="#{{ s.key }}">{{ s.label }} <span class="count">{{ s['items']|length }}</span></a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+
+  <main id="main" class="edition" data-edition="{{ e.id }}">
+    <section id="top" class="section section-top" aria-labelledby="h-top">
+      <h2 id="h-top">Top picks</h2>
+      <ol class="items items-top">
+        {% for i in e.top %}{{ item(i, e.created, ranked=true) }}{% endfor %}
+      </ol>
+    </section>
+
+    {% for s in e.sections %}
+    <section id="{{ s.key }}" class="section" aria-labelledby="h-{{ s.key }}">
+      <h2 id="h-{{ s.key }}">{{ s.label }}</h2>
+      <ul class="items">
+        {% for i in s['items'] %}{{ item(i, e.created) }}{% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+
+    <footer class="end">
+      <p class="end-line">That’s everything for this {{ part }}.</p>
+      <p class="end-next">The next edition arrives {{ e.next }}.</p>
+      <div class="end-actions">
+        <button type="button" class="mark-all">Mark all as read</button>
+        <a href="{{ root }}archive.html">Browse past editions</a>
+      </div>
+      <nav class="pager" aria-label="Editions">
+        {% if older %}<a rel="prev" href="{{ root }}e/{{ older.id }}.html">Previous: {{ older.weekday }} {{ "morning" if older.slot == "am" else "evening" }}</a>{% endif %}
+        {% if newer %}<a rel="next" href="{{ root }}e/{{ newer.id }}.html">Next: {{ newer.weekday }} {{ "morning" if newer.slot == "am" else "evening" }}</a>{% endif %}
+      </nav>
+      <p class="colophon">Ranked with {{ e.ranker.split(':')[-1] }} running on a Samsung A71. Sources:
+        {% for name, st in e.status.items() %}{{ name }}{% if st.startswith('error') %} (unavailable){% endif %}{{ ", " if not loop.last else "." }}{% endfor %}
+      </p>
+    </footer>
+  </main>
+</div>
+{% endblock %}
