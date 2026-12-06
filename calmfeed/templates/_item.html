@@ -10,15 +10,15 @@
       <span class="src">{{ i.source if i.source not in ('GitHub', 'arXiv', 'Hacker News') or not i.author else i.author }}</span>
       {% if i.source == 'GitHub' %}
         <span>{{ i.meta.stars|compact }} stars</span>
-        {% if i.meta.lang %}<span>{{ i.meta.lang }}</span>{% endif %}
+        {% if i.meta.lang %}<span class="m-extra">{{ i.meta.lang }}</span>{% endif %}
       {% elif i.source == 'Hacker News' %}
-        <span>{{ i.meta.domain }}</span>
+        <span class="m-extra">{{ i.meta.domain }}</span>
         <span>{{ i.meta.points|compact }} points</span>
         <a class="discuss" href="{{ i.meta.discuss }}" rel="noopener">{{ i.meta.comments|compact }} comments</a>
       {% elif i.source == 'arXiv' %}
-        <span>arXiv {{ (i.meta.cats or [])|join(', ') }}</span>
+        <span class="m-extra">arXiv {{ (i.meta.cats or [])|join(', ') }}</span>
       {% endif %}
-      {% if i.published and i.source != 'GitHub' %}<span>{{ i.published|ago(created) }}</span>{% endif %}
+      {% if i.published and i.source != 'GitHub' %}<span class="m-age">{{ i.published|ago(created) }}</span>{% endif %}
       <span class="fit" title="Match score {{ '%.2f'|format(i.score) }}">
         <span class="fit-bar" aria-hidden="true"><span style="width: {{ i.fit }}%"></span></span>
         <span class="fit-label">For {{ i.interest }}</span>

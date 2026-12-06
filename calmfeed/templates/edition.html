@@ -55,6 +55,7 @@
       <ul class="items">
         {% for i in s['items'] %}{{ item(i, e.created) }}{% endfor %}
       </ul>
+      {% if s['items']|length > 3 %}<button type="button" class="more" aria-controls="{{ s.key }}">Show {{ s['items']|length - 3 }} more</button>{% endif %}
     </section>
     {% endfor %}
 

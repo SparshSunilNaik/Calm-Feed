@@ -71,6 +71,17 @@
     document.querySelectorAll(".section").forEach(function (s) { io.observe(s); });
   }
 
+  // ---- Fold long sections (only visible on phones, via CSS) ----------------
+  document.querySelectorAll(".section .more").forEach(function (btn) {
+    var sec = btn.closest(".section");
+    sec.classList.add("is-folded");
+    btn.addEventListener("click", function () {
+      sec.classList.remove("is-folded");
+      var first = sec.querySelectorAll(".item")[3];
+      if (first) { var a = first.querySelector(".item-title a"); if (a) a.focus({ preventScroll: true }); }
+    });
+  });
+
   // ---- Countdown to the next edition ---------------------------------------
   var cd = document.querySelector(".countdown[data-next]");
   if (cd) {
