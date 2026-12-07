@@ -88,8 +88,8 @@ calm-feed/                  (public GitHub repo — no secrets in it)
 | 3 | ✅ Embeddings + ranking | PC | Ranked list with "why picked" looks sensible |
 | 4 | ✅ HTML site generator | PC | Nice-looking edition opens locally |
 | 5 | ✅ Publish to GitHub Pages | PC | First real edition online 🎉 |
-| 6 | Phone setup: USB → scrcpy → Termux (F-Droid) → Python, git, llama.cpp | A71 | `python -m calmfeed run` works on the phone |
-| 7 | Deploy key (push access to this repo only) + cron 07:00/19:00 + wake-lock + Termux:Boot | A71 | Editions appear automatically twice a day |
+| 6 | ✅ Phone setup: USB → adb → Termux (GitHub build) → Python, git, llama.cpp | A71 | `python -m calmfeed run` works on the phone (68 s) |
+| 7 | ✅ Deploy key (push access to this repo only) + cron 07:00/19:00 + wake-lock + Termux:Boot | A71 | Editions appear automatically twice a day |
 | 8 | Polish: archive, read marks, failure alert, logs | both | Runs for a week without babysitting |
 
 ## 5. Risks & safety

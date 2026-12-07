@@ -28,6 +28,22 @@ python -m calmfeed run        # build + publish to gh-pages
 
 Configuration lives in [`config.yaml`](config.yaml): sources, interests, quotas and the embedding backend.
 
+## Running on the phone (Termux)
+
+The live site is built by an old Samsung A71 at **07:00 and 19:00 IST**.
+
+1. Install **Termux** and **Termux:Boot** from the same source (both from GitHub releases here),
+   open each once.
+2. In Termux: `git clone` this repo to `~/Calm-Feed`, copy the GGUF model into `models/`,
+   then `bash scripts/setup-termux.sh` (packages, Python deps, crontab, boot hook).
+3. Publishing uses an SSH **deploy key** (`~/.ssh/calmfeed_deploy`, write access to this repo
+   only) and `origin = git@github.com:SparshSunilNaik/Calm-Feed.git`.
+4. `scripts/run.sh` is what cron calls: `git pull` (so config/code changes pushed from the
+   laptop reach the phone), `python -m calmfeed run`, log to `~/calmfeed.log`.
+5. Exempt Termux from battery optimisation and keep Samsung's *Protect battery* (85%) on.
+
+`~/.bashrc` also starts `crond` whenever Termux opens, as a fallback if a boot start is blocked.
+
 ## Embeddings
 
 `config.yaml → embed` points at a llama.cpp `llama-server` binary and a small GGUF embedding model
