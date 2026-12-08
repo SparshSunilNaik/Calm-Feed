@@ -1,0 +1,997 @@
+{
+ "id": "2026-12-08-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-09T07:00:00+05:30",
+ "stars": [
+  [
+   430.3,
+   -42.9,
+   1.09,
+   0.55
+  ],
+  [
+   60.0,
+   -4.6,
+   0.91,
+   0.29
+  ],
+  [
+   144.6,
+   -12.7,
+   0.68,
+   0.29
+  ],
+  [
+   -103.6,
+   -30.6,
+   0.55,
+   0.34
+  ],
+  [
+   -82.0,
+   81.4,
+   0.74,
+   0.69
+  ],
+  [
+   469.7,
+   -35.6,
+   0.61,
+   0.37
+  ],
+  [
+   324.3,
+   -57.7,
+   1.21,
+   0.65
+  ],
+  [
+   413.5,
+   11.8,
+   0.85,
+   0.75
+  ],
+  [
+   240.8,
+   -42.4,
+   1.18,
+   0.36
+  ],
+  [
+   788.2,
+   104.3,
+   0.69,
+   0.37
+  ],
+  [
+   -138.9,
+   -10.9,
+   1.25,
+   0.35
+  ],
+  [
+   -22.1,
+   -8.2,
+   0.66,
+   0.8
+  ],
+  [
+   12.5,
+   -10.3,
+   0.58,
+   0.66
+  ],
+  [
+   332.3,
+   78.4,
+   0.6,
+   0.59
+  ],
+  [
+   490.4,
+   68.5,
+   0.86,
+   0.65
+  ],
+  [
+   462.1,
+   -35.2,
+   0.97,
+   0.63
+  ],
+  [
+   208.9,
+   97.6,
+   0.68,
+   0.68
+  ],
+  [
+   -170.7,
+   76.0,
+   0.79,
+   0.51
+  ],
+  [
+   744.7,
+   -57.4,
+   0.65,
+   0.38
+  ],
+  [
+   722.8,
+   86.5,
+   0.55,
+   0.64
+  ],
+  [
+   427.6,
+   94.5,
+   0.61,
+   0.49
+  ],
+  [
+   391.3,
+   53.5,
+   1.09,
+   0.8
+  ],
+  [
+   773.7,
+   -8.8,
+   0.7,
+   0.42
+  ],
+  [
+   177.6,
+   106.0,
+   0.96,
+   0.41
+  ],
+  [
+   422.4,
+   34.2,
+   1.21,
+   0.54
+  ],
+  [
+   732.1,
+   99.7,
+   0.79,
+   0.72
+  ],
+  [
+   -109.6,
+   51.3,
+   1.02,
+   0.33
+  ],
+  [
+   339.4,
+   7.3,
+   0.88,
+   0.44
+  ],
+  [
+   722.5,
+   44.1,
+   0.56,
+   0.57
+  ],
+  [
+   382.7,
+   69.6,
+   1.3,
+   0.44
+  ],
+  [
+   -133.4,
+   -19.7,
+   0.84,
+   0.28
+  ],
+  [
+   687.5,
+   -20.8,
+   1.23,
+   0.32
+  ],
+  [
+   100.1,
+   -20.2,
+   0.57,
+   0.43
+  ],
+  [
+   653.2,
+   0.1,
+   0.64,
+   0.7
+  ],
+  [
+   144.6,
+   22.2,
+   1.02,
+   0.73
+  ],
+  [
+   -83.9,
+   22.9,
+   1.28,
+   0.69
+  ],
+  [
+   391.6,
+   49.1,
+   0.54,
+   0.57
+  ],
+  [
+   731.7,
+   -3.0,
+   1.05,
+   0.62
+  ],
+  [
+   749.8,
+   36.4,
+   1.21,
+   0.6
+  ],
+  [
+   -11.2,
+   27.2,
+   0.69,
+   0.48
+  ],
+  [
+   709.8,
+   18.5,
+   1.11,
+   0.32
+  ],
+  [
+   107.0,
+   79.8,
+   1.05,
+   0.27
+  ],
+  [
+   692.5,
+   106.7,
+   0.69,
+   0.46
+  ],
+  [
+   -52.2,
+   58.8,
+   0.55,
+   0.64
+  ],
+  [
+   659.4,
+   21.4,
+   0.91,
+   0.51
+  ],
+  [
+   702.2,
+   103.1,
+   1.11,
+   0.49
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-08T19:10:11.433294+05:30",
+ "weekday": "Tuesday",
+ "date": "8 December 2026",
+ "time": "19:10",
+ "next": "tomorrow at 07:00",
+ "fetched": 745,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (75)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "91d4a437bc761402",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration",
+   "url": "https://arxiv.org/abs/2612.11426",
+   "summary": "Large Language Model (LLM)-based agents struggle with complex, long-horizon tasks due to bounded context windows, narrow reasoning trajectories, and limited self-correction. Multi-agent systems address these limitations through collaborative intelligence, defined as the system-level capability to…",
+   "published": "2026-12-07T16:32:40+00:00",
+   "author": "Yuanyu Fu et al.",
+   "meta": {
+    "cats": [
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.11426"
+   },
+   "score": 0.7284,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "2d3b9d69df2bff4c",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs",
+   "url": "https://arxiv.org/abs/2612.11435",
+   "summary": "Recent work has shown that frozen large language models (LLMs) can correct their own predictions by re-executing a block of their own layers. Prior methods exploit this recursive structure at inference time, either by searching for the right block to repeat or by training a router to select one…",
+   "published": "2026-12-07T16:36:41+00:00",
+   "author": "Sanghwan Kim et al.",
+   "meta": {
+    "cats": [
+     "cs.CL"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.11435"
+   },
+   "score": 0.7117,
+   "interest": "LLMs & NLP",
+   "fit": 94
+  },
+  {
+   "id": "44211a6888bc72fe",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+   "url": "https://carol-lyh.github.io/Jeveration/",
+   "summary": "",
+   "published": "2026-12-08T07:54:20+00:00",
+   "author": "Naracion",
+   "meta": {
+    "points": 92,
+    "comments": 16,
+    "discuss": "https://news.ycombinator.com/item?id=50805459",
+    "domain": "carol-lyh.github.io"
+   },
+   "score": 0.6924,
+   "interest": "Computer Vision",
+   "fit": 87
+  },
+  {
+   "id": "16462fe949432ac4",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "shengshu-ai/Vidu-S3",
+   "url": "https://github.com/shengshu-ai/Vidu-S3",
+   "summary": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+   "published": "2026-12-07T12:41:56+00:00",
+   "author": "shengshu-ai",
+   "meta": {
+    "stars": 651,
+    "lang": "Python",
+    "topics": []
+   },
+   "score": 0.613,
+   "interest": "ML Engineering",
+   "fit": 60
+  },
+  {
+   "id": "657e100e3d5a1a8a",
+   "source": "The Verge",
+   "section": "news",
+   "title": "Laptops in 2026 are all about the haves and the have-nots",
+   "url": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
+   "summary": "It's been a weird year for laptops. On one hand, there are incredible levels of competition among manufacturers and chipmakers alike - with a greater wealth of excellent choices than we've seen before. On the other hand, RAMageddon has devastated the personal computing space…",
+   "published": "2026-12-08T12:00:00+00:00",
+   "author": "Antonio G. Di Benedetto",
+   "meta": {},
+   "score": 0.5914,
+   "interest": "Big Tech",
+   "fit": 52
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "bdec14d1a1bdb7e3",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "FineRich: Towards Holistic Fine-grained Text-rich Image Understanding via Versatile HTML-based Synthesis",
+     "url": "https://arxiv.org/abs/2612.11339",
+     "summary": "Fine-grained Text-rich Image Understanding (Fine-grained TIU) is challenging for multimodal large language models (MLLMs) to accurately perceive and understand textual details from their long visual contexts. However, existing benchmarks remain limited in scope and cannot comprehensively evaluate…",
+     "published": "2026-12-07T15:50:56+00:00",
+     "author": "Beibei Zhang et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.11339"
+     },
+     "score": 0.7111,
+     "interest": "LLMs & NLP",
+     "fit": 94
+    },
+    {
+     "id": "0cc447b719b5fa28",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Post-training LLMs could have parameter updates with power-law decayed spectra under Hadamard division",
+     "url": "https://arxiv.org/abs/2612.11315",
+     "summary": "Large language models (LLMs) have demonstrated strong performance across diverse tasks. A typical training process of LLMs includes pre-training and post-training, where full fine-tuning parameters in pre-trained LLMs during post-training incurs substantial computational costs. To reduce the costs…",
+     "published": "2026-12-07T15:34:04+00:00",
+     "author": "Qiushi Huang et al.",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.11315"
+     },
+     "score": 0.6986,
+     "interest": "LLMs & NLP",
+     "fit": 90
+    },
+    {
+     "id": "756041d50f581439",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Useful to Me, Harmful to Society: Young Adults' LLM Use, Purpose Repertoires, and Assessments of Societal Impact",
+     "url": "https://arxiv.org/abs/2612.11487",
+     "summary": "Large language models (LLMs) have become embedded in young adults' academic, professional, and personal lives, yet using these systems does not necessarily mean endorsing their broader impact on society. We conducted a cross-sectional, mixed-methods survey of 357 U.S.-based young adults (ages…",
+     "published": "2026-12-07T16:59:58+00:00",
+     "author": "Eve Spiro et al.",
+     "meta": {
+      "cats": [
+       "cs.HC",
+       "cs.AI",
+       "cs.CY"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.11487"
+     },
+     "score": 0.6937,
+     "interest": "LLMs & NLP",
+     "fit": 88
+    },
+    {
+     "id": "f63a99d44d2f0209",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers",
+     "url": "https://arxiv.org/abs/2612.11251",
+     "summary": "Text-to-Image generation has evolved from GAN-based approaches to diffusion models, with Diffusion Transformers (DiTs) emerging as efficient alternatives to U-Net architectures. Despite their promise, parameter and computation efficient adaptation methods for DiTs remain underexplored, with…",
+     "published": "2026-12-07T15:04:55+00:00",
+     "author": "Aryan Das et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.11251"
+     },
+     "score": 0.6927,
+     "interest": "Computer Vision",
+     "fit": 88
+    },
+    {
+     "id": "5aee76730c1dd441",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+     "url": "https://arxiv.org/abs/2612.11567",
+     "summary": "Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that…",
+     "published": "2026-12-07T17:48:31+00:00",
+     "author": "Xingyu Yi et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.DC",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.11567"
+     },
+     "score": 0.6919,
+     "interest": "ML Engineering",
+     "fit": 87
+    },
+    {
+     "id": "238a517af6eb5ae0",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+     "url": "https://arxiv.org/abs/2612.11675",
+     "summary": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically communicate by decoding internal representations into language and re-encoding the resulting messages. We…",
+     "published": "2026-12-07T18:50:24+00:00",
+     "author": "Omer Haq",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.AI",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.11675"
+     },
+     "score": 0.6902,
+     "interest": "LLMs & NLP",
+     "fit": 87
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "9def9685304e4fbd",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "facebookresearch/loopmap",
+     "url": "https://github.com/facebookresearch/loopmap",
+     "summary": "LoopMap: Structure-from-Motion by Looping a Feedforward Transformer",
+     "published": "2026-12-04T14:37:25+00:00",
+     "author": "facebookresearch",
+     "meta": {
+      "stars": 320,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5852,
+     "interest": "Computer Vision",
+     "fit": 50
+    },
+    {
+     "id": "a32a9490b15f40bf",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "roboterax/Fast-RUA",
+     "url": "https://github.com/roboterax/Fast-RUA",
+     "summary": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+     "published": "2026-12-03T14:48:55+00:00",
+     "author": "roboterax",
+     "meta": {
+      "stars": 318,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.581,
+     "interest": "LLMs & NLP",
+     "fit": 49
+    },
+    {
+     "id": "56f0e11e01b4c11f",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "NVlabs/nanolize",
+     "url": "https://github.com/NVlabs/nanolize",
+     "summary": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD — ai-agents, claude-code, codex, coding-agents, llm, mcp",
+     "published": "2026-12-04T16:03:58+00:00",
+     "author": "NVlabs",
+     "meta": {
+      "stars": 338,
+      "lang": "Python",
+      "topics": [
+       "ai-agents",
+       "claude-code",
+       "codex",
+       "coding-agents"
+      ]
+     },
+     "score": 0.5742,
+     "interest": "LLMs & NLP",
+     "fit": 46
+    },
+    {
+     "id": "2aaf3193e9f51490",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "sarvarbekabdupattoyev/dictator-win",
+     "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+     "summary": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph. — agent-memory, ai-agent, computer-use, desktop-automation, dictation, docker",
+     "published": "2026-12-03T11:33:09+00:00",
+     "author": "sarvarbekabdupattoyev",
+     "meta": {
+      "stars": 818,
+      "lang": "Python",
+      "topics": [
+       "agent-memory",
+       "ai-agent",
+       "computer-use",
+       "desktop-automation"
+      ]
+     },
+     "score": 0.5723,
+     "interest": "LLMs & NLP",
+     "fit": 46
+    },
+    {
+     "id": "00253ac21bbb919b",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "viante-ai/free-face-recognition",
+     "url": "https://github.com/viante-ai/free-face-recognition",
+     "summary": "face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition",
+     "published": "2026-12-04T16:13:10+00:00",
+     "author": "viante-ai",
+     "meta": {
+      "stars": 455,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5711,
+     "interest": "Computer Vision",
+     "fit": 45
+    },
+    {
+     "id": "9f06dd107e70e2f2",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "igorsyrbu/openboard",
+     "url": "https://github.com/igorsyrbu/openboard",
+     "summary": "A native macOS project management tool",
+     "published": "2026-12-04T00:10:37+00:00",
+     "author": "igorsyrbu",
+     "meta": {
+      "stars": 406,
+      "lang": "C#",
+      "topics": []
+     },
+     "score": 0.5685,
+     "interest": "ML Engineering",
+     "fit": 44
+    },
+    {
+     "id": "21a3a6bfef593b8d",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "xikhar/pixelcore",
+     "url": "https://github.com/xikhar/pixelcore",
+     "summary": "An Agent Skill for making pixel art games and animations",
+     "published": "2026-12-04T00:52:37+00:00",
+     "author": "xikhar",
+     "meta": {
+      "stars": 1790,
+      "lang": "JavaScript",
+      "topics": []
+     },
+     "score": 0.5656,
+     "interest": "LLMs & NLP",
+     "fit": 43
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "f0e779a0b7fe2fa9",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The Verge’s 2026 in review",
+     "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+     "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI…",
+     "published": "2026-12-08T13:35:49+00:00",
+     "author": "Kara Verlaney",
+     "meta": {},
+     "score": 0.573,
+     "interest": "Big Tech",
+     "fit": 46
+    },
+    {
+     "id": "7af7bb2a9c2664e7",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+     "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+     "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+     "published": "2026-12-08T11:00:00+00:00",
+     "author": "Ram Iyer",
+     "meta": {},
+     "score": 0.5571,
+     "interest": "ML Engineering",
+     "fit": 40
+    },
+    {
+     "id": "afb1df0064a67339",
+     "source": "The Verge",
+     "section": "news",
+     "title": "New York Times sues SpaceX over Grok copyright infringement",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+     "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news…",
+     "published": "2026-12-08T11:35:34+00:00",
+     "author": "Robert Hart",
+     "meta": {},
+     "score": 0.5565,
+     "interest": "Big Tech",
+     "fit": 40
+    },
+    {
+     "id": "57cb36e93987fdba",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "LG’s battery business resumes partial production after cyberattack",
+     "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+     "summary": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
+     "published": "2026-12-07T14:18:44+00:00",
+     "author": "Kate Park",
+     "meta": {},
+     "score": 0.5418,
+     "interest": "Big Tech",
+     "fit": 35
+    },
+    {
+     "id": "03a0d1087490519c",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Move over lithium-ion. Thermal batteries are heating up.",
+     "url": "https://techcrunch.com/2026/12/08/move-over-lithium-ion-thermal-batteries-are-heating-up/",
+     "summary": "EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries.",
+     "published": "2026-12-08T11:00:00+00:00",
+     "author": "Tim De Chant",
+     "meta": {},
+     "score": 0.514,
+     "interest": "Big Tech",
+     "fit": 25
+    },
+    {
+     "id": "b0b9a39532fd7989",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Suno wants to redefine what counts as AI-generated music with new label",
+     "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+     "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+     "published": "2026-12-07T20:00:00+00:00",
+     "author": "Ivan Mehta",
+     "meta": {},
+     "score": 0.5133,
+     "interest": "ML Engineering",
+     "fit": 25
+    },
+    {
+     "id": "c788c3cf6f8142e3",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The year the techlash came to city council",
+     "url": "https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council",
+     "summary": "In town meetings across the country this year, citizens got angry - and creative. In Huntington, West Virginia, residents appeared to make enough of a ruckus in an overflow room that it shook the livestream camera. In San Diego, Darth Vader showed up to mock support for Flock…",
+     "published": "2026-12-08T13:00:00+00:00",
+     "author": "Lauren Feiner",
+     "meta": {},
+     "score": 0.4847,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "353f5faa38fa5dcc",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+     "url": "https://zhoujingyu.com/nedo/",
+     "summary": "",
+     "published": "2026-12-08T02:03:23+00:00",
+     "author": "lnyan",
+     "meta": {
+      "points": 138,
+      "comments": 19,
+      "discuss": "https://news.ycombinator.com/item?id=50803387",
+      "domain": "zhoujingyu.com"
+     },
+     "score": 0.5793,
+     "interest": "Computer Vision",
+     "fit": 48
+    },
+    {
+     "id": "59ff650b81a3903a",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ten years ago I asked HN for help",
+     "url": "https://news.ycombinator.com/item?id=50805617",
+     "summary": "2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering degree 3 months…",
+     "published": "2026-12-08T08:17:34+00:00",
+     "author": "throwAwayXYZ69",
+     "meta": {
+      "points": 691,
+      "comments": 107,
+      "discuss": "https://news.ycombinator.com/item?id=50805617",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5741,
+     "interest": "LLMs & NLP",
+     "fit": 46
+    },
+    {
+     "id": "6f382a405c526f1d",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: Is learning a waste of time?",
+     "url": "https://news.ycombinator.com/item?id=50797973",
+     "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really…",
+     "published": "2026-12-07T17:37:36+00:00",
+     "author": "dylanhouli",
+     "meta": {
+      "points": 818,
+      "comments": 716,
+      "discuss": "https://news.ycombinator.com/item?id=50797973",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5676,
+     "interest": "LLMs & NLP",
+     "fit": 44
+    },
+    {
+     "id": "f6298fd37ccd4e20",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Critical Vulnerability Chain in TeamViewer Clients",
+     "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+     "summary": "",
+     "published": "2026-12-07T11:35:17+00:00",
+     "author": "gaybees",
+     "meta": {
+      "points": 563,
+      "comments": 151,
+      "discuss": "https://news.ycombinator.com/item?id=50793983",
+      "domain": "teamviewer.com"
+     },
+     "score": 0.5669,
+     "interest": "LLMs & NLP",
+     "fit": 44
+    },
+    {
+     "id": "401c96ea0bd99a3b",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Finding a zero-day RCE in Zoom's custom video codec",
+     "url": "https://mrbruh.com/zoom/",
+     "summary": "",
+     "published": "2026-12-08T01:32:55+00:00",
+     "author": "mtlynch",
+     "meta": {
+      "points": 261,
+      "comments": 44,
+      "discuss": "https://news.ycombinator.com/item?id=50803168",
+      "domain": "mrbruh.com"
+     },
+     "score": 0.5644,
+     "interest": "LLMs & NLP",
+     "fit": 43
+    },
+    {
+     "id": "acab07be152cb875",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Show HN: German Enigma Machine Walkthrough",
+     "url": "https://raemond.com/enigma/",
+     "summary": "",
+     "published": "2026-12-06T21:36:50+00:00",
+     "author": "stingrae",
+     "meta": {
+      "points": 170,
+      "comments": 17,
+      "discuss": "https://news.ycombinator.com/item?id=50788058",
+      "domain": "raemond.com"
+     },
+     "score": 0.5584,
+     "interest": "LLMs & NLP",
+     "fit": 41
+    },
+    {
+     "id": "07fbb2ccaa741577",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+     "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+     "summary": "",
+     "published": "2026-12-07T03:10:45+00:00",
+     "author": "reasonableklout",
+     "meta": {
+      "points": 154,
+      "comments": 129,
+      "discuss": "https://news.ycombinator.com/item?id=50790538",
+      "domain": "cnas.org"
+     },
+     "score": 0.5567,
+     "interest": "LLMs & NLP",
+     "fit": 40
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "383df296a2345896",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Millennium expands access to OpenAI models and expertise",
+     "url": "https://openai.com/index/millennium-expands-openai-access",
+     "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+     "published": "2026-12-08T05:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5867,
+     "interest": "ML Engineering",
+     "fit": 51
+    },
+    {
+     "id": "25fc52f1be7ff546",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Quoting Josh Dunsterville",
+     "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+     "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now…",
+     "published": "2026-12-01T16:10:18+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.516,
+     "interest": "Big Tech",
+     "fit": 26
+    },
+    {
+     "id": "e91452784e9839f5",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "datasette-llm 0.3a0",
+     "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+     "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the…",
+     "published": "2026-12-07T07:03:41+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5143,
+     "interest": "LLMs & NLP",
+     "fit": 25
+    },
+    {
+     "id": "1cae02a9142e2694",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Pillsbury is rethinking access to its collective legal knowledge",
+     "url": "https://openai.com/business/customer-stories/pillsbury",
+     "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+     "published": "2026-12-03T08:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5118,
+     "interest": "Big Tech",
+     "fit": 24
+    },
+    {
+     "id": "854f585f23d9655d",
+     "source": "Google DeepMind",
+     "section": "blogs",
+     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+     "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+     "summary": "",
+     "published": "2026-12-01T17:01:46+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5014,
+     "interest": "LLMs & NLP",
+     "fit": 21
+    },
+    {
+     "id": "707b979c6447e08a",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+     "url": "https://huggingface.co/blog/qwen4",
+     "summary": "",
+     "published": "2026-12-04T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4916,
+     "interest": "LLMs & NLP",
+     "fit": 17
+    }
+   ]
+  }
+ ]
+}
