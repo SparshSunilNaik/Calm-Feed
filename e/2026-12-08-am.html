@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="en" data-slot="am">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tuesday morning · Calm Feed</title>
+<meta name="description" content="A calm, twice-daily tech edition, ranked by a small model on an old phone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap">
+<link rel="stylesheet" href="../static/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 24 A13 13 0 0 1 29 24' fill='none' stroke='%238A3F6C' stroke-width='2.5'/%3E%3Ccircle cx='9' cy='14' r='4' fill='%238A3F6C'/%3E%3C/svg%3E">
+<script>
+  // Theme: follows the edition (morning = light, evening = dark) unless the reader picked one.
+  (function () {
+    var t = localStorage.getItem("cf-theme");
+    var slot = document.documentElement.dataset.slot;
+    document.documentElement.dataset.theme = t || (slot === "pm" ? "dusk" : "dawn");
+    document.documentElement.classList.add("js");
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the edition</a>
+<header class="bar">
+  <a class="brand" href="../index.html">Calm Feed</a>
+  <nav class="bar-links" aria-label="Site">
+    <a href="../archive.html">Past editions</a>
+    <button class="theme" type="button" aria-label="Switch light or dark">
+      <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 14 A7 7 0 0 1 17 14" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="1" y1="14" x2="19" y2="14" stroke="currentColor" stroke-width="1.6"/><circle class="theme-dot" cx="6" cy="9" r="2.4" fill="currentColor"/></svg>
+      <span class="theme-label">Dusk</span>
+    </button>
+  </nav>
+</header>
+<header class="mast" data-sun="0.085">
+  <svg class="horizon" viewBox="0 0 600 130" role="img" aria-label="Sun position at 07:01">
+    <defs>
+      <radialGradient id="sky-glow" cx="49.2" cy="90.6" r="440" gradientUnits="userSpaceOnUse">
+        <stop offset="0" class="glow-0"/>
+        <stop offset="0.35" class="glow-1"/>
+        <stop offset="1" class="glow-2"/>
+      </radialGradient>
+    </defs>
+    <rect class="sky" x="-1400" y="-400" width="3400" height="518" fill="url(#sky-glow)"/>
+<g class="stars"><circle cx="453.5" cy="96.6" r="0.52" opacity="0.46"/><circle cx="697.4" cy="-28.7" r="1.17" opacity="0.65"/><circle cx="157.2" cy="60.4" r="0.99" opacity="0.58"/><circle cx="-142.9" cy="96.4" r="0.52" opacity="0.42"/><circle cx="202.2" cy="-28.2" r="1.17" opacity="0.41"/><circle cx="592.8" cy="16.7" r="0.64" opacity="0.5"/><circle cx="216.5" cy="102.1" r="1.13" opacity="0.28"/><circle cx="548.8" cy="22.6" r="0.69" opacity="0.65"/><circle cx="455.8" cy="-48.9" r="0.86" opacity="0.69"/><circle cx="196.4" cy="18.6" r="1.27" opacity="0.69"/><circle cx="349.2" cy="55.9" r="0.75" opacity="0.74"/><circle cx="328.1" cy="-7.0" r="0.57" opacity="0.51"/><circle cx="175.2" cy="-15.2" r="0.61" opacity="0.65"/><circle cx="590.7" cy="20.9" r="0.84" opacity="0.65"/><circle cx="-151.6" cy="-38.9" r="1.15" opacity="0.34"/><circle cx="-134.2" cy="85.7" r="1.19" opacity="0.35"/><circle cx="627.9" cy="-30.8" r="0.52" opacity="0.76"/><circle cx="688.4" cy="26.4" r="1.04" opacity="0.32"/><circle cx="625.8" cy="10.9" r="1.21" opacity="0.74"/><circle cx="319.3" cy="51.8" r="1.19" opacity="0.75"/><circle cx="692.5" cy="87.2" r="0.96" opacity="0.46"/><circle cx="181.9" cy="64.5" r="0.78" opacity="0.46"/><circle cx="-93.0" cy="62.4" r="1.13" opacity="0.54"/><circle cx="34.1" cy="-11.8" r="0.89" opacity="0.62"/><circle cx="250.3" cy="42.8" r="1.27" opacity="0.7"/><circle cx="474.5" cy="71.8" r="0.58" opacity="0.78"/><circle cx="99.3" cy="-23.2" r="0.95" opacity="0.39"/><circle cx="794.8" cy="93.1" r="0.87" opacity="0.6"/><circle cx="-156.5" cy="-41.3" r="1.2" opacity="0.68"/><circle cx="405.5" cy="-15.0" r="0.98" opacity="0.73"/><circle cx="-43.9" cy="-41.4" r="1.06" opacity="0.7"/><circle cx="68.6" cy="10.0" r="0.83" opacity="0.71"/><circle cx="528.0" cy="-4.3" r="0.83" opacity="0.29"/><circle cx="235.1" cy="-37.9" r="1.08" opacity="0.5"/><circle cx="115.6" cy="-8.9" r="1.22" opacity="0.72"/><circle cx="-132.3" cy="12.6" r="0.96" opacity="0.26"/><circle cx="345.3" cy="88.2" r="0.5" opacity="0.46"/><circle cx="118.3" cy="20.4" r="0.88" opacity="0.71"/><circle cx="250.6" cy="71.7" r="1.12" opacity="0.44"/><circle cx="-151.4" cy="-31.7" r="0.91" opacity="0.64"/><circle cx="716.9" cy="-3.1" r="0.68" opacity="0.48"/><circle cx="-73.8" cy="27.1" r="1.1" opacity="0.68"/><circle cx="756.1" cy="-33.0" r="0.68" opacity="0.53"/><circle cx="650.4" cy="18.9" r="0.9" opacity="0.55"/><circle cx="751.4" cy="87.9" r="0.8" opacity="0.35"/><circle cx="587.0" cy="12.4" r="1.15" opacity="0.59"/></g>    <path class="arc-sky" d="M40 118 A260 104 0 0 1 560 118" pathLength="1"/>
+    <path class="arc-run" d="M40 118 A260 104 0 0 1 49.2 90.6" pathLength="1"/>
+    <line class="ground" x1="0" y1="118" x2="600" y2="118"/>
+    <circle class="sun-glow" cx="49.2" cy="90.6" r="22"/>
+    <circle class="sun" cx="49.2" cy="90.6" r="9"/>
+  </svg>
+  <h1 class="headline">Tuesday morning</h1>
+  <p class="dek">8 December 2026. 33 picks from 744 new items, ranked at 07:01 by a small model on an old phone.</p>
+  <div class="status-line">
+    <p class="progress" aria-live="polite"><span class="progress-n">0</span> of 33 read</p>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="rail" aria-label="Sections">
+    <ul>
+      <li><a href="#top">Top picks <span class="count">5</span></a></li>
+      <li><a href="#repos">Repos <span class="count">7</span></a></li>
+      <li><a href="#news">News <span class="count">8</span></a></li>
+      <li><a href="#hn">Hacker News <span class="count">6</span></a></li>
+      <li><a href="#videos">Videos <span class="count">2</span></a></li>
+      <li><a href="#blogs">Writing <span class="count">5</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="edition" data-edition="2026-12-08-am">
+    <section id="top" class="section section-top" aria-labelledby="h-top">
+      <h2 id="h-top">Top picks</h2>
+      <ol class="items items-top">
+<li class="item lead" data-id="fbb9ffeb5c9deecb">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://cactuscompute.com/blog/mirage" rel="noopener">Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB</a></h3>
+    <div class="item-meta">
+      <span class="src">modinfo</span>
+        <span class="m-extra">cactuscompute.com</span>
+        <span>81 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50785139" rel="noopener">14 comments</a>
+<span class="m-age">yesterday</span>      <span class="fit" title="Match score 0.66">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+        <span class="fit-label">For Computer Vision</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="ac0b8652d7879899">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://simonwillison.net/2026/Dec/7/llm/" rel="noopener">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></h3>
+<p class="item-sum">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I&#39;ve expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today&#39;s video is about LLM . I demonstrate the two…</p>    <div class="item-meta">
+      <span class="src">Simon Willison</span>
+<span class="m-age">1h ago</span>      <span class="fit" title="Match score 0.65">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 95%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="44abffc0d6f31439">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/" rel="noopener">Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</a></h3>
+<p class="item-sum">DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span class="m-age">4h ago</span>      <span class="fit" title="Match score 0.65">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 93%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="c70198cf0cbdc4ea">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://news.ycombinator.com/item?id=50796504" rel="noopener">Ask HN: Is AI &#34;Skill&#34; Irrelevant?</a></h3>
+<p class="item-sum">Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn&#39;t really even exist. I think the user&#39;s domain…</p>    <div class="item-meta">
+      <span class="src">nonethewiser</span>
+        <span class="m-extra">news.ycombinator.com</span>
+        <span>162 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50796504" rel="noopener">151 comments</a>
+<span class="m-age">9h ago</span>      <span class="fit" title="Match score 0.64">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 88%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="5c548928143db890">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/sai2fast/zword" rel="noopener">sai2fast/zword</a></h3>
+<p class="item-sum">The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.</p>    <div class="item-meta">
+      <span class="src">sai2fast</span>
+        <span>385 stars</span>
+<span class="m-extra">Rust</span>      <span class="fit" title="Match score 0.63">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 86%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ol>
+    </section>
+
+    <section id="repos" class="section" aria-labelledby="h-repos">
+      <h2 id="h-repos">Repos</h2>
+      <ul class="items">
+<li class="item" data-id="947ed40689de0c68">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/liebridunin1973/meshmuse" rel="noopener">liebridunin1973/meshmuse</a></h3>
+<p class="item-sum">AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect. — 3d-modeling, ai-3d, ai-assistant, automation, blender, blender-addon</p>    <div class="item-meta">
+      <span class="src">liebridunin1973</span>
+        <span>426 stars</span>
+      <span class="fit" title="Match score 0.63">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 84%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="1885f29f79696376">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/agnogad/ohmyrust" rel="noopener">agnogad/ohmyrust</a></h3>
+<p class="item-sum">AI coding agent skill &amp; zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting. — agent-skill, antigravity, cargo, claude-code, clippy, codex</p>    <div class="item-meta">
+      <span class="src">agnogad</span>
+        <span>243 stars</span>
+<span class="m-extra">JavaScript</span>      <span class="fit" title="Match score 0.60">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 70%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="276ee3b1bac575a1">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/onuncapca1973/patchmind-free-api-for-blender" rel="noopener">onuncapca1973/patchmind-free-api-for-blender</a></h3>
+<p class="item-sum">Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed. — 3d-modeling, 3d-sculpting, ai, ai-materials, ai-texturing, blender</p>    <div class="item-meta">
+      <span class="src">onuncapca1973</span>
+        <span>264 stars</span>
+      <span class="fit" title="Match score 0.60">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 69%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="36ea6db17a3135a4">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/VoiceStudio-Labs/VoiceStudio" rel="noopener">VoiceStudio-Labs/VoiceStudio</a></h3>
+<p class="item-sum">VoiceStudio Official Mirror. Until @debpalash/VoiceStudio back &gt;&gt;&gt;&gt; AI voice studio. On your device. Clone, design, dub, dictate, transcribe and narrate in 646 languages. Runs on your laptop, desktop, servers, phone, tablets and more</p>    <div class="item-meta">
+      <span class="src">VoiceStudio-Labs</span>
+        <span>259 stars</span>
+<span class="m-extra">Python</span>      <span class="fit" title="Match score 0.59">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 66%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="07711d03779409fd">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/wrong-nebula/sculta" rel="noopener">wrong-nebula/sculta</a></h3>
+<p class="item-sum">A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server — 3d, 3mf, ai-agents, cad, gltf, mcp</p>    <div class="item-meta">
+      <span class="src">wrong-nebula</span>
+        <span>12.8k stars</span>
+<span class="m-extra">Rust</span>      <span class="fit" title="Match score 0.59">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 63%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="c2b3433f1d01f7f7">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/peroroti1973/biomewright" rel="noopener">peroroti1973/biomewright</a></h3>
+<p class="item-sum">&lt;p align=&#34;center&#34;&lt;img src=&#34;docs/banner.png&#34; alt=&#34;Biomewright banner&#34; width=&#34;100%&#34;&lt;/p — blender, dev, games, network</p>    <div class="item-meta">
+      <span class="src">peroroti1973</span>
+        <span>274 stars</span>
+      <span class="fit" title="Match score 0.58">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 58%"></span></span>
+        <span class="fit-label">For Computer Vision</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="b0adf55488bf4e26">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/bigedpauprof1983/commonvault" rel="noopener">bigedpauprof1983/commonvault</a></h3>
+<p class="item-sum">&lt;p align=&#34;center&#34;&lt;img src=&#34;docs/banner.png&#34; alt=&#34;Commonvault banner&#34; width=&#34;100%&#34;&lt;/p — blender, games</p>    <div class="item-meta">
+      <span class="src">bigedpauprof1983</span>
+        <span>268 stars</span>
+      <span class="fit" title="Match score 0.58">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 58%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+<button type="button" class="more" aria-controls="repos">Show 4 more</button>    </section>
+    <section id="news" class="section" aria-labelledby="h-news">
+      <h2 id="h-news">News</h2>
+      <ul class="items">
+<li class="item" data-id="3c459c77e8754372">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/" rel="noopener">Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street</a></h3>
+<p class="item-sum">This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span class="m-age">6h ago</span>      <span class="fit" title="Match score 0.62">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 80%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="8779e0672cc579e4">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/" rel="noopener">Cohere updates its open source transcription model, launches a nano version</a></h3>
+<p class="item-sum">Cohere&#39;s Transcription model has a mode to clean speech, which is suitable for dictation.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span class="m-age">11h ago</span>      <span class="fit" title="Match score 0.57">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 57%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="1850e5d6bc377d68">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/" rel="noopener">Wing and DoorDash ramp up as drone delivery goes mainstream</a></h3>
+<p class="item-sum">Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span class="m-age">6h ago</span>      <span class="fit" title="Match score 0.57">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 53%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="01823ea3f2b6443a">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/" rel="noopener">AI’s cryptography scare exposed a communication problem that isn’t going away</a></h3>
+<p class="item-sum">This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely…</p>    <div class="item-meta">
+      <span class="src">MIT Tech Review</span>
+<span class="m-age">7h ago</span>      <span class="fit" title="Match score 0.55">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 45%"></span></span>
+        <span class="fit-label">For Computer Vision</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="b029a577dc19fbee">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale" rel="noopener">Amazon’s Echo Time is back down to its Black Friday price</a></h3>
+<p class="item-sum">Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span class="m-age">5h ago</span>      <span class="fit" title="Match score 0.52">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 31%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="16df543ef4cd2009">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox" rel="noopener">Lego is beginning to ship 3D-printed parts, like this working clock gearbox</a></h3>
+<p class="item-sum">The Lego Smart Brick might not be the true technological marvel that The Lego Group&#39;s rolling out this year. The company&#39;s beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span class="m-age">just now</span>      <span class="fit" title="Match score 0.52">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 31%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="04fb4875f2f6045d">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries" rel="noopener">Kindle books are getting author commentaries</a></h3>
+<p class="item-sum">Amazon&#39;s new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover, The Silent Patient by Alex Michaelides, The Alchemist by…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span class="m-age">5h ago</span>      <span class="fit" title="Match score 0.52">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 30%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="deba66f691ccde6e">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos" rel="noopener">Here are the first photos from NASA’s new Roman Space Telescope</a></h3>
+<p class="item-sum">NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a &#34;billion-pixel image&#34; of the Carina Nebula Complex, and…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span class="m-age">1h ago</span>      <span class="fit" title="Match score 0.51">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 26%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+<button type="button" class="more" aria-controls="news">Show 5 more</button>    </section>
+    <section id="hn" class="section" aria-labelledby="h-hn">
+      <h2 id="h-hn">Hacker News</h2>
+      <ul class="items">
+<li class="item" data-id="e00ad3b5e27fade8">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://cohere.com/blog/transcribe-2" rel="noopener">Cohere Transcribe 2: Open-Weight Speech Recognition</a></h3>
+    <div class="item-meta">
+      <span class="src">handfuloflight</span>
+        <span class="m-extra">cohere.com</span>
+        <span>243 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50799662" rel="noopener">82 comments</a>
+<span class="m-age">5h ago</span>      <span class="fit" title="Match score 0.63">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 86%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="e38983936aeee25f">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://helsinki.catjam.fi/" rel="noopener">Show HN: Low-Poly Version of Helsinki</a></h3>
+<p class="item-sum">After getting inspired by the breadth of open data available by the city of Helsinki (like https://www.hel.fi/en/decision-making/information-on-helsink... ), I decided to make a small project rendering that combined with the freely…</p>    <div class="item-meta">
+      <span class="src">wyozi</span>
+        <span class="m-extra">helsinki.catjam.fi</span>
+        <span>131 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50792969" rel="noopener">41 comments</a>
+<span class="m-age">16h ago</span>      <span class="fit" title="Match score 0.63">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 85%"></span></span>
+        <span class="fit-label">For Computer Vision</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="8fc430a8ecdf572c">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/" rel="noopener">NYC Schools Shut Off AI Features in Google Search: &#39;We Are Taking a Stand&#39;</a></h3>
+    <div class="item-meta">
+      <span class="src">cdrnsf</span>
+        <span class="m-extra">thecityreporter.nyc</span>
+        <span>111 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50798847" rel="noopener">73 comments</a>
+<span class="m-age">6h ago</span>      <span class="fit" title="Match score 0.62">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 81%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="8b90707bf90dadcf">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arxiv.org/abs/2612.07426" rel="noopener">Exit Signs: A deep dive into the backhaul infrastructure of residential proxies</a></h3>
+    <div class="item-meta">
+      <span class="src">bathory</span>
+        <span class="m-extra">arxiv.org</span>
+        <span>153 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50797112" rel="noopener">105 comments</a>
+<span class="m-age">9h ago</span>      <span class="fit" title="Match score 0.62">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 81%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="937cb17127ccce55">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.materia-ui.com/" rel="noopener">Materia-UI: A Final Fantasy VII UI component library</a></h3>
+    <div class="item-meta">
+      <span class="src">harmoni-pet</span>
+        <span class="m-extra">materia-ui.com</span>
+        <span>700 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50795676" rel="noopener">145 comments</a>
+<span class="m-age">10h ago</span>      <span class="fit" title="Match score 0.61">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 74%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="001c902f68ee790c">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2" rel="noopener">Tesla and SpaceX end talks over merger</a></h3>
+<p class="item-sum">https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-... https://www.wsj.com/livecoverage/stock-market-today-dow-sp-5...</p>    <div class="item-meta">
+      <span class="src">ViktorRay</span>
+        <span class="m-extra">ft.com</span>
+        <span>312 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50794287" rel="noopener">513 comments</a>
+<span class="m-age">13h ago</span>      <span class="fit" title="Match score 0.58">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 59%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+<button type="button" class="more" aria-controls="hn">Show 3 more</button>    </section>
+    <section id="videos" class="section" aria-labelledby="h-videos">
+      <h2 id="h-videos">Videos</h2>
+      <ul class="items">
+<li class="item has-thumb" data-id="9d4991365f4026b1">
+  <a class="thumb" href="https://www.youtube.com/watch?v=S402tNrNeg4" tabindex="-1" aria-hidden="true" rel="noopener"><img src="https://i.ytimg.com/vi/S402tNrNeg4/mqdefault.jpg" alt="" loading="lazy" width="160" height="90"></a>
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.youtube.com/watch?v=S402tNrNeg4" rel="noopener">The NSA Steps In, as US Govt Grasps Seriousness of AI</a></h3>
+    <div class="item-meta">
+      <span class="src">AI Explained</span>
+<span class="m-age">9h ago</span>      <span class="fit" title="Match score 0.61">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 75%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item has-thumb" data-id="8767b063f4ceda06">
+  <a class="thumb" href="https://www.youtube.com/watch?v=ICptdNWO4S0" tabindex="-1" aria-hidden="true" rel="noopener"><img src="https://i.ytimg.com/vi/ICptdNWO4S0/mqdefault.jpg" alt="" loading="lazy" width="160" height="90"></a>
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.youtube.com/watch?v=ICptdNWO4S0" rel="noopener">PHP&#39;s biggest defender just rebuilt his life&#39;s work in Rust...</a></h3>
+    <div class="item-meta">
+      <span class="src">Fireship</span>
+<span class="m-age">5h ago</span>      <span class="fit" title="Match score 0.49">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 15%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+    </section>
+    <section id="blogs" class="section" aria-labelledby="h-blogs">
+      <h2 id="h-blogs">Writing</h2>
+      <ul class="items">
+<li class="item" data-id="036a5499c33e1861">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://simonwillison.net/2026/Dec/7/transcribe-2/" rel="noopener">A web app for running live transcription through Cohere Transcribe 2</a></h3>
+<p class="item-sum">Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one &#34;nano&#34; variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live…</p>    <div class="item-meta">
+      <span class="src">Simon Willison</span>
+<span class="m-age">3h ago</span>      <span class="fit" title="Match score 0.60">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 70%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="76276e19a123ba6b">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra" rel="noopener">Harness Engineering Through Configuration: What VAKRA Taught CUGA</a></h3>
+    <div class="item-meta">
+      <span class="src">Hugging Face</span>
+<span class="m-age">6 days ago</span>      <span class="fit" title="Match score 0.53">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 35%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="6d0965afc4da4e21">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://openai.com/index/joint-statement-recent-advances-cryptography" rel="noopener">Joint statement from OpenAI and Anthropic on recent advances in cryptography</a></h3>
+<p class="item-sum">OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</p>    <div class="item-meta">
+      <span class="src">OpenAI</span>
+<span class="m-age">2 days ago</span>      <span class="fit" title="Match score 0.53">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 34%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="4df5dccad74009e3">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/" rel="noopener">Accurate scientific data curation and citation verification with Google Antigravity</a></h3>
+<p class="item-sum">New Scientific Literature customizations to turn papers into datasets and verified manuscripts.</p>    <div class="item-meta">
+      <span class="src">Google DeepMind</span>
+<span class="m-age">6 days ago</span>      <span class="fit" title="Match score 0.52">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 28%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="1ffe85df2d9e93c4">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual" rel="noopener">EVA-Bench Goes Multilingual: What English Scores Don&#39;t Tell You</a></h3>
+    <div class="item-meta">
+      <span class="src">Hugging Face</span>
+<span class="m-age">5 days ago</span>      <span class="fit" title="Match score 0.52">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 28%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+<button type="button" class="more" aria-controls="blogs">Show 2 more</button>    </section>
+
+    <footer class="end">
+      <svg class="sunset" viewBox="0 0 120 40" aria-hidden="true">
+        <defs><clipPath id="above"><rect x="0" y="0" width="120" height="30"/></clipPath></defs>
+        <circle class="sunset-glow" cx="60" cy="34" r="22" clip-path="url(#above)"/>
+        <circle class="sunset-sun" cx="60" cy="34" r="9" clip-path="url(#above)"/>
+        <line x1="0" y1="30" x2="120" y2="30"/>
+        <line x1="22" y1="35" x2="98" y2="35" class="faint"/>
+        <line x1="40" y1="39" x2="80" y2="39" class="faint"/>
+      </svg>
+      <p class="end-line">That’s everything for this morning.</p>
+      <p class="end-next">The next edition arrives today at 19:00.</p>
+      <div class="end-actions">
+        <button type="button" class="mark-all">Mark all as read</button>
+        <a href="../archive.html">Browse past editions</a>
+      </div>
+      <nav class="pager" aria-label="Editions">
+<a rel="prev" href="../e/2026-12-07-pm.html">Previous: Monday evening</a>      </nav>
+      <p class="colophon">Ranked with bge-small-en-v1.5-q8_0 running on a Samsung A71. Sources:
+arxiv, github, hackernews, youtube, blogs, news.      </p>
+    </footer>
+  </main>
+</div>
+<script src="../static/app.js" defer></script>
+</body>
+</html>

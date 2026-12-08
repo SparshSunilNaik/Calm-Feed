@@ -1,0 +1,901 @@
+{
+ "id": "2026-12-08-am",
+ "sun_t": 0.085,
+ "sun_x": 49.2,
+ "sun_y": 90.6,
+ "next_iso": "2026-12-08T19:00:00+05:30",
+ "stars": [
+  [
+   453.5,
+   96.6,
+   0.52,
+   0.46
+  ],
+  [
+   697.4,
+   -28.7,
+   1.17,
+   0.65
+  ],
+  [
+   157.2,
+   60.4,
+   0.99,
+   0.58
+  ],
+  [
+   -142.9,
+   96.4,
+   0.52,
+   0.42
+  ],
+  [
+   202.2,
+   -28.2,
+   1.17,
+   0.41
+  ],
+  [
+   592.8,
+   16.7,
+   0.64,
+   0.5
+  ],
+  [
+   216.5,
+   102.1,
+   1.13,
+   0.28
+  ],
+  [
+   548.8,
+   22.6,
+   0.69,
+   0.65
+  ],
+  [
+   455.8,
+   -48.9,
+   0.86,
+   0.69
+  ],
+  [
+   196.4,
+   18.6,
+   1.27,
+   0.69
+  ],
+  [
+   349.2,
+   55.9,
+   0.75,
+   0.74
+  ],
+  [
+   328.1,
+   -7.0,
+   0.57,
+   0.51
+  ],
+  [
+   175.2,
+   -15.2,
+   0.61,
+   0.65
+  ],
+  [
+   590.7,
+   20.9,
+   0.84,
+   0.65
+  ],
+  [
+   -151.6,
+   -38.9,
+   1.15,
+   0.34
+  ],
+  [
+   -134.2,
+   85.7,
+   1.19,
+   0.35
+  ],
+  [
+   627.9,
+   -30.8,
+   0.52,
+   0.76
+  ],
+  [
+   688.4,
+   26.4,
+   1.04,
+   0.32
+  ],
+  [
+   625.8,
+   10.9,
+   1.21,
+   0.74
+  ],
+  [
+   319.3,
+   51.8,
+   1.19,
+   0.75
+  ],
+  [
+   692.5,
+   87.2,
+   0.96,
+   0.46
+  ],
+  [
+   181.9,
+   64.5,
+   0.78,
+   0.46
+  ],
+  [
+   -93.0,
+   62.4,
+   1.13,
+   0.54
+  ],
+  [
+   34.1,
+   -11.8,
+   0.89,
+   0.62
+  ],
+  [
+   250.3,
+   42.8,
+   1.27,
+   0.7
+  ],
+  [
+   474.5,
+   71.8,
+   0.58,
+   0.78
+  ],
+  [
+   99.3,
+   -23.2,
+   0.95,
+   0.39
+  ],
+  [
+   794.8,
+   93.1,
+   0.87,
+   0.6
+  ],
+  [
+   -156.5,
+   -41.3,
+   1.2,
+   0.68
+  ],
+  [
+   405.5,
+   -15.0,
+   0.98,
+   0.73
+  ],
+  [
+   -43.9,
+   -41.4,
+   1.06,
+   0.7
+  ],
+  [
+   68.6,
+   10.0,
+   0.83,
+   0.71
+  ],
+  [
+   528.0,
+   -4.3,
+   0.83,
+   0.29
+  ],
+  [
+   235.1,
+   -37.9,
+   1.08,
+   0.5
+  ],
+  [
+   115.6,
+   -8.9,
+   1.22,
+   0.72
+  ],
+  [
+   -132.3,
+   12.6,
+   0.96,
+   0.26
+  ],
+  [
+   345.3,
+   88.2,
+   0.5,
+   0.46
+  ],
+  [
+   118.3,
+   20.4,
+   0.88,
+   0.71
+  ],
+  [
+   250.6,
+   71.7,
+   1.12,
+   0.44
+  ],
+  [
+   -151.4,
+   -31.7,
+   0.91,
+   0.64
+  ],
+  [
+   716.9,
+   -3.1,
+   0.68,
+   0.48
+  ],
+  [
+   -73.8,
+   27.1,
+   1.1,
+   0.68
+  ],
+  [
+   756.1,
+   -33.0,
+   0.68,
+   0.53
+  ],
+  [
+   650.4,
+   18.9,
+   0.9,
+   0.55
+  ],
+  [
+   751.4,
+   87.9,
+   0.8,
+   0.35
+  ],
+  [
+   587.0,
+   12.4,
+   1.15,
+   0.59
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-08T07:01:38.846657+05:30",
+ "weekday": "Tuesday",
+ "date": "8 December 2026",
+ "time": "07:01",
+ "next": "today at 19:00",
+ "fetched": 744,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (74)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "fbb9ffeb5c9deecb",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+   "url": "https://cactuscompute.com/blog/mirage",
+   "summary": "",
+   "published": "2026-12-06T16:35:19+00:00",
+   "author": "modinfo",
+   "meta": {
+    "points": 81,
+    "comments": 14,
+    "discuss": "https://news.ycombinator.com/item?id=50785139",
+    "domain": "cactuscompute.com"
+   },
+   "score": 0.6593,
+   "interest": "Computer Vision",
+   "fit": 100
+  },
+  {
+   "id": "ac0b8652d7879899",
+   "source": "Simon Willison",
+   "section": "blogs",
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "url": "https://simonwillison.net/2026/Dec/7/llm/",
+   "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two…",
+   "published": "2026-12-07T23:57:32+00:00",
+   "author": "",
+   "meta": {},
+   "score": 0.6496,
+   "interest": "LLMs & NLP",
+   "fit": 95
+  },
+  {
+   "id": "44abffc0d6f31439",
+   "source": "TechCrunch",
+   "section": "news",
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+   "published": "2026-12-07T21:23:35+00:00",
+   "author": "Tim Fernholz",
+   "meta": {},
+   "score": 0.646,
+   "interest": "Big Tech",
+   "fit": 93
+  },
+  {
+   "id": "c70198cf0cbdc4ea",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain…",
+   "published": "2026-12-07T15:39:06+00:00",
+   "author": "nonethewiser",
+   "meta": {
+    "points": 162,
+    "comments": 151,
+    "discuss": "https://news.ycombinator.com/item?id=50796504",
+    "domain": "news.ycombinator.com"
+   },
+   "score": 0.6355,
+   "interest": "LLMs & NLP",
+   "fit": 88
+  },
+  {
+   "id": "5c548928143db890",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "sai2fast/zword",
+   "url": "https://github.com/sai2fast/zword",
+   "summary": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+   "published": "2026-12-07T06:58:03+00:00",
+   "author": "sai2fast",
+   "meta": {
+    "stars": 385,
+    "lang": "Rust",
+    "topics": []
+   },
+   "score": 0.6321,
+   "interest": "LLMs & NLP",
+   "fit": 86
+  }
+ ],
+ "sections": [
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "947ed40689de0c68",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "liebridunin1973/meshmuse",
+     "url": "https://github.com/liebridunin1973/meshmuse",
+     "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect. — 3d-modeling, ai-3d, ai-assistant, automation, blender, blender-addon",
+     "published": "2026-12-07T01:16:07+00:00",
+     "author": "liebridunin1973",
+     "meta": {
+      "stars": 426,
+      "lang": "",
+      "topics": [
+       "3d-modeling",
+       "ai-3d",
+       "ai-assistant",
+       "automation"
+      ]
+     },
+     "score": 0.6267,
+     "interest": "ML Engineering",
+     "fit": 84
+    },
+    {
+     "id": "1885f29f79696376",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "agnogad/ohmyrust",
+     "url": "https://github.com/agnogad/ohmyrust",
+     "summary": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting. — agent-skill, antigravity, cargo, claude-code, clippy, codex",
+     "published": "2026-12-05T20:30:32+00:00",
+     "author": "agnogad",
+     "meta": {
+      "stars": 243,
+      "lang": "JavaScript",
+      "topics": [
+       "agent-skill",
+       "antigravity",
+       "cargo",
+       "claude-code"
+      ]
+     },
+     "score": 0.5994,
+     "interest": "LLMs & NLP",
+     "fit": 70
+    },
+    {
+     "id": "276ee3b1bac575a1",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "onuncapca1973/patchmind-free-api-for-blender",
+     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+     "summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed. — 3d-modeling, 3d-sculpting, ai, ai-materials, ai-texturing, blender",
+     "published": "2026-12-07T11:16:52+00:00",
+     "author": "onuncapca1973",
+     "meta": {
+      "stars": 264,
+      "lang": "",
+      "topics": [
+       "3d-modeling",
+       "3d-sculpting",
+       "ai",
+       "ai-materials"
+      ]
+     },
+     "score": 0.5986,
+     "interest": "LLMs & NLP",
+     "fit": 69
+    },
+    {
+     "id": "36ea6db17a3135a4",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "VoiceStudio-Labs/VoiceStudio",
+     "url": "https://github.com/VoiceStudio-Labs/VoiceStudio",
+     "summary": "VoiceStudio Official Mirror. Until @debpalash/VoiceStudio back >>>> AI voice studio. On your device. Clone, design, dub, dictate, transcribe and narrate in 646 languages. Runs on your laptop, desktop, servers, phone, tablets and more",
+     "published": "2026-12-07T00:41:53+00:00",
+     "author": "VoiceStudio-Labs",
+     "meta": {
+      "stars": 259,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5917,
+     "interest": "LLMs & NLP",
+     "fit": 66
+    },
+    {
+     "id": "07711d03779409fd",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server — 3d, 3mf, ai-agents, cad, gltf, mcp",
+     "published": "2026-12-02T18:09:07+00:00",
+     "author": "wrong-nebula",
+     "meta": {
+      "stars": 12768,
+      "lang": "Rust",
+      "topics": [
+       "3d",
+       "3mf",
+       "ai-agents",
+       "cad"
+      ]
+     },
+     "score": 0.5867,
+     "interest": "ML Engineering",
+     "fit": 63
+    },
+    {
+     "id": "c2b3433f1d01f7f7",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "peroroti1973/biomewright",
+     "url": "https://github.com/peroroti1973/biomewright",
+     "summary": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"</p — blender, dev, games, network",
+     "published": "2026-12-07T11:07:55+00:00",
+     "author": "peroroti1973",
+     "meta": {
+      "stars": 274,
+      "lang": "",
+      "topics": [
+       "blender",
+       "dev",
+       "games",
+       "network"
+      ]
+     },
+     "score": 0.5769,
+     "interest": "Computer Vision",
+     "fit": 58
+    },
+    {
+     "id": "b0adf55488bf4e26",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "bigedpauprof1983/commonvault",
+     "url": "https://github.com/bigedpauprof1983/commonvault",
+     "summary": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p — blender, games",
+     "published": "2026-12-07T11:15:48+00:00",
+     "author": "bigedpauprof1983",
+     "meta": {
+      "stars": 268,
+      "lang": "",
+      "topics": [
+       "blender",
+       "games"
+      ]
+     },
+     "score": 0.5763,
+     "interest": "LLMs & NLP",
+     "fit": 58
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "3c459c77e8754372",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+     "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+     "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+     "published": "2026-12-07T18:37:57+00:00",
+     "author": "Kirsten Korosec",
+     "meta": {},
+     "score": 0.6188,
+     "interest": "Big Tech",
+     "fit": 80
+    },
+    {
+     "id": "8779e0672cc579e4",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Cohere updates its open source transcription model, launches a nano version",
+     "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+     "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+     "published": "2026-12-07T14:00:00+00:00",
+     "author": "Ivan Mehta",
+     "meta": {},
+     "score": 0.5744,
+     "interest": "LLMs & NLP",
+     "fit": 57
+    },
+    {
+     "id": "1850e5d6bc377d68",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+     "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+     "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+     "published": "2026-12-07T18:39:09+00:00",
+     "author": "Kirsten Korosec",
+     "meta": {},
+     "score": 0.5652,
+     "interest": "Big Tech",
+     "fit": 53
+    },
+    {
+     "id": "01823ea3f2b6443a",
+     "source": "MIT Tech Review",
+     "section": "news",
+     "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+     "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely…",
+     "published": "2026-12-07T18:28:21+00:00",
+     "author": "James O'Donnell",
+     "meta": {},
+     "score": 0.5504,
+     "interest": "Computer Vision",
+     "fit": 45
+    },
+    {
+     "id": "b029a577dc19fbee",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Amazon’s Echo Time is back down to its Black Friday price",
+     "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
+     "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once…",
+     "published": "2026-12-07T20:22:14+00:00",
+     "author": "Sheena Vasani",
+     "meta": {},
+     "score": 0.5232,
+     "interest": "Big Tech",
+     "fit": 31
+    },
+    {
+     "id": "16df543ef4cd2009",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+     "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+     "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today…",
+     "published": "2026-12-08T00:40:03+00:00",
+     "author": "Sean Hollister",
+     "meta": {},
+     "score": 0.522,
+     "interest": "Big Tech",
+     "fit": 31
+    },
+    {
+     "id": "04fb4875f2f6045d",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Kindle books are getting author commentaries",
+     "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+     "summary": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover, The Silent Patient by Alex Michaelides, The Alchemist by…",
+     "published": "2026-12-07T19:58:19+00:00",
+     "author": "Stevie Bonifield",
+     "meta": {},
+     "score": 0.5197,
+     "interest": "LLMs & NLP",
+     "fit": 30
+    },
+    {
+     "id": "deba66f691ccde6e",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+     "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+     "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and…",
+     "published": "2026-12-07T23:46:01+00:00",
+     "author": "Stevie Bonifield",
+     "meta": {},
+     "score": 0.5119,
+     "interest": "Big Tech",
+     "fit": 26
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "e00ad3b5e27fade8",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+     "url": "https://cohere.com/blog/transcribe-2",
+     "summary": "",
+     "published": "2026-12-07T19:49:54+00:00",
+     "author": "handfuloflight",
+     "meta": {
+      "points": 243,
+      "comments": 82,
+      "discuss": "https://news.ycombinator.com/item?id=50799662",
+      "domain": "cohere.com"
+     },
+     "score": 0.6322,
+     "interest": "LLMs & NLP",
+     "fit": 86
+    },
+    {
+     "id": "e38983936aeee25f",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Show HN: Low-Poly Version of Helsinki",
+     "url": "https://helsinki.catjam.fi/",
+     "summary": "After getting inspired by the breadth of open data available by the city of Helsinki (like https://www.hel.fi/en/decision-making/information-on-helsink... ), I decided to make a small project rendering that combined with the freely…",
+     "published": "2026-12-07T09:06:16+00:00",
+     "author": "wyozi",
+     "meta": {
+      "points": 131,
+      "comments": 41,
+      "discuss": "https://news.ycombinator.com/item?id=50792969",
+      "domain": "helsinki.catjam.fi"
+     },
+     "score": 0.6289,
+     "interest": "Computer Vision",
+     "fit": 85
+    },
+    {
+     "id": "8fc430a8ecdf572c",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+     "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+     "summary": "",
+     "published": "2026-12-07T18:47:02+00:00",
+     "author": "cdrnsf",
+     "meta": {
+      "points": 111,
+      "comments": 73,
+      "discuss": "https://news.ycombinator.com/item?id=50798847",
+      "domain": "thecityreporter.nyc"
+     },
+     "score": 0.6219,
+     "interest": "Big Tech",
+     "fit": 81
+    },
+    {
+     "id": "8b90707bf90dadcf",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
+     "url": "https://arxiv.org/abs/2612.07426",
+     "summary": "",
+     "published": "2026-12-07T16:26:54+00:00",
+     "author": "bathory",
+     "meta": {
+      "points": 153,
+      "comments": 105,
+      "discuss": "https://news.ycombinator.com/item?id=50797112",
+      "domain": "arxiv.org"
+     },
+     "score": 0.6214,
+     "interest": "LLMs & NLP",
+     "fit": 81
+    },
+    {
+     "id": "937cb17127ccce55",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Materia-UI: A Final Fantasy VII UI component library",
+     "url": "https://www.materia-ui.com/",
+     "summary": "",
+     "published": "2026-12-07T14:32:15+00:00",
+     "author": "harmoni-pet",
+     "meta": {
+      "points": 700,
+      "comments": 145,
+      "discuss": "https://news.ycombinator.com/item?id=50795676",
+      "domain": "materia-ui.com"
+     },
+     "score": 0.6079,
+     "interest": "LLMs & NLP",
+     "fit": 74
+    },
+    {
+     "id": "001c902f68ee790c",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Tesla and SpaceX end talks over merger",
+     "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+     "summary": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-... https://www.wsj.com/livecoverage/stock-market-today-dow-sp-5...",
+     "published": "2026-12-07T12:12:10+00:00",
+     "author": "ViktorRay",
+     "meta": {
+      "points": 312,
+      "comments": 513,
+      "discuss": "https://news.ycombinator.com/item?id=50794287",
+      "domain": "ft.com"
+     },
+     "score": 0.5788,
+     "interest": "Big Tech",
+     "fit": 59
+    }
+   ]
+  },
+  {
+   "key": "videos",
+   "label": "Videos",
+   "items": [
+    {
+     "id": "9d4991365f4026b1",
+     "source": "AI Explained",
+     "section": "videos",
+     "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+     "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+     "summary": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks. Plus, of course, the internal model…",
+     "published": "2026-12-07T15:40:40+00:00",
+     "author": "AI Explained",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/S402tNrNeg4/mqdefault.jpg"
+     },
+     "score": 0.6103,
+     "interest": "Big Tech",
+     "fit": 75
+    },
+    {
+     "id": "8767b063f4ceda06",
+     "source": "Fireship",
+     "section": "videos",
+     "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
+     "url": "https://www.youtube.com/watch?v=ICptdNWO4S0",
+     "summary": "Start a free 14-day CodeRabbit Triage trial, no credit card required: https://coderabbit.link/fireship-013 Taylor Otwell spent 15 years defending PHP, then rebuilt Laravel in Rust in 2 months. Let's dive in. Want more Fireship? 🗞️ Newsletter: https://bytes.dev 🧠 Courses…",
+     "published": "2026-12-07T20:21:17+00:00",
+     "author": "Fireship",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/ICptdNWO4S0/mqdefault.jpg"
+     },
+     "score": 0.4908,
+     "interest": "ML Engineering",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "036a5499c33e1861",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "A web app for running live transcription through Cohere Transcribe 2",
+     "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+     "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live…",
+     "published": "2026-12-07T21:46:56+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5992,
+     "interest": "LLMs & NLP",
+     "fit": 70
+    },
+    {
+     "id": "76276e19a123ba6b",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+     "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+     "summary": "",
+     "published": "2026-12-01T15:50:26+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5295,
+     "interest": "ML Engineering",
+     "fit": 35
+    },
+    {
+     "id": "6d0965afc4da4e21",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+     "published": "2026-12-05T09:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5281,
+     "interest": "Big Tech",
+     "fit": 34
+    },
+    {
+     "id": "4df5dccad74009e3",
+     "source": "Google DeepMind",
+     "section": "blogs",
+     "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+     "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+     "published": "2026-12-01T16:58:29+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5166,
+     "interest": "LLMs & NLP",
+     "fit": 28
+    },
+    {
+     "id": "1ffe85df2d9e93c4",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+     "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+     "summary": "",
+     "published": "2026-12-02T15:06:47+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5164,
+     "interest": "LLMs & NLP",
+     "fit": 28
+    }
+   ]
+  }
+ ]
+}
