@@ -1,0 +1,1011 @@
+{
+ "id": "2026-12-09-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-10T07:00:00+05:30",
+ "stars": [
+  [
+   -136.8,
+   -2.4,
+   0.91,
+   0.31
+  ],
+  [
+   -85.5,
+   45.2,
+   0.73,
+   0.69
+  ],
+  [
+   83.9,
+   -56.6,
+   0.83,
+   0.71
+  ],
+  [
+   760.9,
+   -9.3,
+   0.96,
+   0.45
+  ],
+  [
+   686.6,
+   28.3,
+   0.72,
+   0.59
+  ],
+  [
+   331.4,
+   98.1,
+   1.17,
+   0.78
+  ],
+  [
+   -71.4,
+   15.3,
+   0.61,
+   0.33
+  ],
+  [
+   424.1,
+   51.5,
+   0.61,
+   0.58
+  ],
+  [
+   799.5,
+   61.6,
+   1.21,
+   0.76
+  ],
+  [
+   734.4,
+   -19.1,
+   1.06,
+   0.71
+  ],
+  [
+   418.4,
+   52.1,
+   0.74,
+   0.63
+  ],
+  [
+   260.1,
+   -22.9,
+   1.0,
+   0.64
+  ],
+  [
+   543.1,
+   -12.2,
+   0.62,
+   0.63
+  ],
+  [
+   397.8,
+   45.8,
+   0.87,
+   0.76
+  ],
+  [
+   252.9,
+   69.4,
+   0.95,
+   0.43
+  ],
+  [
+   253.6,
+   -48.6,
+   1.0,
+   0.61
+  ],
+  [
+   122.8,
+   -40.9,
+   0.67,
+   0.78
+  ],
+  [
+   306.3,
+   -30.6,
+   1.28,
+   0.69
+  ],
+  [
+   132.9,
+   24.6,
+   0.62,
+   0.39
+  ],
+  [
+   535.5,
+   26.8,
+   1.29,
+   0.77
+  ],
+  [
+   614.3,
+   56.3,
+   0.89,
+   0.43
+  ],
+  [
+   -136.0,
+   17.4,
+   1.03,
+   0.44
+  ],
+  [
+   60.2,
+   1.1,
+   1.15,
+   0.67
+  ],
+  [
+   723.5,
+   -52.6,
+   0.85,
+   0.37
+  ],
+  [
+   56.8,
+   25.4,
+   0.61,
+   0.29
+  ],
+  [
+   668.5,
+   73.6,
+   0.53,
+   0.42
+  ],
+  [
+   209.4,
+   -11.9,
+   0.97,
+   0.39
+  ],
+  [
+   5.3,
+   -41.1,
+   0.65,
+   0.64
+  ],
+  [
+   -137.6,
+   32.2,
+   0.67,
+   0.55
+  ],
+  [
+   150.7,
+   35.2,
+   1.01,
+   0.3
+  ],
+  [
+   263.5,
+   5.5,
+   0.65,
+   0.4
+  ],
+  [
+   131.5,
+   101.2,
+   0.85,
+   0.54
+  ],
+  [
+   289.0,
+   45.7,
+   1.17,
+   0.65
+  ],
+  [
+   726.1,
+   3.9,
+   1.11,
+   0.52
+  ],
+  [
+   -35.0,
+   -46.7,
+   0.59,
+   0.66
+  ],
+  [
+   54.2,
+   11.1,
+   1.14,
+   0.39
+  ],
+  [
+   104.2,
+   5.9,
+   0.73,
+   0.61
+  ],
+  [
+   -80.9,
+   70.7,
+   1.1,
+   0.57
+  ],
+  [
+   -171.9,
+   -44.2,
+   0.94,
+   0.78
+  ],
+  [
+   691.0,
+   37.6,
+   0.99,
+   0.55
+  ],
+  [
+   388.5,
+   93.8,
+   0.64,
+   0.52
+  ],
+  [
+   -162.8,
+   -28.4,
+   1.14,
+   0.65
+  ],
+  [
+   333.8,
+   70.3,
+   0.98,
+   0.43
+  ],
+  [
+   221.8,
+   74.3,
+   0.78,
+   0.62
+  ],
+  [
+   714.4,
+   89.9,
+   0.61,
+   0.64
+  ],
+  [
+   373.2,
+   -12.2,
+   0.62,
+   0.69
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-09T19:12:38.086718+05:30",
+ "weekday": "Wednesday",
+ "date": "9 December 2026",
+ "time": "19:12",
+ "next": "tomorrow at 07:00",
+ "fetched": 737,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (67)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "8062482129e455e5",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis",
+   "url": "https://arxiv.org/abs/2612.13448",
+   "summary": "Large language model (LLM) agents show promise for improving productivity in knowledge work, where editing documents, spreadsheets, and presentations is a routine activity. Prior work has focused largely on application-specific tasks such as generating slides and performing spreadsheet…",
+   "published": "2026-12-08T16:15:42+00:00",
+   "author": "Mingxuan Li et al.",
+   "meta": {
+    "cats": [
+     "cs.AI",
+     "cs.CL",
+     "cs.HC"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.13448"
+   },
+   "score": 0.7291,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "e009c2809a404d25",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+   "url": "https://arxiv.org/abs/2612.13627",
+   "summary": "Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix instructions, and thread synchronization. Existing kernel languages mix these hardware details directly into operator source code: changing a tile size forces…",
+   "published": "2026-12-08T18:14:05+00:00",
+   "author": "Manjeet Singh",
+   "meta": {
+    "cats": [
+     "cs.PL",
+     "cs.AR",
+     "cs.DC"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.13627"
+   },
+   "score": 0.7255,
+   "interest": "ML Engineering",
+   "fit": 99
+  },
+  {
+   "id": "7b63500ac28bb492",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "weightspacelabs/theta",
+   "url": "https://github.com/weightspacelabs/theta",
+   "summary": "Theta - a foundation model of neural networks — hugginface, latent-space, transformers, weight-space-learning, weight-space-programming",
+   "published": "2026-12-08T11:59:52+00:00",
+   "author": "weightspacelabs",
+   "meta": {
+    "stars": 280,
+    "lang": "Python",
+    "topics": [
+     "hugginface",
+     "latent-space",
+     "transformers",
+     "weight-space-learning"
+    ]
+   },
+   "score": 0.6568,
+   "interest": "ML Engineering",
+   "fit": 75
+  },
+  {
+   "id": "70b1010146ef9e76",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "erkamyaman/sleepytoken",
+   "url": "https://github.com/erkamyaman/sleepytoken",
+   "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. — ai, ai-agents, automation, claude-code, cli, codex",
+   "published": "2026-12-08T11:07:44+00:00",
+   "author": "erkamyaman",
+   "meta": {
+    "stars": 409,
+    "lang": "Rust",
+    "topics": [
+     "ai",
+     "ai-agents",
+     "automation",
+     "claude-code"
+    ]
+   },
+   "score": 0.6177,
+   "interest": "LLMs & NLP",
+   "fit": 62
+  },
+  {
+   "id": "3e983003b9bad495",
+   "source": "The Verge",
+   "section": "news",
+   "title": "Oof, tech really got expensive this year",
+   "url": "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes",
+   "summary": "In the early part of 2026, the Mac Mini was such a deal that it became hard to find. AI fanatics were buying them in droves, on a whim, using them to set up experimental OpenClaw machines. At $599 for the base model, it was hard to beat. But thanks to RAMaggedon, that deal is […]",
+   "published": "2026-12-09T12:00:00+00:00",
+   "author": "Jay Peters",
+   "meta": {},
+   "score": 0.6064,
+   "interest": "Big Tech",
+   "fit": 58
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "c80a0e8eb4b2899d",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents",
+     "url": "https://arxiv.org/abs/2612.13085",
+     "summary": "Large Language Models (LLMs) have advanced the capabilities of Web Agents to handle complex tasks. However, acquiring high-quality scalable trajectory data remains a critical bottleneck for training these agents in dynamic web environments. Conventional human annotation is resource-intensive and…",
+     "published": "2026-12-08T12:37:51+00:00",
+     "author": "Maosheng Qin et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13085"
+     },
+     "score": 0.7168,
+     "interest": "LLMs & NLP",
+     "fit": 96
+    },
+    {
+     "id": "0f3f23e1c6d1ce46",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Unlocking Global Latent Workspaces at Scale for Naturalistic Multimodal Datasets",
+     "url": "https://arxiv.org/abs/2612.13190",
+     "summary": "Global Latent Workspace (GLW) architectures are multimodal systems that connect pretrained specialist representations through a shared latent space. Previous work has demonstrated extensive robustness to input corruption and transfer of learned capabilities, but their performance on large-scale…",
+     "published": "2026-12-08T13:46:12+00:00",
+     "author": "Roland Bertin-Johannet et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13190"
+     },
+     "score": 0.7131,
+     "interest": "LLMs & NLP",
+     "fit": 95
+    },
+    {
+     "id": "eff5d5be53dbc67e",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models",
+     "url": "https://arxiv.org/abs/2612.13589",
+     "summary": "Diffusion large language models (dLLMs) generate answers through iterative denoising, where an incorrect answer along one trajectory does not necessarily preclude a correct answer along another. A phrase-level reachability analysis on Dream shows that the reference answer remains latently reachable…",
+     "published": "2026-12-08T17:48:11+00:00",
+     "author": "Sike Xiang et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13589"
+     },
+     "score": 0.7106,
+     "interest": "LLMs & NLP",
+     "fit": 94
+    },
+    {
+     "id": "18dc1b1ba81d9260",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Training Language Models to Orchestrate Their Own Exploration",
+     "url": "https://arxiv.org/abs/2612.13552",
+     "summary": "LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning. However, we find that as generated CoT grows longer, an increasing fraction of computation is spent developing and refining…",
+     "published": "2026-12-08T17:24:48+00:00",
+     "author": "Ian Wu et al.",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.AI",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13552"
+     },
+     "score": 0.7059,
+     "interest": "LLMs & NLP",
+     "fit": 92
+    },
+    {
+     "id": "6a4d1c06e462d246",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+     "url": "https://arxiv.org/abs/2612.13082",
+     "summary": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument…",
+     "published": "2026-12-08T12:34:48+00:00",
+     "author": "Hongjin Qian et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.CE",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13082"
+     },
+     "score": 0.7032,
+     "interest": "LLMs & NLP",
+     "fit": 91
+    },
+    {
+     "id": "35e5cd57d813e7b9",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Tri-Component Attention Profiling for Training-Time Backdoor Defense in Multimodal Large Language Models",
+     "url": "https://arxiv.org/abs/2612.13048",
+     "summary": "Fine-tuning multimodal large language models (MLLMs) on externally supplied data exposes them to backdoor attacks. Existing defenses based on spatial attention concentration struggle with distributed visual and textual triggers, while post-hoc purification requires an additional fine-tuning run. We…",
+     "published": "2026-12-08T12:16:16+00:00",
+     "author": "Hao Fang et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.13048"
+     },
+     "score": 0.7026,
+     "interest": "LLMs & NLP",
+     "fit": 91
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "113842f1654b1935",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "DelusionalWizard/Delusion",
+     "url": "https://github.com/DelusionalWizard/Delusion",
+     "summary": "Delusion (formerly DelusionFix): a larp build and launcher tuned for 8 GB GPUs",
+     "published": "2026-12-06T05:38:41+00:00",
+     "author": "DelusionalWizard",
+     "meta": {
+      "stars": 321,
+      "lang": "HLSL",
+      "topics": []
+     },
+     "score": 0.555,
+     "interest": "ML Engineering",
+     "fit": 41
+    },
+    {
+     "id": "b0bfd0021a3ee750",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "suyash-singh101/fast-dpdfnet",
+     "url": "https://github.com/suyash-singh101/fast-dpdfnet",
+     "summary": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement — audio-processing, deepfilternet, dpdfnet, noise-suppression, onnx, onnxruntime",
+     "published": "2026-12-05T13:20:47+00:00",
+     "author": "suyash-singh101",
+     "meta": {
+      "stars": 444,
+      "lang": "Python",
+      "topics": [
+       "audio-processing",
+       "deepfilternet",
+       "dpdfnet",
+       "noise-suppression"
+      ]
+     },
+     "score": 0.5488,
+     "interest": "LLMs & NLP",
+     "fit": 39
+    },
+    {
+     "id": "916bd92810c89e1a",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "QwinkleTee/fastsh",
+     "url": "https://github.com/QwinkleTee/fastsh",
+     "summary": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+     "published": "2026-12-06T10:15:16+00:00",
+     "author": "QwinkleTee",
+     "meta": {
+      "stars": 1216,
+      "lang": "Rust",
+      "topics": []
+     },
+     "score": 0.5466,
+     "interest": "ML Engineering",
+     "fit": 38
+    },
+    {
+     "id": "220aeb8213ded5e9",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "righrasliastif1987/quadsmith",
+     "url": "https://github.com/righrasliastif1987/quadsmith",
+     "summary": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p — blender, games",
+     "published": "2026-12-07T11:49:18+00:00",
+     "author": "righrasliastif1987",
+     "meta": {
+      "stars": 694,
+      "lang": "",
+      "topics": [
+       "blender",
+       "games"
+      ]
+     },
+     "score": 0.5376,
+     "interest": "Computer Vision",
+     "fit": 35
+    },
+    {
+     "id": "29858d9586b271ee",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "bruceblay/materia-ui",
+     "url": "https://github.com/bruceblay/materia-ui",
+     "summary": "",
+     "published": "2026-12-06T18:08:40+00:00",
+     "author": "bruceblay",
+     "meta": {
+      "stars": 633,
+      "lang": "TypeScript",
+      "topics": []
+     },
+     "score": 0.5335,
+     "interest": "LLMs & NLP",
+     "fit": 34
+    },
+    {
+     "id": "f5409fd4b0683d31",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "atomsprout/vphone-windows",
+     "url": "https://github.com/atomsprout/vphone-windows",
+     "summary": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan. — arm64, emulator, ios, iphone, metal, qemu",
+     "published": "2026-12-06T02:37:02+00:00",
+     "author": "atomsprout",
+     "meta": {
+      "stars": 1460,
+      "lang": "PowerShell",
+      "topics": [
+       "arm64",
+       "emulator",
+       "ios",
+       "iphone"
+      ]
+     },
+     "score": 0.5287,
+     "interest": "Big Tech",
+     "fit": 32
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "3253a1ead721246f",
+     "source": "The Verge",
+     "section": "news",
+     "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+     "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The…",
+     "published": "2026-12-09T12:00:00+00:00",
+     "author": "Robert Hart",
+     "meta": {},
+     "score": 0.585,
+     "interest": "Big Tech",
+     "fit": 51
+    },
+    {
+     "id": "dde16af33ffd011e",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+     "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+     "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise…",
+     "published": "2026-12-09T12:00:00+00:00",
+     "author": "Tim Fernholz",
+     "meta": {},
+     "score": 0.5829,
+     "interest": "ML Engineering",
+     "fit": 50
+    },
+    {
+     "id": "e6dcf0f17819d0b7",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+     "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+     "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+     "published": "2026-12-08T18:04:02+00:00",
+     "author": "Sarah Perez",
+     "meta": {},
+     "score": 0.5605,
+     "interest": "Big Tech",
+     "fit": 43
+    },
+    {
+     "id": "a251431023ecb846",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+     "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+     "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+     "published": "2026-12-08T17:00:38+00:00",
+     "author": "Russell Brandom",
+     "meta": {},
+     "score": 0.5592,
+     "interest": "Big Tech",
+     "fit": 42
+    },
+    {
+     "id": "7d785d1fc348c37c",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+     "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+     "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+     "published": "2026-12-08T22:54:27+00:00",
+     "author": "Lucas Ropek",
+     "meta": {},
+     "score": 0.5589,
+     "interest": "Big Tech",
+     "fit": 42
+    },
+    {
+     "id": "e628f9200f0fa22f",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Spotify is cutting 5 percent of its global workforce",
+     "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
+     "summary": "Spotify has announced that it's laying off roughly 400 employees, which it says make up around 5 percent of its global workforce. A further 250 employees could lose their jobs next year, with those cuts subject to workers council consultation. Spotify co-CEOs Alex Norström and…",
+     "published": "2026-12-09T09:03:19+00:00",
+     "author": "Dominic Preston",
+     "meta": {},
+     "score": 0.5223,
+     "interest": "Big Tech",
+     "fit": 30
+    },
+    {
+     "id": "a22fe1d4136824fa",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+     "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in…",
+     "published": "2026-12-08T21:31:00+00:00",
+     "author": "Emma Roth",
+     "meta": {},
+     "score": 0.5041,
+     "interest": "Big Tech",
+     "fit": 24
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "89c6af2f760be29d",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+     "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+     "summary": "",
+     "published": "2026-12-08T20:39:37+00:00",
+     "author": "qainsights",
+     "meta": {
+      "points": 220,
+      "comments": 68,
+      "discuss": "https://news.ycombinator.com/item?id=50814250",
+      "domain": "developers.cloudflare.com"
+     },
+     "score": 0.5864,
+     "interest": "ML Engineering",
+     "fit": 52
+    },
+    {
+     "id": "ba0f850d743152eb",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Anneal – Formal verification for Rust programs in Lean 4",
+     "url": "https://github.com/google/anneal",
+     "summary": "",
+     "published": "2026-12-09T03:30:24+00:00",
+     "author": "droidjj",
+     "meta": {
+      "points": 486,
+      "comments": 140,
+      "discuss": "https://news.ycombinator.com/item?id=50818064",
+      "domain": "github.com"
+     },
+     "score": 0.5741,
+     "interest": "ML Engineering",
+     "fit": 47
+    },
+    {
+     "id": "fd96ef3a1f5e6715",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+     "url": "https://postbirdapp.com/",
+     "summary": "",
+     "published": "2026-12-08T01:55:52+00:00",
+     "author": "pavelevst",
+     "meta": {
+      "points": 81,
+      "comments": 21,
+      "discuss": "https://news.ycombinator.com/item?id=50803342",
+      "domain": "postbirdapp.com"
+     },
+     "score": 0.5709,
+     "interest": "ML Engineering",
+     "fit": 46
+    },
+    {
+     "id": "5fe6cf7bdd14a31a",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+     "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+     "summary": "",
+     "published": "2026-12-09T05:08:06+00:00",
+     "author": "datruck",
+     "meta": {
+      "points": 236,
+      "comments": 108,
+      "discuss": "https://news.ycombinator.com/item?id=50818663",
+      "domain": "kodak.com"
+     },
+     "score": 0.564,
+     "interest": "Computer Vision",
+     "fit": 44
+    },
+    {
+     "id": "27584c80549c507c",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "I am curious about the anti-AI motivations",
+     "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+     "summary": "",
+     "published": "2026-12-08T18:25:27+00:00",
+     "author": "tosh",
+     "meta": {
+      "points": 252,
+      "comments": 567,
+      "discuss": "https://news.ycombinator.com/item?id=50812260",
+      "domain": "twitter.com"
+     },
+     "score": 0.5591,
+     "interest": "Big Tech",
+     "fit": 42
+    },
+    {
+     "id": "7ff302d0dfbe5522",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The Intel 8087 chip: logarithm algorithms",
+     "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+     "summary": "",
+     "published": "2026-12-09T06:28:47+00:00",
+     "author": "signa11",
+     "meta": {
+      "points": 97,
+      "comments": 21,
+      "discuss": "https://news.ycombinator.com/item?id=50819142",
+      "domain": "righto.com"
+     },
+     "score": 0.5561,
+     "interest": "ML Engineering",
+     "fit": 41
+    },
+    {
+     "id": "e44b76f51b833ae1",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
+     "url": "https://ipinfo.io/blog/state-of-the-internet-2026",
+     "summary": "",
+     "published": "2026-12-09T00:03:49+00:00",
+     "author": "emot",
+     "meta": {
+      "points": 85,
+      "comments": 41,
+      "discuss": "https://news.ycombinator.com/item?id=50816582",
+      "domain": "ipinfo.io"
+     },
+     "score": 0.546,
+     "interest": "Big Tech",
+     "fit": 38
+    },
+    {
+     "id": "4c85f0a3c164c716",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+     "url": "https://superspl.at/scene/5a0f9818",
+     "summary": "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://superspl.at/scene/f01c6926 Morpho…",
+     "published": "2026-12-08T12:47:49+00:00",
+     "author": "danybittel",
+     "meta": {
+      "points": 184,
+      "comments": 32,
+      "discuss": "https://news.ycombinator.com/item?id=50807506",
+      "domain": "superspl.at"
+     },
+     "score": 0.5333,
+     "interest": "Computer Vision",
+     "fit": 34
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "f31d89d2581cd9bd",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "datasette 1.0a48",
+     "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+     "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API…",
+     "published": "2026-12-09T05:52:48+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5393,
+     "interest": "LLMs & NLP",
+     "fit": 36
+    },
+    {
+     "id": "aa2da124c0418ad9",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+     "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+     "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host…",
+     "published": "2026-12-09T04:01:29+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5086,
+     "interest": "Big Tech",
+     "fit": 25
+    },
+    {
+     "id": "fca73d6d2816e515",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Sierra completes 3 months of work in 2 days with Codex",
+     "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+     "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+     "published": "2026-12-04T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4916,
+     "interest": "ML Engineering",
+     "fit": 20
+    },
+    {
+     "id": "702f3f34385b3000",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "How we measure alignment",
+     "url": "https://openai.com/index/how-we-measure-alignment",
+     "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+     "published": "2026-12-03T12:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.482,
+     "interest": "LLMs & NLP",
+     "fit": 16
+    },
+    {
+     "id": "3dc521b05d2e5af4",
+     "source": "Google DeepMind",
+     "section": "blogs",
+     "title": "Nano Banana 3 brings precise creative control to your images",
+     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+     "summary": "",
+     "published": "2026-12-08T14:20:38+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4792,
+     "interest": "Computer Vision",
+     "fit": 15
+    },
+    {
+     "id": "6133c0663f33c663",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+     "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+     "summary": "",
+     "published": "2026-12-03T05:01:31+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4783,
+     "interest": "LLMs & NLP",
+     "fit": 15
+    }
+   ]
+  }
+ ]
+}
