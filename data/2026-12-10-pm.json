@@ -1,0 +1,1021 @@
+{
+ "id": "2026-12-10-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-11T07:00:00+05:30",
+ "stars": [
+  [
+   187.4,
+   98.2,
+   0.58,
+   0.76
+  ],
+  [
+   402.0,
+   64.3,
+   0.8,
+   0.73
+  ],
+  [
+   737.0,
+   105.1,
+   1.07,
+   0.45
+  ],
+  [
+   345.2,
+   32.1,
+   0.75,
+   0.78
+  ],
+  [
+   480.1,
+   21.6,
+   0.67,
+   0.77
+  ],
+  [
+   44.0,
+   87.3,
+   0.97,
+   0.69
+  ],
+  [
+   -51.9,
+   -30.1,
+   1.26,
+   0.78
+  ],
+  [
+   439.2,
+   3.5,
+   0.97,
+   0.44
+  ],
+  [
+   225.8,
+   25.2,
+   0.69,
+   0.76
+  ],
+  [
+   775.7,
+   94.6,
+   0.5,
+   0.36
+  ],
+  [
+   676.1,
+   -41.3,
+   1.29,
+   0.45
+  ],
+  [
+   329.0,
+   95.5,
+   0.88,
+   0.67
+  ],
+  [
+   417.8,
+   81.3,
+   0.74,
+   0.73
+  ],
+  [
+   788.3,
+   25.1,
+   1.04,
+   0.29
+  ],
+  [
+   640.7,
+   -48.5,
+   1.02,
+   0.35
+  ],
+  [
+   300.5,
+   -33.6,
+   0.79,
+   0.48
+  ],
+  [
+   312.9,
+   100.9,
+   0.68,
+   0.64
+  ],
+  [
+   44.4,
+   19.6,
+   0.53,
+   0.31
+  ],
+  [
+   -102.3,
+   80.3,
+   0.52,
+   0.78
+  ],
+  [
+   198.5,
+   103.6,
+   0.94,
+   0.58
+  ],
+  [
+   490.9,
+   42.9,
+   0.95,
+   0.38
+  ],
+  [
+   -10.3,
+   16.6,
+   0.99,
+   0.59
+  ],
+  [
+   -28.0,
+   65.2,
+   1.13,
+   0.76
+  ],
+  [
+   689.4,
+   -19.7,
+   0.77,
+   0.44
+  ],
+  [
+   -87.9,
+   83.1,
+   1.19,
+   0.29
+  ],
+  [
+   711.9,
+   68.9,
+   0.59,
+   0.31
+  ],
+  [
+   15.8,
+   59.0,
+   0.99,
+   0.51
+  ],
+  [
+   305.5,
+   32.6,
+   0.8,
+   0.75
+  ],
+  [
+   -59.1,
+   59.2,
+   0.93,
+   0.69
+  ],
+  [
+   676.9,
+   -47.4,
+   1.14,
+   0.49
+  ],
+  [
+   264.3,
+   37.2,
+   1.18,
+   0.45
+  ],
+  [
+   342.1,
+   -39.0,
+   1.0,
+   0.61
+  ],
+  [
+   -3.3,
+   7.2,
+   1.21,
+   0.27
+  ],
+  [
+   387.7,
+   -13.9,
+   0.62,
+   0.7
+  ],
+  [
+   345.0,
+   -23.7,
+   0.57,
+   0.37
+  ],
+  [
+   -29.4,
+   -27.2,
+   1.05,
+   0.25
+  ],
+  [
+   -150.4,
+   31.0,
+   1.0,
+   0.52
+  ],
+  [
+   211.7,
+   -0.3,
+   1.09,
+   0.49
+  ],
+  [
+   249.2,
+   -37.8,
+   1.16,
+   0.39
+  ],
+  [
+   619.0,
+   56.8,
+   0.86,
+   0.59
+  ],
+  [
+   473.7,
+   43.3,
+   1.21,
+   0.39
+  ],
+  [
+   406.9,
+   -40.9,
+   1.08,
+   0.3
+  ],
+  [
+   181.8,
+   -29.3,
+   1.08,
+   0.37
+  ],
+  [
+   55.4,
+   10.3,
+   0.94,
+   0.37
+  ],
+  [
+   185.8,
+   -24.1,
+   1.3,
+   0.35
+  ],
+  [
+   -153.6,
+   75.4,
+   0.95,
+   0.72
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-10T19:04:24.712994+05:30",
+ "weekday": "Thursday",
+ "date": "10 December 2026",
+ "time": "19:04",
+ "next": "tomorrow at 07:00",
+ "fetched": 755,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (85)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "826cbdcb29fb685d",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+   "url": "https://arxiv.org/abs/2612.15411",
+   "summary": "Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as \"which lever should I pull, and by how much?\" cannot be answered reliably from…",
+   "published": "2026-12-09T18:15:47+00:00",
+   "author": "Sourish Dey",
+   "meta": {
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.15411"
+   },
+   "score": 0.7537,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "c3a0630bd15fd99d",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Knowledge Access Control for Large Language Models: Foundations, Frameworks, and Techniques",
+   "url": "https://arxiv.org/abs/2612.15133",
+   "summary": "Large language models (LLMs) encode knowledge in shared parameters and may access external resources at inference time, complicating the identification and delineation of protected objects. Knowledge access control (KAC) governs access to this knowledge and the use of model capabilities according…",
+   "published": "2026-12-09T15:19:43+00:00",
+   "author": "Yi Sun et al.",
+   "meta": {
+    "cats": [
+     "cs.CR",
+     "cs.CL"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.15133"
+   },
+   "score": 0.741,
+   "interest": "LLMs & NLP",
+   "fit": 96
+  },
+  {
+   "id": "859dec27b499f37a",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Google AI Ultra plan in eligible coding agents",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "summary": "",
+   "published": "2026-12-09T22:38:06+00:00",
+   "author": "rbinv",
+   "meta": {
+    "points": 93,
+    "comments": 99,
+    "discuss": "https://news.ycombinator.com/item?id=50830140",
+    "domain": "blog.google"
+   },
+   "score": 0.6508,
+   "interest": "LLMs & NLP",
+   "fit": 69
+  },
+  {
+   "id": "194a84553f905d69",
+   "source": "Hugging Face",
+   "section": "blogs",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "summary": "",
+   "published": "2026-12-10T09:18:08+00:00",
+   "author": "",
+   "meta": {},
+   "score": 0.612,
+   "interest": "LLMs & NLP",
+   "fit": 58
+  },
+  {
+   "id": "0c8f3265ad02fc70",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "51bodila/quant-trading-math",
+   "url": "https://github.com/51bodila/quant-trading-math",
+   "summary": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included. — algorithmic-trading, black-scholes, python, quant, quant-interview, quantitative-finance",
+   "published": "2026-12-09T22:03:13+00:00",
+   "author": "51bodila",
+   "meta": {
+    "stars": 2039,
+    "lang": "Python",
+    "topics": [
+     "algorithmic-trading",
+     "black-scholes",
+     "python",
+     "quant"
+    ]
+   },
+   "score": 0.6105,
+   "interest": "LLMs & NLP",
+   "fit": 57
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "c3e8eb633df9c660",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+     "url": "https://arxiv.org/abs/2612.15352",
+     "summary": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement. To address…",
+     "published": "2026-12-09T17:36:59+00:00",
+     "author": "Jiaji Deng et al.",
+     "meta": {
+      "cats": [
+       "cs.RO",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.15352"
+     },
+     "score": 0.7283,
+     "interest": "LLMs & NLP",
+     "fit": 92
+    },
+    {
+     "id": "bf6cd313fb6a5f9e",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment",
+     "url": "https://arxiv.org/abs/2612.15066",
+     "summary": "The rapid advancement of Large Language Models (LLMs) has highlighted the importance of ensuring their safety. However, progress in LLM safety alignment is hindered by two limitations: (1) current research mainly focuses on designing safety benchmarks and safety classifiers, with little emphasis on…",
+     "published": "2026-12-09T14:30:10+00:00",
+     "author": "Qingyuan Zhong et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.15066"
+     },
+     "score": 0.7282,
+     "interest": "LLMs & NLP",
+     "fit": 92
+    },
+    {
+     "id": "2b798f496490e86f",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Steering by Osmosis: Implicit LLM Behavior Steering through Context",
+     "url": "https://arxiv.org/abs/2612.14954",
+     "summary": "Recent work shows that training data can affect the behavior of a large language model (LLM) beyond their explicit content. We study whether seemingly unrelated in-context examples from general-purpose data can similarly steer an LLM toward a target behavioral trait. To test this, we build contexts…",
+     "published": "2026-12-09T13:19:40+00:00",
+     "author": "Zhanzhi Lou et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.14954"
+     },
+     "score": 0.7188,
+     "interest": "LLMs & NLP",
+     "fit": 90
+    },
+    {
+     "id": "b365f14495055678",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Authorizing Agent Tool Calls on Clean Model State",
+     "url": "https://arxiv.org/abs/2612.15274",
+     "summary": "Large language model (LLM) agents read emails, documents, and web pages written by third parties, and then call tools, such as sending email or transferring money, with the user's authority. Instructions hidden in that content, known as indirect prompt injection, can turn these tool calls against…",
+     "published": "2026-12-09T16:39:27+00:00",
+     "author": "Xu Zheng et al.",
+     "meta": {
+      "cats": [
+       "cs.CR",
+       "cs.LG",
+       "cs.OS"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.15274"
+     },
+     "score": 0.7102,
+     "interest": "LLMs & NLP",
+     "fit": 87
+    },
+    {
+     "id": "168cb46d2c20a19b",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "UNTRACE: Visual Analytics of Uncertainty Dynamics in LLM Reasoning Traces",
+     "url": "https://arxiv.org/abs/2612.14917",
+     "summary": "Large language models (LLMs) increasingly support decision-making in domains where transparency and reliability are critical. Existing approaches primarily characterise uncertainty at the output level or within individual traces, offering limited insight into how uncertainty evolves within and…",
+     "published": "2026-12-09T12:53:55+00:00",
+     "author": "Bahar İlgen",
+     "meta": {
+      "cats": [
+       "cs.HC",
+       "cs.AI",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.14917"
+     },
+     "score": 0.7048,
+     "interest": "LLMs & NLP",
+     "fit": 85
+    },
+    {
+     "id": "9f68866ccd83527b",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Latent Geometry Compression for Spatially Intelligent Multimodal LLMs",
+     "url": "https://arxiv.org/abs/2612.15037",
+     "summary": "Spatial intelligence remains a key weakness of Multimodal Large Language Models (MLLMs). Current solutions either couple the MLLM with a heavy 3D foundation model at inference, or supervise its visual tokens with frame-level geometric signals, such as camera poses or latent features. However…",
+     "published": "2026-12-09T14:12:08+00:00",
+     "author": "Davide Caffagni et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.AI",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.15037"
+     },
+     "score": 0.7031,
+     "interest": "LLMs & NLP",
+     "fit": 85
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "883b77286686ad08",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "marselnenaj/tachyon",
+     "url": "https://github.com/marselnenaj/tachyon",
+     "summary": "A world geocoder in a single Rust binary. 9.57 GiB planet, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API. — autocomplete, geocoder, geocoding, gis, openstreetmap, photon",
+     "published": "2026-12-09T12:31:06+00:00",
+     "author": "marselnenaj",
+     "meta": {
+      "stars": 312,
+      "lang": "Rust",
+      "topics": [
+       "autocomplete",
+       "geocoder",
+       "geocoding",
+       "gis"
+      ]
+     },
+     "score": 0.596,
+     "interest": "LLMs & NLP",
+     "fit": 53
+    },
+    {
+     "id": "df9c1cf17459288f",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "maobao-ai/banana3-25d-parallax",
+     "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+     "summary": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+     "published": "2026-12-09T16:31:18+00:00",
+     "author": "maobao-ai",
+     "meta": {
+      "stars": 350,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5845,
+     "interest": "Computer Vision",
+     "fit": 49
+    },
+    {
+     "id": "2473a37d943f9c09",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "shuo4476-ship-it/muse-active-learning",
+     "url": "https://github.com/shuo4476-ship-it/muse-active-learning",
+     "summary": "Muse 主动学习 skill：让 Muse 遇到不会的事主动去 GitHub 学习、经用户确认后使用，并沉淀为记忆和技能",
+     "published": "2026-12-06T03:28:19+00:00",
+     "author": "shuo4476-ship-it",
+     "meta": {
+      "stars": 317,
+      "lang": "",
+      "topics": []
+     },
+     "score": 0.5599,
+     "interest": "ML Engineering",
+     "fit": 42
+    },
+    {
+     "id": "3e02866758724ab0",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "larpcity/larpcity-neo",
+     "url": "https://github.com/larpcity/larpcity-neo",
+     "summary": "LarpCity Neo: experimental C++ edition of LarpCity. NOT the regular release (that is larpcity/larp).",
+     "published": "2026-12-08T21:07:39+00:00",
+     "author": "larpcity",
+     "meta": {
+      "stars": 318,
+      "lang": "C++",
+      "topics": []
+     },
+     "score": 0.5458,
+     "interest": "ML Engineering",
+     "fit": 38
+    },
+    {
+     "id": "a6771015b7869b14",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "QwenLM/Qwen-SVG",
+     "url": "https://github.com/QwenLM/Qwen-SVG",
+     "summary": "",
+     "published": "2026-12-08T14:10:15+00:00",
+     "author": "QwenLM",
+     "meta": {
+      "stars": 388,
+      "lang": "",
+      "topics": []
+     },
+     "score": 0.5455,
+     "interest": "ML Engineering",
+     "fit": 38
+    },
+    {
+     "id": "3461ff13513895be",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "larpcity/larp",
+     "url": "https://github.com/larpcity/larp",
+     "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+     "published": "2026-12-05T11:09:19+00:00",
+     "author": "larpcity",
+     "meta": {
+      "stars": 15182,
+      "lang": "HLSL",
+      "topics": []
+     },
+     "score": 0.5215,
+     "interest": "ML Engineering",
+     "fit": 31
+    },
+    {
+     "id": "84270cfb1877c824",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "DimitriFourny/vibeOS",
+     "url": "https://github.com/DimitriFourny/vibeOS",
+     "summary": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+     "published": "2026-12-04T07:40:42+00:00",
+     "author": "DimitriFourny",
+     "meta": {
+      "stars": 989,
+      "lang": "Rust",
+      "topics": []
+     },
+     "score": 0.5201,
+     "interest": "ML Engineering",
+     "fit": 30
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "8e17d0532f35054d",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+     "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+     "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+     "published": "2026-12-09T17:50:19+00:00",
+     "author": "Sarah Perez",
+     "meta": {},
+     "score": 0.575,
+     "interest": "LLMs & NLP",
+     "fit": 47
+    },
+    {
+     "id": "7175cdc82bfb5b3a",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+     "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+     "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+     "published": "2026-12-10T02:00:00+00:00",
+     "author": "Ivan Mehta",
+     "meta": {},
+     "score": 0.5649,
+     "interest": "Big Tech",
+     "fit": 44
+    },
+    {
+     "id": "e0e8a8d8ea53e93f",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "AI’s Jevons paradox may be losing steam",
+     "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+     "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+     "published": "2026-12-09T20:04:30+00:00",
+     "author": "Rebecca Bellan",
+     "meta": {},
+     "score": 0.5626,
+     "interest": "ML Engineering",
+     "fit": 43
+    },
+    {
+     "id": "9206fc75c8e97cc2",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+     "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+     "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+     "published": "2026-12-09T19:11:23+00:00",
+     "author": "Julie Bort",
+     "meta": {},
+     "score": 0.5532,
+     "interest": "Big Tech",
+     "fit": 40
+    },
+    {
+     "id": "8444a19e584c56b8",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
+     "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+     "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in…",
+     "published": "2026-12-10T10:00:00+00:00",
+     "author": "Tom Warren",
+     "meta": {},
+     "score": 0.5444,
+     "interest": "Big Tech",
+     "fit": 37
+    },
+    {
+     "id": "a297dbf076fbd65f",
+     "source": "The Verge",
+     "section": "news",
+     "title": "How do you capture a data center?",
+     "url": "https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss",
+     "summary": "A few years ago - before data centers were the hot-button issue they are now - I saw photographs of these enormous gray boxes coming out of Loudoun County, Virginia. The images were striking, beautiful, strange. They were captured by a photographer named Stephen Voss. This area…",
+     "published": "2026-12-10T12:00:00+00:00",
+     "author": "Amelia Holowaty Krales",
+     "meta": {},
+     "score": 0.5129,
+     "interest": "Computer Vision",
+     "fit": 28
+    },
+    {
+     "id": "fb4b141ebf6c20b4",
+     "source": "The Verge",
+     "section": "news",
+     "title": "YouTube now shows different thumbnails to different people",
+     "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+     "summary": "The YouTube thumbnail you see might now be different than what the platform shows to somebody else thanks to dynamic thumbnails, which are rolling out now. Creators can upload up to three thumbnails for one video and \"YouTube will show the version that resonates best with…",
+     "published": "2026-12-09T19:47:51+00:00",
+     "author": "Jay Peters",
+     "meta": {},
+     "score": 0.4746,
+     "interest": "Computer Vision",
+     "fit": 17
+    },
+    {
+     "id": "2c8ce66a5ba59746",
+     "source": "The Verge",
+     "section": "news",
+     "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+     "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+     "summary": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a \"priority\" target in 2025 because of the…",
+     "published": "2026-12-10T00:45:02+00:00",
+     "author": "Sean Hollister",
+     "meta": {},
+     "score": 0.4694,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "452ca6c9cef68a70",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Anthropic announces Explore, a Claude artifacts app store",
+     "url": "https://claude.com/resources/articles/explore-artifacts",
+     "summary": "",
+     "published": "2026-12-09T21:50:25+00:00",
+     "author": "bartekrutkowski",
+     "meta": {
+      "points": 147,
+      "comments": 97,
+      "discuss": "https://news.ycombinator.com/item?id=50829443",
+      "domain": "claude.com"
+     },
+     "score": 0.582,
+     "interest": "Big Tech",
+     "fit": 49
+    },
+    {
+     "id": "22c6726e78821e5a",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+     "url": "https://twitter.com/i/trending/2130681329087906197",
+     "summary": "https://torrentfreak.com/images/concord-anthropic-tac.pdf",
+     "published": "2026-12-09T18:43:50+00:00",
+     "author": "bigwheels",
+     "meta": {
+      "points": 1056,
+      "comments": 577,
+      "discuss": "https://news.ycombinator.com/item?id=50826766",
+      "domain": "twitter.com"
+     },
+     "score": 0.5684,
+     "interest": "Big Tech",
+     "fit": 45
+    },
+    {
+     "id": "679c4c10d9942c93",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Solving the K8s-1M Problem",
+     "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
+     "summary": "",
+     "published": "2026-12-08T15:59:14+00:00",
+     "author": "g0xA52A2A",
+     "meta": {
+      "points": 99,
+      "comments": 29,
+      "discuss": "https://news.ycombinator.com/item?id=50810026",
+      "domain": "kyle.cascade.family"
+     },
+     "score": 0.5602,
+     "interest": "ML Engineering",
+     "fit": 42
+    },
+    {
+     "id": "f3d83584dbc53751",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+     "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+     "summary": "",
+     "published": "2026-12-10T04:24:35+00:00",
+     "author": "freakynit",
+     "meta": {
+      "points": 378,
+      "comments": 275,
+      "discuss": "https://news.ycombinator.com/item?id=50833479",
+      "domain": "sarajacobs.house.gov"
+     },
+     "score": 0.5428,
+     "interest": "ML Engineering",
+     "fit": 37
+    },
+    {
+     "id": "f8a9165928222876",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "13 Quantum Computers with 1450 Qubits Could Crack a Bitcoin Key in 21 Seconds",
+     "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+     "summary": "",
+     "published": "2026-12-09T21:04:49+00:00",
+     "author": "kristianp",
+     "meta": {
+      "points": 85,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=50828826",
+      "domain": "decrypt.co"
+     },
+     "score": 0.5215,
+     "interest": "Big Tech",
+     "fit": 31
+    },
+    {
+     "id": "06c0641bc87e6daf",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "SwiftCrossUI",
+     "url": "https://swiftcrossui.dev",
+     "summary": "",
+     "published": "2026-12-09T13:57:57+00:00",
+     "author": "frizlab",
+     "meta": {
+      "points": 220,
+      "comments": 84,
+      "discuss": "https://news.ycombinator.com/item?id=50822639",
+      "domain": "swiftcrossui.dev"
+     },
+     "score": 0.5202,
+     "interest": "LLMs & NLP",
+     "fit": 30
+    },
+    {
+     "id": "aeeda69fe398a513",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+     "url": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+     "summary": "",
+     "published": "2026-12-10T01:02:39+00:00",
+     "author": "elo2000",
+     "meta": {
+      "points": 180,
+      "comments": 88,
+      "discuss": "https://news.ycombinator.com/item?id=50831834",
+      "domain": "sciencealert.com"
+     },
+     "score": 0.5176,
+     "interest": "Computer Vision",
+     "fit": 29
+    }
+   ]
+  },
+  {
+   "key": "videos",
+   "label": "Videos",
+   "items": [
+    {
+     "id": "a4f13c6c06a3ca35",
+     "source": "Two Minute Papers",
+     "section": "videos",
+     "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+     "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+     "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen WebGPU: https://x.com/scottstts/status/2130085353239261390…",
+     "published": "2026-12-10T09:22:15+00:00",
+     "author": "Two Minute Papers",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/BsfkD3cw1fU/mqdefault.jpg"
+     },
+     "score": 0.6,
+     "interest": "ML Engineering",
+     "fit": 54
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "7a1a1b4f15f6523a",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+     "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+     "summary": "",
+     "published": "2026-12-10T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5753,
+     "interest": "LLMs & NLP",
+     "fit": 47
+    },
+    {
+     "id": "3495b5935674ad54",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Quoting Claude Model 4",
+     "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+     "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read…",
+     "published": "2026-12-10T07:35:15+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5668,
+     "interest": "LLMs & NLP",
+     "fit": 44
+    },
+    {
+     "id": "853afa0b882e9a4f",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+     "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+     "published": "2026-12-09T18:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5407,
+     "interest": "LLMs & NLP",
+     "fit": 36
+    },
+    {
+     "id": "705fb18b25960622",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "PSF Fundraiser campaign for 2026",
+     "url": "https://simonwillison.net/2026/Dec/10/donate/",
+     "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head…",
+     "published": "2026-12-10T01:39:20+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5324,
+     "interest": "ML Engineering",
+     "fit": 34
+    },
+    {
+     "id": "3deb104ec62e03db",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+     "url": "https://openai.com/business/customer-stories/intuit",
+     "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+     "published": "2026-12-03T14:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4759,
+     "interest": "ML Engineering",
+     "fit": 17
+    }
+   ]
+  }
+ ]
+}
