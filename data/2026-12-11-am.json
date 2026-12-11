@@ -1,0 +1,1058 @@
+{
+ "id": "2026-12-11-am",
+ "sun_t": 0.149,
+ "sun_x": 67.8,
+ "sun_y": 71.2,
+ "next_iso": "2026-12-11T19:00:00+05:30",
+ "stars": [
+  [
+   508.3,
+   76.7,
+   1.17,
+   0.65
+  ],
+  [
+   343.4,
+   -34.7,
+   0.64,
+   0.5
+  ],
+  [
+   -72.5,
+   78.1,
+   1.26,
+   0.44
+  ],
+  [
+   -116.2,
+   67.9,
+   0.58,
+   0.53
+  ],
+  [
+   21.6,
+   8.4,
+   0.76,
+   0.5
+  ],
+  [
+   390.2,
+   94.0,
+   1.22,
+   0.74
+  ],
+  [
+   657.1,
+   10.2,
+   1.15,
+   0.5
+  ],
+  [
+   619.7,
+   69.7,
+   0.81,
+   0.71
+  ],
+  [
+   121.0,
+   14.7,
+   0.6,
+   0.31
+  ],
+  [
+   794.1,
+   -45.1,
+   1.28,
+   0.47
+  ],
+  [
+   555.0,
+   37.6,
+   0.51,
+   0.69
+  ],
+  [
+   133.6,
+   -52.1,
+   0.88,
+   0.42
+  ],
+  [
+   285.1,
+   20.3,
+   1.21,
+   0.49
+  ],
+  [
+   625.9,
+   11.9,
+   1.26,
+   0.34
+  ],
+  [
+   129.3,
+   2.7,
+   1.22,
+   0.73
+  ],
+  [
+   772.5,
+   78.1,
+   0.94,
+   0.67
+  ],
+  [
+   681.8,
+   66.1,
+   1.2,
+   0.73
+  ],
+  [
+   756.0,
+   58.6,
+   1.2,
+   0.3
+  ],
+  [
+   29.8,
+   -0.9,
+   1.15,
+   0.75
+  ],
+  [
+   786.3,
+   101.3,
+   0.88,
+   0.4
+  ],
+  [
+   183.4,
+   -14.1,
+   0.78,
+   0.69
+  ],
+  [
+   268.8,
+   -39.2,
+   1.02,
+   0.26
+  ],
+  [
+   173.5,
+   107.3,
+   0.9,
+   0.71
+  ],
+  [
+   124.9,
+   29.4,
+   0.6,
+   0.62
+  ],
+  [
+   -129.3,
+   35.2,
+   1.16,
+   0.78
+  ],
+  [
+   745.2,
+   -45.7,
+   0.54,
+   0.62
+  ],
+  [
+   664.8,
+   57.2,
+   1.09,
+   0.59
+  ],
+  [
+   -187.6,
+   102.1,
+   1.2,
+   0.26
+  ],
+  [
+   780.4,
+   -48.2,
+   0.98,
+   0.5
+  ],
+  [
+   457.0,
+   88.7,
+   1.26,
+   0.61
+  ],
+  [
+   774.7,
+   34.5,
+   1.15,
+   0.43
+  ],
+  [
+   494.0,
+   83.3,
+   1.0,
+   0.75
+  ],
+  [
+   703.6,
+   -47.4,
+   0.69,
+   0.25
+  ],
+  [
+   166.7,
+   43.8,
+   1.27,
+   0.42
+  ],
+  [
+   410.2,
+   -22.4,
+   1.1,
+   0.74
+  ],
+  [
+   301.7,
+   62.3,
+   1.0,
+   0.41
+  ],
+  [
+   55.6,
+   -8.3,
+   0.85,
+   0.45
+  ],
+  [
+   13.5,
+   -43.8,
+   1.24,
+   0.68
+  ],
+  [
+   223.1,
+   12.5,
+   0.55,
+   0.53
+  ],
+  [
+   214.1,
+   -18.3,
+   1.2,
+   0.79
+  ],
+  [
+   193.5,
+   -32.7,
+   0.57,
+   0.64
+  ],
+  [
+   370.8,
+   -41.8,
+   0.87,
+   0.55
+  ],
+  [
+   632.8,
+   -36.2,
+   1.12,
+   0.6
+  ],
+  [
+   597.4,
+   57.5,
+   0.79,
+   0.67
+  ],
+  [
+   725.5,
+   -43.3,
+   0.53,
+   0.56
+  ],
+  [
+   393.9,
+   0.9,
+   0.81,
+   0.7
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-11T07:47:52.537870+05:30",
+ "weekday": "Friday",
+ "date": "11 December 2026",
+ "time": "07:47",
+ "next": "today at 19:00",
+ "fetched": 755,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (85)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "6ebb3abf2954d327",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Agentic Skill Attribution via Causal Graph Discovery",
+   "url": "https://arxiv.org/abs/2612.15898",
+   "summary": "As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent's input context as needed. However, recent benchmarks reveal…",
+   "published": "2026-12-09T23:28:24+00:00",
+   "author": "Yuzhu Mao et al.",
+   "meta": {
+    "cats": [
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.15898"
+   },
+   "score": 0.7156,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "e25b618e0faab285",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+   "url": "https://arxiv.org/abs/2612.15773",
+   "summary": "Two widely used approaches to automatic summarization evaluation are pre-trained language model (PLM)-based evaluators and prompted large language model (LLM) judges. The former are efficient but often limited in flexibility, while the latter are flexible but costly. Recent decision models build on…",
+   "published": "2026-12-09T20:46:40+00:00",
+   "author": "Haohan Yuan et al.",
+   "meta": {
+    "cats": [
+     "cs.CL"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.15773"
+   },
+   "score": 0.7107,
+   "interest": "LLMs & NLP",
+   "fit": 98
+  },
+  {
+   "id": "1a83a77ea5048002",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Grafana introduces open-weight models for Observability",
+   "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+   "summary": "",
+   "published": "2026-12-10T19:37:37+00:00",
+   "author": "shorez",
+   "meta": {
+    "points": 167,
+    "comments": 11,
+    "discuss": "https://news.ycombinator.com/item?id=50843120",
+    "domain": "grafana.com"
+   },
+   "score": 0.6349,
+   "interest": "ML Engineering",
+   "fit": 71
+  },
+  {
+   "id": "1af4548f91e73158",
+   "source": "The Verge",
+   "section": "news",
+   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems…",
+   "published": "2026-12-10T21:28:16+00:00",
+   "author": "Emma Roth",
+   "meta": {},
+   "score": 0.6319,
+   "interest": "Big Tech",
+   "fit": 70
+  },
+  {
+   "id": "9b2b23dccf4c2774",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "agentassistantrouter/r2modman-Enhanced",
+   "url": "https://github.com/agentassistantrouter/r2modman-Enhanced",
+   "summary": "Unofficial enhanced fork of r2modmanPlus 3.1.44 (MIT). Snapshots with diff restore, dependency graph, offline cache, share codes. Thunderstore client for Windows x64. — dependency-graph, mod-manager, offline, snapshots, thunderstore, unity",
+   "published": "2026-12-10T23:55:25+00:00",
+   "author": "agentassistantrouter",
+   "meta": {
+    "stars": 470,
+    "lang": "",
+    "topics": [
+     "dependency-graph",
+     "mod-manager",
+     "offline",
+     "snapshots"
+    ]
+   },
+   "score": 0.6265,
+   "interest": "LLMs & NLP",
+   "fit": 68
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "8ed715214eb7f5bc",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "LENS: Too Much of Hidden ''Smoothness\" in AI-Generated Videos",
+     "url": "https://arxiv.org/abs/2612.15883",
+     "summary": "We aim to detect AI-generated videos without assuming knowledge about the generative model that generated the video. Existing approaches typically use global representations for each video-frame and look for patterns in their temporal evolution. Understandably, global representations lose local…",
+     "published": "2026-12-09T22:56:27+00:00",
+     "author": "Jianchong Chen et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.15883"
+     },
+     "score": 0.703,
+     "interest": "Computer Vision",
+     "fit": 95
+    },
+    {
+     "id": "334004a967d776e4",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+     "url": "https://arxiv.org/abs/2612.15996",
+     "summary": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model…",
+     "published": "2026-12-10T02:04:45+00:00",
+     "author": "Sohyun An et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.15996"
+     },
+     "score": 0.6987,
+     "interest": "Computer Vision",
+     "fit": 94
+    },
+    {
+     "id": "ef3c3941dd25d078",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+     "url": "https://arxiv.org/abs/2612.15631",
+     "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic…",
+     "published": "2026-12-09T18:28:08+00:00",
+     "author": "Zekai Zhang et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.15631"
+     },
+     "score": 0.698,
+     "interest": "Computer Vision",
+     "fit": 94
+    },
+    {
+     "id": "cf43959a076be5fe",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge",
+     "url": "https://arxiv.org/abs/2612.15914",
+     "summary": "Large language models (LLMs) enable agents that can accelerate research in formally verifiable domains, but their utility in empirical or noisy settings such as drug discovery remains less well characterized. We examine this question through our participation in the activity track of the OpenADMET…",
+     "published": "2026-12-09T23:52:49+00:00",
+     "author": "Thibaud Southiratn et al.",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.15914"
+     },
+     "score": 0.6972,
+     "interest": "LLMs & NLP",
+     "fit": 93
+    },
+    {
+     "id": "5764ce5137f75397",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Towards Membership Inference on the Pretraining Data of Diffusion Language Models",
+     "url": "https://arxiv.org/abs/2612.16080",
+     "summary": "Diffusion language models (DLMs) generate text through iterative masked-token denoising and have emerged as a promising alternative to autoregressive language models (ARLMs). Like ARLMs, DLMs may memorize sensitive or copyrighted training data, creating an urgent need for practical auditing…",
+     "published": "2026-12-10T04:10:14+00:00",
+     "author": "Yuanhong Huang et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.16080"
+     },
+     "score": 0.6929,
+     "interest": "Computer Vision",
+     "fit": 92
+    },
+    {
+     "id": "0706e16158a9d1e9",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "FOLIA: A Vision-Language Foundation Model for Plant Disease Image Analysis",
+     "url": "https://arxiv.org/abs/2612.15949",
+     "summary": "Plant disease diagnosis from leaf images is limited by visual ambiguity, as distinct pathogens often produce near-identical symptoms that single-task vision models cannot resolve. Multimodal vision-language models offer a path forward, but progress remains constrained by scarce annotated datasets…",
+     "published": "2026-12-10T00:55:51+00:00",
+     "author": "Khang Nguyen Quoc et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.15949"
+     },
+     "score": 0.6912,
+     "interest": "Computer Vision",
+     "fit": 91
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "b1ecb21aa1aad162",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "51bodila/all-uncensored-ai",
+     "url": "https://github.com/51bodila/all-uncensored-ai",
+     "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. — abliterated, cli, gguf, llm, local-ai, local-llm",
+     "published": "2026-12-10T16:25:28+00:00",
+     "author": "51bodila",
+     "meta": {
+      "stars": 1445,
+      "lang": "Python",
+      "topics": [
+       "abliterated",
+       "cli",
+       "gguf",
+       "llm"
+      ]
+     },
+     "score": 0.6142,
+     "interest": "LLMs & NLP",
+     "fit": 63
+    },
+    {
+     "id": "d7b6303d7dacbc01",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "eltirera1986/tumblewick-sim",
+     "url": "https://github.com/eltirera1986/tumblewick-sim",
+     "summary": "Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and object destruction with connected chunks, a background bake queue and a cache manager that shows disk usage, finds stale caches and frees space. — 3d-simulation, bake-queue…",
+     "published": "2026-12-10T06:29:33+00:00",
+     "author": "eltirera1986",
+     "meta": {
+      "stars": 558,
+      "lang": "",
+      "topics": [
+       "3d-simulation",
+       "bake-queue",
+       "blender",
+       "blender-addon"
+      ]
+     },
+     "score": 0.6019,
+     "interest": "Computer Vision",
+     "fit": 59
+    },
+    {
+     "id": "aec4c9f7fb47fe59",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "AssassinMedicStage/vanitygen-plusplus-Enhanced",
+     "url": "https://github.com/AssassinMedicStage/vanitygen-plusplus-Enhanced",
+     "summary": "Unofficial enhanced fork of vanitygen-plusplus 0.2.1 (AGPL-3.0). GUI vanity address generator, 100+ chains, GPU+CPU scheduler, verified exports, offline by default. Windows x64. — bitcoin, crypto, ethereum, generator, gpu, offline",
+     "published": "2026-12-10T23:55:26+00:00",
+     "author": "AssassinMedicStage",
+     "meta": {
+      "stars": 465,
+      "lang": "",
+      "topics": [
+       "bitcoin",
+       "crypto",
+       "ethereum",
+       "generator"
+      ]
+     },
+     "score": 0.6015,
+     "interest": "ML Engineering",
+     "fit": 59
+    },
+    {
+     "id": "951a18d9e33f5c48",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "reutalmodil1979/clayvane-sculpt",
+     "url": "https://github.com/reutalmodil1979/clayvane-sculpt",
+     "summary": "Sculpt toolkit for Blender: a 36-preset brush library, Mask Studio, sculpt layers, dyntopo detail presets and one-click voxel remesh in one sidebar tab for faster, cleaner digital sculpting. — 3d-modeling, 3d-sculpting, blender, blender-addon…",
+     "published": "2026-12-10T06:29:40+00:00",
+     "author": "reutalmodil1979",
+     "meta": {
+      "stars": 553,
+      "lang": "",
+      "topics": [
+       "3d-modeling",
+       "3d-sculpting",
+       "blender",
+       "blender-addon"
+      ]
+     },
+     "score": 0.5922,
+     "interest": "Computer Vision",
+     "fit": 55
+    },
+    {
+     "id": "28c89612ef2d2bdc",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "gnomisunpu1979/dollyard-camera",
+     "url": "https://github.com/gnomisunpu1979/dollyard-camera",
+     "summary": "Camera toolkit for Blender: build dolly track and crane rigs, add handheld camera shake, manage numbered shots with camera switching, animate rack focus and calculate depth of field from one sidebar tab. — blender, blender-addon, blender-camera…",
+     "published": "2026-12-10T06:29:33+00:00",
+     "author": "gnomisunpu1979",
+     "meta": {
+      "stars": 546,
+      "lang": "",
+      "topics": [
+       "blender",
+       "blender-addon",
+       "blender-camera",
+       "blender-extension"
+      ]
+     },
+     "score": 0.5829,
+     "interest": "Computer Vision",
+     "fit": 52
+    },
+    {
+     "id": "111d7e5dd0521df8",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Covex-Code/covex-neuron",
+     "url": "https://github.com/Covex-Code/covex-neuron",
+     "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM. — aws-trainium, llm-inference, mixture-of-experts, neuron-sdk, nki, pytorch",
+     "published": "2026-12-05T14:06:06+00:00",
+     "author": "Covex-Code",
+     "meta": {
+      "stars": 2922,
+      "lang": "Python",
+      "topics": [
+       "aws-trainium",
+       "llm-inference",
+       "mixture-of-experts",
+       "neuron-sdk"
+      ]
+     },
+     "score": 0.5819,
+     "interest": "ML Engineering",
+     "fit": 52
+    },
+    {
+     "id": "c98ab4b275ff86b1",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "AreaScreenSteal/Optimizer-Enhanced",
+     "url": "https://github.com/AreaScreenSteal/Optimizer-Enhanced",
+     "summary": "Unofficial enhanced fork of Optimizer 16.7 (GPL-3.0). Profiles, registry undo points with diffed restore, telemetry endpoint map, conflict review. Windows 10/11 x64. — debloat, privacy, profiles, telemetry, tweaker, undo",
+     "published": "2026-12-10T23:55:26+00:00",
+     "author": "AreaScreenSteal",
+     "meta": {
+      "stars": 468,
+      "lang": "",
+      "topics": [
+       "debloat",
+       "privacy",
+       "profiles",
+       "telemetry"
+      ]
+     },
+     "score": 0.5771,
+     "interest": "LLMs & NLP",
+     "fit": 50
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "915281fea0ae6c4b",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Google engineer resigns over ‘reckless pace of AI development’",
+     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+     "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+     "published": "2026-12-10T21:14:59+00:00",
+     "author": "Rebecca Bellan",
+     "meta": {},
+     "score": 0.6013,
+     "interest": "Big Tech",
+     "fit": 59
+    },
+    {
+     "id": "a2d95c08b7214f4e",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+     "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+     "published": "2026-12-10T14:58:02+00:00",
+     "author": "Tim De Chant",
+     "meta": {},
+     "score": 0.601,
+     "interest": "Big Tech",
+     "fit": 58
+    },
+    {
+     "id": "9c84f0c772328e90",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+     "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+     "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+     "published": "2026-12-10T14:00:00+00:00",
+     "author": "Kirsten Korosec",
+     "meta": {},
+     "score": 0.5938,
+     "interest": "Big Tech",
+     "fit": 56
+    },
+    {
+     "id": "b5d1fe6ba217f761",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Nvidia’s stock gives back its Huang bump entirely",
+     "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+     "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+     "published": "2026-12-11T00:55:42+00:00",
+     "author": "Connie Loizos",
+     "meta": {},
+     "score": 0.5811,
+     "interest": "Big Tech",
+     "fit": 51
+    },
+    {
+     "id": "523fd81321c20493",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Google’s new Gemini transcription models are built right into the app",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+     "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms…",
+     "published": "2026-12-10T19:29:32+00:00",
+     "author": "Jay Peters",
+     "meta": {},
+     "score": 0.5713,
+     "interest": "LLMs & NLP",
+     "fit": 48
+    },
+    {
+     "id": "d3d2197839651cfe",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+     "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+     "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the…",
+     "published": "2026-12-10T21:59:56+00:00",
+     "author": "Jay Peters",
+     "meta": {},
+     "score": 0.5623,
+     "interest": "Big Tech",
+     "fit": 44
+    },
+    {
+     "id": "52a93c9d6c55aa1a",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The Game Awards 2026: All the biggest news and trailers",
+     "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+     "summary": "The beginning of December is a time for holiday shopping, prepping for some well-earned time off, and a multihour show full of video game reveals. That’s right, it’s The Game Awards. Geoff Keighley’s annual extravaganza is ostensibly a place to celebrate the last year in games…",
+     "published": "2026-12-11T00:30:00+00:00",
+     "author": "Verge Staff",
+     "meta": {},
+     "score": 0.5451,
+     "interest": "Big Tech",
+     "fit": 38
+    },
+    {
+     "id": "b3fa2686640c4962",
+     "source": "Ars Technica",
+     "section": "news",
+     "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+     "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+     "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+     "published": "2026-12-10T21:02:53+00:00",
+     "author": "Dan Goodin",
+     "meta": {},
+     "score": 0.5142,
+     "interest": "ML Engineering",
+     "fit": 27
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "8af8ce236498b9f2",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+     "url": "https://news.ycombinator.com/item?id=50840177",
+     "summary": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and…",
+     "published": "2026-12-10T16:14:23+00:00",
+     "author": "ilyaster",
+     "meta": {
+      "points": 132,
+      "comments": 132,
+      "discuss": "https://news.ycombinator.com/item?id=50840177",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.6167,
+     "interest": "Big Tech",
+     "fit": 64
+    },
+    {
+     "id": "c8bac83591ccd7da",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Visualizing code helps a lot",
+     "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+     "summary": "",
+     "published": "2026-12-10T20:24:57+00:00",
+     "author": "robimoller",
+     "meta": {
+      "points": 151,
+      "comments": 61,
+      "discuss": "https://news.ycombinator.com/item?id=50843876",
+      "domain": "robimoller.com"
+     },
+     "score": 0.6122,
+     "interest": "LLMs & NLP",
+     "fit": 62
+    },
+    {
+     "id": "3e55fbb8baa6aef9",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "What 490k people told Anthropic they want from AI",
+     "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+     "summary": "",
+     "published": "2026-12-10T17:04:23+00:00",
+     "author": "acossta",
+     "meta": {
+      "points": 88,
+      "comments": 137,
+      "discuss": "https://news.ycombinator.com/item?id=50840859",
+      "domain": "institute.anthropic.com"
+     },
+     "score": 0.6119,
+     "interest": "Big Tech",
+     "fit": 62
+    },
+    {
+     "id": "aebc6e2c6a79bb7e",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Programming Vehicles in Games",
+     "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+     "summary": "",
+     "published": "2026-12-10T12:48:51+00:00",
+     "author": "sph",
+     "meta": {
+      "points": 175,
+      "comments": 50,
+      "discuss": "https://news.ycombinator.com/item?id=50837498",
+      "domain": "wassimulator.com"
+     },
+     "score": 0.6058,
+     "interest": "ML Engineering",
+     "fit": 60
+    },
+    {
+     "id": "245f87674d9803f2",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+     "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+     "summary": "",
+     "published": "2026-12-10T19:39:30+00:00",
+     "author": "wondersky",
+     "meta": {
+      "points": 90,
+      "comments": 14,
+      "discuss": "https://news.ycombinator.com/item?id=50843159",
+      "domain": "zyphra.com"
+     },
+     "score": 0.6047,
+     "interest": "Computer Vision",
+     "fit": 60
+    },
+    {
+     "id": "4b56c2d3546e5e46",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+     "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+     "summary": "",
+     "published": "2026-12-10T19:11:45+00:00",
+     "author": "theanonymousone",
+     "meta": {
+      "points": 332,
+      "comments": 194,
+      "discuss": "https://news.ycombinator.com/item?id=50842707",
+      "domain": "maccus.fr"
+     },
+     "score": 0.5688,
+     "interest": "Big Tech",
+     "fit": 47
+    },
+    {
+     "id": "7c07adf2f62eb30a",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "MyTcl Is a Tcl/Tk IDE",
+     "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
+     "summary": "",
+     "published": "2026-12-10T20:06:35+00:00",
+     "author": "blacksqr",
+     "meta": {
+      "points": 91,
+      "comments": 21,
+      "discuss": "https://news.ycombinator.com/item?id=50843623",
+      "domain": "wiki.tcl-lang.org"
+     },
+     "score": 0.5623,
+     "interest": "LLMs & NLP",
+     "fit": 44
+    }
+   ]
+  },
+  {
+   "key": "videos",
+   "label": "Videos",
+   "items": [
+    {
+     "id": "9a2d0cfa610686c0",
+     "source": "3Blue1Brown",
+     "section": "videos",
+     "title": "Unfathomable intricacy arising from simple expressions",
+     "url": "https://www.youtube.com/shorts/PjoqI7yKpec",
+     "summary": "A few musings prompted by staring at my coffee mug while working on a new video.",
+     "published": "2026-12-10T19:22:53+00:00",
+     "author": "3Blue1Brown",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/PjoqI7yKpec/mqdefault.jpg"
+     },
+     "score": 0.4813,
+     "interest": "LLMs & NLP",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "c628b2119d2c49bb",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Reconstructing molecular structures with AI",
+     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+     "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+     "published": "2026-12-10T08:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.6231,
+     "interest": "ML Engineering",
+     "fit": 66
+    },
+    {
+     "id": "2c8bd187cd2e709e",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Training the next Olmo with Google Cloud TPUs",
+     "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+     "summary": "",
+     "published": "2026-12-10T15:05:52+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.604,
+     "interest": "ML Engineering",
+     "fit": 60
+    },
+    {
+     "id": "45bf070855aa66db",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Investing in San Francisco",
+     "url": "https://openai.com/index/investing-in-san-francisco-housing",
+     "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+     "published": "2026-12-10T15:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5789,
+     "interest": "Big Tech",
+     "fit": 50
+    },
+    {
+     "id": "eb83827237a23efb",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Accelerating Color’s beta development with open models",
+     "url": "https://huggingface.co/blog/color-speech",
+     "summary": "",
+     "published": "2026-12-10T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5788,
+     "interest": "Computer Vision",
+     "fit": 50
+    },
+    {
+     "id": "060a6a1da5cc8000",
+     "source": "Google DeepMind",
+     "section": "blogs",
+     "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+     "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+     "published": "2026-12-10T13:59:25+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5504,
+     "interest": "Computer Vision",
+     "fit": 40
+    },
+    {
+     "id": "ea02deb5ce0dbdbf",
+     "source": "Google DeepMind",
+     "section": "blogs",
+     "title": "Accurate, robust transcription for real-world audio",
+     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+     "summary": "",
+     "published": "2026-12-10T17:06:40+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5241,
+     "interest": "LLMs & NLP",
+     "fit": 31
+    }
+   ]
+  }
+ ]
+}
