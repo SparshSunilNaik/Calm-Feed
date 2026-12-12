@@ -1,0 +1,1082 @@
+{
+ "id": "2026-12-12-am",
+ "sun_t": 0.163,
+ "sun_x": 73.2,
+ "sun_y": 67.2,
+ "next_iso": "2026-12-12T19:00:00+05:30",
+ "stars": [
+  [
+   -180.9,
+   91.9,
+   0.58,
+   0.32
+  ],
+  [
+   480.2,
+   76.0,
+   0.95,
+   0.67
+  ],
+  [
+   659.1,
+   14.4,
+   0.79,
+   0.71
+  ],
+  [
+   521.3,
+   70.9,
+   0.79,
+   0.71
+  ],
+  [
+   266.3,
+   -4.2,
+   0.56,
+   0.77
+  ],
+  [
+   -168.0,
+   -21.7,
+   1.08,
+   0.33
+  ],
+  [
+   492.4,
+   43.3,
+   0.79,
+   0.41
+  ],
+  [
+   799.4,
+   34.9,
+   0.66,
+   0.62
+  ],
+  [
+   -6.7,
+   -32.1,
+   1.28,
+   0.42
+  ],
+  [
+   -37.2,
+   -16.1,
+   0.71,
+   0.34
+  ],
+  [
+   -7.6,
+   -34.5,
+   1.27,
+   0.45
+  ],
+  [
+   635.5,
+   -23.6,
+   0.9,
+   0.71
+  ],
+  [
+   -114.5,
+   62.3,
+   0.53,
+   0.79
+  ],
+  [
+   -11.6,
+   -34.6,
+   0.75,
+   0.72
+  ],
+  [
+   127.5,
+   0.7,
+   0.81,
+   0.33
+  ],
+  [
+   -155.6,
+   11.8,
+   0.83,
+   0.73
+  ],
+  [
+   238.5,
+   99.4,
+   0.55,
+   0.79
+  ],
+  [
+   -63.8,
+   85.2,
+   0.91,
+   0.55
+  ],
+  [
+   144.3,
+   -21.3,
+   0.57,
+   0.42
+  ],
+  [
+   148.6,
+   -28.4,
+   0.85,
+   0.38
+  ],
+  [
+   326.7,
+   -53.7,
+   0.73,
+   0.62
+  ],
+  [
+   556.0,
+   20.6,
+   1.16,
+   0.79
+  ],
+  [
+   624.4,
+   29.9,
+   0.65,
+   0.7
+  ],
+  [
+   51.2,
+   -36.7,
+   0.89,
+   0.36
+  ],
+  [
+   646.0,
+   39.0,
+   1.17,
+   0.6
+  ],
+  [
+   585.3,
+   20.4,
+   0.76,
+   0.46
+  ],
+  [
+   394.9,
+   -0.0,
+   0.55,
+   0.69
+  ],
+  [
+   382.1,
+   -13.5,
+   0.74,
+   0.75
+  ],
+  [
+   719.8,
+   11.3,
+   1.01,
+   0.72
+  ],
+  [
+   -189.4,
+   -6.4,
+   0.95,
+   0.48
+  ],
+  [
+   336.5,
+   55.7,
+   0.69,
+   0.62
+  ],
+  [
+   476.2,
+   -17.9,
+   0.82,
+   0.46
+  ],
+  [
+   447.5,
+   -4.8,
+   1.21,
+   0.45
+  ],
+  [
+   206.5,
+   25.7,
+   0.81,
+   0.33
+  ],
+  [
+   765.2,
+   -21.5,
+   0.57,
+   0.77
+  ],
+  [
+   197.3,
+   -37.2,
+   0.71,
+   0.41
+  ],
+  [
+   -166.1,
+   4.2,
+   0.54,
+   0.38
+  ],
+  [
+   -4.1,
+   105.0,
+   1.06,
+   0.48
+  ],
+  [
+   -106.0,
+   -23.9,
+   1.16,
+   0.58
+  ],
+  [
+   566.5,
+   23.6,
+   0.67,
+   0.51
+  ],
+  [
+   8.8,
+   35.0,
+   0.78,
+   0.48
+  ],
+  [
+   604.3,
+   89.9,
+   1.05,
+   0.57
+  ],
+  [
+   385.6,
+   74.1,
+   0.97,
+   0.53
+  ],
+  [
+   217.1,
+   -24.1,
+   0.91,
+   0.5
+  ],
+  [
+   768.1,
+   -24.4,
+   1.23,
+   0.71
+  ],
+  [
+   -39.1,
+   30.5,
+   1.02,
+   0.27
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-12T07:57:26.829150+05:30",
+ "weekday": "Saturday",
+ "date": "12 December 2026",
+ "time": "07:57",
+ "next": "today at 19:00",
+ "fetched": 758,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (88)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "a0de2863ad11e773",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+   "url": "https://arxiv.org/abs/2509.24372",
+   "summary": "",
+   "published": "2026-12-11T17:12:56+00:00",
+   "author": "mrkn1",
+   "meta": {
+    "points": 182,
+    "comments": 39,
+    "discuss": "https://news.ycombinator.com/item?id=50855968",
+    "domain": "arxiv.org"
+   },
+   "score": 0.6843,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "c84619a31571b755",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Validating the Decision Basis of LLM Resume Screeners",
+   "url": "https://arxiv.org/abs/2612.17139",
+   "summary": "Large language models (LLMs) are increasingly used to screen job applicants, raising concerns about their efficacy and fairness. Existing audits of LLM hiring examine decisions: whether outcomes differ across demographic groups, or whether more qualified candidates are preferred in aggregate. Such…",
+   "published": "2026-12-10T17:17:55+00:00",
+   "author": "Hoon Cho et al.",
+   "meta": {
+    "cats": [
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.17139"
+   },
+   "score": 0.6782,
+   "interest": "LLMs & NLP",
+   "fit": 97
+  },
+  {
+   "id": "240ed7b0c50a1340",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "CARTER: Capability-Aware Reinforcement for Tool-Efficient visual Reasoning",
+   "url": "https://arxiv.org/abs/2612.16930",
+   "summary": "External tools extend the problem-solving capabilities of multimodal large language models (MLLMs) on complex visual tasks. However, we identify two forms of tool overuse that undermine the efficiency of agentic visual reasoning: Unnecessary Tool Invocation, where models invoke tools despite…",
+   "published": "2026-12-10T15:28:29+00:00",
+   "author": "Jingyi Wang et al.",
+   "meta": {
+    "cats": [
+     "cs.CV"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.16930"
+   },
+   "score": 0.6782,
+   "interest": "LLMs & NLP",
+   "fit": 97
+  },
+  {
+   "id": "bdd95ca192f3694f",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Ask HN: Technical books for learning AI?",
+   "url": "https://news.ycombinator.com/item?id=50854831",
+   "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
+   "published": "2026-12-11T15:57:15+00:00",
+   "author": "Hack3r1729",
+   "meta": {
+    "points": 119,
+    "comments": 78,
+    "discuss": "https://news.ycombinator.com/item?id=50854831",
+    "domain": "news.ycombinator.com"
+   },
+   "score": 0.6639,
+   "interest": "LLMs & NLP",
+   "fit": 92
+  },
+  {
+   "id": "153019b0bf0bc6ab",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+   "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+   "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — lossless-scal-download, lossless-scaling-patched",
+   "published": "2026-12-12T01:20:05+00:00",
+   "author": "MeshInfiltratorGuide",
+   "meta": {
+    "stars": 961,
+    "lang": "HTML",
+    "topics": [
+     "lossless-scal-download",
+     "lossless-scaling-patched"
+    ]
+   },
+   "score": 0.6302,
+   "interest": "Computer Vision",
+   "fit": 78
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "f13331a9d4ad3b7c",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design",
+     "url": "https://arxiv.org/abs/2612.16837",
+     "summary": "Large language models made it possible to design metaheuristics automatically. These automated algorithm design methods use these language models as a black-box variation operator. Unlike classical evolutionary operators, we do not know what information it uses or how to control it. In this work…",
+     "published": "2026-12-10T14:33:41+00:00",
+     "author": "Niki van Stein",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.NE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.16837"
+     },
+     "score": 0.6781,
+     "interest": "LLMs & NLP",
+     "fit": 97
+    },
+    {
+     "id": "9ecff94a800dab8c",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Investigating the Usage of Auxiliary Information for Video Frame Reconstruction with Diffusion Models",
+     "url": "https://arxiv.org/abs/2612.16924",
+     "summary": "Monitoring video may lose consecutive frames, while the positions of the observed objects remain available from sources independent of the camera, such as GPS tags or the Automatic Identification System (AIS). This work investigates whether such auxiliary positions can guide the reconstruction of…",
+     "published": "2026-12-10T15:23:51+00:00",
+     "author": "Stelio Bompai et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.16924"
+     },
+     "score": 0.677,
+     "interest": "Computer Vision",
+     "fit": 97
+    },
+    {
+     "id": "08b9a121a045e3a0",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+     "url": "https://arxiv.org/abs/2612.17084",
+     "summary": "A transformer's key-value (KV) cache grows with every token it reads, so long context is usually paid for with memory, with retraining, or with a retrieval pipeline outside the model. We evaluate Semantic Gravity Fields (SGF), a training-free replacement for the KV cache of an unmodified model. SGF…",
+     "published": "2026-12-10T16:52:27+00:00",
+     "author": "Curtis Siemens",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.17084"
+     },
+     "score": 0.6745,
+     "interest": "LLMs & NLP",
+     "fit": 96
+    },
+    {
+     "id": "83045ef075430628",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models",
+     "url": "https://arxiv.org/abs/2612.16947",
+     "summary": "Comprehensively evaluating the diverse medical capabilities of large language models (LLMs) remains challenging, particularly in Chinese-language contexts. This study aims to develop a comprehensive Chinese medical benchmark that jointly evaluates medical knowledge acquisition, knowledge…",
+     "published": "2026-12-10T15:38:44+00:00",
+     "author": "Mengchen Zhao et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.16947"
+     },
+     "score": 0.6727,
+     "interest": "LLMs & NLP",
+     "fit": 95
+    },
+    {
+     "id": "b5d91ae975a0dfdc",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection",
+     "url": "https://arxiv.org/abs/2612.17143",
+     "summary": "As cyber threats continue to evolve, attackers improve their techniques to optimize the effectiveness of their malicious activities. In response, there has been a significant increase in the implementation of Machine Learning (ML) and Deep Learning (DL) in Network Intrusion Detection Systems…",
+     "published": "2026-12-10T17:18:53+00:00",
+     "author": "Miguel Silva et al.",
+     "meta": {
+      "cats": [
+       "cs.CR",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.17143"
+     },
+     "score": 0.6688,
+     "interest": "ML Engineering",
+     "fit": 94
+    },
+    {
+     "id": "d637c87efa8f8a44",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "LLM-Human Agreement in AES: A Meta-Analysis of Studies Using TOEFL11",
+     "url": "https://arxiv.org/abs/2612.17029",
+     "summary": "Reported agreement between large language model (LLM) scores and human ratings in automated essay scoring (AES) varies substantially across studies, which differ in educational contexts, writing tasks, datasets, scoring rubrics, prompting strategies, model types, and agreement metrics, etc. To…",
+     "published": "2026-12-10T16:18:07+00:00",
+     "author": "Hongli Li et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.17029"
+     },
+     "score": 0.6676,
+     "interest": "LLMs & NLP",
+     "fit": 93
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "7b7f7660e98d82ea",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "CustodianSpire/Lossless-Scaling-2026",
+     "url": "https://github.com/CustodianSpire/Lossless-Scaling-2026",
+     "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — lossless-scal-download, lossless-scaling-patched",
+     "published": "2026-12-11T09:21:52+00:00",
+     "author": "CustodianSpire",
+     "meta": {
+      "stars": 466,
+      "lang": "",
+      "topics": [
+       "lossless-scal-download",
+       "lossless-scaling-patched"
+      ]
+     },
+     "score": 0.5661,
+     "interest": "Computer Vision",
+     "fit": 52
+    },
+    {
+     "id": "8896a7b49f98d500",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "ACE-Music/ACE-Music-V1-Flash",
+     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+     "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. — llama-cpp, local-ai, looped-transformer, mlx, music-generation…",
+     "published": "2026-12-11T04:21:45+00:00",
+     "author": "ACE-Music",
+     "meta": {
+      "stars": 352,
+      "lang": "Python",
+      "topics": [
+       "llama-cpp",
+       "local-ai",
+       "looped-transformer",
+       "mlx"
+      ]
+     },
+     "score": 0.566,
+     "interest": "LLMs & NLP",
+     "fit": 52
+    },
+    {
+     "id": "3a16e928728d603b",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Jaksenc/icon-design",
+     "url": "https://github.com/Jaksenc/icon-design",
+     "summary": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch. — agent-skills, claude-code-plugin, codex-plugin, cursor-plugin, design-systems, icon-design",
+     "published": "2026-12-09T23:07:50+00:00",
+     "author": "Jaksenc",
+     "meta": {
+      "stars": 433,
+      "lang": "Python",
+      "topics": [
+       "agent-skills",
+       "claude-code-plugin",
+       "codex-plugin",
+       "cursor-plugin"
+      ]
+     },
+     "score": 0.5585,
+     "interest": "LLMs & NLP",
+     "fit": 48
+    },
+    {
+     "id": "e3eec2b47487efb6",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "xikhar/playbanana3",
+     "url": "https://github.com/xikhar/playbanana3",
+     "summary": "Turn a picture and its Nano Banana 3 maps (depth, normals, segments, layers) into an orbitable 3D scene",
+     "published": "2026-12-08T19:48:58+00:00",
+     "author": "xikhar",
+     "meta": {
+      "stars": 381,
+      "lang": "JavaScript",
+      "topics": []
+     },
+     "score": 0.5569,
+     "interest": "Computer Vision",
+     "fit": 48
+    },
+    {
+     "id": "66ec08995e30f2f8",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "mingzi206-gh/GemBridge",
+     "url": "https://github.com/mingzi206-gh/GemBridge",
+     "summary": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up. — ai-agents, antigravity…",
+     "published": "2026-12-06T10:15:39+00:00",
+     "author": "mingzi206-gh",
+     "meta": {
+      "stars": 390,
+      "lang": "Python",
+      "topics": [
+       "ai-agents",
+       "antigravity",
+       "developer-tools",
+       "gemini"
+      ]
+     },
+     "score": 0.5503,
+     "interest": "ML Engineering",
+     "fit": 45
+    },
+    {
+     "id": "8e7ca33363c4582a",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "papapitufo/atlas",
+     "url": "https://github.com/papapitufo/atlas",
+     "summary": "Claude Code plugin: see a codebase as nested boxes, and what changed — architecture, claude-code, claude-code-plugin, codebase-map, git-history, visualization",
+     "published": "2026-12-07T16:42:54+00:00",
+     "author": "papapitufo",
+     "meta": {
+      "stars": 588,
+      "lang": "JavaScript",
+      "topics": [
+       "architecture",
+       "claude-code",
+       "claude-code-plugin",
+       "codebase-map"
+      ]
+     },
+     "score": 0.5488,
+     "interest": "LLMs & NLP",
+     "fit": 44
+    },
+    {
+     "id": "554b65cd850e1213",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "ActivistHide/BorderlessGaming-Enhanced",
+     "url": "https://github.com/ActivistHide/BorderlessGaming-Enhanced",
+     "summary": "Unofficial enhanced fork of Borderless Gaming 9.5.9 (GPL-2.0). Rule engine, profiles, HDR10, DPI scaling, anti-cheat safe mode. Windows 10/11 x64, installer and portable ZIP. — borderless, dpi-scaling, fullscreen, gaming, hdr, portable",
+     "published": "2026-12-10T23:55:23+00:00",
+     "author": "ActivistHide",
+     "meta": {
+      "stars": 475,
+      "lang": "",
+      "topics": [
+       "borderless",
+       "dpi-scaling",
+       "fullscreen",
+       "gaming"
+      ]
+     },
+     "score": 0.5257,
+     "interest": "LLMs & NLP",
+     "fit": 35
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "efc24e4bd41ac512",
+     "source": "The Verge",
+     "section": "news",
+     "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+     "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can…",
+     "published": "2026-12-11T19:00:00+00:00",
+     "author": "Emma Roth",
+     "meta": {},
+     "score": 0.6295,
+     "interest": "Computer Vision",
+     "fit": 78
+    },
+    {
+     "id": "ec888fc4b56d0a10",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+     "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+     "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+     "published": "2026-12-11T18:35:40+00:00",
+     "author": "Connie Loizos",
+     "meta": {},
+     "score": 0.5919,
+     "interest": "Big Tech",
+     "fit": 62
+    },
+    {
+     "id": "e74ae65ec9ac46eb",
+     "source": "MIT Tech Review",
+     "section": "news",
+     "title": "Why dim software factories are the way forward",
+     "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+     "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s…",
+     "published": "2026-12-11T18:23:07+00:00",
+     "author": "Tariq Shaukat",
+     "meta": {},
+     "score": 0.5822,
+     "interest": "Big Tech",
+     "fit": 58
+    },
+    {
+     "id": "d9ecc70142b6855f",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+     "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+     "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+     "published": "2026-12-11T20:57:05+00:00",
+     "author": "Tim De Chant",
+     "meta": {},
+     "score": 0.5664,
+     "interest": "Big Tech",
+     "fit": 52
+    },
+    {
+     "id": "efb8e19c8189f0d1",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+     "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+     "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+     "published": "2026-12-11T16:05:06+00:00",
+     "author": "Rebecca Bellan",
+     "meta": {},
+     "score": 0.5509,
+     "interest": "LLMs & NLP",
+     "fit": 45
+    },
+    {
+     "id": "be666fe1a65f26af",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+     "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+     "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+     "published": "2026-12-12T00:11:21+00:00",
+     "author": "Lucas Ropek",
+     "meta": {},
+     "score": 0.5504,
+     "interest": "Big Tech",
+     "fit": 45
+    },
+    {
+     "id": "34e401e12a2289f8",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+     "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI…",
+     "published": "2026-12-11T23:13:05+00:00",
+     "author": "Stevie Bonifield",
+     "meta": {},
+     "score": 0.5476,
+     "interest": "LLMs & NLP",
+     "fit": 44
+    },
+    {
+     "id": "0d5f308f5c307225",
+     "source": "Ars Technica",
+     "section": "news",
+     "title": "VMware now requires “entitlement-verified logins” to access support articles",
+     "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+     "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+     "published": "2026-12-11T21:21:37+00:00",
+     "author": "Scharon Harding",
+     "meta": {},
+     "score": 0.5371,
+     "interest": "Big Tech",
+     "fit": 40
+    },
+    {
+     "id": "5fb99547959fc5b0",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Matic is making a robot with arms",
+     "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+     "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the…",
+     "published": "2026-12-11T20:46:00+00:00",
+     "author": "Jennifer Pattison Tuohy",
+     "meta": {},
+     "score": 0.5059,
+     "interest": "LLMs & NLP",
+     "fit": 27
+    },
+    {
+     "id": "b014a8f592b2aeed",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Amazon’s newest Kindles just received their first big discount",
+     "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
+     "summary": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. Meanwhile, the upgraded version without ads, 32GB of…",
+     "published": "2026-12-11T19:05:53+00:00",
+     "author": "Brad Bourque",
+     "meta": {},
+     "score": 0.493,
+     "interest": "Big Tech",
+     "fit": 22
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "88dc6e30fddee331",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Detecting unreported random number generation in scientific papers",
+     "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+     "summary": "",
+     "published": "2026-12-11T21:40:53+00:00",
+     "author": "RachelF",
+     "meta": {
+      "points": 130,
+      "comments": 10,
+      "discuss": "https://news.ycombinator.com/item?id=50859662",
+      "domain": "moreisdifferent.blog"
+     },
+     "score": 0.6204,
+     "interest": "LLMs & NLP",
+     "fit": 74
+    },
+    {
+     "id": "1eb22efaad7f6adb",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Portable Markdown – A PDF Alternative",
+     "url": "https://portablemarkdown.com",
+     "summary": "",
+     "published": "2026-12-11T21:32:56+00:00",
+     "author": "tilt",
+     "meta": {
+      "points": 216,
+      "comments": 112,
+      "discuss": "https://news.ycombinator.com/item?id=50859578",
+      "domain": "portablemarkdown.com"
+     },
+     "score": 0.6172,
+     "interest": "LLMs & NLP",
+     "fit": 73
+    },
+    {
+     "id": "a90c386a9ae2d305",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+     "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+     "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
+     "published": "2026-12-11T12:28:05+00:00",
+     "author": "theorchid",
+     "meta": {
+      "points": 1833,
+      "comments": 893,
+      "discuss": "https://news.ycombinator.com/item?id=50852005",
+      "domain": "impidev.substack.com"
+     },
+     "score": 0.6159,
+     "interest": "LLMs & NLP",
+     "fit": 72
+    },
+    {
+     "id": "3be5aec9439be91f",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+     "url": "https://news.ycombinator.com/item?id=50840628",
+     "summary": "Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest…",
+     "published": "2026-12-10T16:47:56+00:00",
+     "author": "atarus",
+     "meta": {
+      "points": 80,
+      "comments": 46,
+      "discuss": "https://news.ycombinator.com/item?id=50840628",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5732,
+     "interest": "LLMs & NLP",
+     "fit": 54
+    },
+    {
+     "id": "6b81dbb7dd2b6956",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Crush v1.0",
+     "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+     "summary": "https://github.com/charmbracelet/crush",
+     "published": "2026-12-11T18:05:42+00:00",
+     "author": "andreynering",
+     "meta": {
+      "points": 184,
+      "comments": 119,
+      "discuss": "https://news.ycombinator.com/item?id=50856699",
+      "domain": "github.com"
+     },
+     "score": 0.5624,
+     "interest": "LLMs & NLP",
+     "fit": 50
+    },
+    {
+     "id": "794fe3a92423db78",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418",
+     "published": "2026-12-11T18:57:48+00:00",
+     "author": "sfkgtbor",
+     "meta": {
+      "points": 1142,
+      "comments": 655,
+      "discuss": "https://news.ycombinator.com/item?id=50857431",
+      "domain": "openai.com"
+     },
+     "score": 0.5462,
+     "interest": "Computer Vision",
+     "fit": 43
+    }
+   ]
+  },
+  {
+   "key": "videos",
+   "label": "Videos",
+   "items": [
+    {
+     "id": "c28f87cab1129cf1",
+     "source": "Fireship",
+     "section": "videos",
+     "title": "The company that guards your secrets just lost its own...",
+     "url": "https://www.youtube.com/watch?v=JQ9DVTD6fGw",
+     "summary": "Macroscope Murmur lets you run dozens of agents in parallel without babysitting them: https://macroscope.com/?utm_source=fireship#murmur A rogue branch pushed by HashiCorp's own bot leaked secrets from Vault and 11 other repos in minutes, and six days later HCP Terraform is…",
+     "published": "2026-12-11T18:08:20+00:00",
+     "author": "Fireship",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/JQ9DVTD6fGw/mqdefault.jpg"
+     },
+     "score": 0.5088,
+     "interest": "Big Tech",
+     "fit": 28
+    },
+    {
+     "id": "c797c187e3b4d49c",
+     "source": "3Blue1Brown",
+     "section": "videos",
+     "title": "16 ants on a circle",
+     "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
+     "summary": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/",
+     "published": "2026-12-11T14:39:45+00:00",
+     "author": "3Blue1Brown",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/FRxrnyYaNuc/mqdefault.jpg"
+     },
+     "score": 0.4769,
+     "interest": "LLMs & NLP",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "988f5d234f1324ac",
+     "source": "Google Research",
+     "section": "blogs",
+     "title": "10 years: From a landmark paper to one million AI eye screenings",
+     "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+     "summary": "Health & Bioscience",
+     "published": "2026-12-11T17:00:02+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5934,
+     "interest": "Computer Vision",
+     "fit": 63
+    },
+    {
+     "id": "be021c5026cf5260",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "GPT-6.3 Astra",
+     "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+     "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per…",
+     "published": "2026-12-11T22:30:41+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5683,
+     "interest": "Big Tech",
+     "fit": 52
+    },
+    {
+     "id": "6cc2affdcb3eac63",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "datasette-graphql 3.2a0",
+     "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+     "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+     "published": "2026-12-11T21:16:05+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5307,
+     "interest": "ML Engineering",
+     "fit": 37
+    },
+    {
+     "id": "a8c3ab9f1dc5365f",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+     "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+     "summary": "",
+     "published": "2026-12-09T19:14:53+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5289,
+     "interest": "ML Engineering",
+     "fit": 36
+    },
+    {
+     "id": "bfb1a22ce8cf3cc2",
+     "source": "Google DeepMind",
+     "section": "blogs",
+     "title": "Easing power grid congestion",
+     "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+     "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+     "published": "2026-12-11T14:59:34+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5044,
+     "interest": "ML Engineering",
+     "fit": 26
+    },
+    {
+     "id": "6ae34340c61d620c",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Phonon TTS now speaks 15 languages",
+     "url": "https://huggingface.co/blog/phonon-15-languages",
+     "summary": "",
+     "published": "2026-12-10T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4869,
+     "interest": "LLMs & NLP",
+     "fit": 19
+    }
+   ]
+  }
+ ]
+}
