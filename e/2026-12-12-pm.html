@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en" data-slot="pm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Saturday evening · Calm Feed</title>
+<meta name="description" content="A calm, twice-daily tech edition, ranked by a small model on an old phone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap">
+<link rel="stylesheet" href="../static/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 24 A13 13 0 0 1 29 24' fill='none' stroke='%238A3F6C' stroke-width='2.5'/%3E%3Ccircle cx='9' cy='14' r='4' fill='%238A3F6C'/%3E%3C/svg%3E">
+<script>
+  // Theme: follows the edition (morning = light, evening = dark) unless the reader picked one.
+  (function () {
+    var t = localStorage.getItem("cf-theme");
+    var slot = document.documentElement.dataset.slot;
+    document.documentElement.dataset.theme = t || (slot === "pm" ? "dusk" : "dawn");
+    document.documentElement.classList.add("js");
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the edition</a>
+<header class="bar">
+  <a class="brand" href="../index.html">Calm Feed</a>
+  <nav class="bar-links" aria-label="Site">
+    <a href="../archive.html">Past editions</a>
+    <button class="theme" type="button" aria-label="Switch light or dark">
+      <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 14 A7 7 0 0 1 17 14" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="1" y1="14" x2="19" y2="14" stroke="currentColor" stroke-width="1.6"/><circle class="theme-dot" cx="6" cy="9" r="2.4" fill="currentColor"/></svg>
+      <span class="theme-label">Dusk</span>
+    </button>
+  </nav>
+</header>
+<header class="mast" data-sun="0.97">
+  <svg class="horizon" viewBox="0 0 600 130" role="img" aria-label="Sun position at 19:29">
+    <defs>
+      <radialGradient id="sky-glow" cx="558.8" cy="108.2" r="440" gradientUnits="userSpaceOnUse">
+        <stop offset="0" class="glow-0"/>
+        <stop offset="0.35" class="glow-1"/>
+        <stop offset="1" class="glow-2"/>
+      </radialGradient>
+    </defs>
+    <rect class="sky" x="-1400" y="-400" width="3400" height="518" fill="url(#sky-glow)"/>
+<g class="stars"><circle cx="-102.2" cy="-56.9" r="1.29" opacity="0.26"/><circle cx="542.5" cy="10.4" r="0.74" opacity="0.33"/><circle cx="-39.5" cy="-1.2" r="1.1" opacity="0.7"/><circle cx="11.1" cy="-26.3" r="0.94" opacity="0.57"/><circle cx="-102.0" cy="-8.3" r="0.86" opacity="0.42"/><circle cx="-22.2" cy="19.7" r="1.03" opacity="0.55"/><circle cx="300.3" cy="61.8" r="1.12" opacity="0.39"/><circle cx="-51.0" cy="48.7" r="1.13" opacity="0.27"/><circle cx="576.8" cy="18.9" r="0.73" opacity="0.44"/><circle cx="772.9" cy="7.2" r="0.97" opacity="0.32"/><circle cx="-172.1" cy="89.2" r="0.85" opacity="0.51"/><circle cx="792.4" cy="3.9" r="0.88" opacity="0.49"/><circle cx="177.2" cy="-54.0" r="1.15" opacity="0.5"/><circle cx="674.5" cy="-44.9" r="1.17" opacity="0.74"/><circle cx="354.4" cy="92.2" r="0.62" opacity="0.71"/><circle cx="586.0" cy="-18.7" r="1.03" opacity="0.66"/><circle cx="482.1" cy="-31.7" r="1.17" opacity="0.56"/><circle cx="-97.6" cy="105.3" r="0.72" opacity="0.58"/><circle cx="443.5" cy="25.9" r="0.63" opacity="0.34"/><circle cx="762.3" cy="2.2" r="0.92" opacity="0.62"/><circle cx="408.8" cy="90.6" r="0.72" opacity="0.75"/><circle cx="501.3" cy="12.6" r="0.59" opacity="0.4"/><circle cx="-77.9" cy="42.1" r="0.74" opacity="0.52"/><circle cx="626.4" cy="-20.3" r="0.72" opacity="0.64"/><circle cx="583.0" cy="38.6" r="0.84" opacity="0.45"/><circle cx="774.0" cy="41.9" r="0.98" opacity="0.62"/><circle cx="377.2" cy="14.2" r="0.65" opacity="0.77"/><circle cx="622.5" cy="77.5" r="1.22" opacity="0.63"/><circle cx="750.7" cy="50.3" r="0.6" opacity="0.65"/><circle cx="496.3" cy="-11.8" r="1.29" opacity="0.72"/><circle cx="692.7" cy="79.3" r="1.1" opacity="0.3"/><circle cx="-79.2" cy="-56.9" r="1.05" opacity="0.41"/><circle cx="0.6" cy="40.4" r="1.23" opacity="0.39"/><circle cx="601.8" cy="-0.3" r="0.8" opacity="0.31"/><circle cx="415.1" cy="73.7" r="1.11" opacity="0.43"/><circle cx="132.1" cy="100.0" r="0.69" opacity="0.73"/><circle cx="723.6" cy="107.3" r="1.29" opacity="0.78"/><circle cx="-26.9" cy="77.4" r="0.83" opacity="0.42"/><circle cx="-115.2" cy="-36.5" r="0.81" opacity="0.47"/><circle cx="494.5" cy="26.0" r="0.93" opacity="0.27"/><circle cx="722.4" cy="-38.8" r="0.71" opacity="0.36"/><circle cx="153.7" cy="-56.7" r="0.73" opacity="0.4"/><circle cx="410.0" cy="64.5" r="1.1" opacity="0.73"/><circle cx="35.1" cy="79.7" r="0.68" opacity="0.6"/><circle cx="-35.1" cy="16.0" r="1.13" opacity="0.69"/><circle cx="546.8" cy="-16.4" r="0.53" opacity="0.38"/></g>    <path class="arc-sky" d="M40 118 A260 104 0 0 1 560 118" pathLength="1"/>
+    <path class="arc-run" d="M40 118 A260 104 0 0 1 558.8 108.2" pathLength="1"/>
+    <line class="ground" x1="0" y1="118" x2="600" y2="118"/>
+    <circle class="sun-glow" cx="558.8" cy="108.2" r="22"/>
+    <circle class="sun" cx="558.8" cy="108.2" r="9"/>
+  </svg>
+  <h1 class="headline">Saturday evening</h1>
+  <p class="dek">12 December 2026. 30 picks from 547 new items, ranked at 19:29 by a small model on an old phone.</p>
+  <div class="status-line">
+    <p class="progress" aria-live="polite"><span class="progress-n">0</span> of 30 read</p>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="rail" aria-label="Sections">
+    <ul>
+      <li><a href="#top">Top picks <span class="count">5</span></a></li>
+      <li><a href="#repos">Repos <span class="count">6</span></a></li>
+      <li><a href="#news">News <span class="count">8</span></a></li>
+      <li><a href="#hn">Hacker News <span class="count">6</span></a></li>
+      <li><a href="#blogs">Writing <span class="count">5</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="edition" data-edition="2026-12-12-pm">
+    <section id="top" class="section section-top" aria-labelledby="h-top">
+      <h2 id="h-top">Top picks</h2>
+      <ol class="items items-top">
+<li class="item lead" data-id="061bdd9cb16b48fd">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on" rel="noopener">How US and Chinese LLMs Build on Each Other</a></h3>
+<p class="item-sum">Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs</p>    <div class="item-meta">
+      <span class="src">Sebastian Raschka</span>
+<span class="m-age">1h ago</span>      <span class="fit" title="Match score 0.67">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="7c96480b8580be9b">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://developers.googleblog.com/whats-new-in-tensorflow-222/" rel="noopener">What&#39;s new in TensorFlow 2.22</a></h3>
+    <div class="item-meta">
+      <span class="src">bear_with_me</span>
+        <span class="m-extra">developers.googleblog.com</span>
+        <span>151 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50860741" rel="noopener">39 comments</a>
+<span class="m-age">14h ago</span>      <span class="fit" title="Match score 0.66">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 99%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="687b37e12459222c">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" rel="noopener">Search smuggling: AI rigs its research to prove its point</a></h3>
+    <div class="item-meta">
+      <span class="src">LatentFox</span>
+        <span class="m-extra">danshapiro.com</span>
+        <span>302 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50863065" rel="noopener">89 comments</a>
+<span class="m-age">7h ago</span>      <span class="fit" title="Match score 0.65">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 93%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="cf489ee3666d960d">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/51bodila/awesome-chatgpt-trading" rel="noopener">51bodila/awesome-chatgpt-trading</a></h3>
+<p class="item-sum">Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works…</p>    <div class="item-meta">
+      <span class="src">51bodila</span>
+        <span>628 stars</span>
+<span class="m-extra">Python</span>      <span class="fit" title="Match score 0.63">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 87%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="36155afb863cfbfa">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/anomalyco/blood" rel="noopener">anomalyco/blood</a></h3>
+<p class="item-sum">A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler. — algebraic-effects, blood, cli, compiler, programming-language, refinement-types</p>    <div class="item-meta">
+      <span class="src">anomalyco</span>
+        <span>585 stars</span>
+      <span class="fit" title="Match score 0.61">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 79%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ol>
+    </section>
+
+    <section id="repos" class="section" aria-labelledby="h-repos">
+      <h2 id="h-repos">Repos</h2>
+      <ul class="items">
+<li class="item" data-id="83b8777fa0a3184b">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/petergpt/cpp-3d-styles" rel="noopener">petergpt/cpp-3d-styles</a></h3>
+<p class="item-sum">Explore 630 animation styles, find a look and adapt the working C++ to a new scene.</p>    <div class="item-meta">
+      <span class="src">petergpt</span>
+        <span>405 stars</span>
+<span class="m-extra">C++</span>      <span class="fit" title="Match score 0.60">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 76%"></span></span>
+        <span class="fit-label">For Computer Vision</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="fa76ccff8a8d0b0d">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/skuza-oss/vodka" rel="noopener">skuza-oss/vodka</a></h3>
+<p class="item-sum">VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9</p>    <div class="item-meta">
+      <span class="src">skuza-oss</span>
+        <span>4.7k stars</span>
+<span class="m-extra">HLSL</span>      <span class="fit" title="Match score 0.52">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 47%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="acb2303720b7c888">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/Jaciezyt/bot-avatar" rel="noopener">Jaciezyt/bot-avatar</a></h3>
+<p class="item-sum">A flat character avatar that turns its head and eyes toward the cursor (2.5D, WebGL)</p>    <div class="item-meta">
+      <span class="src">Jaciezyt</span>
+        <span>422 stars</span>
+<span class="m-extra">JavaScript</span>      <span class="fit" title="Match score 0.51">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 45%"></span></span>
+        <span class="fit-label">For Computer Vision</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="c4f2b92838eba1f4">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/AlchemistModify/Sparrow-Wallet-Enhanced" rel="noopener">AlchemistModify/Sparrow-Wallet-Enhanced</a></h3>
+<p class="item-sum">Unofficial enhanced fork of Sparrow Wallet 2.3.0 (Apache-2.0). Portable vault, batch PSBT payouts, device fingerprint pinning, UTXO health. Windows x64, bundled JRE. — bitcoin-wallet, cold-storage, hardware-wallet, privacy, psbt, self-custody</p>    <div class="item-meta">
+      <span class="src">AlchemistModify</span>
+        <span>466 stars</span>
+      <span class="fit" title="Match score 0.51">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 45%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="28629571e471a2ff">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/Rover1218/PixelPerch" rel="noopener">Rover1218/PixelPerch</a></h3>
+<p class="item-sum">A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust. — customization, desktop-app, direct2d, dock, dynamic-island, notch</p>    <div class="item-meta">
+      <span class="src">Rover1218</span>
+        <span>527 stars</span>
+<span class="m-extra">Rust</span>      <span class="fit" title="Match score 0.51">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 45%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="966dfdb04545c85a">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/haskaomni/koma-rig" rel="noopener">haskaomni/koma-rig</a></h3>
+    <div class="item-meta">
+      <span class="src">haskaomni</span>
+        <span>379 stars</span>
+<span class="m-extra">TypeScript</span>      <span class="fit" title="Match score 0.50">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 42%"></span></span>
+        <span class="fit-label">For Computer Vision</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+<button type="button" class="more" aria-controls="repos">Show 3 more</button>    </section>
+    <section id="news" class="section" aria-labelledby="h-news">
+      <h2 id="h-news">News</h2>
+      <ul class="items">
+<li class="item" data-id="f68cb00321fbde99">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman" rel="noopener">AI fan films have none of their low-budget predecessors’ human charm</a></h3>
+<p class="item-sum">Most of this year&#39;s bigger AI &#34;films&#34; like Odysseus: The Fall have just been pale imitations of studio blockbusters. They&#39;ve been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span class="m-age">1h ago</span>      <span class="fit" title="Match score 0.56">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 64%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="1fca075a88c6a491">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer" rel="noopener">Time to get back into Fortnite</a></h3>
+<p class="item-sum">Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you&#39;re new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I&#39;ve been reading about iShowSpeed and Meta&#39;s design…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span class="m-age">just now</span>      <span class="fit" title="Match score 0.53">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 52%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="c583bdf05efb0677">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/" rel="noopener">SpaceX-inspired heat pump startup raises $320M to cool data centers</a></h3>
+<p class="item-sum">Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span class="m-age">21h ago</span>      <span class="fit" title="Match score 0.52">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 49%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="f446db6224242302">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/" rel="noopener">StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4</a></h3>
+<p class="item-sum">On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span class="m-age">yesterday</span>      <span class="fit" title="Match score 0.51">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 45%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="25fdb9b0f1064bfd">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/" rel="noopener">AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise</a></h3>
+<p class="item-sum">Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span class="m-age">yesterday</span>      <span class="fit" title="Match score 0.50">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 42%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="31890f17a5629954">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/" rel="noopener">It shouldn’t be this easy to launch an online smear campaign</a></h3>
+<p class="item-sum">The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span class="m-age">yesterday</span>      <span class="fit" title="Match score 0.50">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 40%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="ba7dfab09a02ddde">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026" rel="noopener">The Verge’s 2026 holiday gift guide</a></h3>
+<p class="item-sum">Gift-giving isn&#39;t just about grabbing something solid under a determined spending limit. It&#39;s an expression of love, a way to show someone how well you really know them. That doesn&#39;t mean you have to do it all on your own, though. Sometimes you just need a push in the right…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span class="m-age">17h ago</span>      <span class="fit" title="Match score 0.44">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 21%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="f6958bcafd8c0f87">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy" rel="noopener">The best microSD Express card for the Switch 2 is the cheapest one you can find</a></h3>
+<p class="item-sum">Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span class="m-age">16h ago</span>      <span class="fit" title="Match score 0.43">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 15%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+<button type="button" class="more" aria-controls="news">Show 5 more</button>    </section>
+    <section id="hn" class="section" aria-labelledby="h-hn">
+      <h2 id="h-hn">Hacker News</h2>
+      <ul class="items">
+<li class="item" data-id="ea86a47b931455d5">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://cryptography-letter.ai" rel="noopener">A Statement from Cryptography Researchers</a></h3>
+    <div class="item-meta">
+      <span class="src">johnwards</span>
+        <span class="m-extra">cryptography-letter.ai</span>
+        <span>474 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50852427" rel="noopener">142 comments</a>
+<span class="m-age">yesterday</span>      <span class="fit" title="Match score 0.54">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 54%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="459c251c7405e24b">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/" rel="noopener">Pretraining data can play a large role in misalignment</a></h3>
+    <div class="item-meta">
+      <span class="src">mlmonkey</span>
+        <span class="m-extra">alignment.anthropic.com</span>
+        <span>250 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50847451" rel="noopener">181 comments</a>
+<span class="m-age">yesterday</span>      <span class="fit" title="Match score 0.54">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 54%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="54ffe68164868c79">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://jank-lang.org/blog/2026-12-11-clojurenative/" rel="noopener">Jank is being renamed to ClojureNative</a></h3>
+    <div class="item-meta">
+      <span class="src">sourdecor</span>
+        <span class="m-extra">jank-lang.org</span>
+        <span>401 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50857365" rel="noopener">77 comments</a>
+<span class="m-age">19h ago</span>      <span class="fit" title="Match score 0.53">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 53%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="2f53e0f3ed0ff77e">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://twitter.com/GergelyOrosz/status/2131474363119800642" rel="noopener">IBM banning communications about HashiCorp incident</a></h3>
+    <div class="item-meta">
+      <span class="src">rdl</span>
+        <span class="m-extra">twitter.com</span>
+        <span>425 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50858627" rel="noopener">108 comments</a>
+<span class="m-age">17h ago</span>      <span class="fit" title="Match score 0.53">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 51%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="4a947689e033453c">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/" rel="noopener">Secret Squares: Why Do Quadratic Forms Rule Physics?</a></h3>
+    <div class="item-meta">
+      <span class="src">ibobev</span>
+        <span class="m-extra">galileo-unbound.blog</span>
+        <span>108 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50856305" rel="noopener">52 comments</a>
+<span class="m-age">20h ago</span>      <span class="fit" title="Match score 0.53">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 50%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="44bc093467b0173c">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence" rel="noopener">GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</a></h3>
+    <div class="item-meta">
+      <span class="src">waximabbax</span>
+        <span class="m-extra">artificialanalysis.ai</span>
+        <span>452 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50859326" rel="noopener">206 comments</a>
+<span class="m-age">16h ago</span>      <span class="fit" title="Match score 0.52">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 48%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+<button type="button" class="more" aria-controls="hn">Show 3 more</button>    </section>
+    <section id="blogs" class="section" aria-labelledby="h-blogs">
+      <h2 id="h-blogs">Writing</h2>
+      <ul class="items">
+<li class="item" data-id="c1c1c79cddb3d5e8">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" rel="noopener">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a></h3>
+<p class="item-sum">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for…</p>    <div class="item-meta">
+      <span class="src">Simon Willison</span>
+<span class="m-age">14h ago</span>      <span class="fit" title="Match score 0.50">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 41%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="bf167b703ab5819a">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://openai.com/business/customer-stories/mozilla-firefox-security" rel="noopener">How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</a></h3>
+<p class="item-sum">Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.</p>    <div class="item-meta">
+      <span class="src">OpenAI</span>
+<span class="m-age">yesterday</span>      <span class="fit" title="Match score 0.48">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 33%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="29c80cca60b67ace">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://simonwillison.net/2026/Dec/5/datasette-agent/" rel="noopener">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</a></h3>
+<p class="item-sum">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent&#39;s integration…</p>    <div class="item-meta">
+      <span class="src">Simon Willison</span>
+<span class="m-age">6 days ago</span>      <span class="fit" title="Match score 0.47">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 31%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="457ba31e597e5577">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://huggingface.co/blog/hf-s3ream" rel="noopener">Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</a></h3>
+    <div class="item-meta">
+      <span class="src">Hugging Face</span>
+<span class="m-age">yesterday</span>      <span class="fit" title="Match score 0.46">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 26%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="0f5b27ca56df6c69">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://huggingface.co/blog/ssh-post-quantum" rel="noopener">Post-quantum SSH on the Hub</a></h3>
+    <div class="item-meta">
+      <span class="src">Hugging Face</span>
+<span class="m-age">4 days ago</span>      <span class="fit" title="Match score 0.43">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 16%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+<button type="button" class="more" aria-controls="blogs">Show 2 more</button>    </section>
+
+    <footer class="end">
+      <svg class="sunset" viewBox="0 0 120 40" aria-hidden="true">
+        <defs><clipPath id="above"><rect x="0" y="0" width="120" height="30"/></clipPath></defs>
+        <circle class="sunset-glow" cx="60" cy="34" r="22" clip-path="url(#above)"/>
+        <circle class="sunset-sun" cx="60" cy="34" r="9" clip-path="url(#above)"/>
+        <line x1="0" y1="30" x2="120" y2="30"/>
+        <line x1="22" y1="35" x2="98" y2="35" class="faint"/>
+        <line x1="40" y1="39" x2="80" y2="39" class="faint"/>
+      </svg>
+      <p class="end-line">That’s everything for this evening.</p>
+      <p class="end-next">The next edition arrives tomorrow at 07:00.</p>
+      <div class="end-actions">
+        <button type="button" class="mark-all">Mark all as read</button>
+        <a href="../archive.html">Browse past editions</a>
+      </div>
+      <nav class="pager" aria-label="Editions">
+<a rel="prev" href="../e/2026-12-12-am.html">Previous: Saturday morning</a>      </nav>
+      <p class="colophon">Ranked with bge-small-en-v1.5-q8_0 running on a Samsung A71. Sources:
+arxiv (unavailable), github, hackernews, youtube, blogs, news.      </p>
+    </footer>
+  </main>
+</div>
+<script src="../static/app.js" defer></script>
+</body>
+</html>

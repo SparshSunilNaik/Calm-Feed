@@ -1,0 +1,841 @@
+{
+ "id": "2026-12-12-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-13T07:00:00+05:30",
+ "stars": [
+  [
+   -102.2,
+   -56.9,
+   1.29,
+   0.26
+  ],
+  [
+   542.5,
+   10.4,
+   0.74,
+   0.33
+  ],
+  [
+   -39.5,
+   -1.2,
+   1.1,
+   0.7
+  ],
+  [
+   11.1,
+   -26.3,
+   0.94,
+   0.57
+  ],
+  [
+   -102.0,
+   -8.3,
+   0.86,
+   0.42
+  ],
+  [
+   -22.2,
+   19.7,
+   1.03,
+   0.55
+  ],
+  [
+   300.3,
+   61.8,
+   1.12,
+   0.39
+  ],
+  [
+   -51.0,
+   48.7,
+   1.13,
+   0.27
+  ],
+  [
+   576.8,
+   18.9,
+   0.73,
+   0.44
+  ],
+  [
+   772.9,
+   7.2,
+   0.97,
+   0.32
+  ],
+  [
+   -172.1,
+   89.2,
+   0.85,
+   0.51
+  ],
+  [
+   792.4,
+   3.9,
+   0.88,
+   0.49
+  ],
+  [
+   177.2,
+   -54.0,
+   1.15,
+   0.5
+  ],
+  [
+   674.5,
+   -44.9,
+   1.17,
+   0.74
+  ],
+  [
+   354.4,
+   92.2,
+   0.62,
+   0.71
+  ],
+  [
+   586.0,
+   -18.7,
+   1.03,
+   0.66
+  ],
+  [
+   482.1,
+   -31.7,
+   1.17,
+   0.56
+  ],
+  [
+   -97.6,
+   105.3,
+   0.72,
+   0.58
+  ],
+  [
+   443.5,
+   25.9,
+   0.63,
+   0.34
+  ],
+  [
+   762.3,
+   2.2,
+   0.92,
+   0.62
+  ],
+  [
+   408.8,
+   90.6,
+   0.72,
+   0.75
+  ],
+  [
+   501.3,
+   12.6,
+   0.59,
+   0.4
+  ],
+  [
+   -77.9,
+   42.1,
+   0.74,
+   0.52
+  ],
+  [
+   626.4,
+   -20.3,
+   0.72,
+   0.64
+  ],
+  [
+   583.0,
+   38.6,
+   0.84,
+   0.45
+  ],
+  [
+   774.0,
+   41.9,
+   0.98,
+   0.62
+  ],
+  [
+   377.2,
+   14.2,
+   0.65,
+   0.77
+  ],
+  [
+   622.5,
+   77.5,
+   1.22,
+   0.63
+  ],
+  [
+   750.7,
+   50.3,
+   0.6,
+   0.65
+  ],
+  [
+   496.3,
+   -11.8,
+   1.29,
+   0.72
+  ],
+  [
+   692.7,
+   79.3,
+   1.1,
+   0.3
+  ],
+  [
+   -79.2,
+   -56.9,
+   1.05,
+   0.41
+  ],
+  [
+   0.6,
+   40.4,
+   1.23,
+   0.39
+  ],
+  [
+   601.8,
+   -0.3,
+   0.8,
+   0.31
+  ],
+  [
+   415.1,
+   73.7,
+   1.11,
+   0.43
+  ],
+  [
+   132.1,
+   100.0,
+   0.69,
+   0.73
+  ],
+  [
+   723.6,
+   107.3,
+   1.29,
+   0.78
+  ],
+  [
+   -26.9,
+   77.4,
+   0.83,
+   0.42
+  ],
+  [
+   -115.2,
+   -36.5,
+   0.81,
+   0.47
+  ],
+  [
+   494.5,
+   26.0,
+   0.93,
+   0.27
+  ],
+  [
+   722.4,
+   -38.8,
+   0.71,
+   0.36
+  ],
+  [
+   153.7,
+   -56.7,
+   0.73,
+   0.4
+  ],
+  [
+   410.0,
+   64.5,
+   1.1,
+   0.73
+  ],
+  [
+   35.1,
+   79.7,
+   0.68,
+   0.6
+  ],
+  [
+   -35.1,
+   16.0,
+   1.13,
+   0.69
+  ],
+  [
+   546.8,
+   -16.4,
+   0.53,
+   0.38
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-12T19:29:40.351809+05:30",
+ "weekday": "Saturday",
+ "date": "12 December 2026",
+ "time": "19:29",
+ "next": "tomorrow at 07:00",
+ "fetched": 547,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "error: RetryError: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=cat%3Acs.CL+OR+cat%3Acs.CV+OR+cat%3Acs.LG+OR+cat%3Acs.AI&sortBy=submittedDate&sortOrder=descending&start=0&max_results=200 (Caused by ResponseError('too many 429 error responses'))",
+  "github": "ok (60)",
+  "hackernews": "ok (77)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "061bdd9cb16b48fd",
+   "source": "Sebastian Raschka",
+   "section": "blogs",
+   "title": "How US and Chinese LLMs Build on Each Other",
+   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+   "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+   "published": "2026-12-12T12:21:28+00:00",
+   "author": "Sebastian Raschka, PhD",
+   "meta": {},
+   "score": 0.6681,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "7c96480b8580be9b",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "What's new in TensorFlow 2.22",
+   "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+   "summary": "",
+   "published": "2026-12-11T23:26:07+00:00",
+   "author": "bear_with_me",
+   "meta": {
+    "points": 151,
+    "comments": 39,
+    "discuss": "https://news.ycombinator.com/item?id=50860741",
+    "domain": "developers.googleblog.com"
+   },
+   "score": 0.6647,
+   "interest": "ML Engineering",
+   "fit": 99
+  },
+  {
+   "id": "687b37e12459222c",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Search smuggling: AI rigs its research to prove its point",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "summary": "",
+   "published": "2026-12-12T06:09:21+00:00",
+   "author": "LatentFox",
+   "meta": {
+    "points": 302,
+    "comments": 89,
+    "discuss": "https://news.ycombinator.com/item?id=50863065",
+    "domain": "danshapiro.com"
+   },
+   "score": 0.6482,
+   "interest": "LLMs & NLP",
+   "fit": 93
+  },
+  {
+   "id": "cf489ee3666d960d",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "51bodila/awesome-chatgpt-trading",
+   "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+   "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works…",
+   "published": "2026-12-11T21:31:11+00:00",
+   "author": "51bodila",
+   "meta": {
+    "stars": 628,
+    "lang": "Python",
+    "topics": [
+     "ai-trading",
+     "algorithmic-trading",
+     "alpaca",
+     "backtesting"
+    ]
+   },
+   "score": 0.6296,
+   "interest": "LLMs & NLP",
+   "fit": 87
+  },
+  {
+   "id": "36155afb863cfbfa",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "anomalyco/blood",
+   "url": "https://github.com/anomalyco/blood",
+   "summary": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler. — algebraic-effects, blood, cli, compiler, programming-language, refinement-types",
+   "published": "2026-12-12T01:26:58+00:00",
+   "author": "anomalyco",
+   "meta": {
+    "stars": 585,
+    "lang": "",
+    "topics": [
+     "algebraic-effects",
+     "blood",
+     "cli",
+     "compiler"
+    ]
+   },
+   "score": 0.6071,
+   "interest": "LLMs & NLP",
+   "fit": 79
+  }
+ ],
+ "sections": [
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "83b8777fa0a3184b",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "petergpt/cpp-3d-styles",
+     "url": "https://github.com/petergpt/cpp-3d-styles",
+     "summary": "Explore 630 animation styles, find a look and adapt the working C++ to a new scene.",
+     "published": "2026-12-11T16:31:45+00:00",
+     "author": "petergpt",
+     "meta": {
+      "stars": 405,
+      "lang": "C++",
+      "topics": []
+     },
+     "score": 0.6,
+     "interest": "Computer Vision",
+     "fit": 76
+    },
+    {
+     "id": "fa76ccff8a8d0b0d",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "skuza-oss/vodka",
+     "url": "https://github.com/skuza-oss/vodka",
+     "summary": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+     "published": "2026-12-06T21:12:44+00:00",
+     "author": "skuza-oss",
+     "meta": {
+      "stars": 4677,
+      "lang": "HLSL",
+      "topics": []
+     },
+     "score": 0.5175,
+     "interest": "ML Engineering",
+     "fit": 47
+    },
+    {
+     "id": "acb2303720b7c888",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Jaciezyt/bot-avatar",
+     "url": "https://github.com/Jaciezyt/bot-avatar",
+     "summary": "A flat character avatar that turns its head and eyes toward the cursor (2.5D, WebGL)",
+     "published": "2026-12-09T14:22:36+00:00",
+     "author": "Jaciezyt",
+     "meta": {
+      "stars": 422,
+      "lang": "JavaScript",
+      "topics": []
+     },
+     "score": 0.5119,
+     "interest": "Computer Vision",
+     "fit": 45
+    },
+    {
+     "id": "c4f2b92838eba1f4",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "AlchemistModify/Sparrow-Wallet-Enhanced",
+     "url": "https://github.com/AlchemistModify/Sparrow-Wallet-Enhanced",
+     "summary": "Unofficial enhanced fork of Sparrow Wallet 2.3.0 (Apache-2.0). Portable vault, batch PSBT payouts, device fingerprint pinning, UTXO health. Windows x64, bundled JRE. — bitcoin-wallet, cold-storage, hardware-wallet, privacy, psbt, self-custody",
+     "published": "2026-12-10T23:55:26+00:00",
+     "author": "AlchemistModify",
+     "meta": {
+      "stars": 466,
+      "lang": "",
+      "topics": [
+       "bitcoin-wallet",
+       "cold-storage",
+       "hardware-wallet",
+       "privacy"
+      ]
+     },
+     "score": 0.5111,
+     "interest": "ML Engineering",
+     "fit": 45
+    },
+    {
+     "id": "28629571e471a2ff",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Rover1218/PixelPerch",
+     "url": "https://github.com/Rover1218/PixelPerch",
+     "summary": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust. — customization, desktop-app, direct2d, dock, dynamic-island, notch",
+     "published": "2026-12-07T09:36:26+00:00",
+     "author": "Rover1218",
+     "meta": {
+      "stars": 527,
+      "lang": "Rust",
+      "topics": [
+       "customization",
+       "desktop-app",
+       "direct2d",
+       "dock"
+      ]
+     },
+     "score": 0.5107,
+     "interest": "ML Engineering",
+     "fit": 45
+    },
+    {
+     "id": "966dfdb04545c85a",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "haskaomni/koma-rig",
+     "url": "https://github.com/haskaomni/koma-rig",
+     "summary": "",
+     "published": "2026-12-09T03:40:45+00:00",
+     "author": "haskaomni",
+     "meta": {
+      "stars": 379,
+      "lang": "TypeScript",
+      "topics": []
+     },
+     "score": 0.5038,
+     "interest": "Computer Vision",
+     "fit": 42
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "f68cb00321fbde99",
+     "source": "The Verge",
+     "section": "news",
+     "title": "AI fan films have none of their low-budget predecessors’ human charm",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+     "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the…",
+     "published": "2026-12-12T12:00:00+00:00",
+     "author": "Charles Pulliam-Moore",
+     "meta": {},
+     "score": 0.5648,
+     "interest": "Big Tech",
+     "fit": 64
+    },
+    {
+     "id": "1fca075a88c6a491",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Time to get back into Fortnite",
+     "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+     "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design…",
+     "published": "2026-12-12T13:00:00+00:00",
+     "author": "David Pierce",
+     "meta": {},
+     "score": 0.5314,
+     "interest": "ML Engineering",
+     "fit": 52
+    },
+    {
+     "id": "c583bdf05efb0677",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+     "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+     "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+     "published": "2026-12-11T16:10:27+00:00",
+     "author": "Tim De Chant",
+     "meta": {},
+     "score": 0.5213,
+     "interest": "Big Tech",
+     "fit": 49
+    },
+    {
+     "id": "f446db6224242302",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+     "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+     "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+     "published": "2026-12-10T22:56:36+00:00",
+     "author": "TechCrunch Events",
+     "meta": {},
+     "score": 0.5114,
+     "interest": "Big Tech",
+     "fit": 45
+    },
+    {
+     "id": "25fdb9b0f1064bfd",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+     "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+     "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+     "published": "2026-12-10T21:09:57+00:00",
+     "author": "Julie Bort",
+     "meta": {},
+     "score": 0.5016,
+     "interest": "ML Engineering",
+     "fit": 42
+    },
+    {
+     "id": "31890f17a5629954",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "It shouldn’t be this easy to launch an online smear campaign",
+     "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+     "summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
+     "published": "2026-12-10T23:08:36+00:00",
+     "author": "Russell Brandom",
+     "meta": {},
+     "score": 0.4962,
+     "interest": "Big Tech",
+     "fit": 40
+    },
+    {
+     "id": "ba7dfab09a02ddde",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The Verge’s 2026 holiday gift guide",
+     "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+     "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right…",
+     "published": "2026-12-11T20:00:00+00:00",
+     "author": "Ryan Waniata",
+     "meta": {},
+     "score": 0.4419,
+     "interest": "Big Tech",
+     "fit": 21
+    },
+    {
+     "id": "f6958bcafd8c0f87",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+     "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+     "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD…",
+     "published": "2026-12-11T21:30:00+00:00",
+     "author": "Cameron Faulkner",
+     "meta": {},
+     "score": 0.4254,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "ea86a47b931455d5",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "A Statement from Cryptography Researchers",
+     "url": "https://cryptography-letter.ai",
+     "summary": "",
+     "published": "2026-12-11T13:13:34+00:00",
+     "author": "johnwards",
+     "meta": {
+      "points": 474,
+      "comments": 142,
+      "discuss": "https://news.ycombinator.com/item?id=50852427",
+      "domain": "cryptography-letter.ai"
+     },
+     "score": 0.5372,
+     "interest": "LLMs & NLP",
+     "fit": 54
+    },
+    {
+     "id": "459c251c7405e24b",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Pretraining data can play a large role in misalignment",
+     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+     "summary": "",
+     "published": "2026-12-11T01:42:06+00:00",
+     "author": "mlmonkey",
+     "meta": {
+      "points": 250,
+      "comments": 181,
+      "discuss": "https://news.ycombinator.com/item?id=50847451",
+      "domain": "alignment.anthropic.com"
+     },
+     "score": 0.5367,
+     "interest": "LLMs & NLP",
+     "fit": 54
+    },
+    {
+     "id": "54ffe68164868c79",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Jank is being renamed to ClojureNative",
+     "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+     "summary": "",
+     "published": "2026-12-11T18:53:40+00:00",
+     "author": "sourdecor",
+     "meta": {
+      "points": 401,
+      "comments": 77,
+      "discuss": "https://news.ycombinator.com/item?id=50857365",
+      "domain": "jank-lang.org"
+     },
+     "score": 0.5329,
+     "interest": "LLMs & NLP",
+     "fit": 53
+    },
+    {
+     "id": "2f53e0f3ed0ff77e",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "IBM banning communications about HashiCorp incident",
+     "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+     "summary": "",
+     "published": "2026-12-11T20:17:24+00:00",
+     "author": "rdl",
+     "meta": {
+      "points": 425,
+      "comments": 108,
+      "discuss": "https://news.ycombinator.com/item?id=50858627",
+      "domain": "twitter.com"
+     },
+     "score": 0.5295,
+     "interest": "Big Tech",
+     "fit": 51
+    },
+    {
+     "id": "4a947689e033453c",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+     "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+     "summary": "",
+     "published": "2026-12-11T17:36:09+00:00",
+     "author": "ibobev",
+     "meta": {
+      "points": 108,
+      "comments": 52,
+      "discuss": "https://news.ycombinator.com/item?id=50856305",
+      "domain": "galileo-unbound.blog"
+     },
+     "score": 0.5253,
+     "interest": "LLMs & NLP",
+     "fit": 50
+    },
+    {
+     "id": "44bc093467b0173c",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+     "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+     "summary": "",
+     "published": "2026-12-11T21:12:51+00:00",
+     "author": "waximabbax",
+     "meta": {
+      "points": 452,
+      "comments": 206,
+      "discuss": "https://news.ycombinator.com/item?id=50859326",
+      "domain": "artificialanalysis.ai"
+     },
+     "score": 0.5203,
+     "interest": "ML Engineering",
+     "fit": 48
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "c1c1c79cddb3d5e8",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+     "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+     "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for…",
+     "published": "2026-12-11T23:52:35+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5008,
+     "interest": "LLMs & NLP",
+     "fit": 41
+    },
+    {
+     "id": "bf167b703ab5819a",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+     "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+     "published": "2026-12-11T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4779,
+     "interest": "LLMs & NLP",
+     "fit": 33
+    },
+    {
+     "id": "29c80cca60b67ace",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+     "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+     "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration…",
+     "published": "2026-12-05T23:57:34+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4706,
+     "interest": "LLMs & NLP",
+     "fit": 31
+    },
+    {
+     "id": "457ba31e597e5577",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+     "url": "https://huggingface.co/blog/hf-s3ream",
+     "summary": "",
+     "published": "2026-12-11T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4581,
+     "interest": "Big Tech",
+     "fit": 26
+    },
+    {
+     "id": "0f5b27ca56df6c69",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Post-quantum SSH on the Hub",
+     "url": "https://huggingface.co/blog/ssh-post-quantum",
+     "summary": "",
+     "published": "2026-12-08T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4272,
+     "interest": "ML Engineering",
+     "fit": 16
+    }
+   ]
+  }
+ ]
+}
