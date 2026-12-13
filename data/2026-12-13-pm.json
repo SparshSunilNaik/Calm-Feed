@@ -1,0 +1,944 @@
+{
+ "id": "2026-12-13-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-14T07:00:00+05:30",
+ "stars": [
+  [
+   350.4,
+   -33.0,
+   0.75,
+   0.69
+  ],
+  [
+   695.0,
+   -21.2,
+   0.95,
+   0.63
+  ],
+  [
+   623.9,
+   4.8,
+   0.85,
+   0.29
+  ],
+  [
+   -4.1,
+   38.2,
+   0.74,
+   0.64
+  ],
+  [
+   23.1,
+   -55.9,
+   0.67,
+   0.59
+  ],
+  [
+   240.0,
+   14.4,
+   1.28,
+   0.48
+  ],
+  [
+   484.4,
+   30.4,
+   1.12,
+   0.52
+  ],
+  [
+   35.8,
+   -50.3,
+   0.7,
+   0.58
+  ],
+  [
+   626.5,
+   22.9,
+   0.81,
+   0.65
+  ],
+  [
+   169.1,
+   62.9,
+   0.61,
+   0.54
+  ],
+  [
+   774.6,
+   63.8,
+   1.08,
+   0.27
+  ],
+  [
+   210.0,
+   -19.5,
+   1.01,
+   0.8
+  ],
+  [
+   673.3,
+   -1.0,
+   0.75,
+   0.36
+  ],
+  [
+   456.5,
+   -27.9,
+   1.05,
+   0.4
+  ],
+  [
+   794.3,
+   93.3,
+   1.28,
+   0.72
+  ],
+  [
+   463.8,
+   11.5,
+   0.89,
+   0.36
+  ],
+  [
+   13.6,
+   55.9,
+   1.2,
+   0.78
+  ],
+  [
+   288.7,
+   42.9,
+   0.98,
+   0.26
+  ],
+  [
+   710.1,
+   99.2,
+   1.24,
+   0.39
+  ],
+  [
+   -169.9,
+   70.0,
+   1.11,
+   0.41
+  ],
+  [
+   450.3,
+   38.0,
+   0.54,
+   0.33
+  ],
+  [
+   402.1,
+   6.8,
+   0.71,
+   0.42
+  ],
+  [
+   524.6,
+   0.2,
+   0.76,
+   0.5
+  ],
+  [
+   697.7,
+   35.5,
+   0.59,
+   0.59
+  ],
+  [
+   -125.8,
+   30.5,
+   0.71,
+   0.71
+  ],
+  [
+   318.4,
+   -31.5,
+   1.12,
+   0.67
+  ],
+  [
+   360.2,
+   24.4,
+   1.0,
+   0.69
+  ],
+  [
+   118.0,
+   -29.9,
+   1.19,
+   0.43
+  ],
+  [
+   363.5,
+   38.0,
+   0.69,
+   0.33
+  ],
+  [
+   269.0,
+   -45.9,
+   1.13,
+   0.41
+  ],
+  [
+   704.5,
+   45.0,
+   1.23,
+   0.26
+  ],
+  [
+   760.6,
+   84.7,
+   0.77,
+   0.45
+  ],
+  [
+   255.4,
+   -24.3,
+   0.81,
+   0.47
+  ],
+  [
+   -62.4,
+   -5.9,
+   0.67,
+   0.28
+  ],
+  [
+   245.8,
+   41.0,
+   1.25,
+   0.34
+  ],
+  [
+   706.5,
+   -55.4,
+   0.72,
+   0.46
+  ],
+  [
+   470.7,
+   -3.4,
+   0.82,
+   0.29
+  ],
+  [
+   -5.5,
+   24.5,
+   1.29,
+   0.7
+  ],
+  [
+   306.0,
+   -18.5,
+   0.87,
+   0.34
+  ],
+  [
+   543.3,
+   -21.0,
+   0.86,
+   0.28
+  ],
+  [
+   323.8,
+   -20.8,
+   0.91,
+   0.78
+  ],
+  [
+   237.8,
+   82.4,
+   0.85,
+   0.49
+  ],
+  [
+   188.0,
+   93.9,
+   0.51,
+   0.64
+  ],
+  [
+   -44.2,
+   -17.4,
+   0.7,
+   0.35
+  ],
+  [
+   -65.0,
+   58.6,
+   1.21,
+   0.7
+  ],
+  [
+   -137.9,
+   -33.6,
+   1.03,
+   0.27
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-13T19:09:59.278503+05:30",
+ "weekday": "Sunday",
+ "date": "13 December 2026",
+ "time": "19:09",
+ "next": "tomorrow at 07:00",
+ "fetched": 741,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (71)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "a9ce71f348235f5b",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Preserving Open-Vocabulary Semantics in Binary Head One-Stage Detectors",
+   "url": "https://arxiv.org/abs/2612.16873",
+   "summary": "Open-vocabulary object detection (OVOD) recognizes objects beyond a fixed training vocabulary, a capability valuable for embodied agents, mobile robots, and other edge perception systems, where computational resources are often limited. Binary quantization can reduce arithmetic cost. In dense…",
+   "published": "2026-12-10T14:55:00+00:00",
+   "author": "Baichen Fan et al.",
+   "meta": {
+    "cats": [
+     "cs.CV"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.16873"
+   },
+   "score": 0.6343,
+   "interest": "Computer Vision",
+   "fit": 100
+  },
+  {
+   "id": "5adf9182d36039df",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Benchmarking Discriminative Fine-Tuning vs. Generative In-Context Prompting for Nepali Named Entity Recognition on the EverestNER Corpus",
+   "url": "https://arxiv.org/abs/2612.16916",
+   "summary": "This study benchmarks specialized discriminative encoder models against generative Large Language Models (LLMs) for Named Entity Recognition (NER) in Nepali. Using a held-out EverestNER test partition ($N = 2,078$ sentences, 3,167 entities), we evaluate fine-tuned encoders (XLM-RoBERTa, mBERT, and…",
+   "published": "2026-12-10T15:20:41+00:00",
+   "author": "Ujjwal Nepal et al.",
+   "meta": {
+    "cats": [
+     "cs.CL"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.16916"
+   },
+   "score": 0.6335,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "96c1fa766805ef28",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Ask HN: What are you optimistic about?",
+   "url": "https://news.ycombinator.com/item?id=50872798",
+   "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about)",
+   "published": "2026-12-13T04:16:47+00:00",
+   "author": "joddystreet",
+   "meta": {
+    "points": 280,
+    "comments": 570,
+    "discuss": "https://news.ycombinator.com/item?id=50872798",
+    "domain": "news.ycombinator.com"
+   },
+   "score": 0.5904,
+   "interest": "LLMs & NLP",
+   "fit": 84
+  },
+  {
+   "id": "1e36e9ea020bbb34",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "RScode: A VSCode Clone in Rust",
+   "url": "https://github.com/rokartur/rscode",
+   "summary": "",
+   "published": "2026-12-13T04:45:00+00:00",
+   "author": "AbuAssar",
+   "meta": {
+    "points": 109,
+    "comments": 78,
+    "discuss": "https://news.ycombinator.com/item?id=50872936",
+    "domain": "github.com"
+   },
+   "score": 0.5856,
+   "interest": "ML Engineering",
+   "fit": 82
+  },
+  {
+   "id": "fd25c726cf06bede",
+   "source": "The Verge",
+   "section": "news",
+   "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+   "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+   "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here…",
+   "published": "2026-12-13T13:00:00+00:00",
+   "author": "Andrew Webster",
+   "meta": {},
+   "score": 0.5486,
+   "interest": "Big Tech",
+   "fit": 68
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "ddacf175324ca1ea",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+     "url": "https://arxiv.org/abs/2612.16826",
+     "summary": "Benchmarks for tool-using agents should measure task performance, not fact recall, lenient grading, or luck with a working search engine. We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation…",
+     "published": "2026-12-10T14:25:45+00:00",
+     "author": "Nicholas Kluge Corrêa et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.16826"
+     },
+     "score": 0.6335,
+     "interest": "LLMs & NLP",
+     "fit": 100
+    },
+    {
+     "id": "d7df9a19f0c7c61e",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Ensembles of Vision-Language Models for Information Extraction from Historical Archival Records",
+     "url": "https://arxiv.org/abs/2612.16771",
+     "summary": "Archives hold large series of digitized but undescribed forms, and generative vision--language models can now extract fields from them by prompt alone. Such a model does not indicate which of its extractions to trust, and annotations to train or check it are scarce. We therefore combine five…",
+     "published": "2026-12-10T13:43:10+00:00",
+     "author": "Arthur Matei et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.16771"
+     },
+     "score": 0.6322,
+     "interest": "Computer Vision",
+     "fit": 99
+    },
+    {
+     "id": "e6c6e4cd5376940c",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering",
+     "url": "https://arxiv.org/abs/2612.17180",
+     "summary": "Surgical scene understanding is essential for training junior surgeons and supporting decision-making in surgical robotics. Advances in multimodal large language models (MLLMs) have driven the development of surgical video question answering (VQA). However, existing methods typically map a…",
+     "published": "2026-12-10T17:41:55+00:00",
+     "author": "Naixuan Huang et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.17180"
+     },
+     "score": 0.6319,
+     "interest": "Computer Vision",
+     "fit": 99
+    },
+    {
+     "id": "055bf2982c3715b3",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+     "url": "https://arxiv.org/abs/2612.17323",
+     "summary": "Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution without learning to identify the visual evidence that supports their…",
+     "published": "2026-12-10T18:58:24+00:00",
+     "author": "Deheng Zhang et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.17323"
+     },
+     "score": 0.6317,
+     "interest": "Computer Vision",
+     "fit": 99
+    },
+    {
+     "id": "e2e147a23c4a99fc",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation",
+     "url": "https://arxiv.org/abs/2612.17026",
+     "summary": "We compare ESCO-augmented Cached-MNRL fine-tuning with the Source encoder from our companion study on semantic candidate-job matching. Source is that study's iteration-3 MNRL EmbeddingGemma checkpoint, trained on 110,483 North American applicant-tracking positives. We append 100,000 synthetic…",
+     "published": "2026-12-10T16:17:08+00:00",
+     "author": "Sai Yashwant et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.17026"
+     },
+     "score": 0.6306,
+     "interest": "LLMs & NLP",
+     "fit": 99
+    },
+    {
+     "id": "2ab114592105d5d3",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models",
+     "url": "https://arxiv.org/abs/2612.16972",
+     "summary": "World-action models (WAMs), which predict futures to guide robot control, mostly rely on extensive action supervision and condition action prediction on a single sampled future that is vulnerable to errors. We introduce MIRAI, a latent WAM that marginalizes over multiple latent futures for action…",
+     "published": "2026-12-10T15:52:16+00:00",
+     "author": "Jiayi Zhou et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.16972"
+     },
+     "score": 0.6299,
+     "interest": "LLMs & NLP",
+     "fit": 98
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "e61eee04caeb9579",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "anomalyco/baku",
+     "url": "https://github.com/anomalyco/baku",
+     "summary": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+     "published": "2026-12-08T14:52:28+00:00",
+     "author": "anomalyco",
+     "meta": {
+      "stars": 371,
+      "lang": "Rust",
+      "topics": []
+     },
+     "score": 0.542,
+     "interest": "LLMs & NLP",
+     "fit": 66
+    },
+    {
+     "id": "e7d18234154393b9",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "hejingzhouai/geminidock",
+     "url": "https://github.com/hejingzhouai/geminidock",
+     "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI — ai-coding, antigravity, claude-code, codex, cursor, gemini",
+     "published": "2026-12-12T03:51:51+00:00",
+     "author": "hejingzhouai",
+     "meta": {
+      "stars": 642,
+      "lang": "Python",
+      "topics": [
+       "ai-coding",
+       "antigravity",
+       "claude-code",
+       "codex"
+      ]
+     },
+     "score": 0.5172,
+     "interest": "ML Engineering",
+     "fit": 56
+    },
+    {
+     "id": "29b8ce5508e4a0ce",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "ShintoKosei/Opusetta",
+     "url": "https://github.com/ShintoKosei/Opusetta",
+     "summary": "LSPosed (API 102) Device Region & Environment Guard Module for Android — android, claude, jetpack-compose, kotlin, libxposed, lsposed",
+     "published": "2026-12-11T22:53:47+00:00",
+     "author": "ShintoKosei",
+     "meta": {
+      "stars": 643,
+      "lang": "Kotlin",
+      "topics": [
+       "android",
+       "claude",
+       "jetpack-compose",
+       "kotlin"
+      ]
+     },
+     "score": 0.5072,
+     "interest": "ML Engineering",
+     "fit": 53
+    },
+    {
+     "id": "968d8651b40afa4f",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "10291124jcjc-dotcom/guiji-wedding-mv",
+     "url": "https://github.com/10291124jcjc-dotcom/guiji-wedding-mv",
+     "summary": "从新人照片和故事出剧本，用 ImageGen 和 MAGI-2 制作婚礼 MV，附 30 秒实测样片。",
+     "published": "2026-12-07T07:21:41+00:00",
+     "author": "10291124jcjc-dotcom",
+     "meta": {
+      "stars": 496,
+      "lang": "",
+      "topics": []
+     },
+     "score": 0.4925,
+     "interest": "Computer Vision",
+     "fit": 47
+    },
+    {
+     "id": "e819039eb85e0c94",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "vovanphuc/HarmoChrono",
+     "url": "https://github.com/vovanphuc/HarmoChrono",
+     "summary": "48 kHz real-time streaming Voice Isolator (< 9 ms on CPU, zero PyTorch, pure Opset-17 ONNX, WebGPU/WASM) — audio, livekit, noise-suppression, onnx, pipecat, real-time",
+     "published": "2026-12-07T05:11:50+00:00",
+     "author": "vovanphuc",
+     "meta": {
+      "stars": 468,
+      "lang": "Python",
+      "topics": [
+       "audio",
+       "livekit",
+       "noise-suppression",
+       "onnx"
+      ]
+     },
+     "score": 0.4915,
+     "interest": "LLMs & NLP",
+     "fit": 47
+    },
+    {
+     "id": "5ae974dad0c54b9d",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "huami1314/Facet",
+     "url": "https://github.com/huami1314/Facet",
+     "summary": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+     "published": "2026-12-12T11:38:12+00:00",
+     "author": "huami1314",
+     "meta": {
+      "stars": 575,
+      "lang": "Swift",
+      "topics": []
+     },
+     "score": 0.489,
+     "interest": "Big Tech",
+     "fit": 46
+    },
+    {
+     "id": "4edf5f52302d23e2",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "anshpay/simbox",
+     "url": "https://github.com/anshpay/simbox",
+     "summary": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM. — apple, devtools, ios-simulator, kvm, linux, macos",
+     "published": "2026-12-08T11:49:20+00:00",
+     "author": "anshpay",
+     "meta": {
+      "stars": 3043,
+      "lang": "Python",
+      "topics": [
+       "apple",
+       "devtools",
+       "ios-simulator",
+       "kvm"
+      ]
+     },
+     "score": 0.487,
+     "interest": "Big Tech",
+     "fit": 45
+    },
+    {
+     "id": "ece8a938e2252c41",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "LoreanXavier/WinCompositorGuard",
+     "url": "https://github.com/LoreanXavier/WinCompositorGuard",
+     "summary": "Windows 10/11 DWM (dwm.exe) & input stability daemon: fixes desktop and mouse stutter under heavy CPU/GPU load via core isolation, WDDM GPU priority, and DWM auto-heal",
+     "published": "2026-12-07T13:26:06+00:00",
+     "author": "LoreanXavier",
+     "meta": {
+      "stars": 434,
+      "lang": "C++",
+      "topics": []
+     },
+     "score": 0.4846,
+     "interest": "LLMs & NLP",
+     "fit": 44
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "56fd27dbffd05b7f",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "The best apps for tracking your reading and discovering new books",
+     "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+     "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+     "published": "2026-12-12T16:35:55+00:00",
+     "author": "Sarah Perez, Aisha Malik",
+     "meta": {},
+     "score": 0.5028,
+     "interest": "Big Tech",
+     "fit": 51
+    },
+    {
+     "id": "5a6be9b218acca6a",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+     "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+     "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+     "published": "2026-12-12T20:00:00+00:00",
+     "author": "Lauren Forristal",
+     "meta": {},
+     "score": 0.4652,
+     "interest": "Big Tech",
+     "fit": 37
+    },
+    {
+     "id": "7db948710e8fe85e",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Boys Noize on his tech obsessions and investing in yourself",
+     "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+     "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the…",
+     "published": "2026-12-12T16:00:00+00:00",
+     "author": "Terrence O’Brien",
+     "meta": {},
+     "score": 0.4619,
+     "interest": "Big Tech",
+     "fit": 36
+    },
+    {
+     "id": "b512cf58036fc632",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+     "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+     "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+     "published": "2026-12-12T22:10:44+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.4206,
+     "interest": "Big Tech",
+     "fit": 20
+    },
+    {
+     "id": "4523110d83052da8",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Ledger tells Taproot users to move funds",
+     "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+     "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than…",
+     "published": "2026-12-12T17:20:14+00:00",
+     "author": "Terrence O’Brien",
+     "meta": {},
+     "score": 0.4182,
+     "interest": "Big Tech",
+     "fit": 19
+    },
+    {
+     "id": "142a494d738833e5",
+     "source": "The Verge",
+     "section": "news",
+     "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+     "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+     "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed…",
+     "published": "2026-12-12T18:00:00+00:00",
+     "author": "Cameron Faulkner",
+     "meta": {},
+     "score": 0.4092,
+     "interest": "Computer Vision",
+     "fit": 16
+    },
+    {
+     "id": "def9ece49f0e3145",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+     "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+     "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
+     "published": "2026-12-11T17:45:13+00:00",
+     "author": "Sarah Perez",
+     "meta": {},
+     "score": 0.4065,
+     "interest": "LLMs & NLP",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "7e9debd6cc4ad0e3",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+     "url": "https://github.com/McFredward/TableTop-Beamer",
+     "summary": "",
+     "published": "2026-12-12T17:02:50+00:00",
+     "author": "coconutrandom",
+     "meta": {
+      "points": 352,
+      "comments": 72,
+      "discuss": "https://news.ycombinator.com/item?id=50867196",
+      "domain": "github.com"
+     },
+     "score": 0.5591,
+     "interest": "ML Engineering",
+     "fit": 72
+    },
+    {
+     "id": "1adaebacac1caf8b",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+     "url": "https://news.ycombinator.com/item?id=50859956",
+     "summary": "A lot of enterprises, startups and individuals are building their own version of a software factory. Everyone is re-inventing their own ticket to code system with more or less success. Why doesn’t Anthropic release a software factory…",
+     "published": "2026-12-11T22:04:24+00:00",
+     "author": "memjay",
+     "meta": {
+      "points": 101,
+      "comments": 136,
+      "discuss": "https://news.ycombinator.com/item?id=50859956",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5566,
+     "interest": "Big Tech",
+     "fit": 71
+    },
+    {
+     "id": "a486aab31965dd73",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Show HN: Building a peer to peer \"internet\"",
+     "url": "https://github.com/plainprince/pwb",
+     "summary": "",
+     "published": "2026-12-12T10:35:10+00:00",
+     "author": "plainprince",
+     "meta": {
+      "points": 229,
+      "comments": 138,
+      "discuss": "https://news.ycombinator.com/item?id=50864434",
+      "domain": "github.com"
+     },
+     "score": 0.5537,
+     "interest": "LLMs & NLP",
+     "fit": 70
+    },
+    {
+     "id": "324e2183afe61f47",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "I found re-used images in Alzheimer's papers",
+     "url": "https://science.caseyhandmer.com/alzheimers/",
+     "summary": "",
+     "published": "2026-12-12T21:44:48+00:00",
+     "author": "momentmaker",
+     "meta": {
+      "points": 587,
+      "comments": 268,
+      "discuss": "https://news.ycombinator.com/item?id=50870018",
+      "domain": "science.caseyhandmer.com"
+     },
+     "score": 0.5391,
+     "interest": "Computer Vision",
+     "fit": 65
+    },
+    {
+     "id": "9f83191e3de3bc51",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+     "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+     "summary": "",
+     "published": "2026-12-13T04:34:55+00:00",
+     "author": "flotwig",
+     "meta": {
+      "points": 131,
+      "comments": 13,
+      "discuss": "https://news.ycombinator.com/item?id=50872883",
+      "domain": "github.com"
+     },
+     "score": 0.5333,
+     "interest": "LLMs & NLP",
+     "fit": 62
+    },
+    {
+     "id": "06652484fd9f5967",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+     "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+     "summary": "",
+     "published": "2026-12-11T14:46:17+00:00",
+     "author": "JKCalhoun",
+     "meta": {
+      "points": 88,
+      "comments": 16,
+      "discuss": "https://news.ycombinator.com/item?id=50853798",
+      "domain": "engineersneedart.com"
+     },
+     "score": 0.5327,
+     "interest": "Computer Vision",
+     "fit": 62
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "74b0b70d1918d005",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Quoting Anthropic",
+     "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+     "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis…",
+     "published": "2026-12-08T19:17:25+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.454,
+     "interest": "LLMs & NLP",
+     "fit": 33
+    },
+    {
+     "id": "d3bc70a898dea050",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "sqlite-utils 4.3",
+     "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+     "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table…",
+     "published": "2026-12-10T23:17:18+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.439,
+     "interest": "Computer Vision",
+     "fit": 27
+    }
+   ]
+  }
+ ]
+}
