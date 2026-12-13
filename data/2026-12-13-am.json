@@ -1,0 +1,958 @@
+{
+ "id": "2026-12-13-am",
+ "sun_t": 0.1,
+ "sun_x": 52.7,
+ "sun_y": 85.9,
+ "next_iso": "2026-12-13T19:00:00+05:30",
+ "stars": [
+  [
+   -73.8,
+   21.3,
+   0.72,
+   0.66
+  ],
+  [
+   386.3,
+   -48.7,
+   1.17,
+   0.35
+  ],
+  [
+   173.0,
+   12.3,
+   1.09,
+   0.76
+  ],
+  [
+   600.1,
+   18.6,
+   0.92,
+   0.33
+  ],
+  [
+   541.6,
+   -18.6,
+   1.04,
+   0.41
+  ],
+  [
+   226.3,
+   102.6,
+   0.75,
+   0.34
+  ],
+  [
+   770.1,
+   21.2,
+   0.54,
+   0.39
+  ],
+  [
+   546.1,
+   30.8,
+   1.03,
+   0.26
+  ],
+  [
+   -101.6,
+   -50.5,
+   1.11,
+   0.48
+  ],
+  [
+   79.0,
+   -43.7,
+   1.03,
+   0.52
+  ],
+  [
+   178.2,
+   40.6,
+   0.77,
+   0.62
+  ],
+  [
+   30.7,
+   14.5,
+   0.58,
+   0.65
+  ],
+  [
+   703.0,
+   -35.6,
+   0.91,
+   0.25
+  ],
+  [
+   683.2,
+   50.7,
+   0.78,
+   0.58
+  ],
+  [
+   407.5,
+   68.6,
+   0.87,
+   0.63
+  ],
+  [
+   -105.3,
+   -44.5,
+   1.16,
+   0.5
+  ],
+  [
+   23.4,
+   -43.8,
+   1.26,
+   0.5
+  ],
+  [
+   596.3,
+   -0.2,
+   1.14,
+   0.59
+  ],
+  [
+   -30.9,
+   29.5,
+   0.9,
+   0.27
+  ],
+  [
+   239.9,
+   92.9,
+   1.17,
+   0.75
+  ],
+  [
+   606.0,
+   34.2,
+   0.72,
+   0.76
+  ],
+  [
+   305.0,
+   60.7,
+   1.07,
+   0.38
+  ],
+  [
+   461.4,
+   38.6,
+   0.89,
+   0.37
+  ],
+  [
+   738.8,
+   -32.8,
+   0.61,
+   0.77
+  ],
+  [
+   274.5,
+   18.1,
+   0.97,
+   0.61
+  ],
+  [
+   637.0,
+   76.0,
+   1.19,
+   0.43
+  ],
+  [
+   660.8,
+   91.8,
+   1.04,
+   0.52
+  ],
+  [
+   531.3,
+   83.5,
+   1.18,
+   0.35
+  ],
+  [
+   429.2,
+   42.9,
+   1.21,
+   0.69
+  ],
+  [
+   138.4,
+   -54.9,
+   1.08,
+   0.33
+  ],
+  [
+   318.9,
+   -2.4,
+   0.86,
+   0.48
+  ],
+  [
+   265.2,
+   48.0,
+   0.74,
+   0.38
+  ],
+  [
+   697.6,
+   58.0,
+   0.94,
+   0.42
+  ],
+  [
+   279.0,
+   23.0,
+   0.61,
+   0.76
+  ],
+  [
+   607.4,
+   43.4,
+   0.56,
+   0.73
+  ],
+  [
+   586.7,
+   20.6,
+   1.11,
+   0.29
+  ],
+  [
+   -91.4,
+   22.5,
+   1.01,
+   0.34
+  ],
+  [
+   186.0,
+   -52.5,
+   1.17,
+   0.55
+  ],
+  [
+   519.0,
+   -30.4,
+   0.66,
+   0.46
+  ],
+  [
+   462.8,
+   73.9,
+   1.05,
+   0.69
+  ],
+  [
+   553.0,
+   104.0,
+   1.12,
+   0.68
+  ],
+  [
+   495.4,
+   -35.7,
+   0.94,
+   0.36
+  ],
+  [
+   -111.0,
+   90.6,
+   1.15,
+   0.63
+  ],
+  [
+   -165.3,
+   5.7,
+   1.24,
+   0.75
+  ],
+  [
+   -57.4,
+   -59.2,
+   1.2,
+   0.28
+  ],
+  [
+   799.8,
+   11.0,
+   0.97,
+   0.44
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-13T07:12:15.653153+05:30",
+ "weekday": "Sunday",
+ "date": "13 December 2026",
+ "time": "07:12",
+ "next": "today at 19:00",
+ "fetched": 740,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (70)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "f2902dcc8656c845",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models",
+   "url": "https://arxiv.org/abs/2612.17203",
+   "summary": "Discrete diffusion models have demonstrated considerable success across generative tasks ranging from natural language to biological sequences. However, fine-tuning these models on fine-grained black-box rewards, such as binding affinity or molecular property scores, remains challenging. We propose…",
+   "published": "2026-12-10T17:55:55+00:00",
+   "author": "Jawad Chemaou et al.",
+   "meta": {
+    "cats": [
+     "cs.LG"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.17203"
+   },
+   "score": 0.6487,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "28b6a5e904229d34",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "SportsMM: A Sports Multimodal Understanding Benchmark with Controller-Augmented Reasoning Agent",
+   "url": "https://arxiv.org/abs/2612.16825",
+   "summary": "Vision-Language Models (VLMs) have achieved remarkable progress across a wide range of general-purpose tasks. However, their performance degrades significantly when applied to specialized domains such as sports, where professional domain knowledge is essential. Although a few datasets have been…",
+   "published": "2026-12-10T14:25:33+00:00",
+   "author": "Shijie Zhang et al.",
+   "meta": {
+    "cats": [
+     "cs.CV"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.16825"
+   },
+   "score": 0.6449,
+   "interest": "Computer Vision",
+   "fit": 99
+  },
+  {
+   "id": "7167f0328afd2cca",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+   "url": "https://math.mit.edu/~drew/erh/",
+   "summary": "",
+   "published": "2026-12-12T22:48:46+00:00",
+   "author": "pelican0",
+   "meta": {
+    "points": 138,
+    "comments": 87,
+    "discuss": "https://news.ycombinator.com/item?id=50870672",
+    "domain": "math.mit.edu"
+   },
+   "score": 0.6367,
+   "interest": "ML Engineering",
+   "fit": 96
+  },
+  {
+   "id": "bafbf77535481079",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+   "url": "https://eraofai.org/",
+   "summary": "",
+   "published": "2026-12-12T01:34:36+00:00",
+   "author": "baursha",
+   "meta": {
+    "points": 96,
+    "comments": 40,
+    "discuss": "https://news.ycombinator.com/item?id=50861666",
+    "domain": "eraofai.org"
+   },
+   "score": 0.6299,
+   "interest": "LLMs & NLP",
+   "fit": 93
+  },
+  {
+   "id": "40feacdddd80dc18",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "MeshInfiltratorGuide/Lossless-Scaling-2026",
+   "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026",
+   "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — lossless-scal-download, lossless-scaling-patched",
+   "published": "2026-12-12T16:01:55+00:00",
+   "author": "MeshInfiltratorGuide",
+   "meta": {
+    "stars": 1355,
+    "lang": "HTML",
+    "topics": [
+     "lossless-scal-download",
+     "lossless-scaling-patched"
+    ]
+   },
+   "score": 0.6193,
+   "interest": "Computer Vision",
+   "fit": 90
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "9abb4652603b7420",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Do LLMs Notice Implausible Tabular Values During Prediction?",
+     "url": "https://arxiv.org/abs/2612.17152",
+     "summary": "Large language models (LLMs) are increasingly used for decision support in high-stakes domains such as healthcare, where tabular inputs may contain erroneous inputs that show up as out-of-distribution (OOD) values, potentially leading to incorrect diagnoses or other impactful decisions. In this…",
+     "published": "2026-12-10T17:27:17+00:00",
+     "author": "Hoon Cho et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.17152"
+     },
+     "score": 0.6447,
+     "interest": "LLMs & NLP",
+     "fit": 99
+    },
+    {
+     "id": "54144328234a4cdd",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+     "url": "https://arxiv.org/abs/2612.16918",
+     "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale…",
+     "published": "2026-12-10T15:22:19+00:00",
+     "author": "Weiyu Zhao et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.RO"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.16918"
+     },
+     "score": 0.6435,
+     "interest": "Computer Vision",
+     "fit": 98
+    },
+    {
+     "id": "fca70669bd8a46d6",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "CaL-VCD: Candidate-Aware Localized Visual Contrastive Decoding for Hallucination Mitigation",
+     "url": "https://arxiv.org/abs/2612.16828",
+     "summary": "Large vision-language models (LVLMs) can generate fluent responses containing objects, attributes, or relations unsupported by the input image. Existing visual contrastive decoding methods typically apply a single perturbed visual input to the entire next-token distribution, overlooking that…",
+     "published": "2026-12-10T14:26:28+00:00",
+     "author": "Robert Chandler et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.16828"
+     },
+     "score": 0.6432,
+     "interest": "Computer Vision",
+     "fit": 98
+    },
+    {
+     "id": "5cc5f0b7595adfbd",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems",
+     "url": "https://arxiv.org/abs/2612.17124",
+     "summary": "LLM-based multi-agent systems (MAS) solve complex tasks through role specialization and collaboration, but continual improvement requires reusing past collaborative experience. Existing MAS memory designs are commonly shared, role-aware, or decentralized, yet many still organize memory around task-…",
+     "published": "2026-12-10T17:09:35+00:00",
+     "author": "Yuanyuan Liu et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.17124"
+     },
+     "score": 0.6426,
+     "interest": "LLMs & NLP",
+     "fit": 98
+    },
+    {
+     "id": "7b4b90fa98a86dea",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+     "url": "https://arxiv.org/abs/2612.17333",
+     "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce…",
+     "published": "2026-12-10T18:59:30+00:00",
+     "author": "Jiacheng Zhu et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.17333"
+     },
+     "score": 0.6415,
+     "interest": "LLMs & NLP",
+     "fit": 97
+    },
+    {
+     "id": "01cc7653e88939c5",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "I've Seen Noise You People Wouldn't Believe: A Training-Free Quadtree-based Approach for Detecting AI-Generated Images",
+     "url": "https://arxiv.org/abs/2612.16992",
+     "summary": "Advances in generative models have made synthetic images increasingly difficult to recognise by their appearance alone. Detecting generated images reliably entails keeping pace with evolving generators, which can require frequent detector updates. In this regard, training-free methods offer a…",
+     "published": "2026-12-10T16:02:59+00:00",
+     "author": "Erik Nielsen et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.16992"
+     },
+     "score": 0.6415,
+     "interest": "Computer Vision",
+     "fit": 97
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "c895662f1021ed29",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Jonnyhlkw/muse-xkit",
+     "url": "https://github.com/Jonnyhlkw/muse-xkit",
+     "summary": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only. — agent-skills, ai-agent, claude, cli, mit, nitter",
+     "published": "2026-12-10T06:37:54+00:00",
+     "author": "Jonnyhlkw",
+     "meta": {
+      "stars": 326,
+      "lang": "Python",
+      "topics": [
+       "agent-skills",
+       "ai-agent",
+       "claude",
+       "cli"
+      ]
+     },
+     "score": 0.6159,
+     "interest": "LLMs & NLP",
+     "fit": 88
+    },
+    {
+     "id": "dcce40dc0a73322c",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "openface-ai/openface",
+     "url": "https://github.com/openface-ai/openface",
+     "summary": "",
+     "published": "2026-12-10T13:43:18+00:00",
+     "author": "openface-ai",
+     "meta": {
+      "stars": 345,
+      "lang": "Go",
+      "topics": []
+     },
+     "score": 0.5809,
+     "interest": "ML Engineering",
+     "fit": 76
+    },
+    {
+     "id": "533c6d8c02595caf",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "antfu/sketch-svg-match",
+     "url": "https://github.com/antfu/sketch-svg-match",
+     "summary": "Freehand sketch and visual similarity matching engine for SVG icons — freehand, icon-search, matching, search, sketch, svg",
+     "published": "2026-12-09T10:50:34+00:00",
+     "author": "antfu",
+     "meta": {
+      "stars": 362,
+      "lang": "TypeScript",
+      "topics": [
+       "freehand",
+       "icon-search",
+       "matching",
+       "search"
+      ]
+     },
+     "score": 0.5714,
+     "interest": "Computer Vision",
+     "fit": 73
+    },
+    {
+     "id": "bee73a9d04d51d37",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "ThinkOffApp/tensorfold-iphone",
+     "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+     "summary": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0. — apple-silicon, ios, iphone, llm, local-llm, metal",
+     "published": "2026-12-08T14:10:39+00:00",
+     "author": "ThinkOffApp",
+     "meta": {
+      "stars": 347,
+      "lang": "Swift",
+      "topics": [
+       "apple-silicon",
+       "ios",
+       "iphone",
+       "llm"
+      ]
+     },
+     "score": 0.5545,
+     "interest": "ML Engineering",
+     "fit": 67
+    },
+    {
+     "id": "f7d418a1bd9e198a",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "TaobaoTmall-AlgorithmProducts/wearact",
+     "url": "https://github.com/TaobaoTmall-AlgorithmProducts/wearact",
+     "summary": "",
+     "published": "2026-12-08T07:44:57+00:00",
+     "author": "TaobaoTmall-AlgorithmProducts",
+     "meta": {
+      "stars": 372,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5467,
+     "interest": "LLMs & NLP",
+     "fit": 64
+    },
+    {
+     "id": "2ee25d97a6c1899e",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "lostfnm/hotd0g",
+     "url": "https://github.com/lostfnm/hotd0g",
+     "summary": "",
+     "published": "2026-12-11T20:58:48+00:00",
+     "author": "lostfnm",
+     "meta": {
+      "stars": 364,
+      "lang": "Objective-C",
+      "topics": []
+     },
+     "score": 0.5405,
+     "interest": "LLMs & NLP",
+     "fit": 62
+    },
+    {
+     "id": "6d1359c5134356b1",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "matedor159/almacen-mvp",
+     "url": "https://github.com/matedor159/almacen-mvp",
+     "summary": "Gestión de almacén para Windows de MVP Labs. Inventario, movimientos, vales y Excel con uso local gratuito.",
+     "published": "2026-12-11T20:12:46+00:00",
+     "author": "matedor159",
+     "meta": {
+      "stars": 344,
+      "lang": "C#",
+      "topics": []
+     },
+     "score": 0.5321,
+     "interest": "Computer Vision",
+     "fit": 59
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "7463b8e8c1674264",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+     "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+     "published": "2026-12-12T18:00:00+00:00",
+     "author": "Rebecca Bellan",
+     "meta": {},
+     "score": 0.6132,
+     "interest": "Big Tech",
+     "fit": 88
+    },
+    {
+     "id": "41fbaa78485089c7",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "OpenAI reportedly sees major revenue slowdown",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+     "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+     "published": "2026-12-12T17:27:55+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.6009,
+     "interest": "Big Tech",
+     "fit": 83
+    },
+    {
+     "id": "78991c985c99cc49",
+     "source": "The Verge",
+     "section": "news",
+     "title": "OpenAI’s new water and power numbers are missing the big picture",
+     "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+     "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours…",
+     "published": "2026-12-12T17:24:57+00:00",
+     "author": "Justine Calma",
+     "meta": {},
+     "score": 0.5866,
+     "interest": "Big Tech",
+     "fit": 78
+    },
+    {
+     "id": "3954f8334d662b94",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Why the SpaceX-Tesla merger fell apart",
+     "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+     "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly…",
+     "published": "2026-12-12T15:00:00+00:00",
+     "author": "Nilay Patel",
+     "meta": {},
+     "score": 0.5641,
+     "interest": "Big Tech",
+     "fit": 70
+    },
+    {
+     "id": "4cf6b35712c99561",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Google may have paused its work with data labeling startup Mercor",
+     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+     "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+     "published": "2026-12-12T20:50:56+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.5637,
+     "interest": "Big Tech",
+     "fit": 70
+    },
+    {
+     "id": "8783d7542bbd959c",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Researchers derailed AI cyberattacks with video games",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+     "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers…",
+     "published": "2026-12-12T19:13:02+00:00",
+     "author": "Terrence O’Brien",
+     "meta": {},
+     "score": 0.5485,
+     "interest": "LLMs & NLP",
+     "fit": 65
+    },
+    {
+     "id": "4ee389701430fd97",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+     "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+     "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+     "published": "2026-12-12T18:06:17+00:00",
+     "author": "Tim De Chant",
+     "meta": {},
+     "score": 0.5308,
+     "interest": "Big Tech",
+     "fit": 59
+    },
+    {
+     "id": "ab6b59258fda6181",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+     "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+     "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though…",
+     "published": "2026-12-12T14:00:00+00:00",
+     "author": "Terrence O’Brien",
+     "meta": {},
+     "score": 0.4978,
+     "interest": "ML Engineering",
+     "fit": 47
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "c99a7961a48423ce",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "OpenAI reportedly sees major revenue slowdown",
+     "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+     "summary": "",
+     "published": "2026-12-12T21:00:02+00:00",
+     "author": "serdemozkan",
+     "meta": {
+      "points": 133,
+      "comments": 106,
+      "discuss": "https://news.ycombinator.com/item?id=50869544",
+      "domain": "wsj.com"
+     },
+     "score": 0.6191,
+     "interest": "Big Tech",
+     "fit": 90
+    },
+    {
+     "id": "28df4d470a8f2b3c",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Show HN: No Slop UI",
+     "url": "https://no-slop-ui.dev/",
+     "summary": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've…",
+     "published": "2026-12-12T12:34:40+00:00",
+     "author": "LeoStehlik",
+     "meta": {
+      "points": 109,
+      "comments": 84,
+      "discuss": "https://news.ycombinator.com/item?id=50865101",
+      "domain": "no-slop-ui.dev"
+     },
+     "score": 0.5932,
+     "interest": "LLMs & NLP",
+     "fit": 80
+    },
+    {
+     "id": "43aae8b6f3e57d56",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: What are your favorite niche books?",
+     "url": "https://news.ycombinator.com/item?id=50865757",
+     "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the ones above are Pan by Knut Hamsun - fiction/philosohy Emilia…",
+     "published": "2026-12-12T14:19:14+00:00",
+     "author": "Rocka24",
+     "meta": {
+      "points": 234,
+      "comments": 299,
+      "discuss": "https://news.ycombinator.com/item?id=50865757",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5833,
+     "interest": "LLMs & NLP",
+     "fit": 77
+    },
+    {
+     "id": "0f35e037b6baf137",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+     "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+     "summary": "",
+     "published": "2026-12-12T21:35:37+00:00",
+     "author": "ColinWright",
+     "meta": {
+      "points": 107,
+      "comments": 67,
+      "discuss": "https://news.ycombinator.com/item?id=50869920",
+      "domain": "github.com"
+     },
+     "score": 0.5794,
+     "interest": "ML Engineering",
+     "fit": 76
+    },
+    {
+     "id": "a8abe157506fd6c6",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The abc conjecture [pdf]",
+     "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+     "summary": "",
+     "published": "2026-12-12T18:11:14+00:00",
+     "author": "asdfologist",
+     "meta": {
+      "points": 480,
+      "comments": 462,
+      "discuss": "https://news.ycombinator.com/item?id=50867875",
+      "domain": "github.com"
+     },
+     "score": 0.5762,
+     "interest": "Computer Vision",
+     "fit": 75
+    },
+    {
+     "id": "8fa96e061946a1d1",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+     "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+     "summary": "",
+     "published": "2026-12-12T21:13:04+00:00",
+     "author": "UncleOxidant",
+     "meta": {
+      "points": 84,
+      "comments": 6,
+      "discuss": "https://news.ycombinator.com/item?id=50869674",
+      "domain": "tunbury.org"
+     },
+     "score": 0.5691,
+     "interest": "ML Engineering",
+     "fit": 72
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "5d6e3f28a3eb984b",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "datasette-auth-atproto 0.1",
+     "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+     "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even…",
+     "published": "2026-12-12T23:35:39+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5099,
+     "interest": "ML Engineering",
+     "fit": 51
+    },
+    {
+     "id": "e66cbc51fd70a98c",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+     "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+     "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your…",
+     "published": "2026-12-12T23:54:53+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4599,
+     "interest": "ML Engineering",
+     "fit": 34
+    },
+    {
+     "id": "d303a7da01587a01",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Harness Adapters for All, Now!",
+     "url": "https://huggingface.co/blog/harness-adapters-for-all",
+     "summary": "",
+     "published": "2026-12-07T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4071,
+     "interest": "ML Engineering",
+     "fit": 15
+    }
+   ]
+  }
+ ]
+}
