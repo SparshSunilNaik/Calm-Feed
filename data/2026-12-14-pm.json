@@ -1,0 +1,973 @@
+{
+ "id": "2026-12-14-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-15T07:00:00+05:30",
+ "stars": [
+  [
+   457.6,
+   72.7,
+   1.19,
+   0.7
+  ],
+  [
+   64.2,
+   45.1,
+   0.99,
+   0.6
+  ],
+  [
+   352.3,
+   -34.8,
+   1.1,
+   0.61
+  ],
+  [
+   -138.6,
+   -41.9,
+   1.22,
+   0.33
+  ],
+  [
+   309.6,
+   43.9,
+   1.22,
+   0.32
+  ],
+  [
+   292.2,
+   29.2,
+   0.68,
+   0.53
+  ],
+  [
+   141.0,
+   44.5,
+   1.18,
+   0.49
+  ],
+  [
+   432.0,
+   -21.3,
+   1.0,
+   0.34
+  ],
+  [
+   599.5,
+   -37.4,
+   0.94,
+   0.76
+  ],
+  [
+   -175.3,
+   -22.1,
+   1.22,
+   0.74
+  ],
+  [
+   -196.6,
+   -50.3,
+   1.25,
+   0.36
+  ],
+  [
+   227.9,
+   77.1,
+   0.55,
+   0.73
+  ],
+  [
+   775.2,
+   34.7,
+   0.52,
+   0.31
+  ],
+  [
+   742.5,
+   107.0,
+   0.54,
+   0.5
+  ],
+  [
+   642.1,
+   97.5,
+   0.52,
+   0.46
+  ],
+  [
+   529.7,
+   -47.0,
+   0.74,
+   0.44
+  ],
+  [
+   -168.6,
+   107.2,
+   0.71,
+   0.8
+  ],
+  [
+   728.6,
+   71.3,
+   0.56,
+   0.31
+  ],
+  [
+   -165.2,
+   40.7,
+   0.69,
+   0.33
+  ],
+  [
+   711.7,
+   93.7,
+   0.74,
+   0.49
+  ],
+  [
+   467.8,
+   8.7,
+   1.3,
+   0.66
+  ],
+  [
+   595.3,
+   -37.5,
+   0.83,
+   0.73
+  ],
+  [
+   532.8,
+   12.3,
+   0.85,
+   0.49
+  ],
+  [
+   57.0,
+   100.3,
+   0.56,
+   0.54
+  ],
+  [
+   559.0,
+   -58.8,
+   1.27,
+   0.29
+  ],
+  [
+   684.0,
+   17.0,
+   0.55,
+   0.44
+  ],
+  [
+   702.7,
+   88.4,
+   1.04,
+   0.74
+  ],
+  [
+   93.3,
+   -50.1,
+   0.59,
+   0.31
+  ],
+  [
+   453.5,
+   74.6,
+   0.92,
+   0.7
+  ],
+  [
+   115.4,
+   39.4,
+   0.96,
+   0.57
+  ],
+  [
+   -193.5,
+   10.6,
+   0.67,
+   0.32
+  ],
+  [
+   145.0,
+   69.5,
+   1.01,
+   0.66
+  ],
+  [
+   -197.4,
+   2.0,
+   1.26,
+   0.45
+  ],
+  [
+   228.5,
+   -38.8,
+   1.15,
+   0.41
+  ],
+  [
+   450.0,
+   -5.3,
+   0.94,
+   0.75
+  ],
+  [
+   -90.8,
+   43.5,
+   1.12,
+   0.37
+  ],
+  [
+   737.0,
+   -46.6,
+   0.57,
+   0.43
+  ],
+  [
+   275.7,
+   -4.6,
+   0.57,
+   0.27
+  ],
+  [
+   -61.2,
+   58.3,
+   0.8,
+   0.32
+  ],
+  [
+   786.2,
+   -28.9,
+   1.04,
+   0.39
+  ],
+  [
+   176.9,
+   98.7,
+   1.17,
+   0.71
+  ],
+  [
+   94.1,
+   84.3,
+   0.76,
+   0.64
+  ],
+  [
+   299.5,
+   -48.4,
+   1.24,
+   0.41
+  ],
+  [
+   783.7,
+   -20.9,
+   0.86,
+   0.62
+  ],
+  [
+   674.8,
+   56.2,
+   0.75,
+   0.75
+  ],
+  [
+   5.3,
+   79.4,
+   1.19,
+   0.72
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-14T19:30:26.432971+05:30",
+ "weekday": "Monday",
+ "date": "14 December 2026",
+ "time": "19:30",
+ "next": "tomorrow at 07:00",
+ "fetched": 731,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (61)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "d441898fcf2888e8",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+   "url": "https://arxiv.org/abs/2612.19018",
+   "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends…",
+   "published": "2026-12-11T18:56:09+00:00",
+   "author": "João Viterbo Vieira et al.",
+   "meta": {
+    "cats": [
+     "cs.AI",
+     "cs.LG"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.19018"
+   },
+   "score": 0.6923,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "418faf7dcb7a46a3",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "MDO: A File Format for Teaching LLMs to Define a Design Space",
+   "url": "https://arxiv.org/abs/2612.18582",
+   "summary": "Large language models (LLMs) readily draft technical specifications and creative scripts in Markdown, yet autoregressive generation favors immediate commitment. On open-ended prompts, an LLM silently collapses unspoken trade-offs into a single implicit path. Static prose lists leave compatibility…",
+   "published": "2026-12-11T14:30:02+00:00",
+   "author": "Martin Lukasiewycz",
+   "meta": {
+    "cats": [
+     "cs.AI",
+     "cs.HC"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.18582"
+   },
+   "score": 0.6914,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "7ee87c35262fb1e3",
+   "source": "Two Minute Papers",
+   "section": "videos",
+   "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+   "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM John Jumper: https://www.youtube.com/watch?v=Vhcwjzeukts Pushmeet Kohli…",
+   "published": "2026-12-14T08:23:10+00:00",
+   "author": "Two Minute Papers",
+   "meta": {
+    "thumb": "https://i.ytimg.com/vi/pcAHBLaR3jY/mqdefault.jpg"
+   },
+   "score": 0.6462,
+   "interest": "ML Engineering",
+   "fit": 87
+  },
+  {
+   "id": "da92d44b0bdb6c9c",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "summary": "",
+   "published": "2026-12-14T12:40:17+00:00",
+   "author": "dares2573",
+   "meta": {
+    "points": 399,
+    "comments": 176,
+    "discuss": "https://news.ycombinator.com/item?id=50889013",
+    "domain": "api-docs.deepseek.com"
+   },
+   "score": 0.6148,
+   "interest": "ML Engineering",
+   "fit": 78
+  },
+  {
+   "id": "bc9e2a51c9342a8d",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+   "summary": "",
+   "published": "2026-12-14T10:40:24+00:00",
+   "author": "paulgdp",
+   "meta": {
+    "points": 156,
+    "comments": 81,
+    "discuss": "https://news.ycombinator.com/item?id=50888073",
+    "domain": "github.com"
+   },
+   "score": 0.5855,
+   "interest": "Big Tech",
+   "fit": 70
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "920170f47c9773a6",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy",
+     "url": "https://arxiv.org/abs/2612.18742",
+     "summary": "Neuro-symbolic reasoning systems use large language models (LLMs) to translate natural language into first-order logic (FOL) and automated theorem provers to reason over the generated formulas. The reliability of these systems depends on how accurately the generated formulas preserve the meaning of…",
+     "published": "2026-12-11T16:05:15+00:00",
+     "author": "Faith Sang et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.CL",
+       "cs.LO"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.18742"
+     },
+     "score": 0.6732,
+     "interest": "LLMs & NLP",
+     "fit": 95
+    },
+    {
+     "id": "d0ea434612ea5bff",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Segmento: Flexible In-Context Segmentation of 3D Biomedical Imaging Datasets",
+     "url": "https://arxiv.org/abs/2612.18696",
+     "summary": "Biomedical scientists routinely image organisms, structures, and pathologies that are not represented in existing datasets or encountered during the training of segmentation foundation models. Consequently, these models often perform poorly on such data and require adaptation. While annotating a…",
+     "published": "2026-12-11T15:33:20+00:00",
+     "author": "Hallee E. Wong et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.18696"
+     },
+     "score": 0.6662,
+     "interest": "Computer Vision",
+     "fit": 93
+    },
+    {
+     "id": "afa2be99c1bce328",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models",
+     "url": "https://arxiv.org/abs/2612.18862",
+     "summary": "In medical imaging, text-prompted 3D segmentation models and 3D vision--language models (VLMs) promise natural-language interaction for radiologists, yet their benchmarks name organs or lesion classes or use whole reports, so whether they use anything beyond a class name remains untested. We test…",
+     "published": "2026-12-11T17:15:46+00:00",
+     "author": "Théo Danielou et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.18862"
+     },
+     "score": 0.6661,
+     "interest": "Computer Vision",
+     "fit": 93
+    },
+    {
+     "id": "f5a509fd7223f9f4",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Autonomous Inference-Time Scaling for Multimodal Models",
+     "url": "https://arxiv.org/abs/2612.18686",
+     "summary": "This thesis investigates inference-time scaling for text-to-image generation and instruction-guided image editing. Advances in latent diffusion and autoregressive modeling have produced multimodal large language models (MLLMs) that can interpret, generate, and edit images with a single set of…",
+     "published": "2026-12-11T15:25:13+00:00",
+     "author": "Lidia Troeshestova",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.18686"
+     },
+     "score": 0.6604,
+     "interest": "Computer Vision",
+     "fit": 91
+    },
+    {
+     "id": "c5d543e2decce32f",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Agentic Artificial Intelligence for Distributed Large Multimodal Models",
+     "url": "https://arxiv.org/abs/2612.18534",
+     "summary": "The growing demand for AI assistants in Internet of Things systems is driving large multimodal models (LMMs) from the cloud to the network edge for low-latency, trustworthy, and personalized services. However, current LMM-based agents are not yet ready for such services, as their fixed…",
+     "published": "2026-12-11T14:03:51+00:00",
+     "author": "Zhuoyu Yao et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.18534"
+     },
+     "score": 0.6535,
+     "interest": "LLMs & NLP",
+     "fit": 89
+    },
+    {
+     "id": "70403405cbd52588",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models",
+     "url": "https://arxiv.org/abs/2612.18866",
+     "summary": "Current safety oversight of large language models (LLMs) rests on a rarely questioned assumption: if all external agent interactions are logged in plaintext, protected against tampering, and available for subsequent inspection by humans or auditing models, covert communication and escape beyond…",
+     "published": "2026-12-11T17:18:31+00:00",
+     "author": "Wenchao Du et al.",
+     "meta": {
+      "cats": [
+       "cs.CR",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.18866"
+     },
+     "score": 0.6519,
+     "interest": "LLMs & NLP",
+     "fit": 89
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "876207b1bef984db",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Intelfy-Co/virality-skills",
+     "url": "https://github.com/Intelfy-Co/virality-skills",
+     "summary": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do. — agent-skills, claude-code, gemini, roblox, thumbnails",
+     "published": "2026-12-11T05:19:36+00:00",
+     "author": "Intelfy-Co",
+     "meta": {
+      "stars": 363,
+      "lang": "Python",
+      "topics": [
+       "agent-skills",
+       "claude-code",
+       "gemini",
+       "roblox"
+      ]
+     },
+     "score": 0.58,
+     "interest": "LLMs & NLP",
+     "fit": 68
+    },
+    {
+     "id": "f60dce665272b777",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "philschmidd/veyra-wallet",
+     "url": "https://github.com/philschmidd/veyra-wallet",
+     "summary": "Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture.",
+     "published": "2026-12-14T12:56:57+00:00",
+     "author": "philschmidd",
+     "meta": {
+      "stars": 494,
+      "lang": "TypeScript",
+      "topics": []
+     },
+     "score": 0.5689,
+     "interest": "ML Engineering",
+     "fit": 65
+    },
+    {
+     "id": "8cf10046f9ee44c5",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "cayden970207/nb3-pixel-character-craft",
+     "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+     "summary": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler. — agent-skill, cc0, gamedev…",
+     "published": "2026-12-13T03:00:55+00:00",
+     "author": "cayden970207",
+     "meta": {
+      "stars": 527,
+      "lang": "Python",
+      "topics": [
+       "agent-skill",
+       "cc0",
+       "gamedev",
+       "godot"
+      ]
+     },
+     "score": 0.5504,
+     "interest": "LLMs & NLP",
+     "fit": 60
+    },
+    {
+     "id": "8d6624de7ff6cd1e",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Lunarion31/Sweep",
+     "url": "https://github.com/Lunarion31/Sweep",
+     "summary": "A free Mac cleaner and storage monitor",
+     "published": "2026-12-13T07:41:12+00:00",
+     "author": "Lunarion31",
+     "meta": {
+      "stars": 345,
+      "lang": "Swift",
+      "topics": []
+     },
+     "score": 0.5163,
+     "interest": "LLMs & NLP",
+     "fit": 51
+    },
+    {
+     "id": "0f267611b35f42b2",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Dgkncn/antigravity-breakarmor",
+     "url": "https://github.com/Dgkncn/antigravity-breakarmor",
+     "summary": "Google Antigravity (AGY) v4.5 一键满血直通部署套件（精简防截断规约 / 三阶段巩固 Hook / 自动更新冻结 / 异步实时健康悬浮窗 / 一键无损回滚） | nnnnbbbplus原创",
+     "published": "2026-12-12T02:50:44+00:00",
+     "author": "Dgkncn",
+     "meta": {
+      "stars": 445,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.4971,
+     "interest": "ML Engineering",
+     "fit": 45
+    },
+    {
+     "id": "0fe465f37933fcef",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "bunnymarcus/nano-banana-3-api",
+     "url": "https://github.com/bunnymarcus/nano-banana-3-api",
+     "summary": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+     "published": "2026-12-08T20:33:54+00:00",
+     "author": "bunnymarcus",
+     "meta": {
+      "stars": 803,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.4731,
+     "interest": "ML Engineering",
+     "fit": 38
+    },
+    {
+     "id": "f637df7f379a2b5e",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "erick-hj010/vpngate-auto-sub",
+     "url": "https://github.com/erick-hj010/vpngate-auto-sub",
+     "summary": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班",
+     "published": "2026-12-09T15:29:28+00:00",
+     "author": "erick-hj010",
+     "meta": {
+      "stars": 852,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.4647,
+     "interest": "LLMs & NLP",
+     "fit": 36
+    },
+    {
+     "id": "1c8cdb294c1d5129",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "seek0999v2/Polaris",
+     "url": "https://github.com/seek0999v2/Polaris",
+     "summary": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed. — cue4parse, datamining, electron, fortnite, fortnite-api, fortnite-companion",
+     "published": "2026-12-10T09:14:48+00:00",
+     "author": "seek0999v2",
+     "meta": {
+      "stars": 708,
+      "lang": "JavaScript",
+      "topics": [
+       "cue4parse",
+       "datamining",
+       "electron",
+       "fortnite"
+      ]
+     },
+     "score": 0.455,
+     "interest": "LLMs & NLP",
+     "fit": 33
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "9a280175d733296d",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "There’s more to the AI viking slop that’s circulating the internet",
+     "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+     "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+     "published": "2026-12-13T16:00:00+00:00",
+     "author": "Amanda Silberling",
+     "meta": {},
+     "score": 0.5357,
+     "interest": "Computer Vision",
+     "fit": 56
+    },
+    {
+     "id": "5198d19de73bf943",
+     "source": "MIT Tech Review",
+     "section": "news",
+     "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+     "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+     "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of…",
+     "published": "2026-12-14T10:00:00+00:00",
+     "author": "James O'Donnell",
+     "meta": {},
+     "score": 0.531,
+     "interest": "Big Tech",
+     "fit": 55
+    },
+    {
+     "id": "8f4fe4acca64fa90",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+     "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+     "published": "2026-12-13T15:00:00+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.513,
+     "interest": "LLMs & NLP",
+     "fit": 50
+    },
+    {
+     "id": "924cf556ae5439a8",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The best games of 2026",
+     "url": "https://www.theverge.com/entertainment/1048609/best-games-2026",
+     "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking about GTA, which was…",
+     "published": "2026-12-14T12:00:00+00:00",
+     "author": "Jay Peters",
+     "meta": {},
+     "score": 0.5084,
+     "interest": "Big Tech",
+     "fit": 48
+    },
+    {
+     "id": "e7c825cd206052ab",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "The best apps to make new friends right now",
+     "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+     "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+     "published": "2026-12-13T20:00:00+00:00",
+     "author": "Lauren Forristal",
+     "meta": {},
+     "score": 0.4753,
+     "interest": "Big Tech",
+     "fit": 39
+    },
+    {
+     "id": "2c3707927d31669a",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Xbox lifts bans triggered by profane GTA VI achievement",
+     "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+     "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in chapter two of Rockstar's latest game…",
+     "published": "2026-12-14T10:36:50+00:00",
+     "author": "Jess Weatherbed",
+     "meta": {},
+     "score": 0.4375,
+     "interest": "Big Tech",
+     "fit": 28
+    },
+    {
+     "id": "4484080b9c56adb4",
+     "source": "The Verge",
+     "section": "news",
+     "title": "My favorite albums of 2026",
+     "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+     "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The…",
+     "published": "2026-12-13T15:30:00+00:00",
+     "author": "Terrence O’Brien",
+     "meta": {},
+     "score": 0.4357,
+     "interest": "Big Tech",
+     "fit": 28
+    },
+    {
+     "id": "67f2b3ba8205a4f4",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+     "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+     "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a…",
+     "published": "2026-12-13T15:34:23+00:00",
+     "author": "Brad Bourque",
+     "meta": {},
+     "score": 0.3993,
+     "interest": "Big Tech",
+     "fit": 18
+    },
+    {
+     "id": "1865f0f88296cb0f",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+     "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+     "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+     "published": "2026-12-12T16:12:00+00:00",
+     "author": "Lauren Forristal",
+     "meta": {},
+     "score": 0.3895,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "a10299d630e451e7",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+     "url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+     "summary": "",
+     "published": "2026-12-13T20:14:45+00:00",
+     "author": "oever",
+     "meta": {
+      "points": 128,
+      "comments": 123,
+      "discuss": "https://news.ycombinator.com/item?id=50880582",
+      "domain": "padoka.org"
+     },
+     "score": 0.5739,
+     "interest": "Big Tech",
+     "fit": 67
+    },
+    {
+     "id": "c9840423beb64a57",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+     "url": "https://colo.to/vtv.html",
+     "summary": "",
+     "published": "2026-12-14T00:45:48+00:00",
+     "author": "Eric_Gullichsen",
+     "meta": {
+      "points": 103,
+      "comments": 14,
+      "discuss": "https://news.ycombinator.com/item?id=50883499",
+      "domain": "colo.to"
+     },
+     "score": 0.545,
+     "interest": "Computer Vision",
+     "fit": 59
+    },
+    {
+     "id": "c128964886cd8b7d",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+     "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+     "summary": "",
+     "published": "2026-12-14T11:52:31+00:00",
+     "author": "tadhglewis",
+     "meta": {
+      "points": 588,
+      "comments": 79,
+      "discuss": "https://news.ycombinator.com/item?id=50888574",
+      "domain": "tadhglewis.dev"
+     },
+     "score": 0.534,
+     "interest": "Big Tech",
+     "fit": 56
+    },
+    {
+     "id": "6668b1031cb0cb05",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: Best podcasts of 2026?",
+     "url": "https://news.ycombinator.com/item?id=50876124",
+     "summary": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint",
+     "published": "2026-12-13T13:22:22+00:00",
+     "author": "adriancooney",
+     "meta": {
+      "points": 413,
+      "comments": 466,
+      "discuss": "https://news.ycombinator.com/item?id=50876124",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.523,
+     "interest": "Big Tech",
+     "fit": 52
+    },
+    {
+     "id": "578f6beb0867eb04",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Cat Petting Simulator",
+     "url": "https://pet-the-cat.pages.dev/",
+     "summary": "",
+     "published": "2026-12-12T20:19:27+00:00",
+     "author": "cainxinth",
+     "meta": {
+      "points": 530,
+      "comments": 158,
+      "discuss": "https://news.ycombinator.com/item?id=50869171",
+      "domain": "pet-the-cat.pages.dev"
+     },
+     "score": 0.5115,
+     "interest": "Computer Vision",
+     "fit": 49
+    },
+    {
+     "id": "f312a35f1ccbc0f3",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Young viewers are losing interest in AI-made content",
+     "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+     "summary": "",
+     "published": "2026-12-14T01:37:28+00:00",
+     "author": "randycupertino",
+     "meta": {
+      "points": 535,
+      "comments": 673,
+      "discuss": "https://news.ycombinator.com/item?id=50883914",
+      "domain": "kidscreen.com"
+     },
+     "score": 0.5102,
+     "interest": "LLMs & NLP",
+     "fit": 49
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "44c10ee388244580",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+     "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+     "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows…",
+     "published": "2026-12-10T23:29:13+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4269,
+     "interest": "LLMs & NLP",
+     "fit": 25
+    },
+    {
+     "id": "2044baa6bf5ddaf4",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "datasette 0.65.7",
+     "url": "https://simonwillison.net/2026/Dec/8/datasette/",
+     "summary": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
+     "published": "2026-12-08T03:34:43+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4168,
+     "interest": "ML Engineering",
+     "fit": 23
+    }
+   ]
+  }
+ ]
+}
