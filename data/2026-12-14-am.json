@@ -1,0 +1,785 @@
+{
+ "id": "2026-12-14-am",
+ "sun_t": 0.09,
+ "sun_x": 50.4,
+ "sun_y": 88.9,
+ "next_iso": "2026-12-14T19:00:00+05:30",
+ "stars": [
+  [
+   607.1,
+   31.3,
+   1.25,
+   0.46
+  ],
+  [
+   159.3,
+   67.2,
+   0.85,
+   0.61
+  ],
+  [
+   -35.0,
+   27.6,
+   1.18,
+   0.29
+  ],
+  [
+   204.8,
+   -60.0,
+   0.94,
+   0.77
+  ],
+  [
+   -128.4,
+   8.1,
+   0.76,
+   0.67
+  ],
+  [
+   152.8,
+   7.6,
+   1.24,
+   0.74
+  ],
+  [
+   367.0,
+   -37.6,
+   1.23,
+   0.73
+  ],
+  [
+   599.2,
+   36.6,
+   1.11,
+   0.33
+  ],
+  [
+   515.6,
+   71.8,
+   1.28,
+   0.77
+  ],
+  [
+   -99.9,
+   19.8,
+   1.14,
+   0.31
+  ],
+  [
+   545.7,
+   43.1,
+   0.99,
+   0.69
+  ],
+  [
+   706.1,
+   103.5,
+   0.96,
+   0.55
+  ],
+  [
+   62.3,
+   -2.7,
+   0.66,
+   0.29
+  ],
+  [
+   436.1,
+   16.3,
+   0.98,
+   0.72
+  ],
+  [
+   -145.7,
+   86.4,
+   0.62,
+   0.48
+  ],
+  [
+   539.7,
+   -56.6,
+   1.29,
+   0.53
+  ],
+  [
+   534.4,
+   -28.4,
+   0.84,
+   0.45
+  ],
+  [
+   103.2,
+   -53.8,
+   0.67,
+   0.57
+  ],
+  [
+   730.6,
+   4.0,
+   0.95,
+   0.48
+  ],
+  [
+   468.3,
+   104.9,
+   1.01,
+   0.37
+  ],
+  [
+   331.0,
+   63.4,
+   0.51,
+   0.75
+  ],
+  [
+   426.7,
+   -59.0,
+   0.69,
+   0.55
+  ],
+  [
+   532.2,
+   53.2,
+   0.98,
+   0.69
+  ],
+  [
+   611.0,
+   -29.0,
+   0.66,
+   0.54
+  ],
+  [
+   104.3,
+   -17.4,
+   1.22,
+   0.6
+  ],
+  [
+   216.7,
+   33.8,
+   1.01,
+   0.35
+  ],
+  [
+   328.7,
+   -44.3,
+   1.21,
+   0.54
+  ],
+  [
+   118.6,
+   -39.2,
+   0.59,
+   0.31
+  ],
+  [
+   571.8,
+   19.4,
+   1.29,
+   0.73
+  ],
+  [
+   285.3,
+   4.6,
+   1.01,
+   0.64
+  ],
+  [
+   185.4,
+   22.0,
+   0.98,
+   0.63
+  ],
+  [
+   657.7,
+   -12.6,
+   1.24,
+   0.26
+  ],
+  [
+   399.7,
+   44.2,
+   0.95,
+   0.77
+  ],
+  [
+   433.9,
+   53.6,
+   0.94,
+   0.31
+  ],
+  [
+   -187.4,
+   61.4,
+   0.85,
+   0.3
+  ],
+  [
+   438.4,
+   62.8,
+   1.21,
+   0.56
+  ],
+  [
+   58.6,
+   -52.7,
+   0.98,
+   0.73
+  ],
+  [
+   339.5,
+   40.8,
+   0.56,
+   0.57
+  ],
+  [
+   697.7,
+   -41.1,
+   0.66,
+   0.3
+  ],
+  [
+   701.7,
+   2.8,
+   1.21,
+   0.61
+  ],
+  [
+   650.1,
+   9.8,
+   1.08,
+   0.71
+  ],
+  [
+   -159.6,
+   47.5,
+   1.2,
+   0.26
+  ],
+  [
+   657.7,
+   -4.2,
+   1.21,
+   0.6
+  ],
+  [
+   188.1,
+   53.8,
+   1.27,
+   0.35
+  ],
+  [
+   775.5,
+   21.5,
+   0.77,
+   0.37
+  ],
+  [
+   612.3,
+   73.2,
+   1.03,
+   0.43
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-14T07:05:28.457000+05:30",
+ "weekday": "Monday",
+ "date": "14 December 2026",
+ "time": "07:05",
+ "next": "today at 19:00",
+ "fetched": 732,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (62)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "201f166e46c6d133",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "'The era of NDAs is over': Tech companies retrench under pressure",
+   "url": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
+   "summary": "",
+   "published": "2026-12-13T17:06:04+00:00",
+   "author": "JumpCrisscross",
+   "meta": {
+    "points": 100,
+    "comments": 51,
+    "discuss": "https://news.ycombinator.com/item?id=50878719",
+    "domain": "politico.com"
+   },
+   "score": 0.6535,
+   "interest": "Big Tech",
+   "fit": 100
+  },
+  {
+   "id": "a4060401db9e2872",
+   "source": "Simon Willison",
+   "section": "blogs",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it…",
+   "published": "2026-12-13T22:16:51+00:00",
+   "author": "",
+   "meta": {},
+   "score": 0.6401,
+   "interest": "Computer Vision",
+   "fit": 93
+  },
+  {
+   "id": "6b87ecb587037eca",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "O2eg/prompt-and-agent-engineering",
+   "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+   "summary": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review. — agent-skills, agentic-coding, ai-agents, code-review…",
+   "published": "2026-12-10T21:52:25+00:00",
+   "author": "O2eg",
+   "meta": {
+    "stars": 489,
+    "lang": "Python",
+    "topics": [
+     "agent-skills",
+     "agentic-coding",
+     "ai-agents",
+     "code-review"
+    ]
+   },
+   "score": 0.6313,
+   "interest": "LLMs & NLP",
+   "fit": 89
+  },
+  {
+   "id": "e9413ee05de75ad5",
+   "source": "TechCrunch",
+   "section": "news",
+   "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+   "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+   "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+   "published": "2026-12-13T17:05:00+00:00",
+   "author": "Kirsten Korosec",
+   "meta": {},
+   "score": 0.6256,
+   "interest": "Big Tech",
+   "fit": 86
+  },
+  {
+   "id": "7e6c039eaa567749",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "summary": "",
+   "published": "2026-12-13T18:47:49+00:00",
+   "author": "Anon84",
+   "meta": {
+    "points": 90,
+    "comments": 53,
+    "discuss": "https://news.ycombinator.com/item?id=50879674",
+    "domain": "air.security"
+   },
+   "score": 0.6111,
+   "interest": "LLMs & NLP",
+   "fit": 79
+  }
+ ],
+ "sections": [
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "fa7093415acabb13",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "lovisdotio/cloud-lab",
+     "url": "https://github.com/lovisdotio/cloud-lab",
+     "summary": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+     "published": "2026-12-12T17:49:42+00:00",
+     "author": "lovisdotio",
+     "meta": {
+      "stars": 523,
+      "lang": "JavaScript",
+      "topics": []
+     },
+     "score": 0.6056,
+     "interest": "ML Engineering",
+     "fit": 76
+    },
+    {
+     "id": "bebd1e9d2b337a7a",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "zhenbai123/GPT-code-video-skills",
+     "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+     "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+     "published": "2026-12-12T08:03:30+00:00",
+     "author": "zhenbai123",
+     "meta": {
+      "stars": 447,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.601,
+     "interest": "Computer Vision",
+     "fit": 73
+    },
+    {
+     "id": "21282bda3ca40f02",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "mikutyan4/P-Accept",
+     "url": "https://github.com/mikutyan4/P-Accept",
+     "summary": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill. — academic-writing…",
+     "published": "2026-12-08T08:20:41+00:00",
+     "author": "mikutyan4",
+     "meta": {
+      "stars": 680,
+      "lang": "Python",
+      "topics": [
+       "academic-writing",
+       "agent-skill",
+       "calibration",
+       "iclr"
+      ]
+     },
+     "score": 0.5845,
+     "interest": "LLMs & NLP",
+     "fit": 65
+    },
+    {
+     "id": "0972ca8a4b43dc43",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Exploit-Garbage/Plumb",
+     "url": "https://github.com/Exploit-Garbage/Plumb",
+     "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces. — 0day, ai-security, appsec, autonomous-agents, codex, cybersecurity",
+     "published": "2026-12-12T12:06:44+00:00",
+     "author": "Exploit-Garbage",
+     "meta": {
+      "stars": 412,
+      "lang": "Python",
+      "topics": [
+       "0day",
+       "ai-security",
+       "appsec",
+       "autonomous-agents"
+      ]
+     },
+     "score": 0.5823,
+     "interest": "LLMs & NLP",
+     "fit": 64
+    },
+    {
+     "id": "5611c42e6eb88e37",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "lmdk321321/AI-API-Gateway-Rankings",
+     "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
+     "summary": "Compare AI API gateways worldwide by pricing and overall value.",
+     "published": "2026-12-11T07:08:41+00:00",
+     "author": "lmdk321321",
+     "meta": {
+      "stars": 396,
+      "lang": "HTML",
+      "topics": []
+     },
+     "score": 0.5656,
+     "interest": "ML Engineering",
+     "fit": 56
+    },
+    {
+     "id": "57a7690e2cb359e4",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "xsser/agx",
+     "url": "https://github.com/xsser/agx",
+     "summary": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI. — antigravity, cli, gemini, mcp-server, subagents, tailscale",
+     "published": "2026-12-12T09:11:12+00:00",
+     "author": "xsser",
+     "meta": {
+      "stars": 350,
+      "lang": "Python",
+      "topics": [
+       "antigravity",
+       "cli",
+       "gemini",
+       "mcp-server"
+      ]
+     },
+     "score": 0.5609,
+     "interest": "ML Engineering",
+     "fit": 53
+    },
+    {
+     "id": "3f0a396bc29f65b8",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "SamG-Coder/ProcThreeTree",
+     "url": "https://github.com/SamG-Coder/ProcThreeTree",
+     "summary": "",
+     "published": "2026-12-11T20:35:36+00:00",
+     "author": "SamG-Coder",
+     "meta": {
+      "stars": 363,
+      "lang": "JavaScript",
+      "topics": []
+     },
+     "score": 0.5288,
+     "interest": "LLMs & NLP",
+     "fit": 37
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "93e4b3ba8fb82bfa",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+     "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+     "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+     "published": "2026-12-13T21:51:05+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.5782,
+     "interest": "Big Tech",
+     "fit": 62
+    },
+    {
+     "id": "dd3fdcd2bf6fe493",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Claude users’ biggest request is AI safety",
+     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+     "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+     "published": "2026-12-13T19:33:17+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.56,
+     "interest": "Big Tech",
+     "fit": 53
+    },
+    {
+     "id": "b71cbdea6ddb4bc8",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+     "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+     "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+     "published": "2026-12-13T18:46:34+00:00",
+     "author": "Connie Loizos",
+     "meta": {},
+     "score": 0.5497,
+     "interest": "Big Tech",
+     "fit": 48
+    },
+    {
+     "id": "ac12267676c52e6a",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Justice made more music for GTA VI than the rest of their albums combined",
+     "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+     "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down…",
+     "published": "2026-12-13T19:43:13+00:00",
+     "author": "Terrence O’Brien",
+     "meta": {},
+     "score": 0.5245,
+     "interest": "Big Tech",
+     "fit": 35
+    },
+    {
+     "id": "5e101aae2f6107e7",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Boox’s Picco takes the tiny e-reader crown",
+     "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+     "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with Xteink’s e-readers by trading Android for simplified…",
+     "published": "2026-12-13T15:00:00+00:00",
+     "author": "Andrew Liszewski",
+     "meta": {},
+     "score": 0.5013,
+     "interest": "Big Tech",
+     "fit": 23
+    },
+    {
+     "id": "d304641fb8fd033e",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Why I’m returning the hottest cameras of the year",
+     "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+     "summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd never gotten any decent video in this room…",
+     "published": "2026-12-13T14:00:00+00:00",
+     "author": "Sean Hollister",
+     "meta": {},
+     "score": 0.5013,
+     "interest": "Computer Vision",
+     "fit": 23
+    },
+    {
+     "id": "4f4acda68b764fe2",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Sega wants players to vote on what franchise to bring back in 2027",
+     "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+     "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its…",
+     "published": "2026-12-13T15:28:44+00:00",
+     "author": "Terrence O’Brien",
+     "meta": {},
+     "score": 0.4852,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "9759d9cc14defc15",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+     "url": "https://gravitylinux.org/blog/m4-release/",
+     "summary": "",
+     "published": "2026-12-13T19:39:58+00:00",
+     "author": "ADevWithAnIdea",
+     "meta": {
+      "points": 356,
+      "comments": 162,
+      "discuss": "https://news.ycombinator.com/item?id=50880229",
+      "domain": "gravitylinux.org"
+     },
+     "score": 0.6053,
+     "interest": "ML Engineering",
+     "fit": 76
+    },
+    {
+     "id": "126e402efaf2dd68",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "A 1.1T-parameter Frontier model on a $499 laptop offline",
+     "url": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
+     "summary": "",
+     "published": "2026-12-12T18:44:52+00:00",
+     "author": "ruckfool",
+     "meta": {
+      "points": 82,
+      "comments": 24,
+      "discuss": "https://news.ycombinator.com/item?id=50868221",
+      "domain": "burrittcenter.com"
+     },
+     "score": 0.5867,
+     "interest": "ML Engineering",
+     "fit": 66
+    },
+    {
+     "id": "150100d4728ebb5c",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Oxford Handbooks",
+     "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+     "summary": "",
+     "published": "2026-12-13T06:54:47+00:00",
+     "author": "vismit2000",
+     "meta": {
+      "points": 86,
+      "comments": 54,
+      "discuss": "https://news.ycombinator.com/item?id=50873458",
+      "domain": "global.oup.com"
+     },
+     "score": 0.5855,
+     "interest": "LLMs & NLP",
+     "fit": 66
+    },
+    {
+     "id": "0da6440a8242e14f",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "AI is writing the equivalent of the public internet every 15 days",
+     "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+     "summary": "",
+     "published": "2026-12-13T19:06:06+00:00",
+     "author": "theanonymousone",
+     "meta": {
+      "points": 341,
+      "comments": 229,
+      "discuss": "https://news.ycombinator.com/item?id=50879862",
+      "domain": "sid.ai"
+     },
+     "score": 0.5822,
+     "interest": "Big Tech",
+     "fit": 64
+    },
+    {
+     "id": "7eafee066e741743",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+     "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+     "summary": "",
+     "published": "2026-12-13T14:26:20+00:00",
+     "author": "thepirateface",
+     "meta": {
+      "points": 252,
+      "comments": 40,
+      "discuss": "https://news.ycombinator.com/item?id=50876782",
+      "domain": "github.com"
+     },
+     "score": 0.5771,
+     "interest": "ML Engineering",
+     "fit": 61
+    },
+    {
+     "id": "f9cfbb7fa382af51",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: What are you working on? (December 2026)",
+     "url": "https://news.ycombinator.com/item?id=50880426",
+     "summary": "What are you working on? What have you been curious about lately?",
+     "published": "2026-12-13T19:58:37+00:00",
+     "author": "david927",
+     "meta": {
+      "points": 154,
+      "comments": 537,
+      "discuss": "https://news.ycombinator.com/item?id=50880426",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5408,
+     "interest": "Big Tech",
+     "fit": 43
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "66fde4b7bdf8d968",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+     "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+     "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML…",
+     "published": "2026-12-13T23:45:15+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5421,
+     "interest": "Computer Vision",
+     "fit": 44
+    }
+   ]
+  }
+ ]
+}
