@@ -1,0 +1,995 @@
+{
+ "id": "2026-12-15-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-16T07:00:00+05:30",
+ "stars": [
+  [
+   193.1,
+   -22.4,
+   0.56,
+   0.5
+  ],
+  [
+   398.3,
+   23.3,
+   1.24,
+   0.56
+  ],
+  [
+   441.7,
+   7.5,
+   1.06,
+   0.38
+  ],
+  [
+   158.4,
+   95.7,
+   1.08,
+   0.59
+  ],
+  [
+   708.0,
+   -48.8,
+   0.63,
+   0.73
+  ],
+  [
+   158.5,
+   -57.1,
+   1.26,
+   0.32
+  ],
+  [
+   270.1,
+   49.4,
+   0.57,
+   0.45
+  ],
+  [
+   680.4,
+   -3.8,
+   1.29,
+   0.7
+  ],
+  [
+   627.8,
+   52.6,
+   0.81,
+   0.6
+  ],
+  [
+   670.7,
+   -15.2,
+   0.8,
+   0.78
+  ],
+  [
+   790.6,
+   18.7,
+   0.57,
+   0.78
+  ],
+  [
+   145.1,
+   8.8,
+   0.74,
+   0.6
+  ],
+  [
+   266.3,
+   46.0,
+   0.7,
+   0.53
+  ],
+  [
+   -10.1,
+   -47.1,
+   0.96,
+   0.69
+  ],
+  [
+   649.7,
+   24.7,
+   0.71,
+   0.48
+  ],
+  [
+   412.4,
+   43.9,
+   0.96,
+   0.32
+  ],
+  [
+   797.4,
+   91.3,
+   0.94,
+   0.48
+  ],
+  [
+   623.0,
+   39.9,
+   1.01,
+   0.35
+  ],
+  [
+   502.0,
+   24.3,
+   0.69,
+   0.68
+  ],
+  [
+   578.2,
+   2.5,
+   0.7,
+   0.29
+  ],
+  [
+   -52.8,
+   -37.3,
+   0.87,
+   0.33
+  ],
+  [
+   520.0,
+   -40.2,
+   0.86,
+   0.34
+  ],
+  [
+   762.7,
+   -16.9,
+   1.23,
+   0.78
+  ],
+  [
+   652.9,
+   35.9,
+   0.97,
+   0.5
+  ],
+  [
+   -27.7,
+   58.0,
+   1.25,
+   0.57
+  ],
+  [
+   114.1,
+   98.9,
+   1.16,
+   0.5
+  ],
+  [
+   440.5,
+   28.2,
+   1.0,
+   0.64
+  ],
+  [
+   -51.2,
+   -40.0,
+   1.08,
+   0.76
+  ],
+  [
+   278.5,
+   23.1,
+   0.67,
+   0.6
+  ],
+  [
+   154.7,
+   55.0,
+   1.28,
+   0.39
+  ],
+  [
+   678.6,
+   58.1,
+   0.93,
+   0.39
+  ],
+  [
+   12.3,
+   -12.3,
+   1.02,
+   0.57
+  ],
+  [
+   516.5,
+   -52.2,
+   0.85,
+   0.77
+  ],
+  [
+   145.9,
+   -16.5,
+   1.1,
+   0.75
+  ],
+  [
+   146.8,
+   -47.4,
+   1.21,
+   0.79
+  ],
+  [
+   269.4,
+   56.1,
+   1.12,
+   0.71
+  ],
+  [
+   638.0,
+   73.8,
+   0.55,
+   0.3
+  ],
+  [
+   449.1,
+   26.1,
+   0.59,
+   0.36
+  ],
+  [
+   369.3,
+   2.9,
+   0.67,
+   0.48
+  ],
+  [
+   -130.4,
+   9.8,
+   1.15,
+   0.29
+  ],
+  [
+   13.7,
+   61.8,
+   1.17,
+   0.63
+  ],
+  [
+   751.1,
+   5.1,
+   0.9,
+   0.27
+  ],
+  [
+   483.1,
+   70.9,
+   1.27,
+   0.66
+  ],
+  [
+   341.7,
+   4.4,
+   0.86,
+   0.41
+  ],
+  [
+   137.9,
+   -16.6,
+   1.21,
+   0.4
+  ],
+  [
+   390.7,
+   26.0,
+   0.58,
+   0.29
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-15T19:01:38.881194+05:30",
+ "weekday": "Tuesday",
+ "date": "15 December 2026",
+ "time": "19:01",
+ "next": "tomorrow at 07:00",
+ "fetched": 732,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (62)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "6e79e7a70385a412",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "GLOBALVQA: Benchmarking Global Visual and Textual Perception in Vision-Language Models",
+   "url": "https://arxiv.org/abs/2612.22627",
+   "summary": "Vision-Language Models (VLMs) are now ubiquitous for visual and textual understanding, while almost every VLM derives the encoding of both modalities from Vision Transformer (ViT) and its variants. These architectures encode visual features locally as patches, inspired by tokens for textual data…",
+   "published": "2026-12-14T16:28:31+00:00",
+   "author": "Erfan Nourbakhsh et al.",
+   "meta": {
+    "cats": [
+     "cs.CV",
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.22627"
+   },
+   "score": 0.7321,
+   "interest": "Computer Vision",
+   "fit": 100
+  },
+  {
+   "id": "b28967844d3c3b51",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Scene by Scene: A Dataset and Novel Multimodal Models for Movie Scene Segmentation",
+   "url": "https://arxiv.org/abs/2612.22523",
+   "summary": "Scene segmentation, the task of partitioning a movie into coherent narrative units, is an important step in film analysis and benefits various downstream tasks. However, existing datasets for training and evaluating scene segmentation are limited in scale and often contain noisy annotations that…",
+   "published": "2026-12-14T15:40:30+00:00",
+   "author": "Manshika Charvi Bissessur et al.",
+   "meta": {
+    "cats": [
+     "cs.CV"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.22523"
+   },
+   "score": 0.7317,
+   "interest": "Computer Vision",
+   "fit": 100
+  },
+  {
+   "id": "b80d4953d23ae683",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "IdentityCop/car-negotiation-skill",
+   "url": "https://github.com/IdentityCop/car-negotiation-skill",
+   "summary": "",
+   "published": "2026-12-15T00:43:49+00:00",
+   "author": "IdentityCop",
+   "meta": {
+    "stars": 333,
+    "lang": "",
+    "topics": []
+   },
+   "score": 0.6117,
+   "interest": "LLMs & NLP",
+   "fit": 68
+  },
+  {
+   "id": "e4caec4e2773f9af",
+   "source": "The Verge",
+   "section": "news",
+   "title": "In 2026, AI entertainment was still too sloppy for its own good",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+   "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is…",
+   "published": "2026-12-15T12:00:00+00:00",
+   "author": "Charles Pulliam-Moore",
+   "meta": {},
+   "score": 0.6051,
+   "interest": "Big Tech",
+   "fit": 67
+  },
+  {
+   "id": "6f3396ec32a4d5f0",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+   "url": "https://twitter.com/paulg/status/2132515722815316160",
+   "summary": "",
+   "published": "2026-12-14T18:25:33+00:00",
+   "author": "ilamont",
+   "meta": {
+    "points": 229,
+    "comments": 331,
+    "discuss": "https://news.ycombinator.com/item?id=50894420",
+    "domain": "twitter.com"
+   },
+   "score": 0.5967,
+   "interest": "Big Tech",
+   "fit": 65
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "214c35e5c10a0ffe",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution",
+     "url": "https://arxiv.org/abs/2612.22756",
+     "summary": "LLM agents discover tools in large catalogs such as Model Context Protocol (MCP) servers and Agent Skills, where the capabilities needed for execution may be semantically distant from the task description. We study active tool discovery as an acquisition-control problem, separating which capability…",
+     "published": "2026-12-14T17:31:57+00:00",
+     "author": "Mohammad Asadolahi et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.22756"
+     },
+     "score": 0.7304,
+     "interest": "LLMs & NLP",
+     "fit": 100
+    },
+    {
+     "id": "5eab6bbb06843ab7",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "MIND: A Naturalistic Corpus of Longitudinal Dialogues for Mental State Inference about Non-Ideal Agents",
+     "url": "https://arxiv.org/abs/2612.22303",
+     "summary": "As interactions between humans and large language models (LLMs) expand into domains like mental health support, accurately modeling human minds becomes essential. However, existing LLM benchmarks reward consistent and normative answers. Optimizing for these pulls models' assumptions toward rational…",
+     "published": "2026-12-14T14:04:52+00:00",
+     "author": "Ziyi Zhu et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.22303"
+     },
+     "score": 0.7205,
+     "interest": "LLMs & NLP",
+     "fit": 97
+    },
+    {
+     "id": "a116dbd98f1abb9e",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Hierarchical LLM-as-a-Judge for Enterprise Model Governance: Risk-Aware ML Release Decisions through Context Engineering",
+     "url": "https://arxiv.org/abs/2612.22542",
+     "summary": "Enterprise machine learning (ML) governance requires interpreting thousands of monitoring signals to assess release readiness. Although metric generation is increasingly automated, evidence interpretation, diagnosis, and release decisions remain largely dependent on human expertise. We present a…",
+     "published": "2026-12-14T15:47:37+00:00",
+     "author": "Sumit Wadhwa et al.",
+     "meta": {
+      "cats": [
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.22542"
+     },
+     "score": 0.7081,
+     "interest": "ML Engineering",
+     "fit": 94
+    },
+    {
+     "id": "638855c1abd9c215",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Cross-Lingual Equity in LLM Phonological Competence: G2P and IPA Comprehension",
+     "url": "https://arxiv.org/abs/2612.22457",
+     "summary": "How equitably do large language models (LLMs) produce and interpret phonological representations across languages? We evaluate nine LLMs on grapheme-to-phoneme conversion (G2P) in 108 languages. In 60 of these languages, six models also answer matched reading comprehension questions. Each item…",
+     "published": "2026-12-14T15:16:30+00:00",
+     "author": "Qi Li et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.22457"
+     },
+     "score": 0.6995,
+     "interest": "LLMs & NLP",
+     "fit": 91
+    },
+    {
+     "id": "9e80507f496d199f",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Evaluating and Improving Search Relevance in Two-sided Marketplaces with Human-Aligned Multimodal LLMs",
+     "url": "https://arxiv.org/abs/2612.22527",
+     "summary": "Search relevance in large e-commerce marketplaces is difficult to optimize using engagement signals alone: clicks and purchases are sparse, delayed, and biased toward popular or highly exposed items, while semantic relevance is often subjective and multimodal. We present an end-to-end…",
+     "published": "2026-12-14T15:42:08+00:00",
+     "author": "David Blincoe et al.",
+     "meta": {
+      "cats": [
+       "cs.IR",
+       "cs.AI",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.22527"
+     },
+     "score": 0.6913,
+     "interest": "LLMs & NLP",
+     "fit": 89
+    },
+    {
+     "id": "01753eaa6bba33ff",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Make blind image quality assessment versatile via learning text-general prompts and dataset-specific prototypes",
+     "url": "https://arxiv.org/abs/2612.22295",
+     "summary": "To advance versatile Blind Image Quality Assessment (BIQA) methods, researchers strive to emulate the perception mechanisms of the Human Visual System (HVS). Recent learning-based BIQA approaches use pre-trained vision-language models, like CLIP, employing their visual and text encoders to extract…",
+     "published": "2026-12-14T14:00:47+00:00",
+     "author": "Hui Wang et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.MM"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.22295"
+     },
+     "score": 0.6875,
+     "interest": "Computer Vision",
+     "fit": 88
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "fabc7d36dd96e54e",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. — ai-agent, claude, computer-use, gemini, llm, macos",
+     "published": "2026-12-15T00:03:35+00:00",
+     "author": "walidboulanouar",
+     "meta": {
+      "stars": 2402,
+      "lang": "Python",
+      "topics": [
+       "ai-agent",
+       "claude",
+       "computer-use",
+       "gemini"
+      ]
+     },
+     "score": 0.5944,
+     "interest": "ML Engineering",
+     "fit": 64
+    },
+    {
+     "id": "75a28b2ae0af5be6",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "saadkamal/opensky",
+     "url": "https://github.com/saadkamal/opensky",
+     "summary": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex. — chatgpt, codex, computer-use, desktop-agent, desktop-automation, electron",
+     "published": "2026-12-14T22:23:08+00:00",
+     "author": "saadkamal",
+     "meta": {
+      "stars": 409,
+      "lang": "JavaScript",
+      "topics": [
+       "chatgpt",
+       "codex",
+       "computer-use",
+       "desktop-agent"
+      ]
+     },
+     "score": 0.5905,
+     "interest": "ML Engineering",
+     "fit": 63
+    },
+    {
+     "id": "7a04d45dcf5e02b9",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "bharinosha/portfolio-analysis",
+     "url": "https://github.com/bharinosha/portfolio-analysis",
+     "summary": "Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, Monte Carlo, risk parity and rebalancing. CLI + Python, live Yahoo Finance prices, no API key. —…",
+     "published": "2026-12-13T23:27:31+00:00",
+     "author": "bharinosha",
+     "meta": {
+      "stars": 482,
+      "lang": "Python",
+      "topics": [
+       "asset-allocation",
+       "efficient-frontier",
+       "finance",
+       "financial-analysis"
+      ]
+     },
+     "score": 0.5867,
+     "interest": "ML Engineering",
+     "fit": 62
+    },
+    {
+     "id": "0d34ab7609380462",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "RitOnchain/awesome-free-fable",
+     "url": "https://github.com/RitOnchain/awesome-free-fable",
+     "summary": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key. — open-source-ai",
+     "published": "2026-12-14T10:48:45+00:00",
+     "author": "RitOnchain",
+     "meta": {
+      "stars": 367,
+      "lang": "Python",
+      "topics": [
+       "open-source-ai"
+      ]
+     },
+     "score": 0.5781,
+     "interest": "LLMs & NLP",
+     "fit": 60
+    },
+    {
+     "id": "d4d3b1cb7122b467",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "vanwayplus/open_solved_jepa",
+     "url": "https://github.com/vanwayplus/open_solved_jepa",
+     "summary": "",
+     "published": "2026-12-14T12:38:15+00:00",
+     "author": "vanwayplus",
+     "meta": {
+      "stars": 418,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5237,
+     "interest": "LLMs & NLP",
+     "fit": 45
+    },
+    {
+     "id": "0345c864d45b648d",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "ds-kimi/keytremor",
+     "url": "https://github.com/ds-kimi/keytremor",
+     "summary": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses. — accelerometer, apple-silicon, gyroscope, keystroke-inference, macbook, machine-learning",
+     "published": "2026-12-14T05:09:41+00:00",
+     "author": "ds-kimi",
+     "meta": {
+      "stars": 358,
+      "lang": "Python",
+      "topics": [
+       "accelerometer",
+       "apple-silicon",
+       "gyroscope",
+       "keystroke-inference"
+      ]
+     },
+     "score": 0.5216,
+     "interest": "Computer Vision",
+     "fit": 45
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "9dcaa93dc5f86a67",
+     "source": "MIT Tech Review",
+     "section": "news",
+     "title": "AI taught robots to think. Now they need to learn to move.",
+     "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+     "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the…",
+     "published": "2026-12-15T08:24:23+00:00",
+     "author": "Pulkit Agrawal",
+     "meta": {},
+     "score": 0.5906,
+     "interest": "LLMs & NLP",
+     "fit": 63
+    },
+    {
+     "id": "14b05d2c95c1dcef",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+     "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+     "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other…",
+     "published": "2026-12-15T11:30:59+00:00",
+     "author": "Jess Weatherbed",
+     "meta": {},
+     "score": 0.5726,
+     "interest": "Computer Vision",
+     "fit": 58
+    },
+    {
+     "id": "6f56b4eda0e345d9",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+     "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+     "published": "2026-12-14T19:38:11+00:00",
+     "author": "Tim Fernholz",
+     "meta": {},
+     "score": 0.5525,
+     "interest": "Big Tech",
+     "fit": 53
+    },
+    {
+     "id": "e82c7d4e2104ce23",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+     "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+     "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+     "published": "2026-12-15T01:06:42+00:00",
+     "author": "Julie Bort",
+     "meta": {},
+     "score": 0.5512,
+     "interest": "Big Tech",
+     "fit": 53
+    },
+    {
+     "id": "aa0e9da994bc87aa",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
+     "url": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
+     "summary": "Previously only available to consumers on pricey tablets and big digital posters, E Ink's Spectra 6 display technology, which is better at reproducing colors than the screens used in e-readers like the Amazon Kindle Colorsoft, is finally becoming more accessible. Insta360's new…",
+     "published": "2026-12-15T12:00:00+00:00",
+     "author": "Andrew Liszewski",
+     "meta": {},
+     "score": 0.5428,
+     "interest": "Big Tech",
+     "fit": 50
+    },
+    {
+     "id": "2f8d9ab493109b35",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+     "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+     "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+     "published": "2026-12-15T12:00:00+00:00",
+     "author": "Tim De Chant",
+     "meta": {},
+     "score": 0.5417,
+     "interest": "ML Engineering",
+     "fit": 50
+    },
+    {
+     "id": "8848488309aebabf",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+     "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+     "summary": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
+     "published": "2026-12-14T16:38:52+00:00",
+     "author": "Zack Whittaker",
+     "meta": {},
+     "score": 0.5383,
+     "interest": "Big Tech",
+     "fit": 49
+    },
+    {
+     "id": "d9297946ce3777b8",
+     "source": "The Verge",
+     "section": "news",
+     "title": "One label is about to change how you shop online",
+     "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+     "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change…",
+     "published": "2026-12-14T19:41:50+00:00",
+     "author": "Sean Hollister",
+     "meta": {},
+     "score": 0.5244,
+     "interest": "Big Tech",
+     "fit": 46
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "49836878ac799608",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "LLM Memory Calculator",
+     "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+     "summary": "",
+     "published": "2026-12-14T16:01:18+00:00",
+     "author": "sonabinu",
+     "meta": {
+      "points": 132,
+      "comments": 24,
+      "discuss": "https://news.ycombinator.com/item?id=50891904",
+      "domain": "sebastianraschka.com"
+     },
+     "score": 0.591,
+     "interest": "LLMs & NLP",
+     "fit": 63
+    },
+    {
+     "id": "51056dcfcf54a955",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Principles of Loop Engineering",
+     "url": "https://jonathannen.com/principles-of-loop-engineering/",
+     "summary": "",
+     "published": "2026-12-15T11:35:41+00:00",
+     "author": "goatley",
+     "meta": {
+      "points": 115,
+      "comments": 55,
+      "discuss": "https://news.ycombinator.com/item?id=50903585",
+      "domain": "jonathannen.com"
+     },
+     "score": 0.5901,
+     "interest": "ML Engineering",
+     "fit": 63
+    },
+    {
+     "id": "da051b1c7f4188f2",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Haiku Activity and Contract Report, November 2026",
+     "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+     "summary": "",
+     "published": "2026-12-15T01:41:33+00:00",
+     "author": "renehsz",
+     "meta": {
+      "points": 92,
+      "comments": 43,
+      "discuss": "https://news.ycombinator.com/item?id=50899849",
+      "domain": "haiku-os.org"
+     },
+     "score": 0.5847,
+     "interest": "Big Tech",
+     "fit": 61
+    },
+    {
+     "id": "e4e14669fa09ee77",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Beal's Conjecture Solved [pdf]",
+     "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+     "summary": "",
+     "published": "2026-12-15T08:37:12+00:00",
+     "author": "bananaflag",
+     "meta": {
+      "points": 89,
+      "comments": 69,
+      "discuss": "https://news.ycombinator.com/item?id=50902382",
+      "domain": "github.com"
+     },
+     "score": 0.5488,
+     "interest": "LLMs & NLP",
+     "fit": 52
+    },
+    {
+     "id": "1b4ec16658ad9352",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Brazil's Nubank will provide an MCP server for AI agents",
+     "url": "https://nu-mcp.nubank.com.br/?lang=en",
+     "summary": "",
+     "published": "2026-12-15T01:24:02+00:00",
+     "author": "vilasa",
+     "meta": {
+      "points": 98,
+      "comments": 38,
+      "discuss": "https://news.ycombinator.com/item?id=50899739",
+      "domain": "nu-mcp.nubank.com.br"
+     },
+     "score": 0.5377,
+     "interest": "ML Engineering",
+     "fit": 49
+    },
+    {
+     "id": "2949f964c2d0a2d8",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Gemini Agent",
+     "url": "https://gemini.google/overview/agent/",
+     "summary": "",
+     "published": "2026-12-14T17:12:31+00:00",
+     "author": "asdfologist",
+     "meta": {
+      "points": 574,
+      "comments": 274,
+      "discuss": "https://news.ycombinator.com/item?id=50893169",
+      "domain": "gemini.google"
+     },
+     "score": 0.5265,
+     "interest": "LLMs & NLP",
+     "fit": 46
+    },
+    {
+     "id": "283edaf2a96a88e8",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Recalculating How We Use WebAssembly",
+     "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+     "summary": "",
+     "published": "2026-12-14T15:39:14+00:00",
+     "author": "magoghm",
+     "meta": {
+      "points": 120,
+      "comments": 56,
+      "discuss": "https://news.ycombinator.com/item?id=50891531",
+      "domain": "sarah.dev"
+     },
+     "score": 0.5244,
+     "interest": "LLMs & NLP",
+     "fit": 46
+    }
+   ]
+  },
+  {
+   "key": "videos",
+   "label": "Videos",
+   "items": [
+    {
+     "id": "3e2f1dc353c31b5f",
+     "source": "Two Minute Papers",
+     "section": "videos",
+     "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+     "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+     "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers GPT 6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astra https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf Sources…",
+     "published": "2026-12-15T12:39:27+00:00",
+     "author": "Two Minute Papers",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/OvlxQGTuwow/mqdefault.jpg"
+     },
+     "score": 0.5931,
+     "interest": "ML Engineering",
+     "fit": 64
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "30a3f80ddde1d592",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+     "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+     "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+     "published": "2026-12-14T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5447,
+     "interest": "LLMs & NLP",
+     "fit": 51
+    },
+    {
+     "id": "e62c15f63e7313e5",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Is insurance the answer?",
+     "url": "https://openai.com/index/is-insurance-the-answer",
+     "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+     "published": "2026-12-14T18:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5336,
+     "interest": "LLMs & NLP",
+     "fit": 48
+    },
+    {
+     "id": "522003f8ba0e0ca5",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "sqlite-utils 4.4",
+     "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+     "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by…",
+     "published": "2026-12-14T22:41:58+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4561,
+     "interest": "LLMs & NLP",
+     "fit": 28
+    },
+    {
+     "id": "062f3065d72656aa",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Unpatched critical vulnerabilities in orjson",
+     "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+     "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case…",
+     "published": "2026-12-11T08:30:19+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4078,
+     "interest": "LLMs & NLP",
+     "fit": 15
+    }
+   ]
+  }
+ ]
+}
