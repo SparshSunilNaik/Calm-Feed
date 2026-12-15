@@ -1,0 +1,882 @@
+{
+ "id": "2026-12-15-am",
+ "sun_t": 0.104,
+ "sun_x": 53.8,
+ "sun_y": 84.6,
+ "next_iso": "2026-12-15T19:00:00+05:30",
+ "stars": [
+  [
+   359.8,
+   -16.2,
+   0.75,
+   0.37
+  ],
+  [
+   -65.0,
+   4.2,
+   0.93,
+   0.71
+  ],
+  [
+   -34.1,
+   96.4,
+   0.99,
+   0.41
+  ],
+  [
+   -129.0,
+   20.6,
+   0.75,
+   0.54
+  ],
+  [
+   610.7,
+   -15.1,
+   0.78,
+   0.44
+  ],
+  [
+   -119.0,
+   86.0,
+   0.87,
+   0.8
+  ],
+  [
+   684.6,
+   -33.6,
+   0.8,
+   0.52
+  ],
+  [
+   128.9,
+   -32.5,
+   1.06,
+   0.35
+  ],
+  [
+   547.9,
+   56.3,
+   0.9,
+   0.45
+  ],
+  [
+   -186.6,
+   -1.5,
+   0.77,
+   0.45
+  ],
+  [
+   111.6,
+   -0.8,
+   0.88,
+   0.56
+  ],
+  [
+   369.6,
+   19.7,
+   1.07,
+   0.56
+  ],
+  [
+   602.9,
+   62.6,
+   1.13,
+   0.38
+  ],
+  [
+   272.6,
+   51.1,
+   1.06,
+   0.39
+  ],
+  [
+   -84.5,
+   -16.5,
+   0.94,
+   0.62
+  ],
+  [
+   628.5,
+   50.8,
+   1.17,
+   0.72
+  ],
+  [
+   71.9,
+   -57.2,
+   1.15,
+   0.43
+  ],
+  [
+   29.0,
+   -9.1,
+   0.87,
+   0.77
+  ],
+  [
+   626.1,
+   22.0,
+   0.64,
+   0.48
+  ],
+  [
+   222.7,
+   -24.0,
+   1.13,
+   0.31
+  ],
+  [
+   785.0,
+   -51.1,
+   0.59,
+   0.39
+  ],
+  [
+   755.9,
+   -7.9,
+   0.62,
+   0.67
+  ],
+  [
+   727.6,
+   46.3,
+   1.18,
+   0.49
+  ],
+  [
+   647.2,
+   -38.3,
+   0.77,
+   0.43
+  ],
+  [
+   628.5,
+   -52.0,
+   1.09,
+   0.66
+  ],
+  [
+   96.1,
+   15.3,
+   0.66,
+   0.45
+  ],
+  [
+   192.8,
+   87.4,
+   0.99,
+   0.62
+  ],
+  [
+   244.1,
+   81.7,
+   1.17,
+   0.7
+  ],
+  [
+   175.7,
+   8.7,
+   0.7,
+   0.65
+  ],
+  [
+   505.0,
+   80.0,
+   1.2,
+   0.78
+  ],
+  [
+   313.7,
+   -49.3,
+   0.91,
+   0.38
+  ],
+  [
+   57.3,
+   1.7,
+   0.96,
+   0.42
+  ],
+  [
+   -121.3,
+   87.7,
+   0.57,
+   0.35
+  ],
+  [
+   86.0,
+   -51.4,
+   1.23,
+   0.48
+  ],
+  [
+   103.0,
+   -47.2,
+   0.59,
+   0.63
+  ],
+  [
+   435.4,
+   100.9,
+   1.14,
+   0.31
+  ],
+  [
+   666.3,
+   106.3,
+   0.67,
+   0.42
+  ],
+  [
+   -25.9,
+   -6.1,
+   1.3,
+   0.26
+  ],
+  [
+   700.6,
+   31.8,
+   0.78,
+   0.37
+  ],
+  [
+   549.4,
+   -39.1,
+   1.02,
+   0.43
+  ],
+  [
+   756.7,
+   -18.7,
+   1.16,
+   0.47
+  ],
+  [
+   632.4,
+   -0.0,
+   1.0,
+   0.72
+  ],
+  [
+   -28.0,
+   -20.1,
+   1.06,
+   0.69
+  ],
+  [
+   507.4,
+   93.0,
+   0.79,
+   0.51
+  ],
+  [
+   162.7,
+   57.8,
+   0.57,
+   0.62
+  ],
+  [
+   632.6,
+   -57.9,
+   0.96,
+   0.48
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-15T07:15:10.734879+05:30",
+ "weekday": "Tuesday",
+ "date": "15 December 2026",
+ "time": "07:15",
+ "next": "today at 19:00",
+ "fetched": 736,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (66)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "55c27695dc40ad58",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Show HN: Grad – open-source post-training stack for developers",
+   "url": "https://github.com/gradiated/grad",
+   "summary": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing…",
+   "published": "2026-12-14T17:25:06+00:00",
+   "author": "james_impliu",
+   "meta": {
+    "points": 157,
+    "comments": 16,
+    "discuss": "https://news.ycombinator.com/item?id=50893397",
+    "domain": "github.com"
+   },
+   "score": 0.6992,
+   "interest": "ML Engineering",
+   "fit": 100
+  },
+  {
+   "id": "cc58baf2aee77f93",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "How AI is impacting Math 55 at Harvard",
+   "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+   "summary": "https://archive.is/pTXxN",
+   "published": "2026-12-14T06:52:28+00:00",
+   "author": "jeffhwang",
+   "meta": {
+    "points": 83,
+    "comments": 94,
+    "discuss": "https://news.ycombinator.com/item?id=50886353",
+    "domain": "wsj.com"
+   },
+   "score": 0.6423,
+   "interest": "ML Engineering",
+   "fit": 77
+  },
+  {
+   "id": "dcb61a8d7afbd9f5",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "future-agi/omega",
+   "url": "https://github.com/future-agi/omega",
+   "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) — agent-framework, ai-agents, autonomous-agents, mcp, multi-agent, open-source",
+   "published": "2026-12-10T07:24:56+00:00",
+   "author": "future-agi",
+   "meta": {
+    "stars": 368,
+    "lang": "TypeScript",
+    "topics": [
+     "agent-framework",
+     "ai-agents",
+     "autonomous-agents",
+     "mcp"
+    ]
+   },
+   "score": 0.6421,
+   "interest": "ML Engineering",
+   "fit": 77
+  },
+  {
+   "id": "1f266bff28903e1a",
+   "source": "Simon Willison",
+   "section": "blogs",
+   "title": "Quoting Sarah Drasner",
+   "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+   "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building…",
+   "published": "2026-12-14T23:01:10+00:00",
+   "author": "",
+   "meta": {},
+   "score": 0.6348,
+   "interest": "ML Engineering",
+   "fit": 74
+  },
+  {
+   "id": "30d64fd140a851e7",
+   "source": "OpenAI",
+   "section": "blogs",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "published": "2026-12-14T12:00:00+00:00",
+   "author": "",
+   "meta": {},
+   "score": 0.6242,
+   "interest": "LLMs & NLP",
+   "fit": 70
+  }
+ ],
+ "sections": [
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "f58a5da1fd3ddd08",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "flowith-ai/awesome-gpt-6.3-astra",
+     "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+     "summary": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill. — agent-skills, ai-video, awesome, awesome-list, blender, code-video",
+     "published": "2026-12-12T02:31:50+00:00",
+     "author": "flowith-ai",
+     "meta": {
+      "stars": 304,
+      "lang": "JavaScript",
+      "topics": [
+       "agent-skills",
+       "ai-video",
+       "awesome",
+       "awesome-list"
+      ]
+     },
+     "score": 0.5761,
+     "interest": "Computer Vision",
+     "fit": 51
+    },
+    {
+     "id": "37f3f58e8edcf2c6",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "portable-markdown/pmd-rs",
+     "url": "https://github.com/portable-markdown/pmd-rs",
+     "summary": "The reference implementation of Portable Markdown (PMD) in Rust",
+     "published": "2026-12-11T18:45:28+00:00",
+     "author": "portable-markdown",
+     "meta": {
+      "stars": 359,
+      "lang": "Rust",
+      "topics": []
+     },
+     "score": 0.5555,
+     "interest": "LLMs & NLP",
+     "fit": 43
+    },
+    {
+     "id": "6afcbcde77f91e52",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "VGLALALA/vodka-rdna",
+     "url": "https://github.com/VGLALALA/vodka-rdna",
+     "summary": "VODKA, the Xbox Series compatibility layer, made to run on AMD Radeon cards. A fork of skuza-oss/vodka; early, tested on an RX 7900 XTX.",
+     "published": "2026-12-11T18:28:51+00:00",
+     "author": "VGLALALA",
+     "meta": {
+      "stars": 320,
+      "lang": "Rust",
+      "topics": []
+     },
+     "score": 0.5245,
+     "interest": "ML Engineering",
+     "fit": 31
+    },
+    {
+     "id": "d829e8c312281c3e",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "z1k1z/school-widget",
+     "url": "https://github.com/z1k1z/school-widget",
+     "summary": "lotjason — расписание уроков на iPhone. Виджет для Scriptable: кабинет, таймер до звонка и следующий урок. Установка и инструкция — в README. — ios-widget, iphone, lotjason, school-schedule, scriptable",
+     "published": "2026-12-12T18:37:12+00:00",
+     "author": "z1k1z",
+     "meta": {
+      "stars": 290,
+      "lang": "JavaScript",
+      "topics": [
+       "ios-widget",
+       "iphone",
+       "lotjason",
+       "school-schedule"
+      ]
+     },
+     "score": 0.5014,
+     "interest": "LLMs & NLP",
+     "fit": 22
+    },
+    {
+     "id": "e88e286d9496e2ab",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "glycanprenac1987/dota-2-lanecall-overlay",
+     "url": "https://github.com/glycanprenac1987/dota-2-lanecall-overlay",
+     "summary": "Timer overlay for Dota 2: rune, stack, Roshan, Aegis, Tormentor and glyph timers with voice calls, plus draft and item hints. Official game feed, Windows. — aegis-timer, dota-2, dota-2-counter-picker, dota-2-overlay, dota-2-timer, dota-2-tool",
+     "published": "2026-12-09T19:38:00+00:00",
+     "author": "glycanprenac1987",
+     "meta": {
+      "stars": 289,
+      "lang": "",
+      "topics": [
+       "aegis-timer",
+       "dota-2",
+       "dota-2-counter-picker",
+       "dota-2-overlay"
+      ]
+     },
+     "score": 0.4989,
+     "interest": "LLMs & NLP",
+     "fit": 21
+    },
+    {
+     "id": "bd3129f2d0222d94",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "sahib453/WinMac",
+     "url": "https://github.com/sahib453/WinMac",
+     "summary": "Run an Xbox Series title you own on Apple Silicon Macs: native Metal backend, CrossOver Wine, Rosetta 2",
+     "published": "2026-12-09T17:22:00+00:00",
+     "author": "sahib453",
+     "meta": {
+      "stars": 361,
+      "lang": "HLSL",
+      "topics": []
+     },
+     "score": 0.4963,
+     "interest": "Big Tech",
+     "fit": 19
+    },
+    {
+     "id": "54115145c5b3742e",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "taiparcufel1972/dota-2-wardcall-overlay",
+     "url": "https://github.com/taiparcufel1972/dota-2-wardcall-overlay",
+     "summary": "Real-time timer overlay for Dota 2: rune, lotus, stack, Roshan and Aegis timers with spoken calls, a draft helper and item and skill hints. Windows. — dota-2, dota-2-draft, dota-2-overlay, dota-2-timer, dota-2-tool, dota2",
+     "published": "2026-12-09T19:15:13+00:00",
+     "author": "taiparcufel1972",
+     "meta": {
+      "stars": 287,
+      "lang": "",
+      "topics": [
+       "dota-2",
+       "dota-2-draft",
+       "dota-2-overlay",
+       "dota-2-timer"
+      ]
+     },
+     "score": 0.4949,
+     "interest": "LLMs & NLP",
+     "fit": 19
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "890df5a951a579c5",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+     "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+     "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+     "published": "2026-12-15T00:46:47+00:00",
+     "author": "Julie Bort",
+     "meta": {},
+     "score": 0.6135,
+     "interest": "ML Engineering",
+     "fit": 66
+    },
+    {
+     "id": "f83310578337ba49",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+     "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+     "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+     "published": "2026-12-14T17:00:00+00:00",
+     "author": "Aditya Mehta",
+     "meta": {},
+     "score": 0.6098,
+     "interest": "Big Tech",
+     "fit": 65
+    },
+    {
+     "id": "796cc2c9f3af4ce9",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+     "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+     "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the…",
+     "published": "2026-12-14T17:37:01+00:00",
+     "author": "Stevie Bonifield",
+     "meta": {},
+     "score": 0.5946,
+     "interest": "Big Tech",
+     "fit": 58
+    },
+    {
+     "id": "1d86712e643417fd",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+     "summary": "Perplexity's pivot to enterprise AI is working.",
+     "published": "2026-12-14T20:41:52+00:00",
+     "author": "Russell Brandom",
+     "meta": {},
+     "score": 0.589,
+     "interest": "Big Tech",
+     "fit": 56
+    },
+    {
+     "id": "513403e6d97d74c1",
+     "source": "MIT Tech Review",
+     "section": "news",
+     "title": "The AI clone economy",
+     "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys)…",
+     "published": "2026-12-14T18:07:49+00:00",
+     "author": "James O'Donnell",
+     "meta": {},
+     "score": 0.5817,
+     "interest": "Big Tech",
+     "fit": 53
+    },
+    {
+     "id": "1879731d7b2f633c",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+     "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+     "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+     "published": "2026-12-14T23:13:28+00:00",
+     "author": "Kirsten Korosec",
+     "meta": {},
+     "score": 0.575,
+     "interest": "Big Tech",
+     "fit": 51
+    },
+    {
+     "id": "b08b917d7d6c63cc",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Gemini AI is getting a Muse-like agentic makeover",
+     "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+     "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially…",
+     "published": "2026-12-14T17:00:00+00:00",
+     "author": "Jay Peters",
+     "meta": {},
+     "score": 0.5654,
+     "interest": "LLMs & NLP",
+     "fit": 47
+    },
+    {
+     "id": "36f30bfa196dff9d",
+     "source": "The Verge",
+     "section": "news",
+     "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model…",
+     "published": "2026-12-14T19:00:00+00:00",
+     "author": "Emma Roth",
+     "meta": {},
+     "score": 0.5532,
+     "interest": "Big Tech",
+     "fit": 42
+    },
+    {
+     "id": "05410570b2c7a5fa",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Apple’s iOS 27.3 update expands Siri AI",
+     "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+     "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September…",
+     "published": "2026-12-14T18:32:19+00:00",
+     "author": "Jess Weatherbed",
+     "meta": {},
+     "score": 0.552,
+     "interest": "Big Tech",
+     "fit": 42
+    },
+    {
+     "id": "f403498ac68ba3e9",
+     "source": "Ars Technica",
+     "section": "news",
+     "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+     "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+     "summary": "The NemesIIS fallout is still very much in play.",
+     "published": "2026-12-14T21:38:06+00:00",
+     "author": "Dan Goodin",
+     "meta": {},
+     "score": 0.485,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "9038985ec299e1c5",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: How do you deal with AI anxiety?",
+     "url": "https://news.ycombinator.com/item?id=50890747",
+     "summary": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too…",
+     "published": "2026-12-14T14:50:12+00:00",
+     "author": "JacquesLRB",
+     "meta": {
+      "points": 522,
+      "comments": 646,
+      "discuss": "https://news.ycombinator.com/item?id=50890747",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.6019,
+     "interest": "Big Tech",
+     "fit": 61
+    },
+    {
+     "id": "edb3198b2ae58ae3",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Force People to Form Models",
+     "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
+     "summary": "",
+     "published": "2026-12-14T15:00:08+00:00",
+     "author": "surprisetalk",
+     "meta": {
+      "points": 97,
+      "comments": 35,
+      "discuss": "https://news.ycombinator.com/item?id=50890881",
+      "domain": "bugsingrass.substack.com"
+     },
+     "score": 0.5966,
+     "interest": "LLMs & NLP",
+     "fit": 59
+    },
+    {
+     "id": "049430bca2c514c2",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ant Colony Simulation",
+     "url": "https://antcolonysimulation.com/",
+     "summary": "",
+     "published": "2026-12-14T20:04:48+00:00",
+     "author": "mutexkid",
+     "meta": {
+      "points": 114,
+      "comments": 29,
+      "discuss": "https://news.ycombinator.com/item?id=50896194",
+      "domain": "antcolonysimulation.com"
+     },
+     "score": 0.5743,
+     "interest": "LLMs & NLP",
+     "fit": 50
+    },
+    {
+     "id": "33c5861ac6c2c7b7",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Algorithmic wage experiments destabilize nursing",
+     "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+     "summary": "",
+     "published": "2026-12-14T15:22:01+00:00",
+     "author": "50kIters",
+     "meta": {
+      "points": 177,
+      "comments": 189,
+      "discuss": "https://news.ycombinator.com/item?id=50891230",
+      "domain": "ainowinstitute.org"
+     },
+     "score": 0.5534,
+     "interest": "LLMs & NLP",
+     "fit": 42
+    },
+    {
+     "id": "df1e21b23443c171",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "GPUI Kit 1.0",
+     "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+     "summary": "",
+     "published": "2026-12-14T14:04:36+00:00",
+     "author": "twoquestions",
+     "meta": {
+      "points": 194,
+      "comments": 50,
+      "discuss": "https://news.ycombinator.com/item?id=50890140",
+      "domain": "github.com"
+     },
+     "score": 0.5491,
+     "interest": "ML Engineering",
+     "fit": 40
+    },
+    {
+     "id": "4344ac6ae8be1314",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "If Lisp and C made a super-baby",
+     "url": "https://x2c-lang.dev/",
+     "summary": "",
+     "published": "2026-12-14T15:14:48+00:00",
+     "author": "gwf",
+     "meta": {
+      "points": 108,
+      "comments": 109,
+      "discuss": "https://news.ycombinator.com/item?id=50891104",
+      "domain": "x2c-lang.dev"
+     },
+     "score": 0.5401,
+     "interest": "LLMs & NLP",
+     "fit": 37
+    }
+   ]
+  },
+  {
+   "key": "videos",
+   "label": "Videos",
+   "items": [
+    {
+     "id": "020639d3afa987a3",
+     "source": "Fireship",
+     "section": "videos",
+     "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+     "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
+     "summary": "Every agent needs proper tools. Apify MCP gives yours thousands of them, ready to run. Use code FIRESHIPMCP for $25 in free credits: https://apify.it/fireship-mcp OpenAI just dropped GPT-6.3 Astra 24 days after its last flop... let's find out if it can really beat Claude and…",
+     "published": "2026-12-14T17:44:23+00:00",
+     "author": "Fireship",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/kQf7sUyjQ_o/mqdefault.jpg"
+     },
+     "score": 0.5936,
+     "interest": "Big Tech",
+     "fit": 58
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "07e79fe8159a0505",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+     "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+     "summary": "",
+     "published": "2026-12-14T21:49:44+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5598,
+     "interest": "LLMs & NLP",
+     "fit": 45
+    },
+    {
+     "id": "2a2a403f7b7f773c",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "How teams across MIXI build software with Codex",
+     "url": "https://openai.com/business/customer-stories/mixi-codex",
+     "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+     "published": "2026-12-14T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5563,
+     "interest": "LLMs & NLP",
+     "fit": 43
+    },
+    {
+     "id": "cc2a0935b1e8b98b",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+     "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+     "summary": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting…",
+     "published": "2026-12-14T23:52:55+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5202,
+     "interest": "ML Engineering",
+     "fit": 29
+    }
+   ]
+  }
+ ]
+}
