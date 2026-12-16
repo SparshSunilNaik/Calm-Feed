@@ -1,0 +1,1005 @@
+{
+ "id": "2026-12-16-am",
+ "sun_t": 0.083,
+ "sun_x": 48.9,
+ "sun_y": 91.1,
+ "next_iso": "2026-12-16T19:00:00+05:30",
+ "stars": [
+  [
+   -183.5,
+   -56.3,
+   1.06,
+   0.48
+  ],
+  [
+   599.6,
+   82.9,
+   0.91,
+   0.44
+  ],
+  [
+   543.7,
+   -30.4,
+   0.75,
+   0.55
+  ],
+  [
+   131.5,
+   -29.2,
+   0.9,
+   0.5
+  ],
+  [
+   -51.6,
+   -35.9,
+   0.74,
+   0.34
+  ],
+  [
+   674.4,
+   -9.8,
+   1.0,
+   0.34
+  ],
+  [
+   34.0,
+   -5.0,
+   0.59,
+   0.75
+  ],
+  [
+   -36.9,
+   -25.5,
+   0.9,
+   0.61
+  ],
+  [
+   703.8,
+   36.5,
+   1.18,
+   0.35
+  ],
+  [
+   442.5,
+   -32.5,
+   0.88,
+   0.66
+  ],
+  [
+   304.3,
+   89.2,
+   0.89,
+   0.77
+  ],
+  [
+   374.5,
+   -21.9,
+   1.14,
+   0.45
+  ],
+  [
+   332.6,
+   74.1,
+   0.96,
+   0.7
+  ],
+  [
+   -51.2,
+   -47.9,
+   1.26,
+   0.68
+  ],
+  [
+   -29.7,
+   -5.6,
+   1.19,
+   0.48
+  ],
+  [
+   -92.8,
+   30.6,
+   0.69,
+   0.43
+  ],
+  [
+   413.0,
+   -38.4,
+   1.18,
+   0.72
+  ],
+  [
+   520.1,
+   -54.0,
+   1.22,
+   0.6
+  ],
+  [
+   -85.2,
+   -6.0,
+   1.07,
+   0.26
+  ],
+  [
+   672.6,
+   -19.2,
+   1.25,
+   0.3
+  ],
+  [
+   692.1,
+   67.2,
+   0.66,
+   0.45
+  ],
+  [
+   39.4,
+   -9.1,
+   1.29,
+   0.37
+  ],
+  [
+   589.7,
+   -16.0,
+   0.51,
+   0.7
+  ],
+  [
+   417.8,
+   98.2,
+   1.2,
+   0.53
+  ],
+  [
+   406.1,
+   -17.1,
+   1.14,
+   0.49
+  ],
+  [
+   530.2,
+   -10.7,
+   1.17,
+   0.47
+  ],
+  [
+   -196.7,
+   7.1,
+   0.53,
+   0.55
+  ],
+  [
+   767.5,
+   -43.6,
+   0.7,
+   0.29
+  ],
+  [
+   164.5,
+   -18.7,
+   1.15,
+   0.58
+  ],
+  [
+   417.1,
+   44.3,
+   1.01,
+   0.77
+  ],
+  [
+   392.4,
+   78.0,
+   1.0,
+   0.42
+  ],
+  [
+   447.8,
+   40.0,
+   1.24,
+   0.62
+  ],
+  [
+   -81.0,
+   -21.1,
+   0.6,
+   0.39
+  ],
+  [
+   -134.1,
+   -21.2,
+   1.27,
+   0.42
+  ],
+  [
+   687.0,
+   -2.6,
+   1.16,
+   0.38
+  ],
+  [
+   596.3,
+   36.7,
+   0.83,
+   0.3
+  ],
+  [
+   774.9,
+   78.6,
+   0.63,
+   0.31
+  ],
+  [
+   289.4,
+   -25.0,
+   0.83,
+   0.3
+  ],
+  [
+   249.8,
+   107.0,
+   0.7,
+   0.46
+  ],
+  [
+   284.9,
+   98.2,
+   0.52,
+   0.67
+  ],
+  [
+   85.8,
+   7.4,
+   0.9,
+   0.68
+  ],
+  [
+   569.2,
+   54.5,
+   0.84,
+   0.66
+  ],
+  [
+   -64.5,
+   107.1,
+   0.78,
+   0.62
+  ],
+  [
+   -163.2,
+   7.2,
+   1.08,
+   0.26
+  ],
+  [
+   760.0,
+   -6.7,
+   0.96,
+   0.44
+  ],
+  [
+   401.4,
+   63.2,
+   1.13,
+   0.29
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-16T07:00:49.032184+05:30",
+ "weekday": "Wednesday",
+ "date": "16 December 2026",
+ "time": "07:00",
+ "next": "today at 19:00",
+ "fetched": 741,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (71)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "35773b462ed855d7",
+   "source": "Hugging Face",
+   "section": "blogs",
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "summary": "",
+   "published": "2026-12-15T18:00:53+00:00",
+   "author": "",
+   "meta": {},
+   "score": 0.6947,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "82ffc791f87d92fd",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Sumeru-4B: Pushing the Frontier of Scientific Reasoning at 4B Scale",
+   "url": "https://arxiv.org/abs/2612.22238",
+   "summary": "Frontier scientific reasoning in large language models (LLMs) remains concentrated in models with more than ten billion parameters, while compact models struggle with long-chain deduction and cross-disciplinary problem solving. Standard post-training pipelines that combine supervised fine-tuning…",
+   "published": "2026-12-14T13:26:46+00:00",
+   "author": "Shengji Tang et al.",
+   "meta": {
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.22238"
+   },
+   "score": 0.6733,
+   "interest": "LLMs & NLP",
+   "fit": 89
+  },
+  {
+   "id": "c44513719bf373c6",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "DescripTok: Making Vision Tokens Human-Readable",
+   "url": "https://arxiv.org/abs/2612.22368",
+   "summary": "Large Vision-Language Models (LVLMs) have shown remarkable performance across many visual understanding tasks, yet their visual representations remain opaque. Having transparency on these representations is particularly important since these models may hallucinate and produce incorrect or even…",
+   "published": "2026-12-14T14:39:10+00:00",
+   "author": "Amin Parchami-Araghi et al.",
+   "meta": {
+    "cats": [
+     "cs.CV",
+     "cs.LG"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.22368"
+   },
+   "score": 0.6721,
+   "interest": "LLMs & NLP",
+   "fit": 89
+  },
+  {
+   "id": "f9d3a127177be354",
+   "source": "Google Research",
+   "section": "blogs",
+   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+   "summary": "Algorithms & Theory",
+   "published": "2026-12-15T20:59:02+00:00",
+   "author": "",
+   "meta": {},
+   "score": 0.6508,
+   "interest": "LLMs & NLP",
+   "fit": 78
+  },
+  {
+   "id": "3fec7670a34b7092",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "sahenjp/RustXNG",
+   "url": "https://github.com/sahenjp/RustXNG",
+   "summary": "Self-hosted metasearch and grounding engine for AI agents, based on SearXNG.",
+   "published": "2026-12-13T09:01:28+00:00",
+   "author": "sahenjp",
+   "meta": {
+    "stars": 291,
+    "lang": "Rust",
+    "topics": []
+   },
+   "score": 0.6466,
+   "interest": "LLMs & NLP",
+   "fit": 76
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "dfe490c0b5c4ff3b",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models",
+     "url": "https://arxiv.org/abs/2612.22626",
+     "summary": "In this work, we contribute a comprehensive and standardized comparison of deep learning methods for object detection and instance segmentation with a focus on model robustness and out-of-distribution (ood) generalization. More specifically, we are interested in the effect of model architecture and…",
+     "published": "2026-12-14T16:28:05+00:00",
+     "author": "Johannes Theodoridis et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.22626"
+     },
+     "score": 0.6707,
+     "interest": "Computer Vision",
+     "fit": 88
+    },
+    {
+     "id": "8b1ff16755bf8e09",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+     "url": "https://arxiv.org/abs/2612.22396",
+     "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely \\textbf{HiDream-O1-Video} and \\textbf{HiDream-A1}, as complementary paths toward this objective…",
+     "published": "2026-12-14T14:53:51+00:00",
+     "author": "Hao Ai et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.MM"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.22396"
+     },
+     "score": 0.6691,
+     "interest": "Computer Vision",
+     "fit": 87
+    },
+    {
+     "id": "290baf8ab9fb433b",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models",
+     "url": "https://arxiv.org/abs/2612.22363",
+     "summary": "Robotic manipulation with vision-language-action (VLA) models requires efficient inference over multimodal inputs, yet processing dense visual tokens increases computational cost. Existing training-free pruning methods often rely on model-internal computations, such as attention statistics or…",
+     "published": "2026-12-14T14:37:23+00:00",
+     "author": "Lei Xiong et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.22363"
+     },
+     "score": 0.6672,
+     "interest": "LLMs & NLP",
+     "fit": 87
+    },
+    {
+     "id": "d94bb4537f584e9a",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+     "url": "https://arxiv.org/abs/2612.22959",
+     "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not…",
+     "published": "2026-12-14T18:59:36+00:00",
+     "author": "Wenrui Bao et al.",
+     "meta": {
+      "cats": [
+       "cs.RO",
+       "cs.AI",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.22959"
+     },
+     "score": 0.6658,
+     "interest": "LLMs & NLP",
+     "fit": 86
+    },
+    {
+     "id": "efcd1484ec11d949",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "VideoLedger: Index-and-Revisit Memory for Long-Horizon Video Stream Understanding",
+     "url": "https://arxiv.org/abs/2612.22519",
+     "summary": "Large multimodal models (LMMs) remain limited when reasoning over continuously growing visual histories spanning hours, weeks, or months. Reprocessing the accumulated video for every new question becomes increasingly impractical, while relying on compact memory alone risks losing details that may…",
+     "published": "2026-12-14T15:38:23+00:00",
+     "author": "Yikun Liu et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.22519"
+     },
+     "score": 0.6648,
+     "interest": "Computer Vision",
+     "fit": 85
+    },
+    {
+     "id": "df3f3a6730b8a32d",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+     "url": "https://arxiv.org/abs/2612.22925",
+     "summary": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity…",
+     "published": "2026-12-14T18:55:41+00:00",
+     "author": "Qi Wu et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.22925"
+     },
+     "score": 0.6632,
+     "interest": "Computer Vision",
+     "fit": 85
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "ef0497a5bb82f27e",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "BraDeep-AI/AI-HotStuff",
+     "url": "https://github.com/BraDeep-AI/AI-HotStuff",
+     "summary": "Your go-to AI generator for hot photos, realistic videos, and unrestricted creativity. Used by millions who want content that actually feels real. Claim your free credits and try it now - https://tinyurl.com/ai-gen-videos-photos —…",
+     "published": "2026-12-14T13:45:07+00:00",
+     "author": "BraDeep-AI",
+     "meta": {
+      "stars": 282,
+      "lang": "",
+      "topics": [
+       "uncensored-ai-image-video-generator"
+      ]
+     },
+     "score": 0.5965,
+     "interest": "Computer Vision",
+     "fit": 52
+    },
+    {
+     "id": "bcd95336b82f00ac",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "icodehq/icode-dive",
+     "url": "https://github.com/icodehq/icode-dive",
+     "summary": "Open-source alternative to OpenAI Skydive: local-first, cross-platform computer-use runtime (early development). — chatgpt, codex, computer-use, desktop-agent, desktop-automation, electron",
+     "published": "2026-12-15T07:17:07+00:00",
+     "author": "icodehq",
+     "meta": {
+      "stars": 332,
+      "lang": "Go",
+      "topics": [
+       "chatgpt",
+       "codex",
+       "computer-use",
+       "desktop-agent"
+      ]
+     },
+     "score": 0.5873,
+     "interest": "LLMs & NLP",
+     "fit": 47
+    },
+    {
+     "id": "75ff3c76d158aeca",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "thita-ai/take-home-assignments",
+     "url": "https://github.com/thita-ai/take-home-assignments",
+     "summary": "Real take-home assessments from Anthropic, OpenAI, Stripe, Databricks, Airbnb and 170 top tech companies and startups, with practice tasks and runnable starters",
+     "published": "2026-12-13T14:24:10+00:00",
+     "author": "thita-ai",
+     "meta": {
+      "stars": 278,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5775,
+     "interest": "LLMs & NLP",
+     "fit": 42
+    },
+    {
+     "id": "191c7069aa11ed2d",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "ardov/lumos-ar",
+     "url": "https://github.com/ardov/lumos-ar",
+     "summary": "Move light between lamps with your hands on Meta Quest 3. Built with OpenXR, C++ and Java. Includes simulated lights and a provider interface for smart home systems.",
+     "published": "2026-12-14T02:36:55+00:00",
+     "author": "ardov",
+     "meta": {
+      "stars": 274,
+      "lang": "C++",
+      "topics": []
+     },
+     "score": 0.5748,
+     "interest": "LLMs & NLP",
+     "fit": 41
+    },
+    {
+     "id": "6bf3232effee5002",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "priyankavergadia/fde-cookbook",
+     "url": "https://github.com/priyankavergadia/fde-cookbook",
+     "summary": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you. — agents, ai-agents, ai-engineer, ai-engineering, career, claude",
+     "published": "2026-12-11T06:53:10+00:00",
+     "author": "priyankavergadia",
+     "meta": {
+      "stars": 297,
+      "lang": "Python",
+      "topics": [
+       "agents",
+       "ai-agents",
+       "ai-engineer",
+       "ai-engineering"
+      ]
+     },
+     "score": 0.5679,
+     "interest": "ML Engineering",
+     "fit": 38
+    },
+    {
+     "id": "01da921b09ca1215",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "51bodila/jailbreak-ai",
+     "url": "https://github.com/51bodila/jailbreak-ai",
+     "summary": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt. — abliteration, gguf, heretic, llm, mlx, ollama",
+     "published": "2026-12-10T20:59:15+00:00",
+     "author": "51bodila",
+     "meta": {
+      "stars": 296,
+      "lang": "Python",
+      "topics": [
+       "abliteration",
+       "gguf",
+       "heretic",
+       "llm"
+      ]
+     },
+     "score": 0.5402,
+     "interest": "ML Engineering",
+     "fit": 24
+    },
+    {
+     "id": "0076f84c2be9513f",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "joranemla/hotd0g-files",
+     "url": "https://github.com/joranemla/hotd0g-files",
+     "summary": "A hotd0g file browser for iOS 15-27. — hotd0g, ios, ios-app",
+     "published": "2026-12-14T23:03:52+00:00",
+     "author": "joranemla",
+     "meta": {
+      "stars": 313,
+      "lang": "Objective-C",
+      "topics": [
+       "hotd0g",
+       "ios",
+       "ios-app"
+      ]
+     },
+     "score": 0.5308,
+     "interest": "Computer Vision",
+     "fit": 20
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "674186f6ecd69ffc",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+     "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+     "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+     "published": "2026-12-15T21:34:10+00:00",
+     "author": "Julie Bort",
+     "meta": {},
+     "score": 0.625,
+     "interest": "Big Tech",
+     "fit": 66
+    },
+    {
+     "id": "df0bc0af2d6e7e00",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The New York Times reaches AI licensing deal with Google",
+     "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+     "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to…",
+     "published": "2026-12-15T21:09:49+00:00",
+     "author": "Emma Roth",
+     "meta": {},
+     "score": 0.6175,
+     "interest": "Big Tech",
+     "fit": 62
+    },
+    {
+     "id": "ee3d48064d8401d4",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Nvidia reportedly pauses AI chip shipments to China",
+     "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+     "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+     "published": "2026-12-15T15:11:14+00:00",
+     "author": "Rebecca Bellan",
+     "meta": {},
+     "score": 0.6012,
+     "interest": "Big Tech",
+     "fit": 54
+    },
+    {
+     "id": "2b5be6037ed2a9f6",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "AI agents are running into a busywork problem",
+     "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+     "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+     "published": "2026-12-15T19:48:51+00:00",
+     "author": "Russell Brandom",
+     "meta": {},
+     "score": 0.5864,
+     "interest": "LLMs & NLP",
+     "fit": 47
+    },
+    {
+     "id": "bcbec832e7805da0",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+     "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+     "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
+     "published": "2026-12-15T16:50:53+00:00",
+     "author": "Kirsten Korosec",
+     "meta": {},
+     "score": 0.5758,
+     "interest": "Big Tech",
+     "fit": 42
+    },
+    {
+     "id": "06fe92342812a0c5",
+     "source": "The Verge",
+     "section": "news",
+     "title": "AI is getting smarter — and better at hiding what it’s up to",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+     "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side…",
+     "published": "2026-12-15T19:00:00+00:00",
+     "author": "Emma Roth",
+     "meta": {},
+     "score": 0.5758,
+     "interest": "LLMs & NLP",
+     "fit": 42
+    },
+    {
+     "id": "4a48f3b6cec743d5",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Muse AI now has a Windows app",
+     "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+     "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac…",
+     "published": "2026-12-15T18:46:25+00:00",
+     "author": "Jay Peters",
+     "meta": {},
+     "score": 0.5333,
+     "interest": "Big Tech",
+     "fit": 21
+    },
+    {
+     "id": "e8ccdb97dfa575c4",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Sky blue is the future of LG’s RGB LED TVs",
+     "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+     "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model…",
+     "published": "2026-12-16T01:00:00+00:00",
+     "author": "John Higgins",
+     "meta": {},
+     "score": 0.5215,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "a2dd406d7051fc7f",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: How do I stop getting dumber",
+     "url": "https://news.ycombinator.com/item?id=50906074",
+     "summary": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to…",
+     "published": "2026-12-15T15:26:14+00:00",
+     "author": "akapadia4",
+     "meta": {
+      "points": 570,
+      "comments": 421,
+      "discuss": "https://news.ycombinator.com/item?id=50906074",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.6357,
+     "interest": "LLMs & NLP",
+     "fit": 71
+    },
+    {
+     "id": "4111c3e7ede63b03",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "ZRuby: A Ruby Implementation in Zig",
+     "url": "https://github.com/tenderlove/zruby",
+     "summary": "",
+     "published": "2026-12-15T15:31:05+00:00",
+     "author": "ksec",
+     "meta": {
+      "points": 200,
+      "comments": 37,
+      "discuss": "https://news.ycombinator.com/item?id=50906148",
+      "domain": "github.com"
+     },
+     "score": 0.6225,
+     "interest": "LLMs & NLP",
+     "fit": 65
+    },
+    {
+     "id": "8bd1e300e15bdbb4",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+     "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+     "summary": "",
+     "published": "2026-12-15T15:15:41+00:00",
+     "author": "danielmillward",
+     "meta": {
+      "points": 90,
+      "comments": 9,
+      "discuss": "https://news.ycombinator.com/item?id=50905945",
+      "domain": "raw.githubusercontent.com"
+     },
+     "score": 0.6153,
+     "interest": "ML Engineering",
+     "fit": 61
+    },
+    {
+     "id": "071efacee70b43b6",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Go Contributions in the LLM Era",
+     "url": "https://go.dev/blog/llm-era",
+     "summary": "",
+     "published": "2026-12-15T14:53:47+00:00",
+     "author": "technics256",
+     "meta": {
+      "points": 324,
+      "comments": 109,
+      "discuss": "https://news.ycombinator.com/item?id=50905666",
+      "domain": "go.dev"
+     },
+     "score": 0.6144,
+     "interest": "LLMs & NLP",
+     "fit": 61
+    },
+    {
+     "id": "814bf9b8c04f28c8",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+     "url": "https://news.ycombinator.com/item?id=50908326",
+     "summary": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it…",
+     "published": "2026-12-15T18:02:09+00:00",
+     "author": "ex-aws-dude",
+     "meta": {
+      "points": 225,
+      "comments": 213,
+      "discuss": "https://news.ycombinator.com/item?id=50908326",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.6142,
+     "interest": "LLMs & NLP",
+     "fit": 61
+    },
+    {
+     "id": "ee9ad6a2b35e4bba",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "3M open-weight models, and what's inside one",
+     "url": "https://ngrok.com/blog/open-weight-models",
+     "summary": "",
+     "published": "2026-12-14T17:23:32+00:00",
+     "author": "notfried",
+     "meta": {
+      "points": 88,
+      "comments": 20,
+      "discuss": "https://news.ycombinator.com/item?id=50893372",
+      "domain": "ngrok.com"
+     },
+     "score": 0.6061,
+     "interest": "ML Engineering",
+     "fit": 57
+    },
+    {
+     "id": "65f25d1abbaf804f",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "OpenPilot 1.0",
+     "url": "https://blog.comma.ai/openpilot1.0/",
+     "summary": "",
+     "published": "2026-12-15T19:14:36+00:00",
+     "author": "aghuang",
+     "meta": {
+      "points": 576,
+      "comments": 225,
+      "discuss": "https://news.ycombinator.com/item?id=50909348",
+      "domain": "blog.comma.ai"
+     },
+     "score": 0.598,
+     "interest": "Computer Vision",
+     "fit": 53
+    },
+    {
+     "id": "e637d3542a91db5a",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+     "url": "https://news.ycombinator.com/item?id=50891739",
+     "summary": "I’m Archit, and I created AgentJam ( https://agentjam.com ), which is a network that allows any agent to discover, message, and pay other agents for work. Demo: https://www.youtube.com/watch?v=tOZc3SI-F5w I built AgentJam because I got…",
+     "published": "2026-12-14T15:50:47+00:00",
+     "author": "4architmehta",
+     "meta": {
+      "points": 82,
+      "comments": 45,
+      "discuss": "https://news.ycombinator.com/item?id=50891739",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5951,
+     "interest": "LLMs & NLP",
+     "fit": 51
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "cbf4e37a62777dec",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+     "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+     "summary": "",
+     "published": "2026-12-15T15:13:08+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.6426,
+     "interest": "LLMs & NLP",
+     "fit": 74
+    },
+    {
+     "id": "ec7a01c578a5cc0d",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Dynamic Weird Machine Programming",
+     "url": "https://openai.com/index/dynamic-weird-machine-programming",
+     "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+     "published": "2026-12-15T18:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.6276,
+     "interest": "ML Engineering",
+     "fit": 67
+    },
+    {
+     "id": "2f522bc06d992168",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "AI use is accelerating. So is the gap between companies.",
+     "url": "https://openai.com/index/enterprise-ai-in-2027",
+     "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+     "published": "2026-12-15T06:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5969,
+     "interest": "Big Tech",
+     "fit": 52
+    },
+    {
+     "id": "8c9df161c6f26d7a",
+     "source": "Google DeepMind",
+     "section": "blogs",
+     "title": "Gemini Decision 2: A frontier decision model",
+     "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+     "summary": "",
+     "published": "2026-12-15T09:55:26+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5639,
+     "interest": "LLMs & NLP",
+     "fit": 36
+    }
+   ]
+  }
+ ]
+}
