@@ -1,0 +1,1030 @@
+{
+ "id": "2026-12-17-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-18T07:00:00+05:30",
+ "stars": [
+  [
+   295.1,
+   24.4,
+   1.23,
+   0.72
+  ],
+  [
+   354.8,
+   -12.0,
+   0.63,
+   0.7
+  ],
+  [
+   560.5,
+   14.9,
+   0.57,
+   0.41
+  ],
+  [
+   341.3,
+   73.3,
+   0.94,
+   0.29
+  ],
+  [
+   733.9,
+   57.9,
+   0.69,
+   0.33
+  ],
+  [
+   374.2,
+   4.1,
+   1.23,
+   0.51
+  ],
+  [
+   594.4,
+   -52.7,
+   0.63,
+   0.73
+  ],
+  [
+   548.0,
+   16.5,
+   0.8,
+   0.38
+  ],
+  [
+   -189.5,
+   12.9,
+   0.93,
+   0.41
+  ],
+  [
+   127.6,
+   -22.6,
+   0.75,
+   0.7
+  ],
+  [
+   149.8,
+   -37.5,
+   0.56,
+   0.58
+  ],
+  [
+   328.0,
+   -32.6,
+   1.08,
+   0.76
+  ],
+  [
+   713.5,
+   -1.1,
+   0.56,
+   0.64
+  ],
+  [
+   61.3,
+   54.1,
+   0.89,
+   0.56
+  ],
+  [
+   368.2,
+   84.8,
+   0.75,
+   0.76
+  ],
+  [
+   374.9,
+   72.0,
+   0.89,
+   0.66
+  ],
+  [
+   579.1,
+   -56.9,
+   0.52,
+   0.55
+  ],
+  [
+   572.0,
+   -5.9,
+   0.83,
+   0.58
+  ],
+  [
+   187.9,
+   51.9,
+   0.86,
+   0.48
+  ],
+  [
+   183.4,
+   -24.7,
+   0.9,
+   0.33
+  ],
+  [
+   -140.8,
+   12.0,
+   1.04,
+   0.51
+  ],
+  [
+   -125.8,
+   -24.5,
+   0.87,
+   0.49
+  ],
+  [
+   -50.8,
+   -23.1,
+   0.58,
+   0.36
+  ],
+  [
+   157.0,
+   45.9,
+   0.59,
+   0.66
+  ],
+  [
+   -27.7,
+   62.0,
+   1.17,
+   0.56
+  ],
+  [
+   725.0,
+   84.1,
+   0.87,
+   0.55
+  ],
+  [
+   697.6,
+   -46.0,
+   0.86,
+   0.38
+  ],
+  [
+   655.3,
+   -37.5,
+   0.75,
+   0.25
+  ],
+  [
+   193.6,
+   92.8,
+   1.17,
+   0.27
+  ],
+  [
+   485.0,
+   -27.4,
+   0.79,
+   0.5
+  ],
+  [
+   -111.3,
+   -56.0,
+   0.71,
+   0.31
+  ],
+  [
+   7.6,
+   32.7,
+   0.52,
+   0.53
+  ],
+  [
+   -94.9,
+   -36.5,
+   0.55,
+   0.74
+  ],
+  [
+   -130.8,
+   39.5,
+   1.25,
+   0.6
+  ],
+  [
+   656.8,
+   96.5,
+   0.71,
+   0.79
+  ],
+  [
+   -63.8,
+   13.2,
+   0.55,
+   0.27
+  ],
+  [
+   -9.8,
+   -2.5,
+   0.54,
+   0.66
+  ],
+  [
+   90.9,
+   36.5,
+   0.9,
+   0.45
+  ],
+  [
+   657.2,
+   -27.4,
+   0.57,
+   0.59
+  ],
+  [
+   17.6,
+   55.4,
+   1.24,
+   0.57
+  ],
+  [
+   325.0,
+   -1.5,
+   0.91,
+   0.66
+  ],
+  [
+   694.7,
+   36.0,
+   1.1,
+   0.25
+  ],
+  [
+   52.0,
+   11.7,
+   0.66,
+   0.63
+  ],
+  [
+   686.0,
+   78.4,
+   1.2,
+   0.49
+  ],
+  [
+   294.7,
+   -12.7,
+   1.09,
+   0.72
+  ],
+  [
+   86.9,
+   -22.5,
+   1.2,
+   0.65
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-17T19:38:19.524850+05:30",
+ "weekday": "Thursday",
+ "date": "17 December 2026",
+ "time": "19:38",
+ "next": "tomorrow at 07:00",
+ "fetched": 760,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (90)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "f12fe113c4f32fbf",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Are we aligned yet?",
+   "url": "https://arxiv.org/abs/2612.27075",
+   "summary": "Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as evidence that LLMs and brains compute…",
+   "published": "2026-12-16T18:00:29+00:00",
+   "author": "Shiyun Dong et al.",
+   "meta": {
+    "cats": [
+     "cs.AI",
+     "cs.CL"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.27075"
+   },
+   "score": 0.7424,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "98b7b6ee87ca44bf",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Hierarchical Semantic Distribution Adaptation for Cross-National Survey Response Prediction",
+   "url": "https://arxiv.org/abs/2612.26457",
+   "summary": "Large-scale value surveys inform research and policy but are costly and time-intensive. Advances in large language models (LLMs) enable efficient automatic prediction of group-level response distributions for preliminary testing. Prior work explores prompting and fine-tuning language models for…",
+   "published": "2026-12-16T12:15:44+00:00",
+   "author": "Jinguang Gu et al.",
+   "meta": {
+    "cats": [
+     "cs.AI",
+     "cs.CL",
+     "cs.CY"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.26457"
+   },
+   "score": 0.7347,
+   "interest": "LLMs & NLP",
+   "fit": 98
+  },
+  {
+   "id": "5f19f5e5cf810c55",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "huizhi-ai/AI-IAM",
+   "url": "https://github.com/huizhi-ai/AI-IAM",
+   "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway) — ai-agent, apisix, iam, litellm, mcp, oauth2",
+   "published": "2026-12-16T08:59:17+00:00",
+   "author": "huizhi-ai",
+   "meta": {
+    "stars": 431,
+    "lang": "Java",
+    "topics": [
+     "ai-agent",
+     "apisix",
+     "iam",
+     "litellm"
+    ]
+   },
+   "score": 0.6193,
+   "interest": "LLMs & NLP",
+   "fit": 61
+  },
+  {
+   "id": "3b39e73c89f9729a",
+   "source": "MIT Tech Review",
+   "section": "news",
+   "title": "These 10 charts show what changed in AI in 2026",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and…",
+   "published": "2026-12-17T09:40:09+00:00",
+   "author": "Michelle Kim",
+   "meta": {},
+   "score": 0.6073,
+   "interest": "Big Tech",
+   "fit": 57
+  },
+  {
+   "id": "8d69de67159bf82f",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+   "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
+   "summary": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn — ai-animation-generator, ai-gf…",
+   "published": "2026-12-15T16:38:48+00:00",
+   "author": "kesnsandi",
+   "meta": {
+    "stars": 351,
+    "lang": "",
+    "topics": [
+     "ai-animation-generator",
+     "ai-gf",
+     "ai-girfriend-call",
+     "ai-girlfriend"
+    ]
+   },
+   "score": 0.5967,
+   "interest": "Computer Vision",
+   "fit": 54
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "c19e7f744bba896d",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Agent-Driven Optimization for Semantic Query Plans",
+     "url": "https://arxiv.org/abs/2612.26961",
+     "summary": "Semantic query processing engines use LLM-powered maps, filters, joins, and aggregates to query large unstructured datasets. These engines execute trees of LLM-powered and relational operators called semantic query plans. Optimizing these plans is difficult due to the combinatorial nature of the…",
+     "published": "2026-12-16T17:00:33+00:00",
+     "author": "Joy Ren et al.",
+     "meta": {
+      "cats": [
+       "cs.DB",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.26961"
+     },
+     "score": 0.7302,
+     "interest": "LLMs & NLP",
+     "fit": 96
+    },
+    {
+     "id": "7d6eb03e55d6b92f",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Semantics over structure - on the importance of Grounding Concept Embeddings",
+     "url": "https://arxiv.org/abs/2612.26993",
+     "summary": "Large Language Models (LLMs) acquire world knowledge implicitly through textual patterns, resulting in latent representations that are opaque, difficult to inspect, and challenging to edit. This work investigates whether curated Knowledge Graphs (KGs) can serve as a controlled, editable semantic…",
+     "published": "2026-12-16T17:18:43+00:00",
+     "author": "Davide Cavicchini et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.26993"
+     },
+     "score": 0.7294,
+     "interest": "LLMs & NLP",
+     "fit": 96
+    },
+    {
+     "id": "327b45da6194ad0a",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking",
+     "url": "https://arxiv.org/abs/2612.27166",
+     "summary": "Discrete diffusion vision-language models (VLMs) have recently shown strong potential in vision-language understanding. However, during training, diffusion models receive a loss signal only for masked tokens, leading to a drop in efficiency compared to autoregressive training. This loss sparsity is…",
+     "published": "2026-12-16T18:42:21+00:00",
+     "author": "Alexander Agroskin et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.27166"
+     },
+     "score": 0.7216,
+     "interest": "Computer Vision",
+     "fit": 93
+    },
+    {
+     "id": "6195b46d051a7a09",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+     "url": "https://arxiv.org/abs/2612.27167",
+     "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's…",
+     "published": "2026-12-16T18:43:22+00:00",
+     "author": "Jiaxing Wu et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.27167"
+     },
+     "score": 0.7173,
+     "interest": "LLMs & NLP",
+     "fit": 92
+    },
+    {
+     "id": "0c7e8ddf7cf606e2",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage",
+     "url": "https://arxiv.org/abs/2612.27016",
+     "summary": "Large language models (LLMs) can generate inconsistent outputs across meaning-preserving paraphrases of the same input. While this is a known safety risk for clinical applications, much less is understood about how this paraphrase inconsistency is reflected in the models' representation space. We…",
+     "published": "2026-12-16T17:30:59+00:00",
+     "author": "Manurag Khullar et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.27016"
+     },
+     "score": 0.714,
+     "interest": "LLMs & NLP",
+     "fit": 91
+    },
+    {
+     "id": "59340406dc7105ab",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Joint Image and Segmentation Mask Generation via Layout-Conditioned Diffusion Transformers for Low-Data Segmentation Dataset Augmentation",
+     "url": "https://arxiv.org/abs/2612.26806",
+     "summary": "Training state-of-the-art semantic segmentation models generally requires large quantities of annotated training data. Manually producing segmentation annotations is time-intensive, and the human labor is particularly costly in domains requiring expert knowledge, such as agriculture or…",
+     "published": "2026-12-16T15:32:36+00:00",
+     "author": "Alex Senden et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.26806"
+     },
+     "score": 0.7116,
+     "interest": "Computer Vision",
+     "fit": 90
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "d5df28e298e5dc77",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "TiElixir/blender-anything",
+     "url": "https://github.com/TiElixir/blender-anything",
+     "summary": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses. — 3d-reconstruction, agent-skills, blender, camera-tracking, claude-code, python",
+     "published": "2026-12-16T12:56:18+00:00",
+     "author": "TiElixir",
+     "meta": {
+      "stars": 474,
+      "lang": "Python",
+      "topics": [
+       "3d-reconstruction",
+       "agent-skills",
+       "blender",
+       "camera-tracking"
+      ]
+     },
+     "score": 0.5966,
+     "interest": "Computer Vision",
+     "fit": 54
+    },
+    {
+     "id": "0bb4bb52320ab91e",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "anissasandi17/NSFW-AI-Image-Generator",
+     "url": "https://github.com/anissasandi17/NSFW-AI-Image-Generator",
+     "summary": "NSFW AI image generator: realistic and anime photos of your own AI character, plus a prompt cheat sheet that fixes the usual misses. 18+ only. Start free: https://dchai.in/g/github.com/sn — adult-api, ai-animation-generator, ai-generator-tools, ai-gf…",
+     "published": "2026-12-15T16:06:16+00:00",
+     "author": "anissasandi17",
+     "meta": {
+      "stars": 350,
+      "lang": "",
+      "topics": [
+       "adult-api",
+       "ai-animation-generator",
+       "ai-generator-tools",
+       "ai-gf"
+      ]
+     },
+     "score": 0.5958,
+     "interest": "Computer Vision",
+     "fit": 54
+    },
+    {
+     "id": "3572050512acca83",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "IA-pour-adultes/ai-best-video-tool",
+     "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+     "summary": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git — uncensored-ai-image-video-generator",
+     "published": "2026-12-14T07:54:36+00:00",
+     "author": "IA-pour-adultes",
+     "meta": {
+      "stars": 327,
+      "lang": "",
+      "topics": [
+       "uncensored-ai-image-video-generator"
+      ]
+     },
+     "score": 0.5945,
+     "interest": "Computer Vision",
+     "fit": 53
+    },
+    {
+     "id": "e8218b2b45b4fe12",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "crispens/fanqiecli",
+     "url": "https://github.com/crispens/fanqiecli",
+     "summary": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader — agent-skill, ai-agent, chinese-novel, claude-code, claude-code-skill, cli",
+     "published": "2026-12-13T13:25:49+00:00",
+     "author": "crispens",
+     "meta": {
+      "stars": 364,
+      "lang": "Shell",
+      "topics": [
+       "agent-skill",
+       "ai-agent",
+       "chinese-novel",
+       "claude-code"
+      ]
+     },
+     "score": 0.5902,
+     "interest": "LLMs & NLP",
+     "fit": 52
+    },
+    {
+     "id": "e865f6c0407620b1",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Send-from-my-Claude/AI-book",
+     "url": "https://github.com/Send-from-my-Claude/AI-book",
+     "summary": "",
+     "published": "2026-12-16T12:01:38+00:00",
+     "author": "Send-from-my-Claude",
+     "meta": {
+      "stars": 327,
+      "lang": "",
+      "topics": []
+     },
+     "score": 0.5781,
+     "interest": "LLMs & NLP",
+     "fit": 48
+    },
+    {
+     "id": "06cddabc043df65f",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "nexu-io/opentv",
+     "url": "https://github.com/nexu-io/opentv",
+     "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on…",
+     "published": "2026-12-14T16:35:31+00:00",
+     "author": "nexu-io",
+     "meta": {
+      "stars": 856,
+      "lang": "TypeScript",
+      "topics": [
+       "agent-skills",
+       "ai-agents",
+       "ai-video",
+       "claude-code"
+      ]
+     },
+     "score": 0.577,
+     "interest": "LLMs & NLP",
+     "fit": 48
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "c273e6f0ae26dffe",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+     "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+     "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+     "published": "2026-12-16T21:51:20+00:00",
+     "author": "TechCrunch Events",
+     "meta": {},
+     "score": 0.5713,
+     "interest": "Big Tech",
+     "fit": 46
+    },
+    {
+     "id": "68f5c09a5ec9fbba",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Muse arrives on Meta AI glasses in the US",
+     "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+     "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+     "published": "2026-12-16T20:38:07+00:00",
+     "author": "Sarah Perez",
+     "meta": {},
+     "score": 0.5713,
+     "interest": "Big Tech",
+     "fit": 46
+    },
+    {
+     "id": "d38864acedf2e5e3",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "How Higgsfield built a fast-growing business around AI video",
+     "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+     "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+     "published": "2026-12-17T04:53:24+00:00",
+     "author": "Kate Park",
+     "meta": {},
+     "score": 0.5696,
+     "interest": "Big Tech",
+     "fit": 45
+    },
+    {
+     "id": "b19ef37a760b6bcf",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+     "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+     "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+     "published": "2026-12-16T18:00:00+00:00",
+     "author": "Russell Brandom",
+     "meta": {},
+     "score": 0.569,
+     "interest": "Big Tech",
+     "fit": 45
+    },
+    {
+     "id": "1f8bae168ba6f4b1",
+     "source": "The Verge",
+     "section": "news",
+     "title": "GTA VI has made me obsessed with virtual photography",
+     "url": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
+     "summary": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone is playing a different game\" - devoted bird-watchers, Ocean's Eleven-level heist planners…",
+     "published": "2026-12-17T14:00:00+00:00",
+     "author": "Tauriq Moosa",
+     "meta": {},
+     "score": 0.5567,
+     "interest": "Computer Vision",
+     "fit": 41
+    },
+    {
+     "id": "0ad3089a5c0a689a",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Tesla spent 2026 quietly quitting the car business",
+     "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+     "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of…",
+     "published": "2026-12-17T12:00:00+00:00",
+     "author": "Andrew J. Hawkins",
+     "meta": {},
+     "score": 0.5435,
+     "interest": "Big Tech",
+     "fit": 37
+    },
+    {
+     "id": "6dea1ac8d2fb1c67",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Alexa is coming to the Amazon Photos app",
+     "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+     "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to…",
+     "published": "2026-12-16T20:06:29+00:00",
+     "author": "Andrew Liszewski",
+     "meta": {},
+     "score": 0.5178,
+     "interest": "Big Tech",
+     "fit": 29
+    },
+    {
+     "id": "1d0f86dfa063568c",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Google is limiting Search results for users who aren’t signed in",
+     "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+     "summary": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view…",
+     "published": "2026-12-17T11:26:21+00:00",
+     "author": "Jess Weatherbed",
+     "meta": {},
+     "score": 0.5178,
+     "interest": "LLMs & NLP",
+     "fit": 29
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "4eb8194a70040f93",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+     "url": "https://wisdomtable.ai/",
+     "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few…",
+     "published": "2026-12-16T23:02:25+00:00",
+     "author": "pmandelstein",
+     "meta": {
+      "points": 371,
+      "comments": 106,
+      "discuss": "https://news.ycombinator.com/item?id=50927560",
+      "domain": "wisdomtable.ai"
+     },
+     "score": 0.5813,
+     "interest": "ML Engineering",
+     "fit": 49
+    },
+    {
+     "id": "a23f0fadede09f35",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Reflections on xkcd's “Internet Friends”",
+     "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+     "summary": "",
+     "published": "2026-12-17T05:55:27+00:00",
+     "author": "standingpad",
+     "meta": {
+      "points": 182,
+      "comments": 130,
+      "discuss": "https://news.ycombinator.com/item?id=50931374",
+      "domain": "standingpad.org"
+     },
+     "score": 0.5788,
+     "interest": "LLMs & NLP",
+     "fit": 48
+    },
+    {
+     "id": "10a3e705a373083e",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "LoomNano: Three tiny transformers you can train from scratch",
+     "url": "https://github.com/kaicianflone/LoomNano",
+     "summary": "",
+     "published": "2026-12-16T17:40:07+00:00",
+     "author": "kfrancesco1",
+     "meta": {
+      "points": 101,
+      "comments": 12,
+      "discuss": "https://news.ycombinator.com/item?id=50922922",
+      "domain": "github.com"
+     },
+     "score": 0.5724,
+     "interest": "LLMs & NLP",
+     "fit": 46
+    },
+    {
+     "id": "20aa3b75c762bd70",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+     "url": "https://news.ycombinator.com/item?id=50933620",
+     "summary": "It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm wondering if nation states or regular cybercriminals will use the break to see how much…",
+     "published": "2026-12-17T10:19:50+00:00",
+     "author": "bibabaloo",
+     "meta": {
+      "points": 127,
+      "comments": 160,
+      "discuss": "https://news.ycombinator.com/item?id=50933620",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5711,
+     "interest": "Big Tech",
+     "fit": 46
+    },
+    {
+     "id": "1316431f0087502d",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Muse Ember 1.1",
+     "url": "https://dev.meta.ai/models/muse-ember",
+     "summary": "",
+     "published": "2026-12-16T20:31:53+00:00",
+     "author": "nthypes",
+     "meta": {
+      "points": 208,
+      "comments": 84,
+      "discuss": "https://news.ycombinator.com/item?id=50925648",
+      "domain": "dev.meta.ai"
+     },
+     "score": 0.5703,
+     "interest": "LLMs & NLP",
+     "fit": 45
+    },
+    {
+     "id": "c261024d2633ddaa",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Some final thoughts for the students in my grad programming languages class",
+     "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+     "summary": "",
+     "published": "2026-12-16T16:05:36+00:00",
+     "author": "eatonphil",
+     "meta": {
+      "points": 105,
+      "comments": 59,
+      "discuss": "https://news.ycombinator.com/item?id=50921576",
+      "domain": "decomposition.al"
+     },
+     "score": 0.567,
+     "interest": "ML Engineering",
+     "fit": 44
+    },
+    {
+     "id": "a6c8422323a11a07",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Technofeudalism",
+     "url": "https://geohot.github.io//blog/jekyll/update/2026/12/15/technofeudalism.html",
+     "summary": "",
+     "published": "2026-12-15T15:56:14+00:00",
+     "author": "aghuang",
+     "meta": {
+      "points": 81,
+      "comments": 22,
+      "discuss": "https://news.ycombinator.com/item?id=50906472",
+      "domain": "geohot.github.io"
+     },
+     "score": 0.5654,
+     "interest": "Big Tech",
+     "fit": 44
+    },
+    {
+     "id": "408edd6d11683321",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Micron and Apple expand partnership with American-made memory",
+     "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+     "summary": "",
+     "published": "2026-12-16T14:29:14+00:00",
+     "author": "frizlab",
+     "meta": {
+      "points": 495,
+      "comments": 242,
+      "discuss": "https://news.ycombinator.com/item?id=50920167",
+      "domain": "apple.com"
+     },
+     "score": 0.5608,
+     "interest": "Big Tech",
+     "fit": 42
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "a3b6b3dc0232cb19",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "PerfectTed is making AI everyone’s advantage",
+     "url": "https://openai.com/business/customer-stories/perfectted",
+     "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+     "published": "2026-12-17T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.58,
+     "interest": "LLMs & NLP",
+     "fit": 49
+    },
+    {
+     "id": "dfe2ff371af286e8",
+     "source": "Google DeepMind",
+     "section": "blogs",
+     "title": "Advancing frontier cyber defense with Gemini Titanium",
+     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+     "summary": "",
+     "published": "2026-12-16T16:00:35+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.493,
+     "interest": "ML Engineering",
+     "fit": 21
+    },
+    {
+     "id": "0c86d7f693a0e5c9",
+     "source": "Google DeepMind",
+     "section": "blogs",
+     "title": "How Gemini 4 is helping scientists accelerate their research",
+     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+     "summary": "",
+     "published": "2026-12-15T17:53:30+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.487,
+     "interest": "ML Engineering",
+     "fit": 19
+    },
+    {
+     "id": "8fca7656449d9c23",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Hugging Face Memo Series",
+     "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+     "summary": "",
+     "published": "2026-12-16T12:20:44+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4799,
+     "interest": "Computer Vision",
+     "fit": 17
+    },
+    {
+     "id": "df0547fd11df32bd",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+     "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+     "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+     "published": "2026-12-14T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4758,
+     "interest": "ML Engineering",
+     "fit": 15
+    },
+    {
+     "id": "f9eaaf0accb58d66",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "datasette-agent-sandbox-sprites 0.1a0",
+     "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+     "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
+     "published": "2026-12-15T22:58:14+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4742,
+     "interest": "LLMs & NLP",
+     "fit": 15
+    }
+   ]
+  }
+ ]
+}
