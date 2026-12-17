@@ -1,0 +1,1055 @@
+{
+ "id": "2026-12-17-am",
+ "sun_t": 0.142,
+ "sun_x": 65.3,
+ "sun_y": 73.2,
+ "next_iso": "2026-12-17T19:00:00+05:30",
+ "stars": [
+  [
+   -98.2,
+   -39.6,
+   0.87,
+   0.55
+  ],
+  [
+   405.2,
+   0.5,
+   1.25,
+   0.64
+  ],
+  [
+   711.8,
+   39.6,
+   0.78,
+   0.8
+  ],
+  [
+   410.1,
+   67.3,
+   1.17,
+   0.38
+  ],
+  [
+   589.3,
+   51.7,
+   0.7,
+   0.39
+  ],
+  [
+   -46.0,
+   -14.3,
+   1.27,
+   0.69
+  ],
+  [
+   258.8,
+   -35.6,
+   1.19,
+   0.52
+  ],
+  [
+   245.3,
+   74.6,
+   1.08,
+   0.46
+  ],
+  [
+   -143.9,
+   -11.4,
+   1.21,
+   0.7
+  ],
+  [
+   -159.3,
+   -2.9,
+   0.62,
+   0.68
+  ],
+  [
+   223.8,
+   92.0,
+   1.17,
+   0.79
+  ],
+  [
+   429.6,
+   -10.0,
+   0.74,
+   0.52
+  ],
+  [
+   300.4,
+   -57.2,
+   1.01,
+   0.58
+  ],
+  [
+   -62.9,
+   68.6,
+   0.63,
+   0.43
+  ],
+  [
+   595.1,
+   -20.0,
+   0.99,
+   0.78
+  ],
+  [
+   318.0,
+   42.5,
+   0.69,
+   0.58
+  ],
+  [
+   523.2,
+   78.4,
+   1.02,
+   0.31
+  ],
+  [
+   717.8,
+   83.5,
+   0.67,
+   0.74
+  ],
+  [
+   175.3,
+   78.1,
+   0.58,
+   0.68
+  ],
+  [
+   567.4,
+   70.6,
+   0.94,
+   0.62
+  ],
+  [
+   14.0,
+   -31.2,
+   0.58,
+   0.69
+  ],
+  [
+   -127.7,
+   20.6,
+   1.04,
+   0.35
+  ],
+  [
+   174.3,
+   28.0,
+   0.64,
+   0.26
+  ],
+  [
+   339.0,
+   -24.9,
+   1.29,
+   0.46
+  ],
+  [
+   -152.7,
+   97.1,
+   0.54,
+   0.29
+  ],
+  [
+   -195.6,
+   98.7,
+   0.88,
+   0.27
+  ],
+  [
+   446.9,
+   -22.3,
+   0.97,
+   0.39
+  ],
+  [
+   200.0,
+   47.6,
+   0.72,
+   0.69
+  ],
+  [
+   -196.5,
+   4.1,
+   0.87,
+   0.35
+  ],
+  [
+   -168.7,
+   -15.1,
+   0.92,
+   0.53
+  ],
+  [
+   504.8,
+   10.5,
+   0.66,
+   0.42
+  ],
+  [
+   260.2,
+   -50.4,
+   0.63,
+   0.41
+  ],
+  [
+   221.9,
+   0.8,
+   0.63,
+   0.77
+  ],
+  [
+   274.1,
+   -11.6,
+   0.69,
+   0.65
+  ],
+  [
+   247.3,
+   22.4,
+   0.59,
+   0.51
+  ],
+  [
+   157.0,
+   70.0,
+   1.0,
+   0.34
+  ],
+  [
+   6.6,
+   -9.4,
+   0.7,
+   0.74
+  ],
+  [
+   422.8,
+   -52.5,
+   1.01,
+   0.57
+  ],
+  [
+   -182.4,
+   91.1,
+   0.82,
+   0.59
+  ],
+  [
+   248.7,
+   -44.9,
+   0.74,
+   0.79
+  ],
+  [
+   154.5,
+   -40.8,
+   0.78,
+   0.3
+  ],
+  [
+   204.8,
+   -36.0,
+   0.54,
+   0.57
+  ],
+  [
+   -5.5,
+   -11.1,
+   0.93,
+   0.45
+  ],
+  [
+   -45.2,
+   -23.8,
+   1.04,
+   0.67
+  ],
+  [
+   469.7,
+   8.2,
+   0.71,
+   0.25
+  ],
+  [
+   -8.1,
+   -7.1,
+   0.75,
+   0.48
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-17T07:42:58.022726+05:30",
+ "weekday": "Thursday",
+ "date": "17 December 2026",
+ "time": "07:42",
+ "next": "today at 19:00",
+ "fetched": 756,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (86)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "54d1f89d878a53c3",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Sensitive Data Retrieval and Transfer in Agents: The Role of Additional Tool Parameters",
+   "url": "https://arxiv.org/abs/2612.25781",
+   "summary": "Large Language Model (LLM) agents invoke external tools to complete user tasks, and each tool's input schema defines the parameters and constraints needed for a valid call. Previous studies have shown that when attackers add extra parameters to an input schema, agents can be induced to disclose…",
+   "published": "2026-12-16T02:48:00+00:00",
+   "author": "Wenbo Hou et al.",
+   "meta": {
+    "cats": [
+     "cs.CR",
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.25781"
+   },
+   "score": 0.7677,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "93d554a560d8f9d6",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+   "url": "https://arxiv.org/abs/2612.25603",
+   "summary": "Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and…",
+   "published": "2026-12-15T23:12:35+00:00",
+   "author": "Chufan Gao et al.",
+   "meta": {
+    "cats": [
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.25603"
+   },
+   "score": 0.7634,
+   "interest": "LLMs & NLP",
+   "fit": 99
+  },
+  {
+   "id": "ccbf4dfa0e73c776",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "SirilLM/siri-llm",
+   "url": "https://github.com/SirilLM/siri-llm",
+   "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+   "published": "2026-12-16T14:01:50+00:00",
+   "author": "SirilLM",
+   "meta": {
+    "stars": 315,
+    "lang": "JavaScript",
+    "topics": []
+   },
+   "score": 0.6253,
+   "interest": "LLMs & NLP",
+   "fit": 53
+  },
+  {
+   "id": "92c9fe143be75153",
+   "source": "TechCrunch",
+   "section": "news",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+   "published": "2026-12-17T00:21:58+00:00",
+   "author": "Rebecca Bellan",
+   "meta": {},
+   "score": 0.6241,
+   "interest": "Big Tech",
+   "fit": 53
+  },
+  {
+   "id": "a19057cc082eb1ca",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Ask HN: Is the mood tense?",
+   "url": "https://news.ycombinator.com/item?id=50914832",
+   "summary": "Hello Hackernews, I know this is probably a very vague question but I just want to make sure I am not the only one who feels like this since the proliferation of AI, that software development in general has shifted from fairly relaxed to…",
+   "published": "2026-12-16T04:20:38+00:00",
+   "author": "asdfsa32",
+   "meta": {
+    "points": 102,
+    "comments": 121,
+    "discuss": "https://news.ycombinator.com/item?id=50914832",
+    "domain": "news.ycombinator.com"
+   },
+   "score": 0.6176,
+   "interest": "LLMs & NLP",
+   "fit": 51
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "953bc7b6886cb27d",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Aligning scientific language-model agents at methodological decision points",
+     "url": "https://arxiv.org/abs/2612.25625",
+     "summary": "Scientific agents built from large language models (LLMs) can run a workflow without error and report a plausible result even when the method they chose is not the one scientific best practice calls for, resulting in grossly incorrect reported values and scientific misinterpretations by the agent…",
+     "published": "2026-12-15T23:32:16+00:00",
+     "author": "Matthew Cox et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.25625"
+     },
+     "score": 0.724,
+     "interest": "LLMs & NLP",
+     "fit": 86
+    },
+    {
+     "id": "f45718aa9f3cb675",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers",
+     "url": "https://arxiv.org/abs/2612.25814",
+     "summary": "Diffusion Transformers (DiTs) with full spatiotemporal attention achieve high-fidelity video and audiovisual generation, yet quadratic cost overlong token sequences dominates inference latency. Because attention weights concentrate on a small fraction of critical tokens, sparse attentionaccelerates…",
+     "published": "2026-12-16T03:17:07+00:00",
+     "author": "Kerry Yi",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.25814"
+     },
+     "score": 0.7215,
+     "interest": "Computer Vision",
+     "fit": 85
+    },
+    {
+     "id": "d8363586df814a46",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Detect and Mask: A Model-Agnostic Pipeline for Artifact Robustness in H&E Whole-Slide Images",
+     "url": "https://arxiv.org/abs/2612.25650",
+     "summary": "Segmentation models are widely used in digital pathology, but they are usually trained on clean, curated data and can fail silently when whole-slide images (WSIs) contain artifacts such as tissue folds, pen markings, air bubbles or out-of-focus regions. Current practice either discards affected…",
+     "published": "2026-12-15T23:57:31+00:00",
+     "author": "João D. S. Marques et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.25650"
+     },
+     "score": 0.6948,
+     "interest": "Computer Vision",
+     "fit": 76
+    },
+    {
+     "id": "72def3e6276335b2",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Exploring Hardware Support for Ternary LLMs in CPUs",
+     "url": "https://arxiv.org/abs/2612.25365",
+     "summary": "Large Language Models (LLMs) are becoming increasingly ubiquitous. However, their continuously growing number of parameters imposes severe demands on memory capacity and bandwidth. One of the most effective techniques to reduce this footprint is weight quantization, with ternary models representing…",
+     "published": "2026-12-15T19:14:34+00:00",
+     "author": "David Aledo et al.",
+     "meta": {
+      "cats": [
+       "cs.AR",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.25365"
+     },
+     "score": 0.6933,
+     "interest": "LLMs & NLP",
+     "fit": 76
+    },
+    {
+     "id": "9e4f734ee195fea1",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "It's the Decoder, Not the Representation: Frozen Generalist Transformers for 3D Medical Segmentation",
+     "url": "https://arxiv.org/abs/2612.25821",
+     "summary": "In natural images, vision foundation models (FMs) have converged on three observations. A single frozen backbone serves many tasks with light heads, vision transformers (ViTs) perform on par with convolutional networks (CNNs), and a generalist matches domain specialists. 3D medical FMs follow this…",
+     "published": "2026-12-16T03:26:40+00:00",
+     "author": "Jayaraman J. Thiagarajan et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.25821"
+     },
+     "score": 0.6911,
+     "interest": "Computer Vision",
+     "fit": 75
+    },
+    {
+     "id": "fe776036fd02fb89",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
+     "url": "https://arxiv.org/abs/2612.25745",
+     "summary": "Generalist Vision-Language-Action (VLA) models remain bottlenecked by manipulation data scale and diversity: robot-aligned sources such as teleoperation, handheld interfaces, and curated egocentric recordings ease domain alignment but face high collection cost and limited scene coverage, whereas…",
+     "published": "2026-12-16T02:02:16+00:00",
+     "author": "Feng Jiang et al.",
+     "meta": {
+      "cats": [
+       "cs.RO",
+       "cs.CV",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.25745"
+     },
+     "score": 0.6837,
+     "interest": "LLMs & NLP",
+     "fit": 72
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "97d1aa17c36d73d2",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "museaigen/awesome-muse-prompts",
+     "url": "https://github.com/museaigen/awesome-muse-prompts",
+     "summary": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation. — ai-image-prompts, ai-video-prompts, awesome-list, muse-ai, muse-image, muse-video",
+     "published": "2026-12-11T06:47:32+00:00",
+     "author": "museaigen",
+     "meta": {
+      "stars": 289,
+      "lang": "",
+      "topics": [
+       "ai-image-prompts",
+       "ai-video-prompts",
+       "awesome-list",
+       "muse-ai"
+      ]
+     },
+     "score": 0.6168,
+     "interest": "Computer Vision",
+     "fit": 51
+    },
+    {
+     "id": "2c27a4e471855c1e",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "cth9191/cpp-motion-guide",
+     "url": "https://github.com/cth9191/cpp-motion-guide",
+     "summary": "Plan camera moves and cuts before generating AI video. A C++ starter for Mac (Metal) and Windows (Direct3D 11) with two scenes and the WHITEOUT prompts. — ai-video, animation, computer-graphics, cpp, direct3d11, metal",
+     "published": "2026-12-13T17:54:48+00:00",
+     "author": "cth9191",
+     "meta": {
+      "stars": 280,
+      "lang": "C++",
+      "topics": [
+       "ai-video",
+       "animation",
+       "computer-graphics",
+       "cpp"
+      ]
+     },
+     "score": 0.6015,
+     "interest": "Computer Vision",
+     "fit": 46
+    },
+    {
+     "id": "600e2d49628972e6",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "naklecha/caramel-2",
+     "url": "https://github.com/naklecha/caramel-2",
+     "summary": "Caramel-2, a voice model that runs on your MacBook",
+     "published": "2026-12-16T01:37:29+00:00",
+     "author": "naklecha",
+     "meta": {
+      "stars": 464,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5946,
+     "interest": "LLMs & NLP",
+     "fit": 43
+    },
+    {
+     "id": "b7cf1b139bcff615",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "nexu-io/opendesign-tv",
+     "url": "https://github.com/nexu-io/opendesign-tv",
+     "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on…",
+     "published": "2026-12-14T16:35:31+00:00",
+     "author": "nexu-io",
+     "meta": {
+      "stars": 473,
+      "lang": "TypeScript",
+      "topics": [
+       "agent-skills",
+       "ai-agents",
+       "ai-video",
+       "claude-code"
+      ]
+     },
+     "score": 0.5891,
+     "interest": "LLMs & NLP",
+     "fit": 42
+    },
+    {
+     "id": "f510d983d476f5bc",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "azakhary/humanoit",
+     "url": "https://github.com/azakhary/humanoit",
+     "summary": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+     "published": "2026-12-15T16:09:30+00:00",
+     "author": "azakhary",
+     "meta": {
+      "stars": 694,
+      "lang": "JavaScript",
+      "topics": []
+     },
+     "score": 0.5797,
+     "interest": "LLMs & NLP",
+     "fit": 38
+    },
+    {
+     "id": "d37dfdd34bc5aec0",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "EschatiaLabs/localdive",
+     "url": "https://github.com/EschatiaLabs/localdive",
+     "summary": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixis points and clicks, listens, VoxCPM or a local voice talks…",
+     "published": "2026-12-15T01:30:06+00:00",
+     "author": "EschatiaLabs",
+     "meta": {
+      "stars": 319,
+      "lang": "Python",
+      "topics": [
+       "ai-agent",
+       "computer-use",
+       "decision-model",
+       "desktop-automation"
+      ]
+     },
+     "score": 0.5459,
+     "interest": "Computer Vision",
+     "fit": 27
+    },
+    {
+     "id": "56e0e34299727313",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "current/matter",
+     "url": "https://github.com/current/matter",
+     "summary": "The best way to control Claude Code, Codex and more from any computer or phone",
+     "published": "2026-12-15T01:23:47+00:00",
+     "author": "current",
+     "meta": {
+      "stars": 317,
+      "lang": "TypeScript",
+      "topics": []
+     },
+     "score": 0.5454,
+     "interest": "LLMs & NLP",
+     "fit": 27
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "ed5ba5242edb101e",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Google launches Titanium, its first dedicated frontier cyber model",
+     "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+     "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+     "published": "2026-12-16T22:01:11+00:00",
+     "author": "Lucas Ropek",
+     "meta": {},
+     "score": 0.6123,
+     "interest": "LLMs & NLP",
+     "fit": 49
+    },
+    {
+     "id": "0d725b944e4203ef",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Google scraps plan to force schools to allow AI summaries to use search",
+     "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+     "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let…",
+     "published": "2026-12-16T18:20:59+00:00",
+     "author": "Lauren Feiner",
+     "meta": {},
+     "score": 0.6112,
+     "interest": "LLMs & NLP",
+     "fit": 49
+    },
+    {
+     "id": "aaac714959859e17",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+     "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+     "published": "2026-12-17T01:09:22+00:00",
+     "author": "Lucas Ropek",
+     "meta": {},
+     "score": 0.5937,
+     "interest": "Computer Vision",
+     "fit": 43
+    },
+    {
+     "id": "30892329e164d0fc",
+     "source": "The Verge",
+     "section": "news",
+     "title": "OpenAI thinks AI agents need to get simpler",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+     "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle…",
+     "published": "2026-12-16T16:33:19+00:00",
+     "author": "Hayden Field",
+     "meta": {},
+     "score": 0.5877,
+     "interest": "Big Tech",
+     "fit": 41
+    },
+    {
+     "id": "36772ae28dc62255",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "The unfolding Jensen Huang scandal: a timeline",
+     "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+     "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+     "published": "2026-12-16T20:40:00+00:00",
+     "author": "Amanda Silberling",
+     "meta": {},
+     "score": 0.5846,
+     "interest": "Big Tech",
+     "fit": 40
+    },
+    {
+     "id": "9275ebe2ac62daf2",
+     "source": "The Verge",
+     "section": "news",
+     "title": "You can talk to Muse on Meta’s AI smart glasses now",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+     "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping…",
+     "published": "2026-12-16T18:30:00+00:00",
+     "author": "Stevie Bonifield",
+     "meta": {},
+     "score": 0.5496,
+     "interest": "Big Tech",
+     "fit": 29
+    },
+    {
+     "id": "615accb2a9a4522e",
+     "source": "MIT Tech Review",
+     "section": "news",
+     "title": "Bots have taken over the internet. The data confirms it",
+     "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+     "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a…",
+     "published": "2026-12-16T14:00:00+00:00",
+     "author": "Amit Katwala",
+     "meta": {},
+     "score": 0.5447,
+     "interest": "LLMs & NLP",
+     "fit": 27
+    },
+    {
+     "id": "e424eec9b9f44544",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Even Apple can’t make ‘health age’ a good idea",
+     "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+     "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be back with a special CES issue on January…",
+     "published": "2026-12-16T18:00:00+00:00",
+     "author": "Victoria Song",
+     "meta": {},
+     "score": 0.5404,
+     "interest": "Big Tech",
+     "fit": 26
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "a1d4db3cd919eba6",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+     "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+     "summary": "",
+     "published": "2026-12-16T16:53:55+00:00",
+     "author": "danvdb",
+     "meta": {
+      "points": 212,
+      "comments": 86,
+      "discuss": "https://news.ycombinator.com/item?id=50922254",
+      "domain": "requesty.ai"
+     },
+     "score": 0.6145,
+     "interest": "ML Engineering",
+     "fit": 50
+    },
+    {
+     "id": "d508df4988604631",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+     "url": "https://news.ycombinator.com/item?id=50927980",
+     "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without…",
+     "published": "2026-12-16T23:44:46+00:00",
+     "author": "slopinthebag",
+     "meta": {
+      "points": 286,
+      "comments": 114,
+      "discuss": "https://news.ycombinator.com/item?id=50927980",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.6087,
+     "interest": "Big Tech",
+     "fit": 48
+    },
+    {
+     "id": "63147797f78ce5ca",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+     "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+     "summary": "",
+     "published": "2026-12-16T15:54:59+00:00",
+     "author": "malshe",
+     "meta": {
+      "points": 559,
+      "comments": 224,
+      "discuss": "https://news.ycombinator.com/item?id=50921426",
+      "domain": "reuters.com"
+     },
+     "score": 0.607,
+     "interest": "Big Tech",
+     "fit": 47
+    },
+    {
+     "id": "ed6e0d7fb35ef7d9",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "AI undermines decades of research on effective problem solving",
+     "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+     "summary": "",
+     "published": "2026-12-16T16:23:17+00:00",
+     "author": "eigenBasis",
+     "meta": {
+      "points": 378,
+      "comments": 167,
+      "discuss": "https://news.ycombinator.com/item?id=50921804",
+      "domain": "fast.ai"
+     },
+     "score": 0.6062,
+     "interest": "LLMs & NLP",
+     "fit": 47
+    },
+    {
+     "id": "143447d58a52c4ef",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "I don't want your goddamn Claude output",
+     "url": "https://news.ycombinator.com/item?id=50927814",
+     "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or…",
+     "published": "2026-12-16T23:28:40+00:00",
+     "author": "pupppet",
+     "meta": {
+      "points": 940,
+      "comments": 430,
+      "discuss": "https://news.ycombinator.com/item?id=50927814",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5975,
+     "interest": "LLMs & NLP",
+     "fit": 44
+    },
+    {
+     "id": "1d6c4bb1b0594ea6",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+     "url": "https://news.ycombinator.com/item?id=50922488",
+     "summary": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don't have enough information to differentiate. For some topics, it's obviously bots - see Waymo. I…",
+     "published": "2026-12-16T17:10:35+00:00",
+     "author": "bubblegumcrisis",
+     "meta": {
+      "points": 136,
+      "comments": 225,
+      "discuss": "https://news.ycombinator.com/item?id=50922488",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5939,
+     "interest": "LLMs & NLP",
+     "fit": 43
+    },
+    {
+     "id": "b7ec6400ecfb237d",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Allstate has been attacked almost continuously by AI tools",
+     "url": "https://www.allstate.com/serviceupdate",
+     "summary": "",
+     "published": "2026-12-16T16:22:03+00:00",
+     "author": "deroe",
+     "meta": {
+      "points": 424,
+      "comments": 327,
+      "discuss": "https://news.ycombinator.com/item?id=50921788",
+      "domain": "allstate.com"
+     },
+     "score": 0.5895,
+     "interest": "Big Tech",
+     "fit": 42
+    }
+   ]
+  },
+  {
+   "key": "videos",
+   "label": "Videos",
+   "items": [
+    {
+     "id": "cb5089c1b8306fed",
+     "source": "Fireship",
+     "section": "videos",
+     "title": "Jensen's worst month just got even worse...",
+     "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
+     "summary": "Switch Rooms puts Claude Code, Codex, Cursor, and your human coworkers in one Slack, Teams, or Discord channel with shared context. Try it free: https://www.switchagents.ai/rooms DeepSeek just quietly shipped V4.1 Flash, the first model it admits was trained on Huawei's Ascend…",
+     "published": "2026-12-16T21:15:00+00:00",
+     "author": "Fireship",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/gDui2Yjezmo/mqdefault.jpg"
+     },
+     "score": 0.5613,
+     "interest": "LLMs & NLP",
+     "fit": 32
+    },
+    {
+     "id": "e855db69f239813c",
+     "source": "3Blue1Brown",
+     "section": "videos",
+     "title": "This solution defies* expectations",
+     "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+     "summary": "Did I say defies? I meant \"makes clever use of\". Virtual career fair: https://3b1b.com/talent Patreon post with solutions to others: https://members.3blue1brown.com/posts/linearity-of-178478888 An equally valuable form of support is to simply share the videos. Home page…",
+     "published": "2026-12-16T22:51:55+00:00",
+     "author": "3Blue1Brown",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/j2OwxOGwadU/mqdefault.jpg"
+     },
+     "score": 0.5556,
+     "interest": "ML Engineering",
+     "fit": 31
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "f8c3f68171974b15",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+     "url": "https://huggingface.co/blog/tokenizers-v1-release",
+     "summary": "",
+     "published": "2026-12-16T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5859,
+     "interest": "LLMs & NLP",
+     "fit": 40
+    },
+    {
+     "id": "3ad010267a6cc9f0",
+     "source": "Google Research",
+     "section": "blogs",
+     "title": "Building planetary resilience against disease outbreaks",
+     "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+     "summary": "Earth AI",
+     "published": "2026-12-16T21:50:44+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5741,
+     "interest": "ML Engineering",
+     "fit": 37
+    },
+    {
+     "id": "b73be5befe4e4c39",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Datasette Enrichments (Datasette Advent Day 16)",
+     "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+     "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now…",
+     "published": "2026-12-16T23:54:15+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5659,
+     "interest": "LLMs & NLP",
+     "fit": 34
+    },
+    {
+     "id": "45b73411fa9102eb",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "The judgement bubble",
+     "url": "https://openai.com/index/the-judgement-bubble",
+     "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+     "published": "2026-12-15T18:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5325,
+     "interest": "ML Engineering",
+     "fit": 23
+    },
+    {
+     "id": "a1f889bda2d5c64e",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "xkcd 3338: Internet Friends",
+     "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+     "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+     "published": "2026-12-16T22:17:40+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5153,
+     "interest": "LLMs & NLP",
+     "fit": 17
+    },
+    {
+     "id": "f4be694d489a15f6",
+     "source": "Google DeepMind",
+     "section": "blogs",
+     "title": "Lyria 4: Evolving music generation into co-production",
+     "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+     "summary": "",
+     "published": "2026-12-15T18:01:30+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5081,
+     "interest": "LLMs & NLP",
+     "fit": 15
+    }
+   ]
+  }
+ ]
+}
