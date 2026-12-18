@@ -1,0 +1,1014 @@
+{
+ "id": "2026-12-18-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-19T07:00:00+05:30",
+ "stars": [
+  [
+   -68.8,
+   -21.8,
+   0.54,
+   0.69
+  ],
+  [
+   229.4,
+   106.3,
+   0.72,
+   0.64
+  ],
+  [
+   658.3,
+   88.1,
+   0.85,
+   0.51
+  ],
+  [
+   44.3,
+   71.1,
+   0.66,
+   0.29
+  ],
+  [
+   780.9,
+   -17.1,
+   1.06,
+   0.69
+  ],
+  [
+   127.1,
+   71.5,
+   0.98,
+   0.71
+  ],
+  [
+   626.3,
+   -6.4,
+   0.62,
+   0.58
+  ],
+  [
+   -173.3,
+   9.4,
+   1.17,
+   0.45
+  ],
+  [
+   568.9,
+   -26.0,
+   0.96,
+   0.29
+  ],
+  [
+   325.5,
+   78.1,
+   1.27,
+   0.28
+  ],
+  [
+   709.9,
+   61.4,
+   1.15,
+   0.77
+  ],
+  [
+   585.6,
+   -55.6,
+   0.98,
+   0.73
+  ],
+  [
+   238.0,
+   14.5,
+   1.3,
+   0.76
+  ],
+  [
+   721.2,
+   36.9,
+   0.83,
+   0.44
+  ],
+  [
+   244.8,
+   -41.6,
+   0.69,
+   0.38
+  ],
+  [
+   74.0,
+   -28.1,
+   0.74,
+   0.71
+  ],
+  [
+   343.2,
+   76.8,
+   0.96,
+   0.72
+  ],
+  [
+   756.3,
+   38.6,
+   0.84,
+   0.45
+  ],
+  [
+   160.8,
+   8.9,
+   0.72,
+   0.28
+  ],
+  [
+   184.1,
+   21.1,
+   1.14,
+   0.71
+  ],
+  [
+   494.6,
+   -15.0,
+   0.67,
+   0.43
+  ],
+  [
+   215.3,
+   -37.2,
+   1.03,
+   0.75
+  ],
+  [
+   197.3,
+   104.6,
+   0.52,
+   0.7
+  ],
+  [
+   -70.6,
+   -52.6,
+   0.92,
+   0.47
+  ],
+  [
+   238.8,
+   -18.3,
+   0.95,
+   0.51
+  ],
+  [
+   243.6,
+   32.6,
+   1.14,
+   0.46
+  ],
+  [
+   439.5,
+   20.1,
+   0.51,
+   0.73
+  ],
+  [
+   -90.7,
+   42.4,
+   1.28,
+   0.61
+  ],
+  [
+   674.1,
+   43.2,
+   0.59,
+   0.48
+  ],
+  [
+   185.8,
+   76.2,
+   0.53,
+   0.71
+  ],
+  [
+   257.0,
+   4.7,
+   0.82,
+   0.75
+  ],
+  [
+   194.9,
+   -14.4,
+   0.54,
+   0.37
+  ],
+  [
+   148.3,
+   -44.7,
+   0.98,
+   0.46
+  ],
+  [
+   274.9,
+   -59.4,
+   0.97,
+   0.78
+  ],
+  [
+   -164.8,
+   -3.8,
+   0.73,
+   0.29
+  ],
+  [
+   -178.0,
+   104.3,
+   0.61,
+   0.35
+  ],
+  [
+   159.7,
+   66.1,
+   0.62,
+   0.42
+  ],
+  [
+   -10.5,
+   -17.7,
+   0.98,
+   0.56
+  ],
+  [
+   736.3,
+   43.0,
+   1.06,
+   0.28
+  ],
+  [
+   743.2,
+   48.6,
+   0.92,
+   0.67
+  ],
+  [
+   466.3,
+   -23.5,
+   0.89,
+   0.25
+  ],
+  [
+   504.1,
+   -35.5,
+   1.26,
+   0.74
+  ],
+  [
+   655.7,
+   54.4,
+   1.15,
+   0.29
+  ],
+  [
+   354.6,
+   -42.1,
+   0.83,
+   0.53
+  ],
+  [
+   252.4,
+   -19.9,
+   1.13,
+   0.56
+  ],
+  [
+   301.2,
+   -30.1,
+   1.29,
+   0.32
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-18T19:10:27.716742+05:30",
+ "weekday": "Friday",
+ "date": "18 December 2026",
+ "time": "19:10",
+ "next": "tomorrow at 07:00",
+ "fetched": 770,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (100)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "d28db09be120c8df",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
+   "url": "https://arxiv.org/abs/2612.28888",
+   "summary": "Large language model (LLM)-based coding agents have made substantial progress in automated software engineering, and recent studies further enable them to accumulate reusable knowledge from completed task trajectories. However, as code repositories continuously evolve, accumulated knowledge may…",
+   "published": "2026-12-17T15:13:11+00:00",
+   "author": "Xuyang Zheng et al.",
+   "meta": {
+    "cats": [
+     "cs.AI",
+     "cs.CL",
+     "cs.SE"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.28888"
+   },
+   "score": 0.7403,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "2f3eb492c3c3f447",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
+   "url": "https://arxiv.org/abs/2612.29081",
+   "summary": "Memory selection for large language model (LLM) agents hinges on a fundamental question: How should the value of a memory unit be defined? Existing methods often approximate memory value through relevance or novelty, while generative selectors and learned memory policies can require additional…",
+   "published": "2026-12-17T16:29:48+00:00",
+   "author": "Hao Zhou et al.",
+   "meta": {
+    "cats": [
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.29081"
+   },
+   "score": 0.7399,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "a9e7592b226733dd",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "julianpatrick73/Anime-AI-Image-Video-Generator",
+   "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+   "summary": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss — ai-futa-generator, ai-futanari-generator, ai-girl, ai-waifu…",
+   "published": "2026-12-17T18:51:24+00:00",
+   "author": "julianpatrick73",
+   "meta": {
+    "stars": 445,
+    "lang": "Python",
+    "topics": [
+     "ai-futa-generator",
+     "ai-futanari-generator",
+     "ai-girl",
+     "ai-waifu"
+    ]
+   },
+   "score": 0.6394,
+   "interest": "Computer Vision",
+   "fit": 70
+  },
+  {
+   "id": "6d19d8095b589e11",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "jd-opensource/AnyDive",
+   "url": "https://github.com/jd-opensource/AnyDive",
+   "summary": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+   "published": "2026-12-17T05:47:05+00:00",
+   "author": "jd-opensource",
+   "meta": {
+    "stars": 640,
+    "lang": "JavaScript",
+    "topics": []
+   },
+   "score": 0.6307,
+   "interest": "LLMs & NLP",
+   "fit": 67
+  },
+  {
+   "id": "cdb4f5ec1888a3a4",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "summary": "",
+   "published": "2026-12-18T08:44:07+00:00",
+   "author": "matt_d",
+   "meta": {
+    "points": 188,
+    "comments": 73,
+    "discuss": "https://news.ycombinator.com/item?id=50948647",
+    "domain": "hamel.dev"
+   },
+   "score": 0.6287,
+   "interest": "ML Engineering",
+   "fit": 67
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "1b82b3c3cc11653a",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+     "url": "https://arxiv.org/abs/2612.29391",
+     "summary": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding…",
+     "published": "2026-12-17T18:50:48+00:00",
+     "author": "Sai T. Reddy et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29391"
+     },
+     "score": 0.7305,
+     "interest": "LLMs & NLP",
+     "fit": 97
+    },
+    {
+     "id": "d3ea3c883d1f1d0e",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance",
+     "url": "https://arxiv.org/abs/2612.29021",
+     "summary": "Large language models (LLMs) are increasingly deployed as automated evaluators in high-stakes applications such as candidate screening and content ranking, where assessment outcomes are expected to reflect semantic content alone. In this paper, we investigate whether LLM-based evaluators remain…",
+     "published": "2026-12-17T16:03:49+00:00",
+     "author": "Zhuotao Lian et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29021"
+     },
+     "score": 0.7238,
+     "interest": "LLMs & NLP",
+     "fit": 95
+    },
+    {
+     "id": "57696bf8e63b1b16",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
+     "url": "https://arxiv.org/abs/2612.29183",
+     "summary": "Transforming heterogeneous Earth data into reliable scientific products requires complex, labor-intensive processing, limiting the pace and scale of research. Although large language model (LLM) agents have demonstrated success in automating a range of scientific tasks, their ability to produce…",
+     "published": "2026-12-17T17:18:16+00:00",
+     "author": "Hao Chen et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29183"
+     },
+     "score": 0.7066,
+     "interest": "LLMs & NLP",
+     "fit": 90
+    },
+    {
+     "id": "c4013f1de0bac135",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
+     "url": "https://arxiv.org/abs/2612.29191",
+     "summary": "Feature-space world models predict image features that a planner can compare with a goal image, but they do not generate video. Video diffusion world models generate video, but need tens of denoising steps per prediction, too many for a planner that compares thousands of candidates. We show that…",
+     "published": "2026-12-17T17:21:22+00:00",
+     "author": "Jai Bardhan et al.",
+     "meta": {
+      "cats": [
+       "cs.RO",
+       "cs.CV",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29191"
+     },
+     "score": 0.7023,
+     "interest": "Computer Vision",
+     "fit": 89
+    },
+    {
+     "id": "512ddc668a24ff21",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Evaluating the Potential of Small Language Models to Support Mathematics Education",
+     "url": "https://arxiv.org/abs/2612.28878",
+     "summary": "Small Language Models (SLMs) offer opportunities for resource-efficient AI applications in education, yet their capacity to support pedagogically meaningful tasks remains underexplored. Grounded in formative feedback and conceptual change theories, this study evaluates three SLMs in mathematical…",
+     "published": "2026-12-17T15:07:06+00:00",
+     "author": "Eleni A. Dimitriadou et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.28878"
+     },
+     "score": 0.7011,
+     "interest": "LLMs & NLP",
+     "fit": 88
+    },
+    {
+     "id": "ee039a71f8195221",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
+     "url": "https://arxiv.org/abs/2612.29124",
+     "summary": "Coding agents spend substantial token budgets exploring repositories through text searches and code reads. These operations return line-based fragments, often prompting additional queries to identify complete definitions and follow relationships between symbols. Existing approaches reduce this…",
+     "published": "2026-12-17T16:50:53+00:00",
+     "author": "Gwihwan Go et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.MA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29124"
+     },
+     "score": 0.6991,
+     "interest": "LLMs & NLP",
+     "fit": 88
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "40b0d92165938a9d",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "A7s-AI/a7s-builder",
+     "url": "https://github.com/A7s-AI/a7s-builder",
+     "summary": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT) — ai-agents, claude-code, cloudflare-d1, cloudflare-workers, codex, mcp",
+     "published": "2026-12-14T15:33:41+00:00",
+     "author": "A7s-AI",
+     "meta": {
+      "stars": 550,
+      "lang": "TypeScript",
+      "topics": [
+       "ai-agents",
+       "claude-code",
+       "cloudflare-d1",
+       "cloudflare-workers"
+      ]
+     },
+     "score": 0.6228,
+     "interest": "LLMs & NLP",
+     "fit": 65
+    },
+    {
+     "id": "f3b4282a1f8bc627",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "xuliang2024/lowb",
+     "url": "https://github.com/xuliang2024/lowb",
+     "summary": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker. — ai, ai-agent, ai-pricing…",
+     "published": "2026-12-16T14:46:24+00:00",
+     "author": "xuliang2024",
+     "meta": {
+      "stars": 497,
+      "lang": "TypeScript",
+      "topics": [
+       "ai",
+       "ai-agent",
+       "ai-pricing",
+       "ai-subscription"
+      ]
+     },
+     "score": 0.5765,
+     "interest": "LLMs & NLP",
+     "fit": 51
+    },
+    {
+     "id": "5379c9ffb1286c55",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "arkanapatrick/AI-Waifu-Generator",
+     "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+     "summary": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss — adult-api, ai-animation-generator, ai-companion…",
+     "published": "2026-12-17T18:14:39+00:00",
+     "author": "arkanapatrick",
+     "meta": {
+      "stars": 502,
+      "lang": "Python",
+      "topics": [
+       "adult-api",
+       "ai-animation-generator",
+       "ai-companion",
+       "ai-image-generator-free"
+      ]
+     },
+     "score": 0.5676,
+     "interest": "LLMs & NLP",
+     "fit": 48
+    },
+    {
+     "id": "cceace25490fe519",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "erlansandi76/AI-Futa-Manhwa-Generator",
+     "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+     "summary": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn — 9anime, ai-futa-generator, ai-futanari-generator…",
+     "published": "2026-12-17T18:20:29+00:00",
+     "author": "erlansandi76",
+     "meta": {
+      "stars": 500,
+      "lang": "Python",
+      "topics": [
+       "9anime",
+       "ai-futa-generator",
+       "ai-futanari-generator",
+       "ai-generated-futa"
+      ]
+     },
+     "score": 0.5608,
+     "interest": "Computer Vision",
+     "fit": 46
+    },
+    {
+     "id": "3a3234e137fef4cd",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "51bodila/101-percent-of-astra-6.3",
+     "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+     "summary": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+     "published": "2026-12-17T17:43:09+00:00",
+     "author": "51bodila",
+     "meta": {
+      "stars": 726,
+      "lang": "PowerShell",
+      "topics": []
+     },
+     "score": 0.5481,
+     "interest": "ML Engineering",
+     "fit": 43
+    },
+    {
+     "id": "5d6916fc146080ba",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Valen-Team/open-skydive",
+     "url": "https://github.com/Valen-Team/open-skydive",
+     "summary": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval. — ai-agent, chatgpt, codex, computer-use, computer-use-agent, deepseek",
+     "published": "2026-12-15T05:01:15+00:00",
+     "author": "Valen-Team",
+     "meta": {
+      "stars": 357,
+      "lang": "JavaScript",
+      "topics": [
+       "ai-agent",
+       "chatgpt",
+       "codex",
+       "computer-use"
+      ]
+     },
+     "score": 0.5386,
+     "interest": "Big Tech",
+     "fit": 40
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "f9dc7593f8c6ac65",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+     "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of…",
+     "published": "2026-12-18T02:01:55+00:00",
+     "author": "Justine Calma",
+     "meta": {},
+     "score": 0.6171,
+     "interest": "Big Tech",
+     "fit": 63
+    },
+    {
+     "id": "8b8747e4cc4c7324",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Thinking Machines launches its real-time AI model in limited preview",
+     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+     "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+     "published": "2026-12-18T01:32:25+00:00",
+     "author": "Connie Loizos",
+     "meta": {},
+     "score": 0.5669,
+     "interest": "ML Engineering",
+     "fit": 48
+    },
+    {
+     "id": "f0ef2a3247daa4e2",
+     "source": "The Verge",
+     "section": "news",
+     "title": "In 2026, we asked what TVs were really doing with our data",
+     "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+     "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data…",
+     "published": "2026-12-18T12:00:00+00:00",
+     "author": "John Higgins",
+     "meta": {},
+     "score": 0.5572,
+     "interest": "Big Tech",
+     "fit": 45
+    },
+    {
+     "id": "799e0022571c1f57",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+     "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+     "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't the only one…",
+     "published": "2026-12-18T12:00:00+00:00",
+     "author": "Andrew J. Hawkins",
+     "meta": {},
+     "score": 0.5542,
+     "interest": "Big Tech",
+     "fit": 44
+    },
+    {
+     "id": "05669f5e31480f06",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Meta’s Muse wants to be the voice of your app",
+     "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+     "summary": "The same model powering Muse's voice interactions is now available to developers.",
+     "published": "2026-12-17T18:00:31+00:00",
+     "author": "Russell Brandom",
+     "meta": {},
+     "score": 0.5531,
+     "interest": "LLMs & NLP",
+     "fit": 44
+    },
+    {
+     "id": "37307a6af782dd92",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+     "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+     "published": "2026-12-17T19:55:41+00:00",
+     "author": "Julie Bort",
+     "meta": {},
+     "score": 0.5507,
+     "interest": "Big Tech",
+     "fit": 43
+    },
+    {
+     "id": "75416d920a88e6fd",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+     "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+     "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
+     "published": "2026-12-17T16:00:00+00:00",
+     "author": "Tim De Chant",
+     "meta": {},
+     "score": 0.5501,
+     "interest": "Big Tech",
+     "fit": 43
+    },
+    {
+     "id": "6bfef833bdc072c5",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+     "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so…",
+     "published": "2026-12-18T13:00:03+00:00",
+     "author": "Robert Hart",
+     "meta": {},
+     "score": 0.5488,
+     "interest": "LLMs & NLP",
+     "fit": 43
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "79f9b1fed2e01ef7",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+     "url": "https://github.com/web-casa/divemakeup",
+     "summary": "",
+     "published": "2026-12-18T05:30:04+00:00",
+     "author": "bigwhite",
+     "meta": {
+      "points": 171,
+      "comments": 80,
+      "discuss": "https://news.ycombinator.com/item?id=50947359",
+      "domain": "github.com"
+     },
+     "score": 0.6085,
+     "interest": "ML Engineering",
+     "fit": 61
+    },
+    {
+     "id": "22a2c95799612dfd",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Mathocalypse Tracker",
+     "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+     "summary": "",
+     "published": "2026-12-18T00:33:39+00:00",
+     "author": "frozenseven",
+     "meta": {
+      "points": 183,
+      "comments": 140,
+      "discuss": "https://news.ycombinator.com/item?id=50945279",
+      "domain": "defensesindepth.bio"
+     },
+     "score": 0.597,
+     "interest": "Computer Vision",
+     "fit": 57
+    },
+    {
+     "id": "04022a9f8d65670d",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The Hacker News community in your city",
+     "url": "https://meet.hn",
+     "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments)",
+     "published": "2026-12-18T04:55:30+00:00",
+     "author": "so-cal-schemer",
+     "meta": {
+      "points": 561,
+      "comments": 199,
+      "discuss": "https://news.ycombinator.com/item?id=50947153",
+      "domain": "meet.hn"
+     },
+     "score": 0.5787,
+     "interest": "Big Tech",
+     "fit": 52
+    },
+    {
+     "id": "66b47fd699074392",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+     "url": "https://www.gr.inc/releases/relic",
+     "summary": "",
+     "published": "2026-12-18T04:32:10+00:00",
+     "author": "Philpax",
+     "meta": {
+      "points": 89,
+      "comments": 35,
+      "discuss": "https://news.ycombinator.com/item?id=50946994",
+      "domain": "gr.inc"
+     },
+     "score": 0.5637,
+     "interest": "ML Engineering",
+     "fit": 47
+    },
+    {
+     "id": "a3899b0d85d0bbc2",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Π1: Expanding the Horizon of Physical Autonomy",
+     "url": "https://www.pi.website/blog/pi1",
+     "summary": "",
+     "published": "2026-12-18T00:32:18+00:00",
+     "author": "juxtaposicion",
+     "meta": {
+      "points": 133,
+      "comments": 53,
+      "discuss": "https://news.ycombinator.com/item?id=50945268",
+      "domain": "pi.website"
+     },
+     "score": 0.5582,
+     "interest": "LLMs & NLP",
+     "fit": 46
+    },
+    {
+     "id": "9283c3f55a57bf8b",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Goodbye Electron: Native desktop and web on Rune",
+     "url": "https://opencode.ai/changelog/v2.6.0",
+     "summary": "",
+     "published": "2026-12-17T15:01:06+00:00",
+     "author": "wondersky",
+     "meta": {
+      "points": 971,
+      "comments": 560,
+      "discuss": "https://news.ycombinator.com/item?id=50936753",
+      "domain": "opencode.ai"
+     },
+     "score": 0.5571,
+     "interest": "LLMs & NLP",
+     "fit": 45
+    },
+    {
+     "id": "9ace3cb56eb9c621",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Magnolia, a free post-quantum CA operated in Europe",
+     "url": "https://blog.magnolia-ca.eu/hello/",
+     "summary": "",
+     "published": "2026-12-17T20:30:57+00:00",
+     "author": "toomuchtodo",
+     "meta": {
+      "points": 420,
+      "comments": 60,
+      "discuss": "https://news.ycombinator.com/item?id=50942178",
+      "domain": "blog.magnolia-ca.eu"
+     },
+     "score": 0.5469,
+     "interest": "ML Engineering",
+     "fit": 42
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "120b6e63fa504747",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+     "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+     "summary": "",
+     "published": "2026-12-18T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.6238,
+     "interest": "LLMs & NLP",
+     "fit": 65
+    },
+    {
+     "id": "cb99654bddeec65e",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "llm-openai-via-codex 0.1a1",
+     "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+     "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+     "published": "2026-12-18T07:10:13+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.6229,
+     "interest": "LLMs & NLP",
+     "fit": 65
+    },
+    {
+     "id": "9091adea908bbe30",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Quoting Hang Xu",
+     "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+     "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which…",
+     "published": "2026-12-18T08:03:51+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.6055,
+     "interest": "LLMs & NLP",
+     "fit": 60
+    },
+    {
+     "id": "ba9fb1fbc4a97ae9",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+     "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+     "summary": "",
+     "published": "2026-12-18T05:00:13+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5737,
+     "interest": "LLMs & NLP",
+     "fit": 50
+    },
+    {
+     "id": "e221b2fc995f732d",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "How Brex is testing Daybreak to speed up security reviews",
+     "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+     "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+     "published": "2026-12-16T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4599,
+     "interest": "ML Engineering",
+     "fit": 16
+    },
+    {
+     "id": "245768652409595d",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+     "url": "https://openai.com/index/norad-tracks-santa-2026",
+     "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+     "published": "2026-12-14T20:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4561,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  }
+ ]
+}
