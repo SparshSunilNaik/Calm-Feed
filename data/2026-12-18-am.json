@@ -1,0 +1,1045 @@
+{
+ "id": "2026-12-18-am",
+ "sun_t": 0.092,
+ "sun_x": 50.7,
+ "sun_y": 88.5,
+ "next_iso": "2026-12-18T19:00:00+05:30",
+ "stars": [
+  [
+   111.7,
+   -52.4,
+   1.23,
+   0.48
+  ],
+  [
+   -26.0,
+   50.8,
+   0.97,
+   0.67
+  ],
+  [
+   253.4,
+   12.6,
+   1.0,
+   0.28
+  ],
+  [
+   53.9,
+   7.7,
+   1.2,
+   0.29
+  ],
+  [
+   375.0,
+   13.9,
+   0.51,
+   0.44
+  ],
+  [
+   342.3,
+   -36.3,
+   1.29,
+   0.77
+  ],
+  [
+   334.7,
+   -58.9,
+   0.85,
+   0.34
+  ],
+  [
+   -31.3,
+   24.4,
+   0.86,
+   0.45
+  ],
+  [
+   497.8,
+   18.3,
+   1.04,
+   0.45
+  ],
+  [
+   162.3,
+   -1.5,
+   0.68,
+   0.51
+  ],
+  [
+   304.5,
+   106.4,
+   0.99,
+   0.25
+  ],
+  [
+   400.3,
+   -22.0,
+   0.86,
+   0.52
+  ],
+  [
+   249.3,
+   -5.1,
+   1.25,
+   0.37
+  ],
+  [
+   -71.8,
+   -58.2,
+   1.22,
+   0.37
+  ],
+  [
+   634.7,
+   -25.9,
+   0.57,
+   0.31
+  ],
+  [
+   121.2,
+   46.7,
+   1.22,
+   0.6
+  ],
+  [
+   531.6,
+   -22.8,
+   0.71,
+   0.69
+  ],
+  [
+   592.9,
+   6.9,
+   1.24,
+   0.53
+  ],
+  [
+   217.1,
+   -17.0,
+   0.84,
+   0.29
+  ],
+  [
+   1.0,
+   -31.2,
+   0.9,
+   0.58
+  ],
+  [
+   -74.6,
+   76.4,
+   0.79,
+   0.63
+  ],
+  [
+   766.4,
+   -30.8,
+   0.86,
+   0.42
+  ],
+  [
+   389.5,
+   -12.8,
+   1.15,
+   0.66
+  ],
+  [
+   81.5,
+   -16.5,
+   1.28,
+   0.52
+  ],
+  [
+   511.4,
+   88.4,
+   1.19,
+   0.42
+  ],
+  [
+   647.0,
+   105.0,
+   0.6,
+   0.37
+  ],
+  [
+   405.0,
+   79.1,
+   1.26,
+   0.27
+  ],
+  [
+   199.0,
+   -50.9,
+   0.7,
+   0.7
+  ],
+  [
+   -196.1,
+   -59.4,
+   0.95,
+   0.4
+  ],
+  [
+   -32.7,
+   -51.1,
+   1.21,
+   0.47
+  ],
+  [
+   797.8,
+   40.5,
+   0.7,
+   0.51
+  ],
+  [
+   315.3,
+   75.4,
+   0.98,
+   0.41
+  ],
+  [
+   208.9,
+   -11.5,
+   0.79,
+   0.4
+  ],
+  [
+   550.6,
+   -6.7,
+   1.18,
+   0.45
+  ],
+  [
+   717.8,
+   4.4,
+   0.76,
+   0.42
+  ],
+  [
+   495.8,
+   40.8,
+   0.72,
+   0.54
+  ],
+  [
+   522.9,
+   71.8,
+   0.58,
+   0.73
+  ],
+  [
+   366.7,
+   46.6,
+   1.24,
+   0.33
+  ],
+  [
+   -195.5,
+   -39.8,
+   1.05,
+   0.73
+  ],
+  [
+   475.4,
+   10.3,
+   0.61,
+   0.64
+  ],
+  [
+   -111.2,
+   -47.2,
+   0.99,
+   0.52
+  ],
+  [
+   799.2,
+   -0.8,
+   1.15,
+   0.75
+  ],
+  [
+   -64.6,
+   28.9,
+   0.61,
+   0.44
+  ],
+  [
+   738.3,
+   22.9,
+   0.82,
+   0.28
+  ],
+  [
+   -97.0,
+   -17.1,
+   0.75,
+   0.53
+  ],
+  [
+   754.3,
+   83.7,
+   0.74,
+   0.78
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-18T07:06:18.446594+05:30",
+ "weekday": "Friday",
+ "date": "18 December 2026",
+ "time": "07:06",
+ "next": "today at 19:00",
+ "fetched": 770,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (100)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "692b94aac4f9bffd",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "VideoScale: Uncovering Decisive Moments by Tracking Evidence Balance in Long Video Understanding",
+   "url": "https://arxiv.org/abs/2612.26985",
+   "summary": "Multimodal large language models (MLLMs) often need to locate brief visual cues among thousands of frames to answer questions about long videos. Uniform sampling and token compression reduce processing costs but can discard these cues. Even when retrieval or iterative search locates the right…",
+   "published": "2026-12-16T17:15:41+00:00",
+   "author": "Yuhao Qin et al.",
+   "meta": {
+    "cats": [
+     "cs.CV"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.26985"
+   },
+   "score": 0.6939,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "b36945998b1ae1a2",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Multimodal Learning Analytics in Open-Ended Learning Environments",
+   "url": "https://arxiv.org/abs/2612.26618",
+   "summary": "This chapter provides an overview of Multimodal Learning Analytics (MMLA) and introduces a Human-AI framework for implementing MMLA in K-12 open-ended learning environments. In these contexts, learning encompasses conversation, gestures, emotional expressions, and rich interactions that extend…",
+   "published": "2026-12-16T14:06:34+00:00",
+   "author": "Gautam Biswas et al.",
+   "meta": {
+    "cats": [
+     "cs.HC",
+     "cs.AI",
+     "cs.LG"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.26618"
+   },
+   "score": 0.6847,
+   "interest": "LLMs & NLP",
+   "fit": 97
+  },
+  {
+   "id": "8d10ae1d3f61df21",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "AI companies said the quiet part out loud",
+   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+   "summary": "",
+   "published": "2026-12-17T21:33:07+00:00",
+   "author": "coryalthoff",
+   "meta": {
+    "points": 125,
+    "comments": 159,
+    "discuss": "https://news.ycombinator.com/item?id=50943084",
+    "domain": "coryalthoff.com"
+   },
+   "score": 0.6356,
+   "interest": "Big Tech",
+   "fit": 78
+  },
+  {
+   "id": "11fcbf25cb0a00a7",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Sergey Brin's remaking of Google",
+   "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
+   "summary": "https://archive.ph/2jPQK",
+   "published": "2026-12-17T09:30:01+00:00",
+   "author": "boramalper",
+   "meta": {
+    "points": 134,
+    "comments": 89,
+    "discuss": "https://news.ycombinator.com/item?id=50933214",
+    "domain": "ft.com"
+   },
+   "score": 0.6222,
+   "interest": "LLMs & NLP",
+   "fit": 73
+  },
+  {
+   "id": "7431f6be4d10f019",
+   "source": "TechCrunch",
+   "section": "news",
+   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+   "published": "2026-12-17T17:42:57+00:00",
+   "author": "Tim Fernholz",
+   "meta": {},
+   "score": 0.6175,
+   "interest": "Big Tech",
+   "fit": 71
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "66036dbb5a0fee81",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Generative Artificial Intelligence",
+     "url": "https://arxiv.org/abs/2612.26960",
+     "summary": "This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of…",
+     "published": "2026-12-16T16:59:45+00:00",
+     "author": "Raphaël Millière et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.AI",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.26960"
+     },
+     "score": 0.6811,
+     "interest": "LLMs & NLP",
+     "fit": 95
+    },
+    {
+     "id": "d71c5e0efce8769d",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Beyond Confidence: Consequences Shift Decision Thresholds in Large Language Models",
+     "url": "https://arxiv.org/abs/2612.26552",
+     "summary": "Large language models (LLMs) increasingly inform consequential decisions, where erroneous outputs risk harm and withholding a response forfeits potential benefits. Yet prior studies report mixed findings on whether and how LLMs respond to prompted stakes (e.g., point incentives, monetary payoffs…",
+     "published": "2026-12-16T13:24:17+00:00",
+     "author": "Sherry Dongqi Bao et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.26552"
+     },
+     "score": 0.6805,
+     "interest": "LLMs & NLP",
+     "fit": 95
+    },
+    {
+     "id": "4dc8611f146dfb40",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "ACES: Specializing Query Engines with AI Agents under Assumption Contracts",
+     "url": "https://arxiv.org/abs/2612.26905",
+     "summary": "LLM coding agents have made it practical to generate fast workload-specialized query engines without high-cost manual engineering. Yet existing approaches leave assumptions implicit and blindly trust the agent to decide them, leading to over-specialization that risks correctness and…",
+     "published": "2026-12-16T16:30:46+00:00",
+     "author": "Chenyang Zhang et al.",
+     "meta": {
+      "cats": [
+       "cs.DB",
+       "cs.AI",
+       "cs.MA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.26905"
+     },
+     "score": 0.679,
+     "interest": "LLMs & NLP",
+     "fit": 94
+    },
+    {
+     "id": "e57e4fbcff0789d8",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "ANuC: An Annotated Dataset of Historical Nuclear Test Imagery for Explosion Cloud Detection and Analysis",
+     "url": "https://arxiv.org/abs/2612.26751",
+     "summary": "Film records of nuclear tests can be a useful source of data to inform vision models regarding the existence and analysis of such rare events. Computer vision techniques have the potential to expedite the analysis of those records, yet there is a scarcity of properly annotated imagery sets. This…",
+     "published": "2026-12-16T15:14:00+00:00",
+     "author": "Darien Booth et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.26751"
+     },
+     "score": 0.6738,
+     "interest": "Computer Vision",
+     "fit": 92
+    },
+    {
+     "id": "afa2da4a861c5c32",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "General-to-Specific Knowledge Transfer: Modality-Aware On-Policy Distillation for Compact RGB-T Vision-Language Models",
+     "url": "https://arxiv.org/abs/2612.26839",
+     "summary": "RGB and thermal infrared (TIR) images provide complementary visual evidence for vision-language understanding, yet deploying large RGB-T models on resource-constrained platforms remains challenging. On-policy distillation (OPD) offers a promising way to transfer their capabilities to compact…",
+     "published": "2026-12-16T15:50:20+00:00",
+     "author": "Jiawen Xi et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.26839"
+     },
+     "score": 0.67,
+     "interest": "Computer Vision",
+     "fit": 91
+    },
+    {
+     "id": "4a160d06650c2e58",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Context as Action: Composable Language Interventions for Time-Series World Models",
+     "url": "https://arxiv.org/abs/2612.26681",
+     "summary": "Multimodal time-series forecasters typically fuse text context into a series representation as an input feature. When text describes an intervention (such as a scheduled outage, price cap, or policy shock), we argue it should instead act on a latent world model, just as actions do in model-based…",
+     "published": "2026-12-16T14:40:17+00:00",
+     "author": "Gary Simethy et al.",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.26681"
+     },
+     "score": 0.6685,
+     "interest": "LLMs & NLP",
+     "fit": 90
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "1a275c6e951cee47",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "challmy/Sharkode",
+     "url": "https://github.com/challmy/Sharkode",
+     "summary": "用手机接手电脑上的 Codex 和 Cursor，查看进度、语音回复、远程操作。Control desktop AI coding sessions from your phone or tablet. Personal, non-commercial use only. — android, codex, cursor, go, ios, macos",
+     "published": "2026-12-17T04:55:58+00:00",
+     "author": "challmy",
+     "meta": {
+      "stars": 309,
+      "lang": "Go",
+      "topics": [
+       "android",
+       "codex",
+       "cursor",
+       "go"
+      ]
+     },
+     "score": 0.6114,
+     "interest": "LLMs & NLP",
+     "fit": 69
+    },
+    {
+     "id": "8b32aee3f7e167ea",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "anbianpatrick/AI-Manga-Girl-Generator",
+     "url": "https://github.com/anbianpatrick/AI-Manga-Girl-Generator",
+     "summary": "AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga reader or downloader. Runs in the browser, 18+. Try it: https://dchai.in/g/github.com/ss — 9anime, ai-chatbot, anime-dl, anime-sama-fr…",
+     "published": "2026-12-17T16:15:28+00:00",
+     "author": "anbianpatrick",
+     "meta": {
+      "stars": 356,
+      "lang": "Python",
+      "topics": [
+       "9anime",
+       "ai-chatbot",
+       "anime-dl",
+       "anime-sama-fr"
+      ]
+     },
+     "score": 0.6002,
+     "interest": "LLMs & NLP",
+     "fit": 64
+    },
+    {
+     "id": "fa3af18ba122dafd",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "voyager-so/physika",
+     "url": "https://github.com/voyager-so/physika",
+     "summary": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake — blender, blender-addon, game-development, gamedev, jolt-physics, physics",
+     "published": "2026-12-16T06:51:36+00:00",
+     "author": "voyager-so",
+     "meta": {
+      "stars": 326,
+      "lang": "Python",
+      "topics": [
+       "blender",
+       "blender-addon",
+       "game-development",
+       "gamedev"
+      ]
+     },
+     "score": 0.5967,
+     "interest": "ML Engineering",
+     "fit": 63
+    },
+    {
+     "id": "171af5b394248361",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "yushu-ing/MacOverseas",
+     "url": "https://github.com/yushu-ing/MacOverseas",
+     "summary": "【Mac外区伴侣】专为中国大陆 Mac 打造的原生外区生态体检与解锁启动台（Liquid Glass） — cat-app, liquid-glass, macos, swiftui",
+     "published": "2026-12-16T07:40:07+00:00",
+     "author": "yushu-ing",
+     "meta": {
+      "stars": 558,
+      "lang": "Swift",
+      "topics": [
+       "cat-app",
+       "liquid-glass",
+       "macos",
+       "swiftui"
+      ]
+     },
+     "score": 0.5611,
+     "interest": "Computer Vision",
+     "fit": 50
+    },
+    {
+     "id": "8fb0be3bff3ca3c7",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "ZSeven-W/craft-flow",
+     "url": "https://github.com/ZSeven-W/craft-flow",
+     "summary": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview. — ai-native, ai-video, antigravity…",
+     "published": "2026-12-14T08:46:08+00:00",
+     "author": "ZSeven-W",
+     "meta": {
+      "stars": 368,
+      "lang": "JavaScript",
+      "topics": [
+       "ai-native",
+       "ai-video",
+       "antigravity",
+       "creative-studio"
+      ]
+     },
+     "score": 0.5608,
+     "interest": "ML Engineering",
+     "fit": 49
+    },
+    {
+     "id": "ede335eabe139453",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+     "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
+     "summary": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn — adult-ai, ai-futa-generator…",
+     "published": "2026-12-15T16:19:47+00:00",
+     "author": "jasersandi",
+     "meta": {
+      "stars": 350,
+      "lang": "",
+      "topics": [
+       "adult-ai",
+       "ai-futa-generator",
+       "ai-girfriend-call",
+       "ai-girl"
+      ]
+     },
+     "score": 0.5594,
+     "interest": "Computer Vision",
+     "fit": 49
+    },
+    {
+     "id": "2dd263adb0e4be5a",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "xzx34/PaperDraw",
+     "url": "https://github.com/xzx34/PaperDraw",
+     "summary": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+     "published": "2026-12-16T21:50:17+00:00",
+     "author": "xzx34",
+     "meta": {
+      "stars": 630,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5489,
+     "interest": "LLMs & NLP",
+     "fit": 45
+    },
+    {
+     "id": "71509bf5a5a29131",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "felixpy/tailfin",
+     "url": "https://github.com/felixpy/tailfin",
+     "summary": "A WebGPU flight simulator for the browser. Explore Earth, change the weather, and share your favorite flights. — aviation, flight-simulator, terrain, threejs, typescript, volumetric-clouds",
+     "published": "2026-12-13T13:28:57+00:00",
+     "author": "felixpy",
+     "meta": {
+      "stars": 367,
+      "lang": "TypeScript",
+      "topics": [
+       "aviation",
+       "flight-simulator",
+       "terrain",
+       "threejs"
+      ]
+     },
+     "score": 0.529,
+     "interest": "ML Engineering",
+     "fit": 37
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "b0c0ec817ffb3e93",
+     "source": "The Verge",
+     "section": "news",
+     "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+     "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an…",
+     "published": "2026-12-17T18:53:08+00:00",
+     "author": "Robert Hart",
+     "meta": {},
+     "score": 0.604,
+     "interest": "Computer Vision",
+     "fit": 66
+    },
+    {
+     "id": "c370bbf23f67a313",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+     "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+     "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+     "published": "2026-12-18T01:02:00+00:00",
+     "author": "Jagmeet Singh",
+     "meta": {},
+     "score": 0.588,
+     "interest": "Big Tech",
+     "fit": 60
+    },
+    {
+     "id": "4e07ec033af03739",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Mistral takes aim at China’s open AI dominance with two new models",
+     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+     "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+     "published": "2026-12-17T18:29:37+00:00",
+     "author": "Rebecca Bellan",
+     "meta": {},
+     "score": 0.5862,
+     "interest": "ML Engineering",
+     "fit": 59
+    },
+    {
+     "id": "1ca263296c198996",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Small pipes could be a big business—if Autofac can automate it",
+     "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+     "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities…",
+     "published": "2026-12-17T19:30:32+00:00",
+     "author": "Tim Fernholz",
+     "meta": {},
+     "score": 0.5829,
+     "interest": "Big Tech",
+     "fit": 58
+    },
+    {
+     "id": "4e500e5be61e6cdf",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+     "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+     "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of…",
+     "published": "2026-12-17T23:05:35+00:00",
+     "author": "Jennifer Pattison Tuohy",
+     "meta": {},
+     "score": 0.5558,
+     "interest": "Big Tech",
+     "fit": 48
+    },
+    {
+     "id": "e1af946f632d73ca",
+     "source": "The Verge",
+     "section": "news",
+     "title": "You can use Claude to dictate text in other apps and websites now",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+     "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a…",
+     "published": "2026-12-17T18:12:25+00:00",
+     "author": "Stevie Bonifield",
+     "meta": {},
+     "score": 0.5516,
+     "interest": "LLMs & NLP",
+     "fit": 46
+    },
+    {
+     "id": "7ff3876ff317d93a",
+     "source": "The Verge",
+     "section": "news",
+     "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+     "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+     "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels…",
+     "published": "2026-12-17T23:52:44+00:00",
+     "author": "Stevie Bonifield",
+     "meta": {},
+     "score": 0.5339,
+     "interest": "Big Tech",
+     "fit": 39
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "9656e3582d5e2445",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Evolving a Coding Font for Astigmatism",
+     "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+     "summary": "",
+     "published": "2026-12-16T21:03:11+00:00",
+     "author": "evakhoury",
+     "meta": {
+      "points": 175,
+      "comments": 51,
+      "discuss": "https://news.ycombinator.com/item?id=50926093",
+      "domain": "healeycodes.com"
+     },
+     "score": 0.6014,
+     "interest": "Computer Vision",
+     "fit": 65
+    },
+    {
+     "id": "1e5d37b4eb06d64d",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Are radiologists out of a job? I tested 8 AI models to find out",
+     "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+     "summary": "",
+     "published": "2026-12-16T11:02:32+00:00",
+     "author": "mbekhit",
+     "meta": {
+      "points": 576,
+      "comments": 347,
+      "discuss": "https://news.ycombinator.com/item?id=50917761",
+      "domain": "radaibench.org"
+     },
+     "score": 0.5805,
+     "interest": "Computer Vision",
+     "fit": 57
+    },
+    {
+     "id": "32af56971c9c777e",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "New Mistral Model",
+     "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+     "summary": "",
+     "published": "2026-12-17T15:30:01+00:00",
+     "author": "iamronaldo",
+     "meta": {
+      "points": 129,
+      "comments": 26,
+      "discuss": "https://news.ycombinator.com/item?id=50937281",
+      "domain": "twitter.com"
+     },
+     "score": 0.5768,
+     "interest": "LLMs & NLP",
+     "fit": 56
+    },
+    {
+     "id": "7623d38f29658ff7",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+     "url": "https://news.ycombinator.com/item?id=50936177",
+     "summary": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't…",
+     "published": "2026-12-17T14:24:41+00:00",
+     "author": "natezwe",
+     "meta": {
+      "points": 628,
+      "comments": 237,
+      "discuss": "https://news.ycombinator.com/item?id=50936177",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5758,
+     "interest": "Big Tech",
+     "fit": 55
+    },
+    {
+     "id": "50f8d8ded2da4cd4",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Go 1.28 Release Candidate is released",
+     "url": "https://go.dev/doc/go1.28",
+     "summary": "",
+     "published": "2026-12-17T17:08:18+00:00",
+     "author": "typical182",
+     "meta": {
+      "points": 168,
+      "comments": 70,
+      "discuss": "https://news.ycombinator.com/item?id=50938897",
+      "domain": "go.dev"
+     },
+     "score": 0.5734,
+     "interest": "Big Tech",
+     "fit": 54
+    },
+    {
+     "id": "2ae91a3f522d2716",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "If AI takes all the jobs, what will people do all day?",
+     "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+     "summary": "",
+     "published": "2026-12-17T13:40:46+00:00",
+     "author": "tosh",
+     "meta": {
+      "points": 109,
+      "comments": 293,
+      "discuss": "https://news.ycombinator.com/item?id=50935626",
+      "domain": "economist.com"
+     },
+     "score": 0.5725,
+     "interest": "Big Tech",
+     "fit": 54
+    }
+   ]
+  },
+  {
+   "key": "videos",
+   "label": "Videos",
+   "items": [
+    {
+     "id": "9eb6494ee086bf40",
+     "source": "AI Explained",
+     "section": "videos",
+     "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+     "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+     "summary": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews digested for your viewing pleasure. 2027…",
+     "published": "2026-12-17T18:39:07+00:00",
+     "author": "AI Explained",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/7GZkLqD6qJg/mqdefault.jpg"
+     },
+     "score": 0.5798,
+     "interest": "Big Tech",
+     "fit": 57
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "095590ad8c1069ef",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+     "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+     "summary": "",
+     "published": "2026-12-17T19:24:18+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.6165,
+     "interest": "LLMs & NLP",
+     "fit": 71
+    },
+    {
+     "id": "408eec5c06762eb7",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+     "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+     "summary": "",
+     "published": "2026-12-17T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.6126,
+     "interest": "ML Engineering",
+     "fit": 69
+    },
+    {
+     "id": "3770d2014e4f8ff0",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Global post-election report",
+     "url": "https://openai.com/index/global-post-election-report",
+     "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+     "published": "2026-12-17T17:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5733,
+     "interest": "Big Tech",
+     "fit": 54
+    },
+    {
+     "id": "c8be7475f8c51eec",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "datasette-enrichments-re2 0.2a0",
+     "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+     "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new…",
+     "published": "2026-12-17T01:02:01+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.532,
+     "interest": "LLMs & NLP",
+     "fit": 39
+    },
+    {
+     "id": "0ff023c2934bade5",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+     "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+     "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette…",
+     "published": "2026-12-17T21:14:21+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5287,
+     "interest": "LLMs & NLP",
+     "fit": 37
+    },
+    {
+     "id": "c18d2d13348b14fc",
+     "source": "Google DeepMind",
+     "section": "blogs",
+     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+     "summary": "",
+     "published": "2026-12-16T20:03:38+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.47,
+     "interest": "LLMs & NLP",
+     "fit": 15
+    }
+   ]
+  }
+ ]
+}
