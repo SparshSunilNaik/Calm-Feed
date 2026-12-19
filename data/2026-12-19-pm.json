@@ -1,0 +1,999 @@
+{
+ "id": "2026-12-19-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-20T07:00:00+05:30",
+ "stars": [
+  [
+   -83.0,
+   7.8,
+   0.56,
+   0.29
+  ],
+  [
+   -24.7,
+   -55.3,
+   0.51,
+   0.33
+  ],
+  [
+   61.0,
+   23.3,
+   1.3,
+   0.26
+  ],
+  [
+   673.8,
+   -48.4,
+   0.66,
+   0.25
+  ],
+  [
+   655.1,
+   -51.9,
+   0.94,
+   0.25
+  ],
+  [
+   652.5,
+   50.8,
+   1.11,
+   0.43
+  ],
+  [
+   408.1,
+   69.0,
+   0.79,
+   0.31
+  ],
+  [
+   791.2,
+   31.6,
+   0.87,
+   0.28
+  ],
+  [
+   28.8,
+   -12.2,
+   0.97,
+   0.55
+  ],
+  [
+   598.2,
+   37.0,
+   0.77,
+   0.67
+  ],
+  [
+   759.6,
+   55.6,
+   0.59,
+   0.55
+  ],
+  [
+   781.3,
+   -59.2,
+   0.78,
+   0.78
+  ],
+  [
+   82.1,
+   81.8,
+   0.8,
+   0.61
+  ],
+  [
+   376.1,
+   17.7,
+   0.9,
+   0.61
+  ],
+  [
+   430.3,
+   4.7,
+   1.11,
+   0.28
+  ],
+  [
+   624.0,
+   34.0,
+   0.81,
+   0.39
+  ],
+  [
+   19.3,
+   32.6,
+   1.03,
+   0.41
+  ],
+  [
+   -187.1,
+   63.5,
+   1.13,
+   0.62
+  ],
+  [
+   632.7,
+   98.3,
+   0.67,
+   0.48
+  ],
+  [
+   543.7,
+   -2.3,
+   1.0,
+   0.69
+  ],
+  [
+   515.5,
+   -24.3,
+   0.55,
+   0.41
+  ],
+  [
+   16.2,
+   -16.1,
+   1.16,
+   0.69
+  ],
+  [
+   400.4,
+   55.0,
+   0.67,
+   0.72
+  ],
+  [
+   -107.7,
+   80.8,
+   1.25,
+   0.49
+  ],
+  [
+   536.4,
+   -30.9,
+   0.56,
+   0.59
+  ],
+  [
+   723.0,
+   97.8,
+   0.71,
+   0.32
+  ],
+  [
+   58.2,
+   -39.3,
+   0.52,
+   0.52
+  ],
+  [
+   88.1,
+   80.5,
+   0.63,
+   0.59
+  ],
+  [
+   110.8,
+   11.2,
+   1.17,
+   0.3
+  ],
+  [
+   4.2,
+   68.5,
+   0.53,
+   0.47
+  ],
+  [
+   -69.7,
+   67.2,
+   0.86,
+   0.58
+  ],
+  [
+   71.4,
+   24.4,
+   0.87,
+   0.68
+  ],
+  [
+   190.0,
+   -55.1,
+   0.86,
+   0.57
+  ],
+  [
+   388.0,
+   74.7,
+   0.78,
+   0.28
+  ],
+  [
+   662.7,
+   -34.8,
+   0.9,
+   0.29
+  ],
+  [
+   227.2,
+   -3.1,
+   1.09,
+   0.44
+  ],
+  [
+   321.6,
+   102.1,
+   0.98,
+   0.72
+  ],
+  [
+   554.3,
+   -53.8,
+   0.64,
+   0.44
+  ],
+  [
+   788.4,
+   12.5,
+   0.62,
+   0.79
+  ],
+  [
+   738.3,
+   -58.9,
+   0.62,
+   0.35
+  ],
+  [
+   406.8,
+   32.9,
+   1.2,
+   0.61
+  ],
+  [
+   398.6,
+   11.4,
+   0.5,
+   0.35
+  ],
+  [
+   450.1,
+   98.0,
+   0.81,
+   0.56
+  ],
+  [
+   402.8,
+   75.7,
+   1.3,
+   0.3
+  ],
+  [
+   261.5,
+   -40.2,
+   0.67,
+   0.78
+  ],
+  [
+   -58.7,
+   59.6,
+   0.56,
+   0.76
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-19T19:17:08.260855+05:30",
+ "weekday": "Saturday",
+ "date": "19 December 2026",
+ "time": "19:17",
+ "next": "tomorrow at 07:00",
+ "fetched": 752,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (82)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "66f29b0367264682",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "Bndrwe/bob",
+   "url": "https://github.com/Bndrwe/bob",
+   "summary": "A 3D modeling, lighting and path-tracing engine for AI agents, in one 1.03 MB file. Up to 220x faster than Blender. — 3d, cad, path-tracing, rattle, render, rendering",
+   "published": "2026-12-18T20:56:48+00:00",
+   "author": "Bndrwe",
+   "meta": {
+    "stars": 453,
+    "lang": "Python",
+    "topics": [
+     "3d",
+     "cad",
+     "path-tracing",
+     "rattle"
+    ]
+   },
+   "score": 0.6767,
+   "interest": "Computer Vision",
+   "fit": 100
+  },
+  {
+   "id": "4aadaedbd1784cbd",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "summary": "",
+   "published": "2026-12-19T01:45:19+00:00",
+   "author": "surprisetalk",
+   "meta": {
+    "points": 593,
+    "comments": 618,
+    "discuss": "https://news.ycombinator.com/item?id=50960304",
+    "domain": "anthropic.com"
+   },
+   "score": 0.6586,
+   "interest": "LLMs & NLP",
+   "fit": 93
+  },
+  {
+   "id": "e851f197470e643a",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "CodeWeave: Code-Driven Data Synthesis for Interleaved Reasoning in Unified Multimodal Models",
+   "url": "https://arxiv.org/abs/2612.28943",
+   "summary": "High-quality supervision for interleaved vision-language reasoning remains scarce because textual reasoning, intermediate visual states, and final answers must remain grounded in the same task semantics. We present CodeWeave, a code-driven framework that constructs such supervision from executable…",
+   "published": "2026-12-17T15:36:37+00:00",
+   "author": "Jing Jin et al.",
+   "meta": {
+    "cats": [
+     "cs.CV"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.28943"
+   },
+   "score": 0.6564,
+   "interest": "Computer Vision",
+   "fit": 92
+  },
+  {
+   "id": "11f38716c2088782",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+   "url": "https://arxiv.org/abs/2612.29342",
+   "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that…",
+   "published": "2026-12-17T18:34:37+00:00",
+   "author": "Hao Chen et al.",
+   "meta": {
+    "cats": [
+     "cs.RO",
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.29342"
+   },
+   "score": 0.6559,
+   "interest": "LLMs & NLP",
+   "fit": 92
+  },
+  {
+   "id": "7bf2ffc13fe82164",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Ask HN: How can one help improve open models?",
+   "url": "https://news.ycombinator.com/item?id=50960937",
+   "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?",
+   "published": "2026-12-19T03:07:18+00:00",
+   "author": "qwertyforce",
+   "meta": {
+    "points": 310,
+    "comments": 106,
+    "discuss": "https://news.ycombinator.com/item?id=50960937",
+    "domain": "news.ycombinator.com"
+   },
+   "score": 0.6498,
+   "interest": "ML Engineering",
+   "fit": 89
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "767d95304a5aad23",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "MIRA-MINT: A German Benchmark for Generating and Checking STEM Teaching Material with Language Models",
+     "url": "https://arxiv.org/abs/2612.29149",
+     "summary": "Language models are increasingly used to create and revise teaching material, and it is often claimed in general terms that AI makes mistakes. How often it does, however, depends on the model and its configuration, and the quality of the resulting material is rarely measured systematically…",
+     "published": "2026-12-17T17:05:00+00:00",
+     "author": "Stefan Pietrusky",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29149"
+     },
+     "score": 0.6523,
+     "interest": "LLMs & NLP",
+     "fit": 90
+    },
+    {
+     "id": "e6e4cb89ce8149d9",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "AutoFlow: Autoregressive Normalizing Flows for Next Vector Prediction",
+     "url": "https://arxiv.org/abs/2612.29152",
+     "summary": "Next-token prediction gives language models a simple interface for both understanding and generation. Extending this idea to continuous signals such as images and robot actions is challenging because these signals are continuous vectors rather than discrete tokens. We introduce AutoFlow, a…",
+     "published": "2026-12-17T17:05:22+00:00",
+     "author": "Zirui Zhang et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29152"
+     },
+     "score": 0.652,
+     "interest": "LLMs & NLP",
+     "fit": 90
+    },
+    {
+     "id": "fe747a1a54e00ce4",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Quantifying Modality Contribution in Continuous User Memory",
+     "url": "https://arxiv.org/abs/2612.29118",
+     "summary": "Personalized desktop agents must transform continuous, multimodal traces of user activity into a memory that contains enough useful information for retrieval while remaining compact over time. However, it remains unclear which observation modalities capture the most useful user knowledge, how…",
+     "published": "2026-12-17T16:48:13+00:00",
+     "author": "Yurii Laba et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.CL",
+       "cs.HC"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29118"
+     },
+     "score": 0.6512,
+     "interest": "LLMs & NLP",
+     "fit": 90
+    },
+    {
+     "id": "381e88c3c05032cf",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently",
+     "url": "https://arxiv.org/abs/2612.29038",
+     "summary": "Deep research agents are increasingly important for solving complex, information-intensive tasks that require sustained search and evidence integration, and training on synthetic trajectories has enabled open-source agents to achieve performance competitive with proprietary systems. We ask: Can a…",
+     "published": "2026-12-17T16:12:08+00:00",
+     "author": "Yikun Wang et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29038"
+     },
+     "score": 0.6494,
+     "interest": "LLMs & NLP",
+     "fit": 89
+    },
+    {
+     "id": "6eba60c371f71bf8",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Structure as State, Not Skip: Bridging Semantic Representation and Structural Detail for 3D Medical Image Segmentation",
+     "url": "https://arxiv.org/abs/2612.28922",
+     "summary": "Transformer-based architectures have become widespread in 3D medical image segmentation, yet their gains over strong convolutional baselines remain limited. We trace this mismatch to a representation-structure dilemma: skip connections preserve structure but let information bypass the Transformer…",
+     "published": "2026-12-17T15:28:54+00:00",
+     "author": "Peibo Song et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.28922"
+     },
+     "score": 0.6486,
+     "interest": "Computer Vision",
+     "fit": 89
+    },
+    {
+     "id": "7f8c112d1ebc8fbc",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "FedHVLN: Bridging Heterogeneous Models for Federated Vision-Language Navigation",
+     "url": "https://arxiv.org/abs/2612.28974",
+     "summary": "Federated vision-language navigation (VLN) trains agents from private environments, but averaging native models requires matching parameter shapes. We introduce FedHVLN, which shares compatible language-side modules while retaining each client's navigator. Four stages train a human-instruction…",
+     "published": "2026-12-17T15:49:36+00:00",
+     "author": "Tengteng Zhu et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.28974"
+     },
+     "score": 0.6484,
+     "interest": "LLMs & NLP",
+     "fit": 89
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "87eff4ab5db0e195",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "alesha-pro/weird-silicon",
+     "url": "https://github.com/alesha-pro/weird-silicon",
+     "summary": "Weird-silicon AI experiments: neural nets inside H.264 decoders, Linux MMU page-table fine-tuning, 0-VRAM GPU SASS LOP3.LUT nets, GF(2) CRC32 code resurrection, and 7.4 kbps zero-client-AI talking heads.",
+     "published": "2026-12-16T18:13:13+00:00",
+     "author": "alesha-pro",
+     "meta": {
+      "stars": 386,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.6146,
+     "interest": "ML Engineering",
+     "fit": 76
+    },
+    {
+     "id": "09a03abadbb670b5",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Linus-Ma/CryptoPerpML",
+     "url": "https://github.com/Linus-Ma/CryptoPerpML",
+     "summary": "Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and autonomous cloud paper trading. Includes an offline…",
+     "published": "2026-12-14T04:07:05+00:00",
+     "author": "Linus-Ma",
+     "meta": {
+      "stars": 355,
+      "lang": "Python",
+      "topics": [
+       "algorithmic-trading",
+       "backtesting",
+       "crypto-trading",
+       "cta"
+      ]
+     },
+     "score": 0.5921,
+     "interest": "LLMs & NLP",
+     "fit": 67
+    },
+    {
+     "id": "eb012a4249ee4fcb",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "KhairallahA/awesome-free-ai",
+     "url": "https://github.com/KhairallahA/awesome-free-ai",
+     "summary": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
+     "published": "2026-12-15T15:15:56+00:00",
+     "author": "KhairallahA",
+     "meta": {
+      "stars": 401,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5805,
+     "interest": "ML Engineering",
+     "fit": 62
+    },
+    {
+     "id": "1a8c21453f69bf1d",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "teee000/Roll-JEPA",
+     "url": "https://github.com/teee000/Roll-JEPA",
+     "summary": "Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090.",
+     "published": "2026-12-15T02:20:28+00:00",
+     "author": "teee000",
+     "meta": {
+      "stars": 488,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5054,
+     "interest": "LLMs & NLP",
+     "fit": 33
+    },
+    {
+     "id": "9f8741c40c9e7b94",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "os6/nocamera",
+     "url": "https://github.com/os6/nocamera",
+     "summary": "read the color of anything you hold to your macbook's screen, with the camera off — color, light-sensor, macos, swift",
+     "published": "2026-12-15T13:41:54+00:00",
+     "author": "os6",
+     "meta": {
+      "stars": 510,
+      "lang": "Swift",
+      "topics": [
+       "color",
+       "light-sensor",
+       "macos",
+       "swift"
+      ]
+     },
+     "score": 0.505,
+     "interest": "Computer Vision",
+     "fit": 33
+    },
+    {
+     "id": "901925dde839cdc8",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "jonathanmuller/NoModem",
+     "url": "https://github.com/jonathanmuller/NoModem",
+     "summary": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+     "published": "2026-12-17T08:51:46+00:00",
+     "author": "jonathanmuller",
+     "meta": {
+      "stars": 3944,
+      "lang": "C",
+      "topics": []
+     },
+     "score": 0.5029,
+     "interest": "LLMs & NLP",
+     "fit": 32
+    },
+    {
+     "id": "a42fe460ffa66bed",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "MURAD135/AgeBloom",
+     "url": "https://github.com/MURAD135/AgeBloom",
+     "summary": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
+     "published": "2026-12-15T13:46:53+00:00",
+     "author": "MURAD135",
+     "meta": {
+      "stars": 956,
+      "lang": "HTML",
+      "topics": []
+     },
+     "score": 0.4777,
+     "interest": "LLMs & NLP",
+     "fit": 22
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "0f70c014398eb028",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Our favorite Installer things of 2026",
+     "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+     "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers…",
+     "published": "2026-12-19T13:00:00+00:00",
+     "author": "David Pierce",
+     "meta": {},
+     "score": 0.5902,
+     "interest": "Big Tech",
+     "fit": 66
+    },
+    {
+     "id": "190e344b1e31b700",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Cybersecurity leaders are not alright",
+     "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+     "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+     "published": "2026-12-19T02:45:00+00:00",
+     "author": "Zack Whittaker",
+     "meta": {},
+     "score": 0.5259,
+     "interest": "ML Engineering",
+     "fit": 41
+    },
+    {
+     "id": "5cd547b84b8882bc",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "OpenAI adds live video chat to ChatGPT",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+     "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+     "published": "2026-12-18T16:00:00+00:00",
+     "author": "Ivan Mehta",
+     "meta": {},
+     "score": 0.5216,
+     "interest": "Computer Vision",
+     "fit": 39
+    },
+    {
+     "id": "4dfeab2d74ef2338",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+     "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+     "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+     "published": "2026-12-18T17:04:15+00:00",
+     "author": "Sarah Perez",
+     "meta": {},
+     "score": 0.5214,
+     "interest": "Big Tech",
+     "fit": 39
+    },
+    {
+     "id": "d48337bf39a773df",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+     "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+     "published": "2026-12-17T20:52:29+00:00",
+     "author": "Amanda Silberling",
+     "meta": {},
+     "score": 0.5181,
+     "interest": "Big Tech",
+     "fit": 38
+    },
+    {
+     "id": "b8858c32e60e0e86",
+     "source": "The Verge",
+     "section": "news",
+     "title": "ChatGPT’s Skydive voice control is now on Windows",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+     "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least…",
+     "published": "2026-12-18T23:04:08+00:00",
+     "author": "Jay Peters",
+     "meta": {},
+     "score": 0.5135,
+     "interest": "Big Tech",
+     "fit": 36
+    },
+    {
+     "id": "4ec73f105d5a5494",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+     "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+     "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which…",
+     "published": "2026-12-18T15:21:38+00:00",
+     "author": "Sheena Vasani",
+     "meta": {},
+     "score": 0.4625,
+     "interest": "Big Tech",
+     "fit": 16
+    },
+    {
+     "id": "bfb7df7d3358d0f5",
+     "source": "The Verge",
+     "section": "news",
+     "title": "007 First Light is getting a sequel",
+     "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+     "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we…",
+     "published": "2026-12-18T15:18:04+00:00",
+     "author": "Andrew Webster",
+     "meta": {},
+     "score": 0.4594,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "cffce8e204919912",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+     "url": "https://arxiv.org/abs/2612.28930",
+     "summary": "",
+     "published": "2026-12-18T22:32:29+00:00",
+     "author": "Betelbuddy",
+     "meta": {
+      "points": 99,
+      "comments": 9,
+      "discuss": "https://news.ycombinator.com/item?id=50958326",
+      "domain": "arxiv.org"
+     },
+     "score": 0.6267,
+     "interest": "ML Engineering",
+     "fit": 80
+    },
+    {
+     "id": "6a3c6d3a4ad38048",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+     "url": "https://lukstei.com/dsh-plugins/",
+     "summary": "",
+     "published": "2026-12-17T22:30:17+00:00",
+     "author": "weidlingc",
+     "meta": {
+      "points": 82,
+      "comments": 15,
+      "discuss": "https://news.ycombinator.com/item?id=50943885",
+      "domain": "lukstei.com"
+     },
+     "score": 0.5847,
+     "interest": "ML Engineering",
+     "fit": 64
+    },
+    {
+     "id": "70c4a26f50f49911",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: Intentional Typos on HN?",
+     "url": "https://news.ycombinator.com/item?id=50953555",
+     "summary": "Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent…",
+     "published": "2026-12-18T16:31:04+00:00",
+     "author": "dw1014",
+     "meta": {
+      "points": 87,
+      "comments": 174,
+      "discuss": "https://news.ycombinator.com/item?id=50953555",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5515,
+     "interest": "LLMs & NLP",
+     "fit": 51
+    },
+    {
+     "id": "5f157c3be007e21f",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Muse Video 2",
+     "url": "https://dev.meta.ai/models/muse-video",
+     "summary": "",
+     "published": "2026-12-19T01:23:13+00:00",
+     "author": "handfuloflight",
+     "meta": {
+      "points": 110,
+      "comments": 83,
+      "discuss": "https://news.ycombinator.com/item?id=50960160",
+      "domain": "dev.meta.ai"
+     },
+     "score": 0.5485,
+     "interest": "Computer Vision",
+     "fit": 50
+    },
+    {
+     "id": "3700fba13d9ec4fc",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Gitlab.com now supports post-quantum SSH keys",
+     "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+     "summary": "",
+     "published": "2026-12-19T03:32:27+00:00",
+     "author": "kuahyeow",
+     "meta": {
+      "points": 157,
+      "comments": 19,
+      "discuss": "https://news.ycombinator.com/item?id=50961089",
+      "domain": "about.gitlab.com"
+     },
+     "score": 0.5468,
+     "interest": "ML Engineering",
+     "fit": 49
+    },
+    {
+     "id": "31b0d23d9382b2e6",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "GPT‑Live‑1.2 with full-duplex video",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+     "summary": "",
+     "published": "2026-12-18T16:04:39+00:00",
+     "author": "ilkkao",
+     "meta": {
+      "points": 454,
+      "comments": 203,
+      "discuss": "https://news.ycombinator.com/item?id=50953208",
+      "domain": "openai.com"
+     },
+     "score": 0.5458,
+     "interest": "Computer Vision",
+     "fit": 49
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "64141e8cecdc13d1",
+     "source": "Sebastian Raschka",
+     "section": "blogs",
+     "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+     "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+     "summary": "December 2026 LLM Research Roundup",
+     "published": "2026-12-19T12:51:30+00:00",
+     "author": "Sebastian Raschka, PhD",
+     "meta": {},
+     "score": 0.6145,
+     "interest": "LLMs & NLP",
+     "fit": 76
+    },
+    {
+     "id": "e4d53e10806ecab5",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+     "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+     "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+     "published": "2026-12-18T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5483,
+     "interest": "LLMs & NLP",
+     "fit": 50
+    },
+    {
+     "id": "61fea04954748292",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "How we built Intelligent UI in ChatGPT",
+     "url": "https://openai.com/index/how-we-built-intelligent-ui",
+     "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+     "published": "2026-12-18T08:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5329,
+     "interest": "ML Engineering",
+     "fit": 44
+    },
+    {
+     "id": "0c520b9cf80d0195",
+     "source": "Google Research",
+     "section": "blogs",
+     "title": "Mathematical proof discovery with Gemini",
+     "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+     "summary": "Algorithms & Theory",
+     "published": "2026-12-18T19:40:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5272,
+     "interest": "LLMs & NLP",
+     "fit": 42
+    },
+    {
+     "id": "9d5796860dfb8acf",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "datasette-open-data-search 0.1a0",
+     "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+     "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+     "published": "2026-12-18T19:54:46+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5266,
+     "interest": "Big Tech",
+     "fit": 41
+    },
+    {
+     "id": "91ffb0c9ea019047",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+     "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+     "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches…",
+     "published": "2026-12-18T21:31:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.525,
+     "interest": "LLMs & NLP",
+     "fit": 41
+    }
+   ]
+  }
+ ]
+}
