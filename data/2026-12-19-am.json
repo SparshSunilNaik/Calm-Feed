@@ -1,0 +1,1059 @@
+{
+ "id": "2026-12-19-am",
+ "sun_t": 0.121,
+ "sun_x": 58.5,
+ "sun_y": 79.5,
+ "next_iso": "2026-12-19T19:00:00+05:30",
+ "stars": [
+  [
+   348.5,
+   98.4,
+   0.8,
+   0.28
+  ],
+  [
+   387.2,
+   14.4,
+   1.14,
+   0.34
+  ],
+  [
+   210.0,
+   38.8,
+   0.81,
+   0.51
+  ],
+  [
+   298.7,
+   7.7,
+   0.96,
+   0.7
+  ],
+  [
+   168.1,
+   -54.3,
+   0.75,
+   0.56
+  ],
+  [
+   191.8,
+   93.9,
+   1.3,
+   0.35
+  ],
+  [
+   459.3,
+   7.5,
+   0.55,
+   0.57
+  ],
+  [
+   274.1,
+   32.4,
+   1.24,
+   0.26
+  ],
+  [
+   437.9,
+   103.5,
+   0.98,
+   0.57
+  ],
+  [
+   445.7,
+   -15.5,
+   0.53,
+   0.75
+  ],
+  [
+   197.1,
+   -37.5,
+   1.16,
+   0.26
+  ],
+  [
+   714.5,
+   44.2,
+   0.77,
+   0.72
+  ],
+  [
+   363.8,
+   -20.4,
+   0.91,
+   0.69
+  ],
+  [
+   349.9,
+   1.9,
+   1.19,
+   0.46
+  ],
+  [
+   -164.2,
+   8.6,
+   1.3,
+   0.27
+  ],
+  [
+   721.6,
+   -23.4,
+   1.16,
+   0.64
+  ],
+  [
+   236.4,
+   -18.4,
+   0.92,
+   0.52
+  ],
+  [
+   -99.6,
+   84.9,
+   1.21,
+   0.26
+  ],
+  [
+   -33.2,
+   -19.3,
+   1.26,
+   0.79
+  ],
+  [
+   563.4,
+   89.3,
+   0.89,
+   0.52
+  ],
+  [
+   -50.2,
+   101.0,
+   0.74,
+   0.27
+  ],
+  [
+   240.1,
+   -35.3,
+   1.08,
+   0.39
+  ],
+  [
+   -12.6,
+   -28.4,
+   0.91,
+   0.36
+  ],
+  [
+   -58.0,
+   95.0,
+   0.78,
+   0.41
+  ],
+  [
+   -168.8,
+   54.8,
+   0.75,
+   0.52
+  ],
+  [
+   264.8,
+   -11.8,
+   0.66,
+   0.41
+  ],
+  [
+   -17.2,
+   32.9,
+   0.98,
+   0.27
+  ],
+  [
+   557.5,
+   18.0,
+   1.15,
+   0.49
+  ],
+  [
+   14.4,
+   15.0,
+   0.65,
+   0.59
+  ],
+  [
+   453.0,
+   51.5,
+   1.26,
+   0.33
+  ],
+  [
+   -76.5,
+   68.4,
+   1.03,
+   0.44
+  ],
+  [
+   539.0,
+   -12.1,
+   1.14,
+   0.47
+  ],
+  [
+   116.1,
+   -29.0,
+   0.83,
+   0.51
+  ],
+  [
+   420.6,
+   86.1,
+   0.61,
+   0.67
+  ],
+  [
+   600.6,
+   80.6,
+   1.24,
+   0.31
+  ],
+  [
+   750.7,
+   58.1,
+   0.51,
+   0.64
+  ],
+  [
+   533.3,
+   -41.1,
+   0.51,
+   0.34
+  ],
+  [
+   134.1,
+   -28.6,
+   0.96,
+   0.76
+  ],
+  [
+   431.9,
+   43.5,
+   0.88,
+   0.55
+  ],
+  [
+   558.3,
+   -12.0,
+   0.55,
+   0.63
+  ],
+  [
+   -97.4,
+   107.7,
+   1.09,
+   0.78
+  ],
+  [
+   429.7,
+   -13.5,
+   0.96,
+   0.62
+  ],
+  [
+   -84.5,
+   -35.7,
+   0.77,
+   0.46
+  ],
+  [
+   620.6,
+   53.2,
+   0.62,
+   0.29
+  ],
+  [
+   409.9,
+   6.7,
+   1.17,
+   0.73
+  ],
+  [
+   121.4,
+   38.7,
+   0.95,
+   0.63
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-19T07:27:11.947549+05:30",
+ "weekday": "Saturday",
+ "date": "19 December 2026",
+ "time": "07:27",
+ "next": "today at 19:00",
+ "fetched": 758,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (88)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "adc3db2e65478d8b",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Using Apple's foundation models in Wolfram Language sessions",
+   "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+   "summary": "",
+   "published": "2026-12-18T13:52:56+00:00",
+   "author": "antononcube",
+   "meta": {
+    "points": 83,
+    "comments": 23,
+    "discuss": "https://news.ycombinator.com/item?id=50951473",
+    "domain": "community.wolfram.com"
+   },
+   "score": 0.6901,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "3812ad48ef3dc49b",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+   "url": "https://arxiv.org/abs/2612.28948",
+   "summary": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce…",
+   "published": "2026-12-17T15:38:24+00:00",
+   "author": "Shihao Xu et al.",
+   "meta": {
+    "cats": [
+     "cs.AI",
+     "cs.HC"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.28948"
+   },
+   "score": 0.6854,
+   "interest": "LLMs & NLP",
+   "fit": 98
+  },
+  {
+   "id": "a1edd7f68b4bc3c4",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness",
+   "url": "https://arxiv.org/abs/2612.28946",
+   "summary": "Diffusion large language models (DLMs) have recently emerged as a promising alternative to autoregressive LLMs, yet hallucination in DLMs remains underexplored, with limited understanding of how factual errors emerge during the remasking process. Existing DLM-specific detectors exploit denoising…",
+   "published": "2026-12-17T15:36:47+00:00",
+   "author": "Jimmy Z. Di et al.",
+   "meta": {
+    "cats": [
+     "cs.CL",
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.28946"
+   },
+   "score": 0.6779,
+   "interest": "Computer Vision",
+   "fit": 95
+  },
+  {
+   "id": "0449bf2baa955b8e",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+   "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+   "summary": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com — adult-api, ai-image-generator-free, chatbot, chatbot-development, chatbots, nudity",
+   "published": "2026-12-18T16:12:00+00:00",
+   "author": "stefaniaeth2",
+   "meta": {
+    "stars": 958,
+    "lang": "",
+    "topics": [
+     "adult-api",
+     "ai-image-generator-free",
+     "chatbot",
+     "chatbot-development"
+    ]
+   },
+   "score": 0.6529,
+   "interest": "Computer Vision",
+   "fit": 86
+  },
+  {
+   "id": "ddaf58aca7083afa",
+   "source": "OpenAI",
+   "section": "blogs",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "published": "2026-12-18T11:30:00+00:00",
+   "author": "",
+   "meta": {},
+   "score": 0.6402,
+   "interest": "LLMs & NLP",
+   "fit": 81
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "51b4ed24822705c0",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+     "url": "https://arxiv.org/abs/2612.29446",
+     "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human…",
+     "published": "2026-12-17T18:59:57+00:00",
+     "author": "Ritesh Thawkar et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29446"
+     },
+     "score": 0.6777,
+     "interest": "LLMs & NLP",
+     "fit": 95
+    },
+    {
+     "id": "691c75498632d301",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+     "url": "https://arxiv.org/abs/2612.29327",
+     "summary": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well…",
+     "published": "2026-12-17T18:27:25+00:00",
+     "author": "Sambal Shikhar et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29327"
+     },
+     "score": 0.6774,
+     "interest": "LLMs & NLP",
+     "fit": 95
+    },
+    {
+     "id": "1b97c6e93aab8067",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "AMoMo: The Future as a Query for World Motion Models",
+     "url": "https://arxiv.org/abs/2612.29449",
+     "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the…",
+     "published": "2026-12-17T18:59:59+00:00",
+     "author": "Xiaoqian Liang et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29449"
+     },
+     "score": 0.6743,
+     "interest": "Computer Vision",
+     "fit": 94
+    },
+    {
+     "id": "a7c78208cbf832d8",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+     "url": "https://arxiv.org/abs/2612.29408",
+     "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We…",
+     "published": "2026-12-17T18:54:49+00:00",
+     "author": "Hanoona Rasheed et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29408"
+     },
+     "score": 0.6731,
+     "interest": "Computer Vision",
+     "fit": 93
+    },
+    {
+     "id": "81dfdbd2674b854b",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection",
+     "url": "https://arxiv.org/abs/2612.29076",
+     "summary": "Large language model assistants increasingly process system instructions alongside lower-trust requests and data. When instructions conflict, wording alone is unreliable: the same request can be authorized, quoted as data, or actively redirecting the task. The final response shows which behavior…",
+     "published": "2026-12-17T16:27:36+00:00",
+     "author": "Wenxuan Li et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.CR"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29076"
+     },
+     "score": 0.6727,
+     "interest": "LLMs & NLP",
+     "fit": 93
+    },
+    {
+     "id": "f65bbc5d43a97420",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "On Confidence Estimation in Knowledge-Based Visual Question Answering",
+     "url": "https://arxiv.org/abs/2612.29107",
+     "summary": "Vision-language models (VLMs) are increasingly deployed in user-facing applications such as smart glasses, museum guides, and educational tools. While these systems retrieve from external knowledge bases in an attempt to ground their responses, they can still confidently generate incorrect…",
+     "published": "2026-12-17T16:44:23+00:00",
+     "author": "Jan Strich et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.AI",
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29107"
+     },
+     "score": 0.6702,
+     "interest": "Computer Vision",
+     "fit": 92
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "74a5111e36a10f34",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "CharlieDreemur/Anyone3D",
+     "url": "https://github.com/CharlieDreemur/Anyone3D",
+     "summary": "A portrait to an editable 3D head in Blender. An agent skill for expression sheets, face fitting, shape keys and modeled mouth geometry. — 3d-reconstruction, agent-skills, blender, digital-human, shape-keys",
+     "published": "2026-12-15T11:50:46+00:00",
+     "author": "CharlieDreemur",
+     "meta": {
+      "stars": 334,
+      "lang": "Python",
+      "topics": [
+       "3d-reconstruction",
+       "agent-skills",
+       "blender",
+       "digital-human"
+      ]
+     },
+     "score": 0.5743,
+     "interest": "Computer Vision",
+     "fit": 55
+    },
+    {
+     "id": "dfd8cc15269ff193",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "wesbos/freshbos",
+     "url": "https://github.com/wesbos/freshbos",
+     "summary": "Self-hosted invoicing and accounting software for Freshbooks refugees",
+     "published": "2026-12-16T19:32:11+00:00",
+     "author": "wesbos",
+     "meta": {
+      "stars": 366,
+      "lang": "TypeScript",
+      "topics": []
+     },
+     "score": 0.5715,
+     "interest": "LLMs & NLP",
+     "fit": 54
+    },
+    {
+     "id": "c3f086dbfa41033b",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "pridesupplieradjust/Lossless-Scaling-2026",
+     "url": "https://github.com/pridesupplieradjust/Lossless-Scaling-2026",
+     "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — lossless-scal-download, lossless-scaling-3-dlss4-unl-2026…",
+     "published": "2026-12-18T16:51:20+00:00",
+     "author": "pridesupplieradjust",
+     "meta": {
+      "stars": 382,
+      "lang": "HTML",
+      "topics": [
+       "lossless-scal-download",
+       "lossless-scaling-3-dlss4-unl-2026",
+       "lossless-scaling-git-version",
+       "lossless-scaling-patched"
+      ]
+     },
+     "score": 0.558,
+     "interest": "Computer Vision",
+     "fit": 49
+    },
+    {
+     "id": "5e06b1051efbce28",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "DanielOu1208/stardive",
+     "url": "https://github.com/DanielOu1208/stardive",
+     "summary": "Voice-driven agent that operates an iPhone in real time, running on the phone. — ai-agent, ios, iphone, swift, voice-agent",
+     "published": "2026-12-16T10:20:02+00:00",
+     "author": "DanielOu1208",
+     "meta": {
+      "stars": 427,
+      "lang": "Swift",
+      "topics": [
+       "ai-agent",
+       "ios",
+       "iphone",
+       "swift"
+      ]
+     },
+     "score": 0.5447,
+     "interest": "Big Tech",
+     "fit": 43
+    },
+    {
+     "id": "0aa2df1983fe8a7a",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "facebookincubator/origami-oss",
+     "url": "https://github.com/facebookincubator/origami-oss",
+     "summary": "Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device.",
+     "published": "2026-12-16T21:15:39+00:00",
+     "author": "facebookincubator",
+     "meta": {
+      "stars": 533,
+      "lang": "Objective-C++",
+      "topics": []
+     },
+     "score": 0.5278,
+     "interest": "LLMs & NLP",
+     "fit": 37
+    },
+    {
+     "id": "c1e5d4dc8f05d249",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "rustyardorg/rustyard",
+     "url": "https://github.com/rustyardorg/rustyard",
+     "summary": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. — ai-agents, app-store, cli, cross-platform, desktop-app, developer-tools",
+     "published": "2026-12-14T13:17:13+00:00",
+     "author": "rustyardorg",
+     "meta": {
+      "stars": 408,
+      "lang": "Rust",
+      "topics": [
+       "ai-agents",
+       "app-store",
+       "cli",
+       "cross-platform"
+      ]
+     },
+     "score": 0.525,
+     "interest": "ML Engineering",
+     "fit": 36
+    },
+    {
+     "id": "8889857134493d4f",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Prithvi-Web/cinematic-city-blender",
+     "url": "https://github.com/Prithvi-Web/cinematic-city-blender",
+     "summary": "A 10 second 8K film of Manhattan, built entirely with code in Blender. With the full guide, the source, and the Claude Code skill that makes more like it.",
+     "published": "2026-12-16T05:16:47+00:00",
+     "author": "Prithvi-Web",
+     "meta": {
+      "stars": 353,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5138,
+     "interest": "Computer Vision",
+     "fit": 31
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "61437b16dc5f2d3d",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+     "published": "2026-12-18T20:48:26+00:00",
+     "author": "Rebecca Bellan",
+     "meta": {},
+     "score": 0.6314,
+     "interest": "Big Tech",
+     "fit": 77
+    },
+    {
+     "id": "eebd33a72ff06407",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+     "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+     "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+     "published": "2026-12-18T19:29:10+00:00",
+     "author": "TechCrunch Events",
+     "meta": {},
+     "score": 0.6005,
+     "interest": "Big Tech",
+     "fit": 65
+    },
+    {
+     "id": "6f851f81c44a9e6c",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+     "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+     "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+     "published": "2026-12-18T22:19:44+00:00",
+     "author": "Sarah Perez",
+     "meta": {},
+     "score": 0.5943,
+     "interest": "LLMs & NLP",
+     "fit": 63
+    },
+    {
+     "id": "5edaaa9d70ca90e8",
+     "source": "The Verge",
+     "section": "news",
+     "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+     "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+     "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these…",
+     "published": "2026-12-18T22:37:33+00:00",
+     "author": "Jay Peters",
+     "meta": {},
+     "score": 0.5661,
+     "interest": "Big Tech",
+     "fit": 52
+    },
+    {
+     "id": "3a18381ef98e7f5b",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+     "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+     "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by…",
+     "published": "2026-12-18T14:18:28+00:00",
+     "author": "Andrew Liszewski",
+     "meta": {},
+     "score": 0.5472,
+     "interest": "Big Tech",
+     "fit": 44
+    },
+    {
+     "id": "e3b5441791a3312b",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+     "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+     "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for…",
+     "published": "2026-12-18T23:47:42+00:00",
+     "author": "Stevie Bonifield",
+     "meta": {},
+     "score": 0.5433,
+     "interest": "Big Tech",
+     "fit": 43
+    },
+    {
+     "id": "1576ffc9a5c079e2",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+     "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+     "published": "2026-12-18T23:43:27+00:00",
+     "author": "Julie Bort",
+     "meta": {},
+     "score": 0.5396,
+     "interest": "Big Tech",
+     "fit": 41
+    },
+    {
+     "id": "c5f3e7130022794e",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The Snap Specs are a disaster",
+     "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+     "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for…",
+     "published": "2026-12-18T14:39:32+00:00",
+     "author": "David Pierce",
+     "meta": {},
+     "score": 0.536,
+     "interest": "Big Tech",
+     "fit": 40
+    },
+    {
+     "id": "de3449654b6ef60a",
+     "source": "Ars Technica",
+     "section": "news",
+     "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+     "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+     "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+     "published": "2026-12-18T17:23:52+00:00",
+     "author": "Dan Goodin",
+     "meta": {},
+     "score": 0.4845,
+     "interest": "Big Tech",
+     "fit": 20
+    },
+    {
+     "id": "4c11f34bd0573a2d",
+     "source": "Ars Technica",
+     "section": "news",
+     "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+     "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+     "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+     "published": "2026-12-18T22:55:08+00:00",
+     "author": "Scharon Harding",
+     "meta": {},
+     "score": 0.4716,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "6eb1de6f4202a8ea",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The Future of Libjpeg-Turbo",
+     "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+     "summary": "",
+     "published": "2026-12-18T14:18:32+00:00",
+     "author": "Y-bar",
+     "meta": {
+      "points": 252,
+      "comments": 116,
+      "discuss": "https://news.ycombinator.com/item?id=50951802",
+      "domain": "github.com"
+     },
+     "score": 0.6097,
+     "interest": "ML Engineering",
+     "fit": 69
+    },
+    {
+     "id": "0971d5d3f2a59934",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Three bugs in Anthropic's verified Rattle parser",
+     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+     "summary": "",
+     "published": "2026-12-18T23:17:24+00:00",
+     "author": "modulovalue",
+     "meta": {
+      "points": 231,
+      "comments": 56,
+      "discuss": "https://news.ycombinator.com/item?id=50958822",
+      "domain": "modulovalue.com"
+     },
+     "score": 0.5988,
+     "interest": "LLMs & NLP",
+     "fit": 64
+    },
+    {
+     "id": "e9dec403fbb9254b",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: What is the point of LICENCE in the AI age?",
+     "url": "https://news.ycombinator.com/item?id=50954030",
+     "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone…",
+     "published": "2026-12-18T16:59:32+00:00",
+     "author": "p-o",
+     "meta": {
+      "points": 147,
+      "comments": 219,
+      "discuss": "https://news.ycombinator.com/item?id=50954030",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5886,
+     "interest": "LLMs & NLP",
+     "fit": 61
+    },
+    {
+     "id": "e0a658165f8fb07f",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+     "url": "https://github.com/emberian/swarmholler",
+     "summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look…",
+     "published": "2026-12-18T18:04:36+00:00",
+     "author": "rendx",
+     "meta": {
+      "points": 206,
+      "comments": 14,
+      "discuss": "https://news.ycombinator.com/item?id=50954980",
+      "domain": "github.com"
+     },
+     "score": 0.5693,
+     "interest": "LLMs & NLP",
+     "fit": 53
+    },
+    {
+     "id": "ececdf670dc4e9f7",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+     "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+     "summary": "",
+     "published": "2026-12-18T20:30:37+00:00",
+     "author": "notRobot",
+     "meta": {
+      "points": 133,
+      "comments": 215,
+      "discuss": "https://news.ycombinator.com/item?id=50956920",
+      "domain": "twitter.com"
+     },
+     "score": 0.5652,
+     "interest": "Big Tech",
+     "fit": 51
+    },
+    {
+     "id": "c521006bdae9242b",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Anthropic's Rattle Language",
+     "url": "https://github.com/anthropics/rattle",
+     "summary": "",
+     "published": "2026-12-18T16:15:01+00:00",
+     "author": "guybedo",
+     "meta": {
+      "points": 577,
+      "comments": 358,
+      "discuss": "https://news.ycombinator.com/item?id=50953345",
+      "domain": "github.com"
+     },
+     "score": 0.5637,
+     "interest": "LLMs & NLP",
+     "fit": 51
+    },
+    {
+     "id": "2286eabb561fb0f8",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Muse Glimmer 1.5",
+     "url": "https://dev.meta.ai/models/muse-glimmer",
+     "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "published": "2026-12-18T21:24:54+00:00",
+     "author": "giancarlostoro",
+     "meta": {
+      "points": 308,
+      "comments": 96,
+      "discuss": "https://news.ycombinator.com/item?id=50957517",
+      "domain": "dev.meta.ai"
+     },
+     "score": 0.556,
+     "interest": "Computer Vision",
+     "fit": 48
+    }
+   ]
+  },
+  {
+   "key": "videos",
+   "label": "Videos",
+   "items": [
+    {
+     "id": "ab3536a47243fca2",
+     "source": "Fireship",
+     "section": "videos",
+     "title": "Computers have 11 years left to learn how to count...",
+     "url": "https://www.youtube.com/watch?v=I0wufgGa6VI",
+     "summary": "Freebuff is a 100% free and unlimited coding agent built on open models. Try it: https://freebuff.com/b/fireship On January 19th, 2038, a few hundred million 32-bit computers will run out of seconds and reset to 1901, so here's how a decision made at Bell Labs in the early 70s…",
+     "published": "2026-12-18T17:06:49+00:00",
+     "author": "Fireship",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/I0wufgGa6VI/mqdefault.jpg"
+     },
+     "score": 0.5334,
+     "interest": "Big Tech",
+     "fit": 39
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "d9dbbfd2ba32b4c9",
+     "source": "Google Research",
+     "section": "blogs",
+     "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+     "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+     "summary": "Health & Bioscience",
+     "published": "2026-12-18T16:53:57+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.6362,
+     "interest": "LLMs & NLP",
+     "fit": 79
+    },
+    {
+     "id": "224efa9add59aa27",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "From better models to faster inference with Etched",
+     "url": "https://openai.com/index/faster-inference-with-etched",
+     "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+     "published": "2026-12-18T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.6263,
+     "interest": "ML Engineering",
+     "fit": 75
+    },
+    {
+     "id": "ca273639a064cd98",
+     "source": "Google Research",
+     "section": "blogs",
+     "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+     "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+     "summary": "Machine Intelligence",
+     "published": "2026-12-18T22:05:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.577,
+     "interest": "LLMs & NLP",
+     "fit": 56
+    },
+    {
+     "id": "3da94ff0babc8a0c",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+     "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+     "summary": "",
+     "published": "2026-12-17T17:52:43+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5473,
+     "interest": "LLMs & NLP",
+     "fit": 44
+    },
+    {
+     "id": "6e2e16a0dcfb3526",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "SmolSwarm: learning to collaborate through self-distillation",
+     "url": "https://huggingface.co/blog/smolswarm",
+     "summary": "",
+     "published": "2026-12-17T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.547,
+     "interest": "LLMs & NLP",
+     "fit": 44
+    }
+   ]
+  }
+ ]
+}
