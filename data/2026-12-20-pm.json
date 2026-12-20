@@ -1,0 +1,893 @@
+{
+ "id": "2026-12-20-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-21T07:00:00+05:30",
+ "stars": [
+  [
+   678.9,
+   63.1,
+   0.57,
+   0.37
+  ],
+  [
+   617.4,
+   -19.3,
+   0.84,
+   0.46
+  ],
+  [
+   103.9,
+   34.7,
+   1.06,
+   0.68
+  ],
+  [
+   579.3,
+   37.3,
+   1.3,
+   0.38
+  ],
+  [
+   177.5,
+   52.4,
+   1.3,
+   0.56
+  ],
+  [
+   32.8,
+   -12.2,
+   0.67,
+   0.52
+  ],
+  [
+   -56.5,
+   9.1,
+   0.58,
+   0.29
+  ],
+  [
+   337.8,
+   6.8,
+   1.21,
+   0.65
+  ],
+  [
+   395.9,
+   94.7,
+   1.13,
+   0.55
+  ],
+  [
+   47.4,
+   -27.8,
+   1.0,
+   0.3
+  ],
+  [
+   284.5,
+   22.6,
+   0.65,
+   0.63
+  ],
+  [
+   435.6,
+   12.7,
+   0.75,
+   0.36
+  ],
+  [
+   356.5,
+   -1.3,
+   1.27,
+   0.73
+  ],
+  [
+   -136.8,
+   54.2,
+   0.57,
+   0.26
+  ],
+  [
+   370.5,
+   -44.6,
+   0.75,
+   0.37
+  ],
+  [
+   522.8,
+   -13.0,
+   1.18,
+   0.75
+  ],
+  [
+   292.0,
+   12.1,
+   0.94,
+   0.72
+  ],
+  [
+   -136.5,
+   -46.0,
+   0.96,
+   0.76
+  ],
+  [
+   362.6,
+   -8.3,
+   0.89,
+   0.59
+  ],
+  [
+   -192.7,
+   61.0,
+   1.04,
+   0.53
+  ],
+  [
+   656.7,
+   86.1,
+   0.98,
+   0.58
+  ],
+  [
+   -78.1,
+   52.4,
+   0.76,
+   0.47
+  ],
+  [
+   177.1,
+   17.5,
+   1.16,
+   0.78
+  ],
+  [
+   361.0,
+   95.5,
+   0.85,
+   0.32
+  ],
+  [
+   123.7,
+   11.3,
+   1.06,
+   0.48
+  ],
+  [
+   367.5,
+   42.9,
+   0.62,
+   0.49
+  ],
+  [
+   696.0,
+   -54.0,
+   0.98,
+   0.47
+  ],
+  [
+   239.3,
+   -46.3,
+   0.79,
+   0.52
+  ],
+  [
+   597.4,
+   -18.7,
+   0.75,
+   0.63
+  ],
+  [
+   -45.0,
+   64.2,
+   1.27,
+   0.33
+  ],
+  [
+   785.4,
+   -5.6,
+   1.18,
+   0.41
+  ],
+  [
+   346.7,
+   15.8,
+   1.12,
+   0.43
+  ],
+  [
+   -128.0,
+   71.7,
+   1.2,
+   0.66
+  ],
+  [
+   88.4,
+   74.7,
+   0.85,
+   0.72
+  ],
+  [
+   318.6,
+   89.4,
+   0.65,
+   0.58
+  ],
+  [
+   686.6,
+   102.9,
+   0.97,
+   0.33
+  ],
+  [
+   306.3,
+   -5.0,
+   1.21,
+   0.75
+  ],
+  [
+   734.8,
+   -25.5,
+   0.86,
+   0.61
+  ],
+  [
+   513.7,
+   37.5,
+   0.6,
+   0.43
+  ],
+  [
+   534.8,
+   -35.0,
+   0.74,
+   0.48
+  ],
+  [
+   133.3,
+   -49.0,
+   0.98,
+   0.27
+  ],
+  [
+   272.0,
+   -51.8,
+   1.02,
+   0.42
+  ],
+  [
+   137.6,
+   87.0,
+   0.8,
+   0.25
+  ],
+  [
+   20.8,
+   37.2,
+   0.91,
+   0.25
+  ],
+  [
+   -179.3,
+   48.4,
+   0.67,
+   0.41
+  ],
+  [
+   287.1,
+   -38.2,
+   0.66,
+   0.36
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-20T19:17:19.120985+05:30",
+ "weekday": "Sunday",
+ "date": "20 December 2026",
+ "time": "19:17",
+ "next": "tomorrow at 07:00",
+ "fetched": 747,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (77)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "e20757eb199769a4",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "TypeScript's new Content Mapper API is a big deal",
+   "url": "https://colinhacks.com/essays/typescript-content-mappers",
+   "summary": "",
+   "published": "2026-12-20T07:48:49+00:00",
+   "author": "colinmcd",
+   "meta": {
+    "points": 275,
+    "comments": 68,
+    "discuss": "https://news.ycombinator.com/item?id=50974454",
+    "domain": "colinhacks.com"
+   },
+   "score": 0.6318,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "6a880a52bd334de8",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "LatentSurflo: Generative Model of Consistent 3D Surface Flows",
+   "url": "https://arxiv.org/abs/2612.29386",
+   "summary": "We introduce LatentSurflo, a feed-forward model that reconstructs complete and sharp 3D scenes, unseen parts included, from one or more unposed images. LatentSurflo models a distribution over surface distributions via two coupled flow-matching models. First, conditioned on the input images, a…",
+   "published": "2026-12-17T18:50:09+00:00",
+   "author": "Antoine Guédon et al.",
+   "meta": {
+    "cats": [
+     "cs.CV"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.29386"
+   },
+   "score": 0.6255,
+   "interest": "Computer Vision",
+   "fit": 98
+  },
+  {
+   "id": "1e11fe272b9cccfc",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "JUMEAU: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation",
+   "url": "https://arxiv.org/abs/2612.29057",
+   "summary": "Diffusion models have emerged as powerful tools for generating diverse urban driving videos. However, existing approaches typically rely on predefined map layouts to guide generation, limiting their ability to synthesize novel scenes. We present JUMEAU, a unified framework for the joint generation…",
+   "published": "2026-12-17T16:18:35+00:00",
+   "author": "Thang-Anh-Quan Nguyen et al.",
+   "meta": {
+    "cats": [
+     "cs.CV"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.29057"
+   },
+   "score": 0.6254,
+   "interest": "Computer Vision",
+   "fit": 98
+  },
+  {
+   "id": "3fea9fa244a1bd7f",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+   "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+   "summary": "",
+   "published": "2026-12-19T17:41:33+00:00",
+   "author": "taubek",
+   "meta": {
+    "points": 85,
+    "comments": 9,
+    "discuss": "https://news.ycombinator.com/item?id=50967788",
+    "domain": "manifold.security"
+   },
+   "score": 0.6063,
+   "interest": "ML Engineering",
+   "fit": 90
+  },
+  {
+   "id": "7bf1c2797d768c0b",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "RitOnchain/opentick",
+   "url": "https://github.com/RitOnchain/opentick",
+   "summary": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys. — anthropic, rattle, self-hosted, tradingview-alternative",
+   "published": "2026-12-19T18:23:00+00:00",
+   "author": "RitOnchain",
+   "meta": {
+    "stars": 742,
+    "lang": "HTML",
+    "topics": [
+     "anthropic",
+     "rattle",
+     "self-hosted",
+     "tradingview-alternative"
+    ]
+   },
+   "score": 0.5866,
+   "interest": "Big Tech",
+   "fit": 82
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "723990794a22f6a2",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models",
+     "url": "https://arxiv.org/abs/2612.29242",
+     "summary": "A deployed text-to-image diffusion model exposes generated images while keeping its fine-tuning procedure hidden. Training choices such as LoRA rank and scaling, learning rate, batch size, and training steps therefore appear inaccessible to a black-box user. We show that generated images can…",
+     "published": "2026-12-17T17:46:41+00:00",
+     "author": "Shovon Paul et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29242"
+     },
+     "score": 0.6238,
+     "interest": "Computer Vision",
+     "fit": 97
+    },
+    {
+     "id": "da9d3f84f206478f",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Modelling Templates: an open, object-oriented modelling language for engineers and agents",
+     "url": "https://arxiv.org/abs/2612.29043",
+     "summary": "Product development rests on model descriptions owned by proprietary files and reachable only through vendor interfaces. Knowledge-based engineering, design optimisation and product lifecycle management have built considerable automation on these descriptions, but every integration remains an…",
+     "published": "2026-12-17T16:14:40+00:00",
+     "author": "Mehdi Tarkian",
+     "meta": {
+      "cats": [
+       "cs.CE",
+       "cs.AI",
+       "cs.SE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29043"
+     },
+     "score": 0.6231,
+     "interest": "LLMs & NLP",
+     "fit": 97
+    },
+    {
+     "id": "a67913e263295975",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
+     "url": "https://arxiv.org/abs/2612.29443",
+     "summary": "Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance variation, transient occlusion, or diverse source-view configurations, while differences in evaluation…",
+     "published": "2026-12-17T18:59:51+00:00",
+     "author": "Jameel Hassan et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29443"
+     },
+     "score": 0.621,
+     "interest": "Computer Vision",
+     "fit": 96
+    },
+    {
+     "id": "092a58708056ee57",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
+     "url": "https://arxiv.org/abs/2612.29121",
+     "summary": "Weight-Space Programming (WSP) is a recent development in which general-purpose Large Language Models (LLMs) directly write the parameters of neural networks instead of learning them through gradient-based optimization. This work presents an empirical investigation of WSP for wearable Human…",
+     "published": "2026-12-17T16:48:43+00:00",
+     "author": "Lorenzo Calisti et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29121"
+     },
+     "score": 0.6205,
+     "interest": "LLMs & NLP",
+     "fit": 96
+    },
+    {
+     "id": "3c368fea0311afea",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+     "url": "https://arxiv.org/abs/2612.29410",
+     "summary": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, or faithfulness to…",
+     "published": "2026-12-17T18:55:38+00:00",
+     "author": "Arnav Mantro et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29410"
+     },
+     "score": 0.6202,
+     "interest": "LLMs & NLP",
+     "fit": 95
+    },
+    {
+     "id": "071206b1b8a19327",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market",
+     "url": "https://arxiv.org/abs/2612.28958",
+     "summary": "Some governments restrict the computing power used to train large language models, and others subsidize it. When can a subsidy offset a restriction? In our model, developers choose model size and training data under compute limits and then compete in application programming interface (API) prices…",
+     "published": "2026-12-17T15:43:42+00:00",
+     "author": "Difang Huang et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.28958"
+     },
+     "score": 0.6195,
+     "interest": "LLMs & NLP",
+     "fit": 95
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "21fc4627d9f20570",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "UrbanChameleon/Lossless-Scaling-2026",
+     "url": "https://github.com/UrbanChameleon/Lossless-Scaling-2026",
+     "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — lossless-scal-download, lossless-scaling-3-dlss4-unl-2026…",
+     "published": "2026-12-20T12:09:24+00:00",
+     "author": "UrbanChameleon",
+     "meta": {
+      "stars": 545,
+      "lang": "HTML",
+      "topics": [
+       "lossless-scal-download",
+       "lossless-scaling-3-dlss4-unl-2026",
+       "lossless-scaling-git-version",
+       "lossless-scaling-patched"
+      ]
+     },
+     "score": 0.5862,
+     "interest": "Computer Vision",
+     "fit": 82
+    },
+    {
+     "id": "8776143491d3e00d",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "izulin/thinmatmul",
+     "url": "https://github.com/izulin/thinmatmul",
+     "summary": "Repo for the paper on thin matrix multiplication.",
+     "published": "2026-12-17T00:39:33+00:00",
+     "author": "izulin",
+     "meta": {
+      "stars": 472,
+      "lang": "Lean",
+      "topics": []
+     },
+     "score": 0.5509,
+     "interest": "LLMs & NLP",
+     "fit": 69
+    },
+    {
+     "id": "83d1d5221ec4c292",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "soci-art/3uFPSync-iOS",
+     "url": "https://github.com/soci-art/3uFPSync-iOS",
+     "summary": "移植上游3uFPSync项目，可以在iOS上永久性安装LocalDevVPN，内置回环，安装的时候需要WIFI，连接内置回环 Ported from the upstream 3uFPSync project: permanently install LocalDevVPN on iOS with a built-in loopback; Wi-Fi is required during installation, then connect the built-in loopback.",
+     "published": "2026-12-19T19:41:53+00:00",
+     "author": "soci-art",
+     "meta": {
+      "stars": 478,
+      "lang": "Swift",
+      "topics": []
+     },
+     "score": 0.4793,
+     "interest": "Computer Vision",
+     "fit": 41
+    },
+    {
+     "id": "0472a4f71025d956",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Web-lake/clo-enterprise-2026",
+     "url": "https://github.com/Web-lake/clo-enterprise-2026",
+     "summary": "Clo Enterprise 2026 is an enterprise document management suite for Windows. Supports audit trails, role-based permissions and PDF export. — cdn, clo, clo-2026, clo-2026-desktop, clo-2026-review, clo-2026-tutorial",
+     "published": "2026-12-15T22:16:56+00:00",
+     "author": "Web-lake",
+     "meta": {
+      "stars": 401,
+      "lang": "Rust",
+      "topics": [
+       "cdn",
+       "clo",
+       "clo-2026",
+       "clo-2026-desktop"
+      ]
+     },
+     "score": 0.4789,
+     "interest": "Big Tech",
+     "fit": 41
+    },
+    {
+     "id": "c17661c9b1c235ee",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "fundotinc/joyride",
+     "url": "https://github.com/fundotinc/joyride",
+     "summary": "Skydive foreground prototype for stock Android",
+     "published": "2026-12-16T01:03:43+00:00",
+     "author": "fundotinc",
+     "meta": {
+      "stars": 698,
+      "lang": "Kotlin",
+      "topics": []
+     },
+     "score": 0.4344,
+     "interest": "Computer Vision",
+     "fit": 23
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "4ac8c9eabdd20efc",
+     "source": "The Verge",
+     "section": "news",
+     "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+     "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the…",
+     "published": "2026-12-20T11:59:15+00:00",
+     "author": "Robert Hart",
+     "meta": {},
+     "score": 0.5745,
+     "interest": "ML Engineering",
+     "fit": 78
+    },
+    {
+     "id": "a36847615cb6347a",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The US is supercharging car dependency",
+     "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+     "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is…",
+     "published": "2026-12-20T13:00:00+00:00",
+     "author": "Andrew Hawkins",
+     "meta": {},
+     "score": 0.5655,
+     "interest": "Big Tech",
+     "fit": 74
+    },
+    {
+     "id": "6be7b5c883807a77",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "The best gadgets to make traveling easier this holiday season",
+     "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+     "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+     "published": "2026-12-19T17:23:18+00:00",
+     "author": "Aisha Malik",
+     "meta": {},
+     "score": 0.4639,
+     "interest": "Big Tech",
+     "fit": 35
+    },
+    {
+     "id": "78fbb406dcc7bfb2",
+     "source": "The Verge",
+     "section": "news",
+     "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+     "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+     "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their…",
+     "published": "2026-12-19T18:00:00+00:00",
+     "author": "Verge Staff",
+     "meta": {},
+     "score": 0.4552,
+     "interest": "Big Tech",
+     "fit": 31
+    },
+    {
+     "id": "d643501741ff8687",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+     "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+     "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+     "published": "2026-12-19T18:00:00+00:00",
+     "author": "Ram Iyer",
+     "meta": {},
+     "score": 0.4525,
+     "interest": "Big Tech",
+     "fit": 30
+    },
+    {
+     "id": "f8dcf8dab8e97c39",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "What Colossal didn’t say about its dire wolves",
+     "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+     "summary": "The dire wolf story is coming apart.",
+     "published": "2026-12-19T01:10:18+00:00",
+     "author": "Connie Loizos",
+     "meta": {},
+     "score": 0.4265,
+     "interest": "Big Tech",
+     "fit": 20
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "04f466f758fe2819",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+     "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+     "summary": "",
+     "published": "2026-12-20T01:22:26+00:00",
+     "author": "rowanb",
+     "meta": {
+      "points": 83,
+      "comments": 1,
+      "discuss": "https://news.ycombinator.com/item?id=50972351",
+      "domain": "github.com"
+     },
+     "score": 0.5891,
+     "interest": "ML Engineering",
+     "fit": 83
+    },
+    {
+     "id": "a108bc5b71f63f83",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Linux in the Land of LLMs [video]",
+     "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+     "summary": "",
+     "published": "2026-12-19T16:08:32+00:00",
+     "author": "Betelbuddy",
+     "meta": {
+      "points": 85,
+      "comments": 12,
+      "discuss": "https://news.ycombinator.com/item?id=50966500",
+      "domain": "youtube.com"
+     },
+     "score": 0.5868,
+     "interest": "LLMs & NLP",
+     "fit": 83
+    },
+    {
+     "id": "89f1b5d72f94e05d",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Claudnt: A chatbot that refuses every request",
+     "url": "https://www.daniellitt.com/research-preview/",
+     "summary": "",
+     "published": "2026-12-20T02:16:33+00:00",
+     "author": "brian-bfz",
+     "meta": {
+      "points": 352,
+      "comments": 66,
+      "discuss": "https://news.ycombinator.com/item?id=50972693",
+      "domain": "daniellitt.com"
+     },
+     "score": 0.5784,
+     "interest": "LLMs & NLP",
+     "fit": 79
+    },
+    {
+     "id": "090a5198b0aef820",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Show HN: A web browser for going down rabbit holes",
+     "url": "https://news.ycombinator.com/item?id=50975131",
+     "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little…",
+     "published": "2026-12-20T09:50:06+00:00",
+     "author": "johndamaia",
+     "meta": {
+      "points": 141,
+      "comments": 74,
+      "discuss": "https://news.ycombinator.com/item?id=50975131",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.575,
+     "interest": "LLMs & NLP",
+     "fit": 78
+    },
+    {
+     "id": "51e28bdf052b0c79",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+     "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+     "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899...",
+     "published": "2026-12-20T00:59:15+00:00",
+     "author": "aghuang",
+     "meta": {
+      "points": 302,
+      "comments": 240,
+      "discuss": "https://news.ycombinator.com/item?id=50972208",
+      "domain": "alphaxiv.org"
+     },
+     "score": 0.5582,
+     "interest": "LLMs & NLP",
+     "fit": 71
+    },
+    {
+     "id": "5f57de01625be794",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+     "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+     "summary": "",
+     "published": "2026-12-20T02:44:21+00:00",
+     "author": "ethicsNotFound",
+     "meta": {
+      "points": 459,
+      "comments": 213,
+      "discuss": "https://news.ycombinator.com/item?id=50972876",
+      "domain": "compute.cheap"
+     },
+     "score": 0.5507,
+     "interest": "ML Engineering",
+     "fit": 69
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "156ccbbf5b862379",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "re2-pyodide v1.1.20261208",
+     "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+     "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's…",
+     "published": "2026-12-17T00:42:42+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4758,
+     "interest": "LLMs & NLP",
+     "fit": 39
+    },
+    {
+     "id": "7719f9724ffff7d3",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "datasette-import-from-url 0.1a1",
+     "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+     "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+     "published": "2026-12-18T19:58:31+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4754,
+     "interest": "ML Engineering",
+     "fit": 39
+    },
+    {
+     "id": "65e7b41be407c894",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Meet Skydive",
+     "url": "https://openai.com/index/meet-skydive",
+     "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+     "published": "2026-12-14T18:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4128,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  }
+ ]
+}
