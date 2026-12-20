@@ -1,0 +1,997 @@
+{
+ "id": "2026-12-20-am",
+ "sun_t": 0.117,
+ "sun_x": 57.3,
+ "sun_y": 80.7,
+ "next_iso": "2026-12-20T19:00:00+05:30",
+ "stars": [
+  [
+   501.7,
+   -54.7,
+   1.21,
+   0.26
+  ],
+  [
+   486.5,
+   48.8,
+   0.59,
+   0.6
+  ],
+  [
+   -143.7,
+   -41.3,
+   0.75,
+   0.27
+  ],
+  [
+   329.7,
+   78.8,
+   1.26,
+   0.5
+  ],
+  [
+   648.8,
+   -34.2,
+   0.59,
+   0.63
+  ],
+  [
+   484.2,
+   -22.0,
+   0.99,
+   0.73
+  ],
+  [
+   398.8,
+   58.2,
+   0.64,
+   0.28
+  ],
+  [
+   410.5,
+   92.0,
+   1.23,
+   0.55
+  ],
+  [
+   30.7,
+   -32.7,
+   0.68,
+   0.32
+  ],
+  [
+   17.6,
+   12.1,
+   0.73,
+   0.43
+  ],
+  [
+   -30.9,
+   -25.2,
+   0.61,
+   0.43
+  ],
+  [
+   420.4,
+   -45.5,
+   0.92,
+   0.34
+  ],
+  [
+   601.4,
+   -6.0,
+   0.51,
+   0.41
+  ],
+  [
+   418.5,
+   107.0,
+   0.7,
+   0.41
+  ],
+  [
+   237.4,
+   79.6,
+   1.07,
+   0.51
+  ],
+  [
+   24.3,
+   -38.6,
+   0.62,
+   0.48
+  ],
+  [
+   534.1,
+   36.8,
+   0.5,
+   0.42
+  ],
+  [
+   28.2,
+   -12.7,
+   0.54,
+   0.76
+  ],
+  [
+   -81.2,
+   71.1,
+   0.89,
+   0.51
+  ],
+  [
+   -159.4,
+   57.0,
+   0.85,
+   0.41
+  ],
+  [
+   -99.8,
+   45.5,
+   1.1,
+   0.29
+  ],
+  [
+   520.3,
+   95.7,
+   0.73,
+   0.63
+  ],
+  [
+   172.5,
+   84.9,
+   1.06,
+   0.46
+  ],
+  [
+   -102.4,
+   -8.8,
+   0.54,
+   0.57
+  ],
+  [
+   228.4,
+   51.0,
+   0.71,
+   0.31
+  ],
+  [
+   741.5,
+   16.6,
+   1.15,
+   0.77
+  ],
+  [
+   564.5,
+   -52.6,
+   0.88,
+   0.61
+  ],
+  [
+   703.3,
+   82.3,
+   1.12,
+   0.77
+  ],
+  [
+   -34.5,
+   -30.3,
+   0.87,
+   0.35
+  ],
+  [
+   351.0,
+   93.5,
+   0.79,
+   0.67
+  ],
+  [
+   150.2,
+   27.5,
+   0.97,
+   0.75
+  ],
+  [
+   706.4,
+   -46.7,
+   1.07,
+   0.48
+  ],
+  [
+   233.7,
+   -54.3,
+   0.77,
+   0.3
+  ],
+  [
+   243.3,
+   91.7,
+   0.54,
+   0.34
+  ],
+  [
+   -145.8,
+   18.6,
+   0.62,
+   0.36
+  ],
+  [
+   328.5,
+   92.9,
+   1.1,
+   0.61
+  ],
+  [
+   312.0,
+   -24.7,
+   0.53,
+   0.43
+  ],
+  [
+   758.7,
+   51.5,
+   0.8,
+   0.62
+  ],
+  [
+   759.0,
+   -21.3,
+   0.59,
+   0.27
+  ],
+  [
+   -87.8,
+   11.8,
+   0.86,
+   0.71
+  ],
+  [
+   542.1,
+   90.1,
+   0.69,
+   0.46
+  ],
+  [
+   590.8,
+   58.3,
+   1.2,
+   0.34
+  ],
+  [
+   670.4,
+   -32.1,
+   1.22,
+   0.57
+  ],
+  [
+   371.1,
+   77.7,
+   0.63,
+   0.47
+  ],
+  [
+   301.0,
+   96.0,
+   0.93,
+   0.26
+  ],
+  [
+   539.1,
+   90.5,
+   0.7,
+   0.5
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-20T07:24:00.418334+05:30",
+ "weekday": "Sunday",
+ "date": "20 December 2026",
+ "time": "07:24",
+ "next": "today at 19:00",
+ "fetched": 743,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (73)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "94359ed02b9ba591",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "An Empirical Case Study of Human-AI Workflow in Mathematics Lecture Preparation",
+   "url": "https://arxiv.org/abs/2612.28889",
+   "summary": "Generative artificial intelligence (GenAI) offers opportunities to support educators in developing digital teaching materials, but converting handwritten mathematical notes into lecture presentations requires human review. This paper investigates a human-AI workflow for producing LaTeX Beamer…",
+   "published": "2026-12-17T15:13:16+00:00",
+   "author": "Dimitrios Chiotis et al.",
+   "meta": {
+    "cats": [
+     "cs.AI",
+     "cs.HC"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.28889"
+   },
+   "score": 0.6392,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "26e1d62dcd80de70",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+   "url": "https://arxiv.org/abs/2612.29418",
+   "summary": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and rarely state where an image was taken. This limits performance on…",
+   "published": "2026-12-17T18:57:06+00:00",
+   "author": "Shubham Patle et al.",
+   "meta": {
+    "cats": [
+     "cs.CV"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.29418"
+   },
+   "score": 0.6389,
+   "interest": "Computer Vision",
+   "fit": 100
+  },
+  {
+   "id": "09739d761cc86a73",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time…",
+   "published": "2026-12-19T18:29:30+00:00",
+   "author": "f6v",
+   "meta": {
+    "points": 1069,
+    "comments": 361,
+    "discuss": "https://news.ycombinator.com/item?id=50968353",
+    "domain": "news.ycombinator.com"
+   },
+   "score": 0.6058,
+   "interest": "ML Engineering",
+   "fit": 87
+  },
+  {
+   "id": "a1ff90f02b05ec66",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "summary": "",
+   "published": "2026-12-19T13:39:22+00:00",
+   "author": "pseudolus",
+   "meta": {
+    "points": 323,
+    "comments": 206,
+    "discuss": "https://news.ycombinator.com/item?id=50964854",
+    "domain": "npr.org"
+   },
+   "score": 0.6002,
+   "interest": "Big Tech",
+   "fit": 85
+  },
+  {
+   "id": "f16747c83ff18007",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+   "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+   "summary": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付…",
+   "published": "2026-12-18T09:07:51+00:00",
+   "author": "TestingSpecialist999",
+   "meta": {
+    "stars": 422,
+    "lang": "",
+    "topics": []
+   },
+   "score": 0.5996,
+   "interest": "LLMs & NLP",
+   "fit": 85
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "1484b4999a782b6c",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
+     "url": "https://arxiv.org/abs/2612.29028",
+     "summary": "Long-term memory systems enable LLM agents to retain and reuse information across long-horizon interactions. Existing systems often achieve strong performance through scenario-specific prompt engineering and manually configured workflows, where memory operations are tailored to particular tasks…",
+     "published": "2026-12-17T16:05:59+00:00",
+     "author": "Yukai Wu et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29028"
+     },
+     "score": 0.6377,
+     "interest": "LLMs & NLP",
+     "fit": 99
+    },
+    {
+     "id": "cd46994348276361",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Mosaic: Improving Out-of-Distribution Detection in Vision Transformers with Patch Representations",
+     "url": "https://arxiv.org/abs/2612.29092",
+     "summary": "Out-of-distribution (OOD) detection is critical for reliable deployment of vision models in safety-sensitive applications. Existing post-hoc OOD detectors primarily rely on global representations from the penultimate layer, potentially missing distributional information retained in patch tokens. We…",
+     "published": "2026-12-17T16:38:37+00:00",
+     "author": "Md Tawheedul Islam Bhuian et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29092"
+     },
+     "score": 0.6372,
+     "interest": "Computer Vision",
+     "fit": 99
+    },
+    {
+     "id": "703b6e3f01e4d41f",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "The Evolution of Foundation Models for Power Systems: From Cross-Domain Foundation Models to Grid-Native Intelligence",
+     "url": "https://arxiv.org/abs/2612.28845",
+     "summary": "Foundation models (FMs) introduce a paradigm shift from task-specific learning toward reusable representations that can be adapted across tasks, domains, and operating conditions. This survey provides a comprehensive review of the evolution of FMs from cross-domain learning to grid-native…",
+     "published": "2026-12-17T14:52:52+00:00",
+     "author": "Saleh Sadeghi Gougheri et al.",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.28845"
+     },
+     "score": 0.6368,
+     "interest": "LLMs & NLP",
+     "fit": 99
+    },
+    {
+     "id": "cccc423a0e646aae",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Logical Distillation of Transformer Encoders",
+     "url": "https://arxiv.org/abs/2612.29214",
+     "summary": "We present an algorithm that distills transformer encoders into logical formulas. Interpretable surrogates for transformers are important for safety and scientific knowledge discovery. Recent work extracts sparse latent features from transformer activations, but these features alone do not express…",
+     "published": "2026-12-17T17:31:52+00:00",
+     "author": "Matteo Forasassi et al.",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29214"
+     },
+     "score": 0.6354,
+     "interest": "LLMs & NLP",
+     "fit": 99
+    },
+    {
+     "id": "69f7dd5f81675592",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Building Agentic Inference Platforms: The Case for Storage",
+     "url": "https://arxiv.org/abs/2612.29155",
+     "summary": "Agentic workloads have changed the memory profile of LLM inference: sessions persist across many turns and spend much of their wall-clock time waiting on tool calls and human input. The key-value state of a session that is not actively generating still has to be retained, and that working set can…",
+     "published": "2026-12-17T17:06:47+00:00",
+     "author": "Jonathan Terner et al.",
+     "meta": {
+      "cats": [
+       "cs.DC",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29155"
+     },
+     "score": 0.6348,
+     "interest": "LLMs & NLP",
+     "fit": 98
+    },
+    {
+     "id": "5fc31ac88ff3dcd2",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Negotiation-Based Attacks on Language Model Agents",
+     "url": "https://arxiv.org/abs/2612.29325",
+     "summary": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it…",
+     "published": "2026-12-17T18:25:04+00:00",
+     "author": "Abhimanyu Hans et al.",
+     "meta": {
+      "cats": [
+       "cs.CR",
+       "cs.AI",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.29325"
+     },
+     "score": 0.6342,
+     "interest": "LLMs & NLP",
+     "fit": 98
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "568875f64ac92406",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "the-shop/mitnc",
+     "url": "https://github.com/the-shop/mitnc",
+     "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+     "published": "2026-12-19T13:24:49+00:00",
+     "author": "the-shop",
+     "meta": {
+      "stars": 2019,
+      "lang": "",
+      "topics": []
+     },
+     "score": 0.594,
+     "interest": "LLMs & NLP",
+     "fit": 83
+    },
+    {
+     "id": "d90430987873d827",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Dreamulworship/Lossless-Scaling-2026",
+     "url": "https://github.com/Dreamulworship/Lossless-Scaling-2026",
+     "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — lossless-scal-download, lossless-scaling-3-dlss4-unl-2026…",
+     "published": "2026-12-19T20:49:27+00:00",
+     "author": "Dreamulworship",
+     "meta": {
+      "stars": 487,
+      "lang": "HTML",
+      "topics": [
+       "lossless-scal-download",
+       "lossless-scaling-3-dlss4-unl-2026",
+       "lossless-scaling-git-version",
+       "lossless-scaling-patched"
+      ]
+     },
+     "score": 0.5677,
+     "interest": "Computer Vision",
+     "fit": 73
+    },
+    {
+     "id": "d9ed2d52e27e8d49",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "arkadyteam/tracktion-hyperion",
+     "url": "https://github.com/arkadyteam/tracktion-hyperion",
+     "summary": "Tracktion Hyperion is a polyspectral synthesizer plugin for Windows DAWs. Includes spectral resynthesis, additive waveform editing and multi-layer modulation routing. — audio, beginner-biotek-2, daw, juce, midi, piano-roll",
+     "published": "2026-12-15T22:53:08+00:00",
+     "author": "arkadyteam",
+     "meta": {
+      "stars": 399,
+      "lang": "Rust",
+      "topics": [
+       "audio",
+       "beginner-biotek-2",
+       "daw",
+       "juce"
+      ]
+     },
+     "score": 0.5295,
+     "interest": "LLMs & NLP",
+     "fit": 58
+    },
+    {
+     "id": "871ac89885d3329a",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "bobbybell93/cyberlink-director-suite-365",
+     "url": "https://github.com/bobbybell93/cyberlink-director-suite-365",
+     "summary": "Cyberlink Director Suite 365 is an all-in-one video and photo editing suite for Windows. Includes PowerDirector, PhotoDirector, AudioDirector and ColorDirector with 360-degree editing, multi-cam and keyframe controls. — cyberlink, cyberlink-colordirector…",
+     "published": "2026-12-15T23:03:11+00:00",
+     "author": "bobbybell93",
+     "meta": {
+      "stars": 399,
+      "lang": "Rust",
+      "topics": [
+       "cyberlink",
+       "cyberlink-colordirector",
+       "cyberlink-colordirector-install-windows-grading",
+       "cyberlink-director"
+      ]
+     },
+     "score": 0.5164,
+     "interest": "Computer Vision",
+     "fit": 53
+    },
+    {
+     "id": "374b7602bf9c66b5",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "khanhduytran0/3uFPSync",
+     "url": "https://github.com/khanhduytran0/3uFPSync",
+     "summary": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+     "published": "2026-12-19T10:07:18+00:00",
+     "author": "khanhduytran0",
+     "meta": {
+      "stars": 524,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5126,
+     "interest": "LLMs & NLP",
+     "fit": 51
+    },
+    {
+     "id": "ff6867489fe698cf",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "tc3lik/tracktion-biotek-3",
+     "url": "https://github.com/tc3lik/tracktion-biotek-3",
+     "summary": "Tracktion Biotek 3 is a software synthesizer that combines sample playback with subtractive and FM synthesis for sound design. — audio, beginner-biotek-2, biotek-3, daw, juce, midi",
+     "published": "2026-12-15T23:18:38+00:00",
+     "author": "tc3lik",
+     "meta": {
+      "stars": 399,
+      "lang": "Rust",
+      "topics": [
+       "audio",
+       "beginner-biotek-2",
+       "biotek-3",
+       "daw"
+      ]
+     },
+     "score": 0.5124,
+     "interest": "Computer Vision",
+     "fit": 51
+    },
+    {
+     "id": "3f11d604ba325838",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "sarika-app/audio-imperia-nucleus-lite",
+     "url": "https://github.com/sarika-app/audio-imperia-nucleus-lite",
+     "summary": "Audio Imperia Nucleus Lite; orchestral sample library for the Windows desktop; compact string, brass and woodwind sections, cinematic percussion and hybrid textures. Film and game composers. — audio, audio-imperia, audio-imperia-areia-review…",
+     "published": "2026-12-15T22:53:35+00:00",
+     "author": "sarika-app",
+     "meta": {
+      "stars": 400,
+      "lang": "Rust",
+      "topics": [
+       "audio",
+       "audio-imperia",
+       "audio-imperia-areia-review",
+       "audio-imperia-decimator-tutorial"
+      ]
+     },
+     "score": 0.498,
+     "interest": "Computer Vision",
+     "fit": 46
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "f44bb0ecb3ff3fd7",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Of course AI can’t make GTA VI",
+     "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+     "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully…",
+     "published": "2026-12-19T14:00:00+00:00",
+     "author": "Andrew Webster",
+     "meta": {},
+     "score": 0.5935,
+     "interest": "Big Tech",
+     "fit": 82
+    },
+    {
+     "id": "dd9271cab64aaec8",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The year AI got better, and the backlash got worse",
+     "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+     "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the…",
+     "published": "2026-12-19T15:00:00+00:00",
+     "author": "Nilay Patel",
+     "meta": {},
+     "score": 0.5694,
+     "interest": "LLMs & NLP",
+     "fit": 73
+    },
+    {
+     "id": "97e1bf952b9e27ab",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+     "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+     "published": "2026-12-19T20:05:57+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.5612,
+     "interest": "Big Tech",
+     "fit": 70
+    },
+    {
+     "id": "bc91a62df2ec6c20",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+     "published": "2026-12-19T20:43:28+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.5504,
+     "interest": "ML Engineering",
+     "fit": 66
+    },
+    {
+     "id": "13485570796820d5",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+     "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+     "summary": "NYC passed a separate ban on December 12.",
+     "published": "2026-12-19T21:26:42+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.5022,
+     "interest": "Big Tech",
+     "fit": 47
+    },
+    {
+     "id": "fa05e15ec8353ec2",
+     "source": "The Verge",
+     "section": "news",
+     "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+     "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+     "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was…",
+     "published": "2026-12-19T14:00:00+00:00",
+     "author": "John Higgins",
+     "meta": {},
+     "score": 0.4955,
+     "interest": "Big Tech",
+     "fit": 45
+    },
+    {
+     "id": "cca30351141be37f",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+     "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+     "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+     "published": "2026-12-18T22:30:13+00:00",
+     "author": "Connie Loizos",
+     "meta": {},
+     "score": 0.4939,
+     "interest": "Big Tech",
+     "fit": 44
+    },
+    {
+     "id": "43601c15956791be",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The Verge’s 2026 holiday gift guide for kids",
+     "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+     "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying…",
+     "published": "2026-12-19T15:00:00+00:00",
+     "author": "Brad Bourque",
+     "meta": {},
+     "score": 0.4854,
+     "interest": "Computer Vision",
+     "fit": 41
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "3a6bb0545a228197",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Google releases an open-source tool that reduces coding agent token usage",
+     "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+     "summary": "",
+     "published": "2026-12-19T16:58:16+00:00",
+     "author": "preethamrangu",
+     "meta": {
+      "points": 98,
+      "comments": 27,
+      "discuss": "https://news.ycombinator.com/item?id=50967147",
+      "domain": "cloud.google.com"
+     },
+     "score": 0.5923,
+     "interest": "LLMs & NLP",
+     "fit": 82
+    },
+    {
+     "id": "7f42db00e1afb063",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+     "url": "https://twitter.com/mark_k/status/2134189805395120497",
+     "summary": "https://twitter.com/ylecun/status/2134295429923676256",
+     "published": "2026-12-19T14:06:24+00:00",
+     "author": "fauigerzigerk",
+     "meta": {
+      "points": 2021,
+      "comments": 711,
+      "discuss": "https://news.ycombinator.com/item?id=50965083",
+      "domain": "twitter.com"
+     },
+     "score": 0.5836,
+     "interest": "Big Tech",
+     "fit": 79
+    },
+    {
+     "id": "7c9861fb97f52fd3",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Lisperati 1000 DIY handheld computer (2021)",
+     "url": "https://github.com/drcode/lisperati-1000-diy",
+     "summary": "",
+     "published": "2026-12-18T15:05:23+00:00",
+     "author": "clircle",
+     "meta": {
+      "points": 111,
+      "comments": 20,
+      "discuss": "https://news.ycombinator.com/item?id=50952429",
+      "domain": "github.com"
+     },
+     "score": 0.5675,
+     "interest": "Big Tech",
+     "fit": 72
+    },
+    {
+     "id": "d79d1ea2f8101a81",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "What code looks like when you're blind",
+     "url": "https://quin.fyi/posts/what-code-looks-like.html",
+     "summary": "",
+     "published": "2026-12-19T14:10:05+00:00",
+     "author": "mwcampbell",
+     "meta": {
+      "points": 205,
+      "comments": 34,
+      "discuss": "https://news.ycombinator.com/item?id=50965110",
+      "domain": "quin.fyi"
+     },
+     "score": 0.5535,
+     "interest": "Computer Vision",
+     "fit": 67
+    },
+    {
+     "id": "0e0c5fd68f6069b9",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Low Tech Webring Directory (2025)",
+     "url": "https://emreed.net/LowTech_Directory",
+     "summary": "",
+     "published": "2026-12-19T16:16:56+00:00",
+     "author": "ohjeez",
+     "meta": {
+      "points": 89,
+      "comments": 25,
+      "discuss": "https://news.ycombinator.com/item?id=50966622",
+      "domain": "emreed.net"
+     },
+     "score": 0.5531,
+     "interest": "LLMs & NLP",
+     "fit": 67
+    },
+    {
+     "id": "27562c9ff8f3c74e",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The wastefulness of tech",
+     "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+     "summary": "",
+     "published": "2026-12-19T13:30:02+00:00",
+     "author": "ExMachina73",
+     "meta": {
+      "points": 413,
+      "comments": 278,
+      "discuss": "https://news.ycombinator.com/item?id=50964784",
+      "domain": "tadaima.bearblog.dev"
+     },
+     "score": 0.5368,
+     "interest": "Big Tech",
+     "fit": 61
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "3aa7dafd982f31d6",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Quoting Maciej Cegłowski",
+     "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+     "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while…",
+     "published": "2026-12-19T21:53:24+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5756,
+     "interest": "LLMs & NLP",
+     "fit": 76
+    },
+    {
+     "id": "149736e0194650f3",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Market beyond your means",
+     "url": "https://openai.com/index/market-beyond-your-means",
+     "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+     "published": "2026-12-18T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5152,
+     "interest": "LLMs & NLP",
+     "fit": 52
+    },
+    {
+     "id": "b8ae5fe73c57ec49",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+     "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+     "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and…",
+     "published": "2026-12-19T23:56:01+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.501,
+     "interest": "Big Tech",
+     "fit": 47
+    },
+    {
+     "id": "c08f1337264c8c12",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+     "url": "https://openai.com/business/customer-stories/qodo",
+     "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+     "published": "2026-12-18T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4976,
+     "interest": "ML Engineering",
+     "fit": 46
+    },
+    {
+     "id": "6132eef4544313ec",
+     "source": "Hugging Face",
+     "section": "blogs",
+     "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+     "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+     "summary": "",
+     "published": "2026-12-15T15:47:52+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4176,
+     "interest": "ML Engineering",
+     "fit": 15
+    }
+   ]
+  }
+ ]
+}
