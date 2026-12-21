@@ -1,0 +1,725 @@
+{
+ "id": "2026-12-21-am",
+ "sun_t": 0.089,
+ "sun_x": 50.1,
+ "sun_y": 89.3,
+ "next_iso": "2026-12-21T19:00:00+05:30",
+ "stars": [
+  [
+   395.1,
+   98.0,
+   1.15,
+   0.51
+  ],
+  [
+   753.7,
+   100.7,
+   0.56,
+   0.37
+  ],
+  [
+   766.8,
+   -32.1,
+   0.6,
+   0.64
+  ],
+  [
+   -43.4,
+   90.2,
+   1.07,
+   0.58
+  ],
+  [
+   468.1,
+   84.1,
+   1.3,
+   0.35
+  ],
+  [
+   8.6,
+   -18.0,
+   1.0,
+   0.38
+  ],
+  [
+   -19.3,
+   27.2,
+   1.3,
+   0.29
+  ],
+  [
+   -72.6,
+   -26.6,
+   0.52,
+   0.75
+  ],
+  [
+   423.3,
+   25.1,
+   0.71,
+   0.46
+  ],
+  [
+   257.1,
+   -28.4,
+   0.83,
+   0.56
+  ],
+  [
+   -74.6,
+   63.3,
+   1.08,
+   0.61
+  ],
+  [
+   247.2,
+   82.7,
+   1.05,
+   0.35
+  ],
+  [
+   -33.8,
+   26.6,
+   1.11,
+   0.46
+  ],
+  [
+   102.0,
+   38.7,
+   0.87,
+   0.32
+  ],
+  [
+   449.6,
+   -16.2,
+   0.76,
+   0.79
+  ],
+  [
+   285.5,
+   -8.5,
+   0.84,
+   0.3
+  ],
+  [
+   90.0,
+   25.8,
+   0.8,
+   0.5
+  ],
+  [
+   498.3,
+   95.6,
+   1.28,
+   0.54
+  ],
+  [
+   722.1,
+   -19.7,
+   0.53,
+   0.38
+  ],
+  [
+   498.6,
+   61.7,
+   1.26,
+   0.55
+  ],
+  [
+   331.0,
+   -26.9,
+   0.99,
+   0.7
+  ],
+  [
+   419.3,
+   -0.6,
+   1.18,
+   0.42
+  ],
+  [
+   100.4,
+   -21.4,
+   1.0,
+   0.36
+  ],
+  [
+   169.1,
+   -11.4,
+   0.72,
+   0.64
+  ],
+  [
+   173.8,
+   81.8,
+   0.88,
+   0.3
+  ],
+  [
+   551.7,
+   -27.4,
+   0.6,
+   0.59
+  ],
+  [
+   497.1,
+   -1.2,
+   0.97,
+   0.56
+  ],
+  [
+   556.9,
+   22.6,
+   0.62,
+   0.76
+  ],
+  [
+   400.4,
+   -50.7,
+   0.94,
+   0.77
+  ],
+  [
+   550.5,
+   -45.3,
+   1.02,
+   0.51
+  ],
+  [
+   -67.7,
+   -1.9,
+   0.86,
+   0.59
+  ],
+  [
+   142.2,
+   66.4,
+   1.18,
+   0.27
+  ],
+  [
+   -82.7,
+   83.1,
+   1.19,
+   0.33
+  ],
+  [
+   691.2,
+   1.5,
+   0.88,
+   0.79
+  ],
+  [
+   -76.3,
+   65.8,
+   0.58,
+   0.53
+  ],
+  [
+   242.5,
+   68.2,
+   0.67,
+   0.36
+  ],
+  [
+   619.2,
+   -19.3,
+   1.05,
+   0.66
+  ],
+  [
+   286.7,
+   62.9,
+   0.6,
+   0.27
+  ],
+  [
+   365.1,
+   -25.8,
+   1.11,
+   0.54
+  ],
+  [
+   730.9,
+   -34.5,
+   0.59,
+   0.77
+  ],
+  [
+   485.6,
+   -16.7,
+   0.82,
+   0.75
+  ],
+  [
+   203.9,
+   83.4,
+   0.64,
+   0.63
+  ],
+  [
+   311.7,
+   -17.4,
+   1.22,
+   0.56
+  ],
+  [
+   -62.0,
+   -23.0,
+   0.7,
+   0.38
+  ],
+  [
+   473.1,
+   -56.9,
+   0.78,
+   0.47
+  ],
+  [
+   365.2,
+   10.5,
+   1.27,
+   0.62
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-21T07:04:47.847231+05:30",
+ "weekday": "Monday",
+ "date": "21 December 2026",
+ "time": "07:04",
+ "next": "today at 19:00",
+ "fetched": 732,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (62)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "a6a0f988f03813ce",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+   "url": "https://luxir.org/",
+   "summary": "",
+   "published": "2026-12-20T17:54:24+00:00",
+   "author": "kordlessagain",
+   "meta": {
+    "points": 109,
+    "comments": 19,
+    "discuss": "https://news.ycombinator.com/item?id=50979538",
+    "domain": "luxir.org"
+   },
+   "score": 0.6814,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "05262383eadab9b5",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "Sudhendra/pretrain-index",
+   "url": "https://github.com/Sudhendra/pretrain-index",
+   "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP — ai-agents, cloudflare-pages, foundation-models, knowledge-base, llm, machine-learning",
+   "published": "2026-12-19T21:14:14+00:00",
+   "author": "Sudhendra",
+   "meta": {
+    "stars": 903,
+    "lang": "TypeScript",
+    "topics": [
+     "ai-agents",
+     "cloudflare-pages",
+     "foundation-models",
+     "knowledge-base"
+    ]
+   },
+   "score": 0.6538,
+   "interest": "LLMs & NLP",
+   "fit": 91
+  },
+  {
+   "id": "460376e9c179316a",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Ask HN: Future of AI?",
+   "url": "https://news.ycombinator.com/item?id=50977135",
+   "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and…",
+   "published": "2026-12-20T14:12:38+00:00",
+   "author": "Mahdiii",
+   "meta": {
+    "points": 159,
+    "comments": 337,
+    "discuss": "https://news.ycombinator.com/item?id=50977135",
+    "domain": "news.ycombinator.com"
+   },
+   "score": 0.6501,
+   "interest": "Big Tech",
+   "fit": 89
+  },
+  {
+   "id": "f6adc5280a1604da",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "LEXUGE/robotic",
+   "url": "https://github.com/LEXUGE/robotic",
+   "summary": "Block known Anthropic source networks",
+   "published": "2026-12-20T11:23:33+00:00",
+   "author": "LEXUGE",
+   "meta": {
+    "stars": 628,
+    "lang": "",
+    "topics": []
+   },
+   "score": 0.604,
+   "interest": "LLMs & NLP",
+   "fit": 74
+  },
+  {
+   "id": "66bc1e99f9e2ee74",
+   "source": "TechCrunch",
+   "section": "news",
+   "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+   "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+   "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+   "published": "2026-12-20T17:05:00+00:00",
+   "author": "Kirsten Korosec",
+   "meta": {},
+   "score": 0.6018,
+   "interest": "Big Tech",
+   "fit": 73
+  }
+ ],
+ "sections": [
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "9daf62ccb963ef0b",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "ChipBeeRegister/Lossless-Scaling-2026",
+     "url": "https://github.com/ChipBeeRegister/Lossless-Scaling-2026",
+     "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — lossless-scal-download, lossless-scaling-3-dlss4-unl-2026…",
+     "published": "2026-12-20T19:19:01+00:00",
+     "author": "ChipBeeRegister",
+     "meta": {
+      "stars": 2863,
+      "lang": "HTML",
+      "topics": [
+       "lossless-scal-download",
+       "lossless-scaling-3-dlss4-unl-2026",
+       "lossless-scaling-git-version",
+       "lossless-scaling-patched"
+      ]
+     },
+     "score": 0.5769,
+     "interest": "Computer Vision",
+     "fit": 65
+    },
+    {
+     "id": "5ad599412ffccce1",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "LossIess-Scaling-Download-Port/.github",
+     "url": "https://github.com/LossIess-Scaling-Download-Port/.github",
+     "summary": "Lossless Scaling is a powerful Windows gaming utility that enhances visual quality and improves perceived gameplay smoothness through advanced image scaling. — lossless-scal-download, lossless-scaling-3-dlss4-unl-2026, lossless-scaling-git-version…",
+     "published": "2026-12-19T22:27:28+00:00",
+     "author": "LossIess-Scaling-Download-Port",
+     "meta": {
+      "stars": 424,
+      "lang": "",
+      "topics": [
+       "lossless-scal-download",
+       "lossless-scaling-3-dlss4-unl-2026",
+       "lossless-scaling-git-version",
+       "lossless-scaling-patched"
+      ]
+     },
+     "score": 0.5436,
+     "interest": "LLMs & NLP",
+     "fit": 54
+    },
+    {
+     "id": "a16582073956d2ba",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "apple-aiml-research/ml-flito",
+     "url": "https://github.com/apple-aiml-research/ml-flito",
+     "summary": "fast image-to-3D on Mac or GPU",
+     "published": "2026-12-15T17:19:01+00:00",
+     "author": "apple-aiml-research",
+     "meta": {
+      "stars": 408,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5332,
+     "interest": "Computer Vision",
+     "fit": 50
+    },
+    {
+     "id": "00562618b097e92a",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Corisl32/avid-pro-tools-sibelius-ultimate",
+     "url": "https://github.com/Corisl32/avid-pro-tools-sibelius-ultimate",
+     "summary": "Avid Pro Tools Sibelius Ultimate; music notation and score engraving software for Windows desktop; staff notation editing, MIDI playback and layout publishing. Composers, arrangers and music educators. — avid, avid-media, avid-media-composer-timeline-tools…",
+     "published": "2026-12-15T22:49:17+00:00",
+     "author": "Corisl32",
+     "meta": {
+      "stars": 399,
+      "lang": "Rust",
+      "topics": [
+       "avid",
+       "avid-media",
+       "avid-media-composer-timeline-tools",
+       "avid-pro"
+      ]
+     },
+     "score": 0.5015,
+     "interest": "LLMs & NLP",
+     "fit": 39
+    },
+    {
+     "id": "7f102a5450f99bf2",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+     "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+     "summary": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+     "published": "2026-12-16T14:12:21+00:00",
+     "author": "GuangYiDing",
+     "meta": {
+      "stars": 410,
+      "lang": "C++",
+      "topics": []
+     },
+     "score": 0.4366,
+     "interest": "Computer Vision",
+     "fit": 17
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "f7944269b5f59f6d",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+     "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+     "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+     "published": "2026-12-20T16:10:00+00:00",
+     "author": "Julie Bort",
+     "meta": {},
+     "score": 0.5505,
+     "interest": "ML Engineering",
+     "fit": 56
+    },
+    {
+     "id": "a369c0f0ff86d0b4",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "US Senate passes new chip export controls",
+     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+     "summary": "The House could take up the bill on Monday.",
+     "published": "2026-12-20T21:05:06+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.5299,
+     "interest": "Big Tech",
+     "fit": 49
+    },
+    {
+     "id": "77016713f474f84e",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+     "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+     "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+     "published": "2026-12-20T17:26:34+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.4958,
+     "interest": "Big Tech",
+     "fit": 37
+    },
+    {
+     "id": "cfe8f42465263501",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+     "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+     "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original…",
+     "published": "2026-12-20T14:00:00+00:00",
+     "author": "Cameron Faulkner",
+     "meta": {},
+     "score": 0.4294,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "0e5372b79bd094c2",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "AMD's Venice SoC: Navigating the Data Canals",
+     "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+     "summary": "",
+     "published": "2026-12-20T03:36:13+00:00",
+     "author": "zdw",
+     "meta": {
+      "points": 101,
+      "comments": 34,
+      "discuss": "https://news.ycombinator.com/item?id=50973175",
+      "domain": "chipsandcheese.com"
+     },
+     "score": 0.5968,
+     "interest": "ML Engineering",
+     "fit": 71
+    },
+    {
+     "id": "540a2cf19e6233af",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: What are your predictions for 2027?",
+     "url": "https://news.ycombinator.com/item?id=50977627",
+     "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115…",
+     "published": "2026-12-20T15:06:01+00:00",
+     "author": "csomar",
+     "meta": {
+      "points": 379,
+      "comments": 899,
+      "discuss": "https://news.ycombinator.com/item?id=50977627",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5943,
+     "interest": "Big Tech",
+     "fit": 71
+    },
+    {
+     "id": "9f3ee091492f462f",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "What models do when humanity disappears",
+     "url": "https://octopus-os.si/experiments/silent-earth/",
+     "summary": "",
+     "published": "2026-12-20T18:09:31+00:00",
+     "author": "AureliusMA",
+     "meta": {
+      "points": 82,
+      "comments": 55,
+      "discuss": "https://news.ycombinator.com/item?id=50979732",
+      "domain": "octopus-os.si"
+     },
+     "score": 0.5933,
+     "interest": "Computer Vision",
+     "fit": 70
+    },
+    {
+     "id": "8401d68b8611bd0a",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Unexpected goal drift during use of an internal model",
+     "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+     "summary": "",
+     "published": "2026-12-20T23:00:07+00:00",
+     "author": "hatgfx",
+     "meta": {
+      "points": 96,
+      "comments": 96,
+      "discuss": "https://news.ycombinator.com/item?id=50982847",
+      "domain": "openai.com"
+     },
+     "score": 0.5925,
+     "interest": "LLMs & NLP",
+     "fit": 70
+    },
+    {
+     "id": "c373dccf1611a297",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Google confirms sign-in requirement for extensive search results",
+     "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+     "summary": "",
+     "published": "2026-12-20T10:19:42+00:00",
+     "author": "emerongi",
+     "meta": {
+      "points": 127,
+      "comments": 76,
+      "discuss": "https://news.ycombinator.com/item?id=50975289",
+      "domain": "androidauthority.com"
+     },
+     "score": 0.576,
+     "interest": "Big Tech",
+     "fit": 64
+    },
+    {
+     "id": "9ffa93945f3068c1",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+     "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+     "summary": "",
+     "published": "2026-12-20T15:23:44+00:00",
+     "author": "wallflower",
+     "meta": {
+      "points": 90,
+      "comments": 49,
+      "discuss": "https://news.ycombinator.com/item?id=50977830",
+      "domain": "uab.edu"
+     },
+     "score": 0.5738,
+     "interest": "LLMs & NLP",
+     "fit": 64
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "87d850ca4c0031ff",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "The Web Component (Datasette Advent Day 20)",
+     "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+     "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an…",
+     "published": "2026-12-20T22:50:17+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4871,
+     "interest": "ML Engineering",
+     "fit": 34
+    },
+    {
+     "id": "b258334037648a17",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "datasette-unsafe-root-for-all 0.1a0",
+     "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+     "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running…",
+     "published": "2026-12-18T15:33:37+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4463,
+     "interest": "ML Engineering",
+     "fit": 21
+    }
+   ]
+  }
+ ]
+}
