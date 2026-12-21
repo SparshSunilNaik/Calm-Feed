@@ -1,0 +1,813 @@
+{
+ "id": "2026-12-21-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-22T07:00:00+05:30",
+ "stars": [
+  [
+   -150.9,
+   -22.0,
+   0.95,
+   0.37
+  ],
+  [
+   610.1,
+   32.9,
+   0.99,
+   0.79
+  ],
+  [
+   409.4,
+   -17.9,
+   1.17,
+   0.3
+  ],
+  [
+   133.0,
+   93.1,
+   0.62,
+   0.46
+  ],
+  [
+   281.7,
+   62.8,
+   0.52,
+   0.71
+  ],
+  [
+   -43.5,
+   107.2,
+   1.04,
+   0.42
+  ],
+  [
+   770.5,
+   -47.2,
+   1.25,
+   0.44
+  ],
+  [
+   329.4,
+   67.4,
+   0.56,
+   0.3
+  ],
+  [
+   201.8,
+   -41.8,
+   0.96,
+   0.5
+  ],
+  [
+   467.1,
+   -41.9,
+   0.86,
+   0.73
+  ],
+  [
+   51.4,
+   -31.4,
+   0.91,
+   0.27
+  ],
+  [
+   219.9,
+   87.3,
+   0.73,
+   0.28
+  ],
+  [
+   671.9,
+   -58.5,
+   0.69,
+   0.71
+  ],
+  [
+   118.3,
+   30.9,
+   1.24,
+   0.59
+  ],
+  [
+   -1.6,
+   -56.6,
+   0.82,
+   0.58
+  ],
+  [
+   95.1,
+   60.1,
+   0.55,
+   0.76
+  ],
+  [
+   -197.6,
+   80.7,
+   1.12,
+   0.31
+  ],
+  [
+   118.0,
+   -48.9,
+   1.25,
+   0.42
+  ],
+  [
+   387.8,
+   100.6,
+   0.81,
+   0.28
+  ],
+  [
+   795.9,
+   38.1,
+   0.89,
+   0.63
+  ],
+  [
+   555.5,
+   14.6,
+   0.86,
+   0.39
+  ],
+  [
+   -128.0,
+   -59.5,
+   0.55,
+   0.42
+  ],
+  [
+   681.6,
+   23.8,
+   0.62,
+   0.57
+  ],
+  [
+   186.8,
+   32.5,
+   1.18,
+   0.36
+  ],
+  [
+   433.2,
+   -8.5,
+   0.85,
+   0.55
+  ],
+  [
+   -35.2,
+   18.9,
+   0.85,
+   0.42
+  ],
+  [
+   792.3,
+   -15.9,
+   0.98,
+   0.77
+  ],
+  [
+   207.7,
+   -19.1,
+   0.7,
+   0.3
+  ],
+  [
+   709.1,
+   -43.5,
+   1.26,
+   0.57
+  ],
+  [
+   57.1,
+   67.4,
+   1.18,
+   0.6
+  ],
+  [
+   44.3,
+   -16.4,
+   1.0,
+   0.75
+  ],
+  [
+   260.9,
+   93.3,
+   0.65,
+   0.28
+  ],
+  [
+   627.3,
+   56.3,
+   1.09,
+   0.72
+  ],
+  [
+   572.9,
+   6.3,
+   1.08,
+   0.55
+  ],
+  [
+   163.9,
+   94.4,
+   0.76,
+   0.36
+  ],
+  [
+   372.5,
+   81.2,
+   0.92,
+   0.59
+  ],
+  [
+   126.3,
+   47.5,
+   0.92,
+   0.53
+  ],
+  [
+   180.7,
+   -42.6,
+   0.9,
+   0.75
+  ],
+  [
+   63.0,
+   0.4,
+   0.98,
+   0.46
+  ],
+  [
+   666.1,
+   -2.0,
+   0.83,
+   0.5
+  ],
+  [
+   450.0,
+   69.4,
+   0.66,
+   0.26
+  ],
+  [
+   528.7,
+   21.2,
+   0.87,
+   0.3
+  ],
+  [
+   799.3,
+   -42.0,
+   1.13,
+   0.48
+  ],
+  [
+   478.1,
+   -21.6,
+   0.97,
+   0.72
+  ],
+  [
+   646.9,
+   -6.8,
+   0.55,
+   0.73
+  ],
+  [
+   109.2,
+   55.1,
+   0.98,
+   0.6
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-21T19:05:03.009708+05:30",
+ "weekday": "Monday",
+ "date": "21 December 2026",
+ "time": "19:05",
+ "next": "tomorrow at 07:00",
+ "fetched": 742,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (72)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "eae7eacb32b369df",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "PolyClone: Probe-Anchored Multi-Domain Model Extraction",
+   "url": "https://arxiv.org/abs/2612.31139",
+   "summary": "The value of a large language model (LLM) lies in its breadth: one model translates, summarizes, writes code, and answers expert questions. Research on model extraction, however, still targets one domain at a time. This lags behind practice and understates the threat: an adversary wants an LLM's…",
+   "published": "2026-12-18T16:48:57+00:00",
+   "author": "Jeonghyun Lee et al.",
+   "meta": {
+    "cats": [
+     "cs.CL"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.31139"
+   },
+   "score": 0.6817,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "d02f9cd21678406e",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Small fine-tuned language models can be used to infer hidden personal information from people",
+   "url": "https://arxiv.org/abs/2612.31094",
+   "summary": "People often wish to conceal personal information from conversation partners. Here, we asked whether large language models (LLMs) could infer demographic attributes from a live multi-turn dialogue with people who were describing themselves in either accurate or misleading terms. In two studies…",
+   "published": "2026-12-18T16:26:37+00:00",
+   "author": "Lennart Luettgau et al.",
+   "meta": {
+    "cats": [
+     "cs.HC",
+     "cs.CL"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.31094"
+   },
+   "score": 0.6719,
+   "interest": "LLMs & NLP",
+   "fit": 97
+  },
+  {
+   "id": "15dbc2df4f9b541f",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Mixture-of-Loops Transformer",
+   "url": "https://arxiv.org/abs/2611.34923",
+   "summary": "",
+   "published": "2026-12-20T22:37:03+00:00",
+   "author": "frozenseven",
+   "meta": {
+    "points": 142,
+    "comments": 7,
+    "discuss": "https://news.ycombinator.com/item?id=50982646",
+    "domain": "arxiv.org"
+   },
+   "score": 0.6235,
+   "interest": "Computer Vision",
+   "fit": 81
+  },
+  {
+   "id": "5e148448fde78d54",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Iskierka – programming language for synthetic data generation",
+   "url": "https://github.com/wojfil/iskierka",
+   "summary": "",
+   "published": "2026-12-20T20:53:11+00:00",
+   "author": "wojfilgames",
+   "meta": {
+    "points": 97,
+    "comments": 8,
+    "discuss": "https://news.ycombinator.com/item?id=50981562",
+    "domain": "github.com"
+   },
+   "score": 0.6015,
+   "interest": "LLMs & NLP",
+   "fit": 74
+  },
+  {
+   "id": "5de976478ededaf9",
+   "source": "The Verge",
+   "section": "news",
+   "title": "When we look at AI all we see is ourselves",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on…",
+   "published": "2026-12-21T12:00:00+00:00",
+   "author": "Elizabeth Lopatto",
+   "meta": {},
+   "score": 0.574,
+   "interest": "LLMs & NLP",
+   "fit": 65
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "18e9d647d47d784e",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Language Differences in Large Language Model Responses to Personality Assessment using Situational Judgment Tests: Evidence for partial cross-language consistency of ChatGPT using a Situational Judgement Test (SJT) to…",
+     "url": "https://arxiv.org/abs/2612.30924",
+     "summary": "Research on the output of large language models (LLMs) when prompted with personality measures developed for the assessment of human personality has pinpointed the problem of demanding introspection from a model designed to make predictions from context. In order to systematically study typical LLM…",
+     "published": "2026-12-18T15:04:12+00:00",
+     "author": "Maximilian Paul et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.30924"
+     },
+     "score": 0.6703,
+     "interest": "LLMs & NLP",
+     "fit": 96
+    },
+    {
+     "id": "1628af0b587915db",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Easy Scaling with Batched Transformers",
+     "url": "https://arxiv.org/abs/2612.31170",
+     "summary": "Large language models are usually de-risked by training a ladder of smaller models and extrapolating a scaling law, which is computationally costly and not always reliable. In this paper, we present batched transformers, which run several narrow transformer lanes with separate weights and mix their…",
+     "published": "2026-12-18T17:12:45+00:00",
+     "author": "Yuhang Zhou et al.",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.31170"
+     },
+     "score": 0.6676,
+     "interest": "LLMs & NLP",
+     "fit": 95
+    },
+    {
+     "id": "71ef0e0ad44b0fd1",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
+     "url": "https://arxiv.org/abs/2612.31117",
+     "summary": "Edge accelerators for ML/AI workloads are designed around trade-offs between peak performance, memory capacity and bandwidth, power, and cost, with vendor economics driven by volume rather than per-unit margin. Because deployed silicon cannot be refreshed on the cadence of model releases, gains…",
+     "published": "2026-12-18T16:39:06+00:00",
+     "author": "Muhammad Ahmad et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.31117"
+     },
+     "score": 0.6646,
+     "interest": "ML Engineering",
+     "fit": 94
+    },
+    {
+     "id": "4579c5345f71823c",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "SPA: A Structured Preference Attribution Framework for LLM-Based Explainable Recommendation",
+     "url": "https://arxiv.org/abs/2612.30909",
+     "summary": "Large language models (LLMs) provide a promising foundation for jointly performing recommendation and generating personalized explanations. However, fluent explanations do not necessarily reflect the preference evidence most relevant to a specific user--item interaction. Existing methods often…",
+     "published": "2026-12-18T14:58:05+00:00",
+     "author": "Yuxiang Li et al.",
+     "meta": {
+      "cats": [
+       "cs.IR",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.30909"
+     },
+     "score": 0.6606,
+     "interest": "LLMs & NLP",
+     "fit": 93
+    },
+    {
+     "id": "99320aa7d3e587ef",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "One Model, Two Speeds: Self-Distilling Reasoning Marginals into Calibrated Decision Modes",
+     "url": "https://arxiv.org/abs/2612.31084",
+     "summary": "Modern Language Models (LMs) have shown remarkable capabilities in industrial applications. LMs with reasoning are proven to be even more powerful but the expensive and time-consuming reasoning process and uncalibrated decisions undermine their practicality in large-scale production data. Recent…",
+     "published": "2026-12-18T16:21:46+00:00",
+     "author": "Wenliang Zhong et al.",
+     "meta": {
+      "cats": [
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.31084"
+     },
+     "score": 0.6603,
+     "interest": "LLMs & NLP",
+     "fit": 93
+    },
+    {
+     "id": "ff0d55504424dd3b",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "LARVAE: Lightweight Aligned Residual Variational Autoencoders",
+     "url": "https://arxiv.org/abs/2612.31244",
+     "summary": "The hidden states of large language models (LLMs) encode rich semantic and stylistic attributes, yet these factors are deeply entangled within a single activation space. We introduce a simple and effective framework for isolating and controlling interpretable attributes of documents such as topic…",
+     "published": "2026-12-18T18:05:12+00:00",
+     "author": "Levon Papikyan et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.31244"
+     },
+     "score": 0.6567,
+     "interest": "LLMs & NLP",
+     "fit": 92
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "fc0e0b2f35557039",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "MiG-NJU/MiniSkydive",
+     "url": "https://github.com/MiG-NJU/MiniSkydive",
+     "summary": "✨✨MiniSkydive: An Open-Source Exploration of OpenAI's Skydive",
+     "published": "2026-12-16T06:32:18+00:00",
+     "author": "MiG-NJU",
+     "meta": {
+      "stars": 432,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5636,
+     "interest": "ML Engineering",
+     "fit": 61
+    },
+    {
+     "id": "b68fde593149ed37",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+     "url": "https://github.com/nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+     "summary": "Open-source Windows helper & patch utility fixing archive extraction hangs, long path errors, and CLI workflow bugs in WinRAR — archive, archived, archlinux, rar, win-rar, win-rar-free",
+     "published": "2026-12-18T10:53:55+00:00",
+     "author": "nyomisellers",
+     "meta": {
+      "stars": 469,
+      "lang": "",
+      "topics": [
+       "archive",
+       "archived",
+       "archlinux",
+       "rar"
+      ]
+     },
+     "score": 0.5151,
+     "interest": "ML Engineering",
+     "fit": 45
+    },
+    {
+     "id": "a1b38dc7ca4aff12",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "facebookresearch/DeFormer",
+     "url": "https://github.com/facebookresearch/DeFormer",
+     "summary": "Music Source Separation",
+     "published": "2026-12-15T16:28:11+00:00",
+     "author": "facebookresearch",
+     "meta": {
+      "stars": 431,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.4984,
+     "interest": "LLMs & NLP",
+     "fit": 40
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "e43dbfdd487f44c8",
+     "source": "The Verge",
+     "section": "news",
+     "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+     "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\"…",
+     "published": "2026-12-21T02:03:04+00:00",
+     "author": "Richard Lawler",
+     "meta": {},
+     "score": 0.5651,
+     "interest": "ML Engineering",
+     "fit": 62
+    },
+    {
+     "id": "a92a83c88a8f4a24",
+     "source": "The Verge",
+     "section": "news",
+     "title": "We’re getting a Halo movie and Warcraft TV series",
+     "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+     "summary": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known about \"the first-ever Halo feature film\" announced by Xbox on…",
+     "published": "2026-12-21T11:53:59+00:00",
+     "author": "Jess Weatherbed",
+     "meta": {},
+     "score": 0.5109,
+     "interest": "Big Tech",
+     "fit": 44
+    },
+    {
+     "id": "bc0addaac3a1f782",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+     "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+     "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+     "published": "2026-12-21T01:00:00+00:00",
+     "author": "Jagmeet Singh",
+     "meta": {},
+     "score": 0.4731,
+     "interest": "Big Tech",
+     "fit": 32
+    },
+    {
+     "id": "db249b783fe62f70",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "The underrated pleasures of an internet radio",
+     "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+     "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+     "published": "2026-12-20T18:34:00+00:00",
+     "author": "Lucas Ropek",
+     "meta": {},
+     "score": 0.4656,
+     "interest": "LLMs & NLP",
+     "fit": 29
+    },
+    {
+     "id": "30db5d2a019fbc01",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "‘Dune’ director says ‘there’s no AI in the film’",
+     "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+     "summary": "\"If it replaces human creativity, then there's a problem.\"",
+     "published": "2026-12-20T21:48:42+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.4552,
+     "interest": "Computer Vision",
+     "fit": 26
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "ff8fdba0969b0de0",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Working on Servo and improving the web platform for everyone",
+     "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+     "summary": "",
+     "published": "2026-12-21T09:47:28+00:00",
+     "author": "robin_reala",
+     "meta": {
+      "points": 200,
+      "comments": 49,
+      "discuss": "https://news.ycombinator.com/item?id=50988234",
+      "domain": "blogs.igalia.com"
+     },
+     "score": 0.596,
+     "interest": "ML Engineering",
+     "fit": 72
+    },
+    {
+     "id": "64c93f5a81cb3d4b",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+     "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+     "summary": "",
+     "published": "2026-12-21T00:41:17+00:00",
+     "author": "zanek",
+     "meta": {
+      "points": 580,
+      "comments": 212,
+      "discuss": "https://news.ycombinator.com/item?id=50983657",
+      "domain": "danclark.org"
+     },
+     "score": 0.5872,
+     "interest": "ML Engineering",
+     "fit": 69
+    },
+    {
+     "id": "b7e59df2ef32d26c",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+     "url": "https://words.filippo.io/yubikey-agent-pqc/",
+     "summary": "",
+     "published": "2026-12-21T01:59:29+00:00",
+     "author": "todsacerdoti",
+     "meta": {
+      "points": 122,
+      "comments": 27,
+      "discuss": "https://news.ycombinator.com/item?id=50984249",
+      "domain": "words.filippo.io"
+     },
+     "score": 0.5744,
+     "interest": "LLMs & NLP",
+     "fit": 65
+    },
+    {
+     "id": "a6118e7328db7cc6",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Anthropic to block Claude from being used to pretrain new AI models",
+     "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+     "summary": "",
+     "published": "2026-12-21T01:30:52+00:00",
+     "author": "pcvarmint",
+     "meta": {
+      "points": 555,
+      "comments": 124,
+      "discuss": "https://news.ycombinator.com/item?id=50984048",
+      "domain": "cnbc.com"
+     },
+     "score": 0.558,
+     "interest": "LLMs & NLP",
+     "fit": 59
+    },
+    {
+     "id": "74bf27d41a110aa7",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "3FS: High Performance Distributed Filesystem",
+     "url": "https://github.com/deepseek-ai/3fs",
+     "summary": "",
+     "published": "2026-12-20T18:22:56+00:00",
+     "author": "anigbrowl",
+     "meta": {
+      "points": 287,
+      "comments": 61,
+      "discuss": "https://news.ycombinator.com/item?id=50979897",
+      "domain": "github.com"
+     },
+     "score": 0.5565,
+     "interest": "ML Engineering",
+     "fit": 59
+    },
+    {
+     "id": "bdb6c7e237bd049a",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Anthropic designed Rattle to prevent ML research",
+     "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+     "summary": "",
+     "published": "2026-12-21T03:09:08+00:00",
+     "author": "emrah",
+     "meta": {
+      "points": 289,
+      "comments": 94,
+      "discuss": "https://news.ycombinator.com/item?id=50984921",
+      "domain": "twitter.com"
+     },
+     "score": 0.5514,
+     "interest": "ML Engineering",
+     "fit": 57
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "c9ed814c6d1f841a",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "datasette-agent-sandbox 0.1a0",
+     "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+     "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+     "published": "2026-12-15T22:50:58+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4361,
+     "interest": "ML Engineering",
+     "fit": 19
+    },
+    {
+     "id": "afcaae2ad792c0a3",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "datasette-secrets 0.3a1",
+     "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+     "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+     "published": "2026-12-15T22:27:05+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4224,
+     "interest": "ML Engineering",
+     "fit": 15
+    }
+   ]
+  }
+ ]
+}
