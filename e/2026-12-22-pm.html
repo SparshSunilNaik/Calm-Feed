@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="en" data-slot="pm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tuesday evening · Calm Feed</title>
+<meta name="description" content="A calm, twice-daily tech edition, ranked by a small model on an old phone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap">
+<link rel="stylesheet" href="../static/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 24 A13 13 0 0 1 29 24' fill='none' stroke='%238A3F6C' stroke-width='2.5'/%3E%3Ccircle cx='9' cy='14' r='4' fill='%238A3F6C'/%3E%3C/svg%3E">
+<script>
+  // Theme: follows the edition (morning = light, evening = dark) unless the reader picked one.
+  (function () {
+    var t = localStorage.getItem("cf-theme");
+    var slot = document.documentElement.dataset.slot;
+    document.documentElement.dataset.theme = t || (slot === "pm" ? "dusk" : "dawn");
+    document.documentElement.classList.add("js");
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the edition</a>
+<header class="bar">
+  <a class="brand" href="../index.html">Calm Feed</a>
+  <nav class="bar-links" aria-label="Site">
+    <a href="../archive.html">Past editions</a>
+    <button class="theme" type="button" aria-label="Switch light or dark">
+      <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 14 A7 7 0 0 1 17 14" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="1" y1="14" x2="19" y2="14" stroke="currentColor" stroke-width="1.6"/><circle class="theme-dot" cx="6" cy="9" r="2.4" fill="currentColor"/></svg>
+      <span class="theme-label">Dusk</span>
+    </button>
+  </nav>
+</header>
+<header class="mast" data-sun="0.97">
+  <svg class="horizon" viewBox="0 0 600 130" role="img" aria-label="Sun position at 19:14">
+    <defs>
+      <radialGradient id="sky-glow" cx="558.8" cy="108.2" r="440" gradientUnits="userSpaceOnUse">
+        <stop offset="0" class="glow-0"/>
+        <stop offset="0.35" class="glow-1"/>
+        <stop offset="1" class="glow-2"/>
+      </radialGradient>
+    </defs>
+    <rect class="sky" x="-1400" y="-400" width="3400" height="518" fill="url(#sky-glow)"/>
+<g class="stars"><circle cx="160.1" cy="40.5" r="0.99" opacity="0.33"/><circle cx="232.2" cy="93.0" r="0.93" opacity="0.63"/><circle cx="311.2" cy="26.7" r="1.02" opacity="0.31"/><circle cx="183.6" cy="87.0" r="1.03" opacity="0.45"/><circle cx="5.9" cy="-21.5" r="1.06" opacity="0.77"/><circle cx="423.8" cy="-19.3" r="0.76" opacity="0.41"/><circle cx="667.3" cy="63.1" r="0.59" opacity="0.25"/><circle cx="498.7" cy="-10.4" r="0.65" opacity="0.29"/><circle cx="571.8" cy="-31.5" r="0.66" opacity="0.65"/><circle cx="-82.9" cy="24.5" r="1.17" opacity="0.51"/><circle cx="-35.4" cy="36.7" r="0.75" opacity="0.79"/><circle cx="388.5" cy="-59.9" r="0.85" opacity="0.26"/><circle cx="736.5" cy="-9.2" r="0.55" opacity="0.55"/><circle cx="459.0" cy="71.5" r="1.07" opacity="0.39"/><circle cx="-194.5" cy="58.3" r="0.61" opacity="0.79"/><circle cx="67.9" cy="62.8" r="0.88" opacity="0.48"/><circle cx="606.2" cy="-14.7" r="0.69" opacity="0.77"/><circle cx="250.4" cy="50.2" r="1.1" opacity="0.33"/><circle cx="-169.3" cy="-59.4" r="0.89" opacity="0.56"/><circle cx="288.3" cy="97.3" r="0.88" opacity="0.78"/><circle cx="250.6" cy="64.3" r="1.23" opacity="0.57"/><circle cx="42.6" cy="-48.5" r="0.51" opacity="0.33"/><circle cx="629.8" cy="-44.2" r="1.23" opacity="0.75"/><circle cx="292.8" cy="30.7" r="0.67" opacity="0.55"/><circle cx="787.4" cy="96.1" r="0.78" opacity="0.33"/><circle cx="-35.2" cy="-46.3" r="0.55" opacity="0.77"/><circle cx="720.4" cy="18.6" r="0.6" opacity="0.7"/><circle cx="49.3" cy="-35.8" r="1.12" opacity="0.74"/><circle cx="428.6" cy="61.6" r="0.58" opacity="0.48"/><circle cx="785.3" cy="91.8" r="0.53" opacity="0.76"/><circle cx="501.8" cy="-7.5" r="1.16" opacity="0.56"/><circle cx="-97.3" cy="-28.0" r="0.81" opacity="0.63"/><circle cx="140.3" cy="95.3" r="0.89" opacity="0.66"/><circle cx="654.4" cy="40.9" r="0.77" opacity="0.61"/><circle cx="327.1" cy="-21.2" r="1.12" opacity="0.51"/><circle cx="-52.2" cy="97.5" r="0.93" opacity="0.43"/><circle cx="-180.0" cy="-19.4" r="1.1" opacity="0.64"/><circle cx="285.6" cy="71.3" r="0.73" opacity="0.76"/><circle cx="370.0" cy="101.9" r="0.7" opacity="0.48"/><circle cx="98.4" cy="79.4" r="1.15" opacity="0.55"/><circle cx="742.6" cy="98.4" r="1.04" opacity="0.74"/><circle cx="678.2" cy="103.5" r="1.02" opacity="0.47"/><circle cx="751.2" cy="-55.7" r="0.77" opacity="0.72"/><circle cx="-114.5" cy="-20.7" r="1.02" opacity="0.68"/><circle cx="720.5" cy="48.3" r="1.16" opacity="0.75"/><circle cx="-79.0" cy="-42.6" r="0.85" opacity="0.45"/></g>    <path class="arc-sky" d="M40 118 A260 104 0 0 1 560 118" pathLength="1"/>
+    <path class="arc-run" d="M40 118 A260 104 0 0 1 558.8 108.2" pathLength="1"/>
+    <line class="ground" x1="0" y1="118" x2="600" y2="118"/>
+    <circle class="sun-glow" cx="558.8" cy="108.2" r="22"/>
+    <circle class="sun" cx="558.8" cy="108.2" r="9"/>
+  </svg>
+  <h1 class="headline">Tuesday evening</h1>
+  <p class="dek">22 December 2026. 38 picks from 754 new items, ranked at 19:14 by a small model on an old phone.</p>
+  <div class="status-line">
+    <p class="progress" aria-live="polite"><span class="progress-n">0</span> of 38 read</p>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="rail" aria-label="Sections">
+    <ul>
+      <li><a href="#top">Top picks <span class="count">5</span></a></li>
+      <li><a href="#papers">Papers <span class="count">6</span></a></li>
+      <li><a href="#repos">Repos <span class="count">7</span></a></li>
+      <li><a href="#news">News <span class="count">9</span></a></li>
+      <li><a href="#hn">Hacker News <span class="count">6</span></a></li>
+      <li><a href="#blogs">Writing <span class="count">5</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="edition" data-edition="2026-12-22-pm">
+    <section id="top" class="section section-top" aria-labelledby="h-top">
+      <h2 id="h-top">Top picks</h2>
+      <ol class="items items-top">
+<li class="item lead" data-id="46a4c1cd07dd6282">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arxiv.org/abs/2612.35246" rel="noopener">NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation</a></h3>
+<p class="item-sum">Large language models (LLMs) have demonstrated considerable potential in automating complex engineering tasks through natural language interaction and tool-assisted reasoning. However, applying LLM-based agents to electronic design automation (EDA) remains challenging due to the structural…</p>    <div class="item-meta">
+      <span class="src">Yonghao Wang et al.</span>
+        <span class="m-extra">arXiv cs.AI</span>
+<span class="m-age">20h ago</span>      <span class="fit" title="Match score 0.76">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="46e30b906e87ac14">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arxiv.org/abs/2612.35501" rel="noopener">Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs</a></h3>
+<p class="item-sum">Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component…</p>    <div class="item-meta">
+      <span class="src">Homaira Huda Shomee et al.</span>
+        <span class="m-extra">arXiv cs.LG</span>
+<span class="m-age">18h ago</span>      <span class="fit" title="Match score 0.74">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 97%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="f56e9b39c7d814e9">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://news.ycombinator.com/item?id=51004044" rel="noopener">Ask HN: Any way we could have an additional, non-AI frontpage?</a></h3>
+<p class="item-sum">Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.</p>    <div class="item-meta">
+      <span class="src">pif</span>
+        <span class="m-extra">news.ycombinator.com</span>
+        <span>565 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=51004044" rel="noopener">231 comments</a>
+<span class="m-age">4h ago</span>      <span class="fit" title="Match score 0.65">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 74%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="926c338cc322d20f">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://liorpachter.wordpress.com/2026/12/21/affine-transformations/" rel="noopener">The unreasonable effectiveness of affine transformations</a></h3>
+    <div class="item-meta">
+      <span class="src">nradov</span>
+        <span class="m-extra">liorpachter.wordpress.com</span>
+        <span>80 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50998337" rel="noopener">16 comments</a>
+<span class="m-age">15h ago</span>      <span class="fit" title="Match score 0.62">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 66%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="569afe014a535606">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/Taichu-AI/ZDTaichu5.1-4B" rel="noopener">Taichu-AI/ZDTaichu5.1-4B</a></h3>
+<p class="item-sum">ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action</p>    <div class="item-meta">
+      <span class="src">Taichu-AI</span>
+        <span>451 stars</span>
+<span class="m-extra">Python</span>      <span class="fit" title="Match score 0.62">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 66%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ol>
+    </section>
+
+    <section id="papers" class="section" aria-labelledby="h-papers">
+      <h2 id="h-papers">Papers</h2>
+      <ul class="items">
+<li class="item" data-id="ad34645e60fd3701">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arxiv.org/abs/2612.35133" rel="noopener">Comparing Prompting Strategies for User-Defined Multi-Issue Classification of Legal Documents with Large Language Models</a></h3>
+<p class="item-sum">Legal document review often requires classifying documents against a small, user-defined set of issues that varies by matter, making fixed-label supervised classifiers impractical. Large language models (LLMs) offer a flexible alternative, but the optimal prompting strategy remains unclear. We…</p>    <div class="item-meta">
+      <span class="src">Qiang Mao et al.</span>
+        <span class="m-extra">arXiv cs.AI</span>
+<span class="m-age">21h ago</span>      <span class="fit" title="Match score 0.74">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 96%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="38bf706be304a04d">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arxiv.org/abs/2612.35523" rel="noopener">States Before Pixels: Large-scale Text-to-Video Generation in Representation Space</a></h3>
+<p class="item-sum">Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with…</p>    <div class="item-meta">
+      <span class="src">Tianxing Wu et al.</span>
+        <span class="m-extra">arXiv cs.CV</span>
+<span class="m-age">18h ago</span>      <span class="fit" title="Match score 0.72">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 91%"></span></span>
+        <span class="fit-label">For Computer Vision</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="8ed5482070dac4e1">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arxiv.org/abs/2612.35519" rel="noopener">OmegaLoop: Towards Scalable Deep Looping in Language Models</a></h3>
+<p class="item-sum">Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show…</p>    <div class="item-meta">
+      <span class="src">Jingbo Zhou et al.</span>
+        <span class="m-extra">arXiv cs.LG, cs.AI</span>
+<span class="m-age">18h ago</span>      <span class="fit" title="Match score 0.72">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 90%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="e75b50f8432aaf25">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arxiv.org/abs/2612.35346" rel="noopener">Agentic AI in System Identification: An Extensive Benchmark Study</a></h3>
+<p class="item-sum">Agents based on large language models are increasingly used to automate scientific workflows, from literature review to experimentation and data analysis. In system identification, the recently developed Autonomous System Identification Agent (ASIA) has shown promise in automating the design and…</p>    <div class="item-meta">
+      <span class="src">Matteo Rufolo et al.</span>
+        <span class="m-extra">arXiv cs.AI</span>
+<span class="m-age">19h ago</span>      <span class="fit" title="Match score 0.71">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 88%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="1eb5c732dd2238cf">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arxiv.org/abs/2612.34994" rel="noopener">Emergent Communication Topologies from Local Reasoning Refinements in Multi-Agent Systems</a></h3>
+<p class="item-sum">Effective collaboration in Large Language Model (LLM)-based multi-agent systems (MAS) requires communication that adapts to how agents can improve one another&#39;s evolving reasoning. However, existing approaches based on task or query information or overall agent assessments do not directly identify…</p>    <div class="item-meta">
+      <span class="src">Yuqi Cheng et al.</span>
+        <span class="m-extra">arXiv cs.AI</span>
+<span class="m-age">22h ago</span>      <span class="fit" title="Match score 0.71">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 88%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="ddb8ddd80e66f1e8">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arxiv.org/abs/2612.35319" rel="noopener">Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task</a></h3>
+<p class="item-sum">Understanding whether large language models (LLMs) reuse circuit components/mechanisms across tasks is a central question in mechanistic interpretability. However, circuit overlap does not always predict the ability for one task to perform another, known as cross-task faithfulness (CTF), and…</p>    <div class="item-meta">
+      <span class="src">Daniel Palamarchuk et al.</span>
+        <span class="m-extra">arXiv cs.CL, cs.LG</span>
+<span class="m-age">20h ago</span>      <span class="fit" title="Match score 0.71">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 88%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+<button type="button" class="more" aria-controls="papers">Show 3 more</button>    </section>
+    <section id="repos" class="section" aria-labelledby="h-repos">
+      <h2 id="h-repos">Repos</h2>
+      <ul class="items">
+<li class="item" data-id="4845d0834bbf0d99">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/zeeekh35k/skills" rel="noopener">zeeekh35k/skills</a></h3>
+<p class="item-sum">skills: a collection of engineer skills organized per the .agents directory convention — out-of-the-box, copy-paste ready, covering code, review, debug and release. — agents, claude-code, codex, developer-tools, prompt, prompt-engineering</p>    <div class="item-meta">
+      <span class="src">zeeekh35k</span>
+        <span>392 stars</span>
+<span class="m-extra">Python</span>      <span class="fit" title="Match score 0.61">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 63%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="bd22ae38917334cb">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/vunokfertoas/artex" rel="noopener">vunokfertoas/artex</a></h3>
+<p class="item-sum">artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy. — ai-pentest, artex, autonomous-agents, docker, golang, mcp</p>    <div class="item-meta">
+      <span class="src">vunokfertoas</span>
+        <span>393 stars</span>
+<span class="m-extra">Python</span>      <span class="fit" title="Match score 0.60">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 62%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="c881b9c043eb6162">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/biomklfasery/decepticon" rel="noopener">biomklfasery/decepticon</a></h3>
+<p class="item-sum">decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, recon, verification and a reviewable evidence chain. — ai-agent, autonomous, cybersecurity, decepticon, langgraph, llm</p>    <div class="item-meta">
+      <span class="src">biomklfasery</span>
+        <span>394 stars</span>
+<span class="m-extra">Python</span>      <span class="fit" title="Match score 0.57">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 54%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="b5dc06ecfe388467">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/bharinosha/t3code" rel="noopener">bharinosha/t3code</a></h3>
+<p class="item-sum">t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take over a running session in 30 seconds. — ai-agents, claude-code, codex, mobile, remote-control, t3code</p>    <div class="item-meta">
+      <span class="src">bharinosha</span>
+        <span>393 stars</span>
+<span class="m-extra">Python</span>      <span class="fit" title="Match score 0.55">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 49%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="68031fb3c0c4b447">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/JoasASantos/artex-arsenal-kit" rel="noopener">JoasASantos/artex-arsenal-kit</a></h3>
+<p class="item-sum">Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux. — ai-redteam, artex, bugbounty, mcp, offensive-security, pentest</p>    <div class="item-meta">
+      <span class="src">JoasASantos</span>
+        <span>547 stars</span>
+<span class="m-extra">Python</span>      <span class="fit" title="Match score 0.55">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 48%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="d15bab3306edece4">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/openai/jillclimb" rel="noopener">openai/jillclimb</a></h3>
+<p class="item-sum">Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.</p>    <div class="item-meta">
+      <span class="src">openai</span>
+        <span>711 stars</span>
+<span class="m-extra">Rust</span>      <span class="fit" title="Match score 0.55">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 48%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="c959356ae5f200e9">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/khang99kl/orca" rel="noopener">khang99kl/orca</a></h3>
+<p class="item-sum">orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view. — agent-ide, ai-agents, automation, bot-fleet, claude-code, codex</p>    <div class="item-meta">
+      <span class="src">khang99kl</span>
+        <span>392 stars</span>
+<span class="m-extra">Python</span>      <span class="fit" title="Match score 0.54">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 48%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+<button type="button" class="more" aria-controls="repos">Show 4 more</button>    </section>
+    <section id="news" class="section" aria-labelledby="h-news">
+      <h2 id="h-news">News</h2>
+      <ul class="items">
+<li class="item" data-id="c371055745f668dc">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites" rel="noopener">Google admits AI search is making ‘far fewer people’ visit websites</a></h3>
+<p class="item-sum">Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they&#39;re sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span class="m-age">just now</span>      <span class="fit" title="Match score 0.61">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 65%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="640b0cccf9c7d917">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/" rel="noopener">OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots</a></h3>
+<p class="item-sum">Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it&#39;s not as simple as it sounds.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span class="m-age">23h ago</span>      <span class="fit" title="Match score 0.56">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 53%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="e5e47437ee9d97dc">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/" rel="noopener">Another AI employee leaves Google over frontier pacing concerns</a></h3>
+<p class="item-sum">Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span class="m-age">19h ago</span>      <span class="fit" title="Match score 0.56">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 51%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="1b9702d8d799b3f6">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/" rel="noopener">OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence</a></h3>
+<p class="item-sum">OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span class="m-age">21h ago</span>      <span class="fit" title="Match score 0.56">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 50%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="7f80fb698ef37d1c">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/" rel="noopener">Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed</a></h3>
+<p class="item-sum">Meta’s Muse faces an antitrust challenge in India just days after its debut.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span class="m-age">just now</span>      <span class="fit" title="Match score 0.55">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 50%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="33d0e38973010fb5">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/" rel="noopener">AI in science: 5 existential questions, answered</a></h3>
+<p class="item-sum">The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of…</p>    <div class="item-meta">
+      <span class="src">MIT Tech Review</span>
+<span class="m-age">3h ago</span>      <span class="fit" title="Match score 0.55">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 49%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="7d3efed3e39036a2">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces" rel="noopener">Meta Muses can now talk to each other</a></h3>
+<p class="item-sum">Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span class="m-age">3h ago</span>      <span class="fit" title="Match score 0.55">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 48%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="fac0ec9a1f9848fe">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk" rel="noopener">The smart home in 2026 was all talk</a></h3>
+<p class="item-sum">Most mornings, when I say &#34;Alexa, make me a coffee grande,&#34; my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, &#34;I&#39;d love to, but I&#39;m fresh out of arms and a coffee maker,&#34; or shows me an AI-generated image…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span class="m-age">1h ago</span>      <span class="fit" title="Match score 0.54">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 47%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="335daf20d72df485">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy" rel="noopener">The Arc browser is dead. It’s also everywhere</a></h3>
+<p class="item-sum">There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span class="m-age">just now</span>      <span class="fit" title="Match score 0.51">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 39%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+<button type="button" class="more" aria-controls="news">Show 6 more</button>    </section>
+    <section id="hn" class="section" aria-labelledby="h-hn">
+      <h2 id="h-hn">Hacker News</h2>
+      <ul class="items">
+<li class="item" data-id="9eaacccbae55bd29">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds" rel="noopener">Japan favoured by AI models when tested on open-ended cultural questions</a></h3>
+    <div class="item-meta">
+      <span class="src">giuliomagnifico</span>
+        <span class="m-extra">cardiff.ac.uk</span>
+        <span>89 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50993159" rel="noopener">120 comments</a>
+<span class="m-age">20h ago</span>      <span class="fit" title="Match score 0.60">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 61%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="45e486f79d1f718d">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://google.github.io/GNM/" rel="noopener">GNM – Google&#39;s new open-source 3D digital human head engine</a></h3>
+    <div class="item-meta">
+      <span class="src">unitpriceindex</span>
+        <span class="m-extra">google.github.io</span>
+        <span>155 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50997015" rel="noopener">22 comments</a>
+<span class="m-age">17h ago</span>      <span class="fit" title="Match score 0.59">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 60%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="404fb0a1fddf9644">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://news.ycombinator.com/item?id=51004152" rel="noopener">Astra Refuses to Write Code</a></h3>
+<p class="item-sum">This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental…</p>    <div class="item-meta">
+      <span class="src">8lamaster8</span>
+        <span class="m-extra">news.ycombinator.com</span>
+        <span>102 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=51004152" rel="noopener">43 comments</a>
+<span class="m-age">3h ago</span>      <span class="fit" title="Match score 0.59">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 59%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="663e978faf4bbec4">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://iacr.org/policy/ai_statement.html" rel="noopener">IACR Board Statement on AI and the Future of Open Cryptographic Research</a></h3>
+    <div class="item-meta">
+      <span class="src">aburan28</span>
+        <span class="m-extra">iacr.org</span>
+        <span>101 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50998800" rel="noopener">21 comments</a>
+<span class="m-age">14h ago</span>      <span class="fit" title="Match score 0.59">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 59%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="319a7ef5fbf4e991">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/apple/container" rel="noopener">Apple Container (2025)</a></h3>
+    <div class="item-meta">
+      <span class="src">based2</span>
+        <span class="m-extra">github.com</span>
+        <span>238 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=50999318" rel="noopener">54 comments</a>
+<span class="m-age">14h ago</span>      <span class="fit" title="Match score 0.58">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 56%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="64adf28bebc6b91c">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://news.ycombinator.com/item?id=51002896" rel="noopener">Ask HN: Where did you move to from Claude Code</a></h3>
+<p class="item-sum">For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do…</p>    <div class="item-meta">
+      <span class="src">fnoef</span>
+        <span class="m-extra">news.ycombinator.com</span>
+        <span>600 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=51002896" rel="noopener">290 comments</a>
+<span class="m-age">6h ago</span>      <span class="fit" title="Match score 0.58">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 56%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+<button type="button" class="more" aria-controls="hn">Show 3 more</button>    </section>
+    <section id="blogs" class="section" aria-labelledby="h-blogs">
+      <h2 id="h-blogs">Writing</h2>
+      <ul class="items">
+<li class="item" data-id="28ec343ac3828350">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42" rel="noopener">Is It Still Worth Learning to Code in the Age of AI?</a></h3>
+<p class="item-sum">I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”</p>    <div class="item-meta">
+      <span class="src">Sebastian Raschka</span>
+<span class="m-age">14h ago</span>      <span class="fit" title="Match score 0.58">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 56%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="c2bd6ed8b90cd5e0">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3" rel="noopener">Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap</a></h3>
+<p class="item-sum">Hi, I’m Sebastian Raschka.</p>    <div class="item-meta">
+      <span class="src">Sebastian Raschka</span>
+<span class="m-age">14h ago</span>      <span class="fit" title="Match score 0.51">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 40%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="78ec2cd8552b8ba5">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra" rel="noopener">Hebbia gets the right answer in 40% fewer steps with GPT-6.3</a></h3>
+<p class="item-sum">With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>    <div class="item-meta">
+      <span class="src">OpenAI</span>
+<span class="m-age">yesterday</span>      <span class="fit" title="Match score 0.48">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 31%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="b1da61bac8a4d631">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/" rel="noopener">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</a></h3>
+<p class="item-sum">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I&#39;ve been looking for ways to add sandboxed…</p>    <div class="item-meta">
+      <span class="src">Simon Willison</span>
+<span class="m-age">6 days ago</span>      <span class="fit" title="Match score 0.42">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 17%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="f92e971343e7f3a8">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://simonwillison.net/2026/Dec/18/ijson-pyodide/" rel="noopener">ijson-pyodide 3.6.0.post1</a></h3>
+<p class="item-sum">Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn&#39;t yet have a WebAssembly/Pyodide wheel on PyPI, so I&#39;ve published this one as a stop-gap until they have their own. You can use it in pyproject.toml like…</p>    <div class="item-meta">
+      <span class="src">Simon Willison</span>
+<span class="m-age">3 days ago</span>      <span class="fit" title="Match score 0.41">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 15%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+<button type="button" class="more" aria-controls="blogs">Show 2 more</button>    </section>
+
+    <footer class="end">
+      <svg class="sunset" viewBox="0 0 120 40" aria-hidden="true">
+        <defs><clipPath id="above"><rect x="0" y="0" width="120" height="30"/></clipPath></defs>
+        <circle class="sunset-glow" cx="60" cy="34" r="22" clip-path="url(#above)"/>
+        <circle class="sunset-sun" cx="60" cy="34" r="9" clip-path="url(#above)"/>
+        <line x1="0" y1="30" x2="120" y2="30"/>
+        <line x1="22" y1="35" x2="98" y2="35" class="faint"/>
+        <line x1="40" y1="39" x2="80" y2="39" class="faint"/>
+      </svg>
+      <p class="end-line">That’s everything for this evening.</p>
+      <p class="end-next">The next edition arrives tomorrow at 07:00.</p>
+      <div class="end-actions">
+        <button type="button" class="mark-all">Mark all as read</button>
+        <a href="../archive.html">Browse past editions</a>
+      </div>
+      <nav class="pager" aria-label="Editions">
+<a rel="prev" href="../e/2026-12-22-am.html">Previous: Tuesday morning</a>      </nav>
+      <p class="colophon">Ranked with bge-small-en-v1.5-q8_0 running on a Samsung A71. Sources:
+arxiv, github, hackernews, youtube, blogs, news.      </p>
+    </footer>
+  </main>
+</div>
+<script src="../static/app.js" defer></script>
+</body>
+</html>

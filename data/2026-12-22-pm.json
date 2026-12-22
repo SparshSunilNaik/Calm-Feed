@@ -1,0 +1,1011 @@
+{
+ "id": "2026-12-22-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-23T07:00:00+05:30",
+ "stars": [
+  [
+   160.1,
+   40.5,
+   0.99,
+   0.33
+  ],
+  [
+   232.2,
+   93.0,
+   0.93,
+   0.63
+  ],
+  [
+   311.2,
+   26.7,
+   1.02,
+   0.31
+  ],
+  [
+   183.6,
+   87.0,
+   1.03,
+   0.45
+  ],
+  [
+   5.9,
+   -21.5,
+   1.06,
+   0.77
+  ],
+  [
+   423.8,
+   -19.3,
+   0.76,
+   0.41
+  ],
+  [
+   667.3,
+   63.1,
+   0.59,
+   0.25
+  ],
+  [
+   498.7,
+   -10.4,
+   0.65,
+   0.29
+  ],
+  [
+   571.8,
+   -31.5,
+   0.66,
+   0.65
+  ],
+  [
+   -82.9,
+   24.5,
+   1.17,
+   0.51
+  ],
+  [
+   -35.4,
+   36.7,
+   0.75,
+   0.79
+  ],
+  [
+   388.5,
+   -59.9,
+   0.85,
+   0.26
+  ],
+  [
+   736.5,
+   -9.2,
+   0.55,
+   0.55
+  ],
+  [
+   459.0,
+   71.5,
+   1.07,
+   0.39
+  ],
+  [
+   -194.5,
+   58.3,
+   0.61,
+   0.79
+  ],
+  [
+   67.9,
+   62.8,
+   0.88,
+   0.48
+  ],
+  [
+   606.2,
+   -14.7,
+   0.69,
+   0.77
+  ],
+  [
+   250.4,
+   50.2,
+   1.1,
+   0.33
+  ],
+  [
+   -169.3,
+   -59.4,
+   0.89,
+   0.56
+  ],
+  [
+   288.3,
+   97.3,
+   0.88,
+   0.78
+  ],
+  [
+   250.6,
+   64.3,
+   1.23,
+   0.57
+  ],
+  [
+   42.6,
+   -48.5,
+   0.51,
+   0.33
+  ],
+  [
+   629.8,
+   -44.2,
+   1.23,
+   0.75
+  ],
+  [
+   292.8,
+   30.7,
+   0.67,
+   0.55
+  ],
+  [
+   787.4,
+   96.1,
+   0.78,
+   0.33
+  ],
+  [
+   -35.2,
+   -46.3,
+   0.55,
+   0.77
+  ],
+  [
+   720.4,
+   18.6,
+   0.6,
+   0.7
+  ],
+  [
+   49.3,
+   -35.8,
+   1.12,
+   0.74
+  ],
+  [
+   428.6,
+   61.6,
+   0.58,
+   0.48
+  ],
+  [
+   785.3,
+   91.8,
+   0.53,
+   0.76
+  ],
+  [
+   501.8,
+   -7.5,
+   1.16,
+   0.56
+  ],
+  [
+   -97.3,
+   -28.0,
+   0.81,
+   0.63
+  ],
+  [
+   140.3,
+   95.3,
+   0.89,
+   0.66
+  ],
+  [
+   654.4,
+   40.9,
+   0.77,
+   0.61
+  ],
+  [
+   327.1,
+   -21.2,
+   1.12,
+   0.51
+  ],
+  [
+   -52.2,
+   97.5,
+   0.93,
+   0.43
+  ],
+  [
+   -180.0,
+   -19.4,
+   1.1,
+   0.64
+  ],
+  [
+   285.6,
+   71.3,
+   0.73,
+   0.76
+  ],
+  [
+   370.0,
+   101.9,
+   0.7,
+   0.48
+  ],
+  [
+   98.4,
+   79.4,
+   1.15,
+   0.55
+  ],
+  [
+   742.6,
+   98.4,
+   1.04,
+   0.74
+  ],
+  [
+   678.2,
+   103.5,
+   1.02,
+   0.47
+  ],
+  [
+   751.2,
+   -55.7,
+   0.77,
+   0.72
+  ],
+  [
+   -114.5,
+   -20.7,
+   1.02,
+   0.68
+  ],
+  [
+   720.5,
+   48.3,
+   1.16,
+   0.75
+  ],
+  [
+   -79.0,
+   -42.6,
+   0.85,
+   0.45
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-22T19:14:40.592429+05:30",
+ "weekday": "Tuesday",
+ "date": "22 December 2026",
+ "time": "19:14",
+ "next": "tomorrow at 07:00",
+ "fetched": 754,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (84)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "46a4c1cd07dd6282",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation",
+   "url": "https://arxiv.org/abs/2612.35246",
+   "summary": "Large language models (LLMs) have demonstrated considerable potential in automating complex engineering tasks through natural language interaction and tool-assisted reasoning. However, applying LLM-based agents to electronic design automation (EDA) remains challenging due to the structural…",
+   "published": "2026-12-21T17:15:12+00:00",
+   "author": "Yonghao Wang et al.",
+   "meta": {
+    "cats": [
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.35246"
+   },
+   "score": 0.7568,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "46e30b906e87ac14",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+   "url": "https://arxiv.org/abs/2612.35501",
+   "summary": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component…",
+   "published": "2026-12-21T18:56:08+00:00",
+   "author": "Homaira Huda Shomee et al.",
+   "meta": {
+    "cats": [
+     "cs.LG"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.35501"
+   },
+   "score": 0.7442,
+   "interest": "LLMs & NLP",
+   "fit": 97
+  },
+  {
+   "id": "f56e9b39c7d814e9",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "url": "https://news.ycombinator.com/item?id=51004044",
+   "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.",
+   "published": "2026-12-22T09:36:14+00:00",
+   "author": "pif",
+   "meta": {
+    "points": 565,
+    "comments": 231,
+    "discuss": "https://news.ycombinator.com/item?id=51004044",
+    "domain": "news.ycombinator.com"
+   },
+   "score": 0.6498,
+   "interest": "LLMs & NLP",
+   "fit": 74
+  },
+  {
+   "id": "926c338cc322d20f",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "The unreasonable effectiveness of affine transformations",
+   "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
+   "summary": "",
+   "published": "2026-12-21T22:14:26+00:00",
+   "author": "nradov",
+   "meta": {
+    "points": 80,
+    "comments": 16,
+    "discuss": "https://news.ycombinator.com/item?id=50998337",
+    "domain": "liorpachter.wordpress.com"
+   },
+   "score": 0.62,
+   "interest": "LLMs & NLP",
+   "fit": 66
+  },
+  {
+   "id": "569afe014a535606",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "Taichu-AI/ZDTaichu5.1-4B",
+   "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+   "summary": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+   "published": "2026-12-18T15:11:56+00:00",
+   "author": "Taichu-AI",
+   "meta": {
+    "stars": 451,
+    "lang": "Python",
+    "topics": []
+   },
+   "score": 0.6193,
+   "interest": "LLMs & NLP",
+   "fit": 66
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "ad34645e60fd3701",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Comparing Prompting Strategies for User-Defined Multi-Issue Classification of Legal Documents with Large Language Models",
+     "url": "https://arxiv.org/abs/2612.35133",
+     "summary": "Legal document review often requires classifying documents against a small, user-defined set of issues that varies by matter, making fixed-label supervised classifiers impractical. Large language models (LLMs) offer a flexible alternative, but the optimal prompting strategy remains unclear. We…",
+     "published": "2026-12-21T16:26:11+00:00",
+     "author": "Qiang Mao et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.35133"
+     },
+     "score": 0.7401,
+     "interest": "LLMs & NLP",
+     "fit": 96
+    },
+    {
+     "id": "38bf706be304a04d",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+     "url": "https://arxiv.org/abs/2612.35523",
+     "summary": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with…",
+     "published": "2026-12-21T18:59:51+00:00",
+     "author": "Tianxing Wu et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.35523"
+     },
+     "score": 0.7195,
+     "interest": "Computer Vision",
+     "fit": 91
+    },
+    {
+     "id": "8ed5482070dac4e1",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+     "url": "https://arxiv.org/abs/2612.35519",
+     "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show…",
+     "published": "2026-12-21T18:59:27+00:00",
+     "author": "Jingbo Zhou et al.",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.35519"
+     },
+     "score": 0.718,
+     "interest": "LLMs & NLP",
+     "fit": 90
+    },
+    {
+     "id": "e75b50f8432aaf25",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Agentic AI in System Identification: An Extensive Benchmark Study",
+     "url": "https://arxiv.org/abs/2612.35346",
+     "summary": "Agents based on large language models are increasingly used to automate scientific workflows, from literature review to experimentation and data analysis. In system identification, the recently developed Autonomous System Identification Agent (ASIA) has shown promise in automating the design and…",
+     "published": "2026-12-21T17:55:06+00:00",
+     "author": "Matteo Rufolo et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.35346"
+     },
+     "score": 0.7092,
+     "interest": "LLMs & NLP",
+     "fit": 88
+    },
+    {
+     "id": "1eb5c732dd2238cf",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Emergent Communication Topologies from Local Reasoning Refinements in Multi-Agent Systems",
+     "url": "https://arxiv.org/abs/2612.34994",
+     "summary": "Effective collaboration in Large Language Model (LLM)-based multi-agent systems (MAS) requires communication that adapts to how agents can improve one another's evolving reasoning. However, existing approaches based on task or query information or overall agent assessments do not directly identify…",
+     "published": "2026-12-21T15:17:00+00:00",
+     "author": "Yuqi Cheng et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.34994"
+     },
+     "score": 0.7079,
+     "interest": "LLMs & NLP",
+     "fit": 88
+    },
+    {
+     "id": "ddb8ddd80e66f1e8",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task",
+     "url": "https://arxiv.org/abs/2612.35319",
+     "summary": "Understanding whether large language models (LLMs) reuse circuit components/mechanisms across tasks is a central question in mechanistic interpretability. However, circuit overlap does not always predict the ability for one task to perform another, known as cross-task faithfulness (CTF), and…",
+     "published": "2026-12-21T17:42:47+00:00",
+     "author": "Daniel Palamarchuk et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.35319"
+     },
+     "score": 0.7066,
+     "interest": "LLMs & NLP",
+     "fit": 88
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "4845d0834bbf0d99",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "zeeekh35k/skills",
+     "url": "https://github.com/zeeekh35k/skills",
+     "summary": "skills: a collection of engineer skills organized per the .agents directory convention — out-of-the-box, copy-paste ready, covering code, review, debug and release. — agents, claude-code, codex, developer-tools, prompt, prompt-engineering",
+     "published": "2026-12-18T20:07:16+00:00",
+     "author": "zeeekh35k",
+     "meta": {
+      "stars": 392,
+      "lang": "Python",
+      "topics": [
+       "agents",
+       "claude-code",
+       "codex",
+       "developer-tools"
+      ]
+     },
+     "score": 0.6064,
+     "interest": "LLMs & NLP",
+     "fit": 63
+    },
+    {
+     "id": "bd22ae38917334cb",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "vunokfertoas/artex",
+     "url": "https://github.com/vunokfertoas/artex",
+     "summary": "artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy. — ai-pentest, artex, autonomous-agents, docker, golang, mcp",
+     "published": "2026-12-18T20:08:34+00:00",
+     "author": "vunokfertoas",
+     "meta": {
+      "stars": 393,
+      "lang": "Python",
+      "topics": [
+       "ai-pentest",
+       "artex",
+       "autonomous-agents",
+       "docker"
+      ]
+     },
+     "score": 0.6013,
+     "interest": "ML Engineering",
+     "fit": 62
+    },
+    {
+     "id": "c881b9c043eb6162",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "biomklfasery/decepticon",
+     "url": "https://github.com/biomklfasery/decepticon",
+     "summary": "decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, recon, verification and a reviewable evidence chain. — ai-agent, autonomous, cybersecurity, decepticon, langgraph, llm",
+     "published": "2026-12-18T20:07:57+00:00",
+     "author": "biomklfasery",
+     "meta": {
+      "stars": 394,
+      "lang": "Python",
+      "topics": [
+       "ai-agent",
+       "autonomous",
+       "cybersecurity",
+       "decepticon"
+      ]
+     },
+     "score": 0.5721,
+     "interest": "LLMs & NLP",
+     "fit": 54
+    },
+    {
+     "id": "b5dc06ecfe388467",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "bharinosha/t3code",
+     "url": "https://github.com/bharinosha/t3code",
+     "summary": "t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take over a running session in 30 seconds. — ai-agents, claude-code, codex, mobile, remote-control, t3code",
+     "published": "2026-12-18T20:07:26+00:00",
+     "author": "bharinosha",
+     "meta": {
+      "stars": 393,
+      "lang": "Python",
+      "topics": [
+       "ai-agents",
+       "claude-code",
+       "codex",
+       "mobile"
+      ]
+     },
+     "score": 0.549,
+     "interest": "LLMs & NLP",
+     "fit": 49
+    },
+    {
+     "id": "68031fb3c0c4b447",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "JoasASantos/artex-arsenal-kit",
+     "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+     "summary": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux. — ai-redteam, artex, bugbounty, mcp, offensive-security, pentest",
+     "published": "2026-12-18T00:46:49+00:00",
+     "author": "JoasASantos",
+     "meta": {
+      "stars": 547,
+      "lang": "Python",
+      "topics": [
+       "ai-redteam",
+       "artex",
+       "bugbounty",
+       "mcp"
+      ]
+     },
+     "score": 0.5478,
+     "interest": "ML Engineering",
+     "fit": 48
+    },
+    {
+     "id": "d15bab3306edece4",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "openai/jillclimb",
+     "url": "https://github.com/openai/jillclimb",
+     "summary": "Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.",
+     "published": "2026-12-16T23:25:31+00:00",
+     "author": "openai",
+     "meta": {
+      "stars": 711,
+      "lang": "Rust",
+      "topics": []
+     },
+     "score": 0.5457,
+     "interest": "ML Engineering",
+     "fit": 48
+    },
+    {
+     "id": "c959356ae5f200e9",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "khang99kl/orca",
+     "url": "https://github.com/khang99kl/orca",
+     "summary": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view. — agent-ide, ai-agents, automation, bot-fleet, claude-code, codex",
+     "published": "2026-12-18T20:06:47+00:00",
+     "author": "khang99kl",
+     "meta": {
+      "stars": 392,
+      "lang": "Python",
+      "topics": [
+       "agent-ide",
+       "ai-agents",
+       "automation",
+       "bot-fleet"
+      ]
+     },
+     "score": 0.5444,
+     "interest": "LLMs & NLP",
+     "fit": 48
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "c371055745f668dc",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+     "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives…",
+     "published": "2026-12-22T13:27:18+00:00",
+     "author": "Jess Weatherbed",
+     "meta": {},
+     "score": 0.6136,
+     "interest": "LLMs & NLP",
+     "fit": 65
+    },
+    {
+     "id": "640b0cccf9c7d917",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+     "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+     "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+     "published": "2026-12-21T14:34:10+00:00",
+     "author": "Aditya Mehta",
+     "meta": {},
+     "score": 0.565,
+     "interest": "LLMs & NLP",
+     "fit": 53
+    },
+    {
+     "id": "e5e47437ee9d97dc",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Another AI employee leaves Google over frontier pacing concerns",
+     "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+     "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+     "published": "2026-12-21T18:13:37+00:00",
+     "author": "Rebecca Bellan",
+     "meta": {},
+     "score": 0.5577,
+     "interest": "Big Tech",
+     "fit": 51
+    },
+    {
+     "id": "1b9702d8d799b3f6",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+     "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+     "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+     "published": "2026-12-21T16:42:11+00:00",
+     "author": "Rebecca Bellan",
+     "meta": {},
+     "score": 0.556,
+     "interest": "ML Engineering",
+     "fit": 50
+    },
+    {
+     "id": "7f80fb698ef37d1c",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+     "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+     "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+     "published": "2026-12-22T13:33:18+00:00",
+     "author": "Jagmeet Singh",
+     "meta": {},
+     "score": 0.5534,
+     "interest": "Big Tech",
+     "fit": 50
+    },
+    {
+     "id": "33d0e38973010fb5",
+     "source": "MIT Tech Review",
+     "section": "news",
+     "title": "AI in science: 5 existential questions, answered",
+     "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+     "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of…",
+     "published": "2026-12-22T10:00:00+00:00",
+     "author": "Daniel Grushkin",
+     "meta": {},
+     "score": 0.5487,
+     "interest": "Big Tech",
+     "fit": 49
+    },
+    {
+     "id": "7d3efed3e39036a2",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Meta Muses can now talk to each other",
+     "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+     "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background…",
+     "published": "2026-12-22T10:41:22+00:00",
+     "author": "Jess Weatherbed",
+     "meta": {},
+     "score": 0.5455,
+     "interest": "LLMs & NLP",
+     "fit": 48
+    },
+    {
+     "id": "fac0ec9a1f9848fe",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The smart home in 2026 was all talk",
+     "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+     "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image…",
+     "published": "2026-12-22T12:00:00+00:00",
+     "author": "Jennifer Pattison Tuohy",
+     "meta": {},
+     "score": 0.5426,
+     "interest": "Big Tech",
+     "fit": 47
+    },
+    {
+     "id": "335daf20d72df485",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The Arc browser is dead. It’s also everywhere",
+     "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+     "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at…",
+     "published": "2026-12-22T13:00:00+00:00",
+     "author": "David Pierce",
+     "meta": {},
+     "score": 0.5085,
+     "interest": "Big Tech",
+     "fit": 39
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "9eaacccbae55bd29",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+     "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+     "summary": "",
+     "published": "2026-12-21T16:49:21+00:00",
+     "author": "giuliomagnifico",
+     "meta": {
+      "points": 89,
+      "comments": 120,
+      "discuss": "https://news.ycombinator.com/item?id=50993159",
+      "domain": "cardiff.ac.uk"
+     },
+     "score": 0.599,
+     "interest": "LLMs & NLP",
+     "fit": 61
+    },
+    {
+     "id": "45e486f79d1f718d",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "GNM – Google's new open-source 3D digital human head engine",
+     "url": "https://google.github.io/GNM/",
+     "summary": "",
+     "published": "2026-12-21T20:41:55+00:00",
+     "author": "unitpriceindex",
+     "meta": {
+      "points": 155,
+      "comments": 22,
+      "discuss": "https://news.ycombinator.com/item?id=50997015",
+      "domain": "google.github.io"
+     },
+     "score": 0.5943,
+     "interest": "LLMs & NLP",
+     "fit": 60
+    },
+    {
+     "id": "404fb0a1fddf9644",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Astra Refuses to Write Code",
+     "url": "https://news.ycombinator.com/item?id=51004152",
+     "summary": "This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental…",
+     "published": "2026-12-22T09:46:26+00:00",
+     "author": "8lamaster8",
+     "meta": {
+      "points": 102,
+      "comments": 43,
+      "discuss": "https://news.ycombinator.com/item?id=51004152",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5904,
+     "interest": "LLMs & NLP",
+     "fit": 59
+    },
+    {
+     "id": "663e978faf4bbec4",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+     "url": "https://iacr.org/policy/ai_statement.html",
+     "summary": "",
+     "published": "2026-12-21T22:56:11+00:00",
+     "author": "aburan28",
+     "meta": {
+      "points": 101,
+      "comments": 21,
+      "discuss": "https://news.ycombinator.com/item?id=50998800",
+      "domain": "iacr.org"
+     },
+     "score": 0.5897,
+     "interest": "ML Engineering",
+     "fit": 59
+    },
+    {
+     "id": "319a7ef5fbf4e991",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Apple Container (2025)",
+     "url": "https://github.com/apple/container",
+     "summary": "",
+     "published": "2026-12-21T23:42:42+00:00",
+     "author": "based2",
+     "meta": {
+      "points": 238,
+      "comments": 54,
+      "discuss": "https://news.ycombinator.com/item?id=50999318",
+      "domain": "github.com"
+     },
+     "score": 0.5805,
+     "interest": "Big Tech",
+     "fit": 56
+    },
+    {
+     "id": "64adf28bebc6b91c",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: Where did you move to from Claude Code",
+     "url": "https://news.ycombinator.com/item?id=51002896",
+     "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do…",
+     "published": "2026-12-22T07:21:28+00:00",
+     "author": "fnoef",
+     "meta": {
+      "points": 600,
+      "comments": 290,
+      "discuss": "https://news.ycombinator.com/item?id=51002896",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.579,
+     "interest": "LLMs & NLP",
+     "fit": 56
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "28ec343ac3828350",
+     "source": "Sebastian Raschka",
+     "section": "blogs",
+     "title": "Is It Still Worth Learning to Code in the Age of AI?",
+     "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+     "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
+     "published": "2026-12-21T23:10:40+00:00",
+     "author": "Sebastian Raschka, PhD",
+     "meta": {},
+     "score": 0.5799,
+     "interest": "LLMs & NLP",
+     "fit": 56
+    },
+    {
+     "id": "c2bd6ed8b90cd5e0",
+     "source": "Sebastian Raschka",
+     "section": "blogs",
+     "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+     "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+     "summary": "Hi, I’m Sebastian Raschka.",
+     "published": "2026-12-21T22:53:28+00:00",
+     "author": "Sebastian Raschka, PhD",
+     "meta": {},
+     "score": 0.5145,
+     "interest": "ML Engineering",
+     "fit": 40
+    },
+    {
+     "id": "78ec2cd8552b8ba5",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+     "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+     "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+     "published": "2026-12-21T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.479,
+     "interest": "LLMs & NLP",
+     "fit": 31
+    },
+    {
+     "id": "b1da61bac8a4d631",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+     "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+     "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed…",
+     "published": "2026-12-15T23:54:07+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4188,
+     "interest": "ML Engineering",
+     "fit": 17
+    },
+    {
+     "id": "f92e971343e7f3a8",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "ijson-pyodide 3.6.0.post1",
+     "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+     "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like…",
+     "published": "2026-12-18T17:30:39+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4127,
+     "interest": "ML Engineering",
+     "fit": 15
+    }
+   ]
+  }
+ ]
+}
