@@ -1,0 +1,1074 @@
+{
+ "id": "2026-12-23-am",
+ "sun_t": 0.103,
+ "sun_x": 53.4,
+ "sun_y": 85.0,
+ "next_iso": "2026-12-23T19:00:00+05:30",
+ "stars": [
+  [
+   180.1,
+   57.7,
+   1.22,
+   0.5
+  ],
+  [
+   -81.4,
+   -30.8,
+   0.53,
+   0.36
+  ],
+  [
+   703.3,
+   37.1,
+   1.21,
+   0.6
+  ],
+  [
+   -150.5,
+   -40.4,
+   1.11,
+   0.56
+  ],
+  [
+   593.2,
+   -37.7,
+   1.11,
+   0.44
+  ],
+  [
+   -130.5,
+   56.5,
+   0.54,
+   0.44
+  ],
+  [
+   165.5,
+   -25.8,
+   0.57,
+   0.68
+  ],
+  [
+   262.6,
+   20.0,
+   1.15,
+   0.55
+  ],
+  [
+   246.3,
+   12.9,
+   1.07,
+   0.67
+  ],
+  [
+   532.5,
+   19.1,
+   0.65,
+   0.72
+  ],
+  [
+   57.7,
+   -19.4,
+   0.86,
+   0.51
+  ],
+  [
+   601.3,
+   89.5,
+   1.22,
+   0.47
+  ],
+  [
+   728.5,
+   -33.2,
+   0.98,
+   0.59
+  ],
+  [
+   86.1,
+   13.6,
+   0.86,
+   0.31
+  ],
+  [
+   459.0,
+   93.8,
+   1.21,
+   0.78
+  ],
+  [
+   612.8,
+   10.7,
+   0.89,
+   0.6
+  ],
+  [
+   455.0,
+   22.7,
+   0.63,
+   0.64
+  ],
+  [
+   792.5,
+   10.9,
+   0.65,
+   0.52
+  ],
+  [
+   598.7,
+   4.7,
+   0.93,
+   0.54
+  ],
+  [
+   519.5,
+   2.2,
+   1.16,
+   0.27
+  ],
+  [
+   185.5,
+   95.9,
+   1.15,
+   0.58
+  ],
+  [
+   294.3,
+   22.5,
+   0.74,
+   0.43
+  ],
+  [
+   411.2,
+   85.4,
+   1.24,
+   0.51
+  ],
+  [
+   310.8,
+   54.5,
+   1.27,
+   0.7
+  ],
+  [
+   -26.7,
+   56.0,
+   1.26,
+   0.4
+  ],
+  [
+   343.3,
+   27.0,
+   1.14,
+   0.61
+  ],
+  [
+   703.2,
+   44.9,
+   0.84,
+   0.73
+  ],
+  [
+   706.8,
+   -7.2,
+   0.5,
+   0.64
+  ],
+  [
+   723.9,
+   -30.8,
+   1.14,
+   0.36
+  ],
+  [
+   374.7,
+   41.7,
+   0.69,
+   0.7
+  ],
+  [
+   -176.3,
+   13.4,
+   1.26,
+   0.51
+  ],
+  [
+   468.2,
+   -49.9,
+   0.96,
+   0.46
+  ],
+  [
+   509.4,
+   -49.0,
+   0.51,
+   0.73
+  ],
+  [
+   185.6,
+   96.3,
+   1.25,
+   0.3
+  ],
+  [
+   286.8,
+   83.5,
+   1.08,
+   0.26
+  ],
+  [
+   157.7,
+   -6.4,
+   1.14,
+   0.53
+  ],
+  [
+   656.1,
+   47.8,
+   0.9,
+   0.38
+  ],
+  [
+   -161.4,
+   -28.7,
+   0.58,
+   0.79
+  ],
+  [
+   248.3,
+   -55.7,
+   1.28,
+   0.39
+  ],
+  [
+   -160.2,
+   83.8,
+   0.53,
+   0.52
+  ],
+  [
+   209.9,
+   84.9,
+   0.79,
+   0.57
+  ],
+  [
+   -135.9,
+   -45.0,
+   0.77,
+   0.76
+  ],
+  [
+   93.7,
+   -4.6,
+   1.19,
+   0.76
+  ],
+  [
+   651.1,
+   85.8,
+   0.76,
+   0.36
+  ],
+  [
+   34.5,
+   -9.5,
+   0.6,
+   0.77
+  ],
+  [
+   587.0,
+   8.7,
+   0.52,
+   0.44
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-23T07:14:13.706661+05:30",
+ "weekday": "Wednesday",
+ "date": "23 December 2026",
+ "time": "07:14",
+ "next": "today at 19:00",
+ "fetched": 766,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (96)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "3a55bfeff1f198ab",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "A Language Model Built by Hand",
+   "url": "https://www.vals.ai/research/hand-built-language-model",
+   "summary": "",
+   "published": "2026-12-22T11:50:33+00:00",
+   "author": "bearbin",
+   "meta": {
+    "points": 94,
+    "comments": 33,
+    "discuss": "https://news.ycombinator.com/item?id=51005287",
+    "domain": "vals.ai"
+   },
+   "score": 0.6951,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "879b349bd4ff88e2",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "aviary: A Modular Framework for ML Inference on Geospatial Data",
+   "url": "https://arxiv.org/abs/2612.35014",
+   "summary": "Geospatial data has become increasingly available, while advances in Machine Learning (ML) have substantially improved the ability to derive meaningful insights from such data. However, the operationalization of geospatial ML models remains inefficient and fragmented. It often relies on redundant…",
+   "published": "2026-12-21T15:26:58+00:00",
+   "author": "Marius Maryniak et al.",
+   "meta": {
+    "cats": [
+     "cs.CV"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.35014"
+   },
+   "score": 0.6935,
+   "interest": "ML Engineering",
+   "fit": 99
+  },
+  {
+   "id": "d9282678d532259d",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models",
+   "url": "https://arxiv.org/abs/2612.35168",
+   "summary": "Vision-language-action (VLA) models demonstrate promising capabilities in robotic manipulation, but their actions can still lead to failures that are difficult to recover from. Timely failure detection in VLAs is therefore crucial for supporting prompt intervention and recovery. In this paper, we…",
+   "published": "2026-12-21T16:39:18+00:00",
+   "author": "Xutao Wen et al.",
+   "meta": {
+    "cats": [
+     "cs.RO",
+     "cs.CV"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.35168"
+   },
+   "score": 0.6862,
+   "interest": "Computer Vision",
+   "fit": 96
+  },
+  {
+   "id": "e8bda1f18eff0b73",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "url": "https://news.ycombinator.com/item?id=51016411",
+   "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs…",
+   "published": "2026-12-23T00:28:03+00:00",
+   "author": "brushfoot",
+   "meta": {
+    "points": 89,
+    "comments": 6,
+    "discuss": "https://news.ycombinator.com/item?id=51016411",
+    "domain": "news.ycombinator.com"
+   },
+   "score": 0.6709,
+   "interest": "LLMs & NLP",
+   "fit": 88
+  },
+  {
+   "id": "9e09854b91ee868a",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "Radianceunderspade/Converseen-Prism",
+   "url": "https://github.com/Radianceunderspade/Converseen-Prism",
+   "summary": "Unofficial Windows fork. A Windows batch image workflow with multi-size export recipes, contact-sheet proofs and filename collision checks for web and print deliverables. — batch-processing, contact-sheet, image-converter, image-resizer, imagemagick, jpeg",
+   "published": "2026-12-23T01:04:47+00:00",
+   "author": "Radianceunderspade",
+   "meta": {
+    "stars": 513,
+    "lang": "",
+    "topics": [
+     "batch-processing",
+     "contact-sheet",
+     "image-converter",
+     "image-resizer"
+    ]
+   },
+   "score": 0.6529,
+   "interest": "ML Engineering",
+   "fit": 79
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "bb1ae6ea8320f980",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+     "url": "https://arxiv.org/abs/2612.35473",
+     "summary": "Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi-agent negotiation…",
+     "published": "2026-12-21T18:49:04+00:00",
+     "author": "Yanru Jiang et al.",
+     "meta": {
+      "cats": [
+       "cs.MA",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.35473"
+     },
+     "score": 0.6843,
+     "interest": "LLMs & NLP",
+     "fit": 95
+    },
+    {
+     "id": "2a883abb06c1b519",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "A Compound Framework Combining Rule-Based Scoring, Machine Learning, and Large Language Models for Privilege Document Detection in E-Discovery",
+     "url": "https://arxiv.org/abs/2612.35158",
+     "summary": "Privilege review is one of the most costly and risk-sensitive stages of e-discovery. Traditional approaches, including keyword screening, supervised machine learning (ML), and large language model (LLM) classification, each face limitations in accuracy, explainability, or scalability. This paper…",
+     "published": "2026-12-21T16:34:58+00:00",
+     "author": "Qiang Mao et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.35158"
+     },
+     "score": 0.6843,
+     "interest": "LLMs & NLP",
+     "fit": 95
+    },
+    {
+     "id": "747af2f06446becb",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+     "url": "https://arxiv.org/abs/2612.35488",
+     "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch…",
+     "published": "2026-12-21T18:53:11+00:00",
+     "author": "Ming Chen et al.",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.AI",
+       "cs.CE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.35488"
+     },
+     "score": 0.6838,
+     "interest": "LLMs & NLP",
+     "fit": 94
+    },
+    {
+     "id": "865e5bad1f5d961e",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Many Model Thinkers: Evaluating LLM Decision-Making using Multiple Points of View",
+     "url": "https://arxiv.org/abs/2612.35294",
+     "summary": "Complex decision-making requires weighing trade-offs from multiple perspectives. While recent Large Language Models (LLMs) have shown impressive reasoning capabilities, it remains unclear whether they can apply structured cognitive frameworks - Mental Models~(MMs) - to guide their decisions, and…",
+     "published": "2026-12-21T17:29:58+00:00",
+     "author": "Alexander Kvalvaag et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.35294"
+     },
+     "score": 0.6833,
+     "interest": "LLMs & NLP",
+     "fit": 94
+    },
+    {
+     "id": "947171b4be7cf4bd",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+     "url": "https://arxiv.org/abs/2612.35149",
+     "summary": "Open-ended research is the next frontier for reasoning agents. On the live web, agents must navigate ambiguity, weigh conflicting evidence, and deeply investigate under tight cost and latency constraints. This paper introduces Hydra, a scalable asynchronous multi-agent reinforcement learning (RL)…",
+     "published": "2026-12-21T16:32:31+00:00",
+     "author": "Arnav Gudibande et al.",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.CL",
+       "cs.MA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.35149"
+     },
+     "score": 0.6822,
+     "interest": "LLMs & NLP",
+     "fit": 94
+    },
+    {
+     "id": "f4e3587f84498f1f",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering",
+     "url": "https://arxiv.org/abs/2612.35255",
+     "summary": "Simulation question answering (QA) tests which properties of a simulated outcome an agent can predict from partial observations. Which computations should an agent prepare if it can acquire only a few tools before it sees the question? We study question imagination to anticipate demand for tools…",
+     "published": "2026-12-21T17:16:30+00:00",
+     "author": "Ashraf Abdul-Muumin et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.SE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.35255"
+     },
+     "score": 0.6796,
+     "interest": "LLMs & NLP",
+     "fit": 92
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "7ae3bcee9122c1fc",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "RealmObelisk/AQUA-Studio",
+     "url": "https://github.com/RealmObelisk/AQUA-Studio",
+     "summary": "Unofficial Windows fork. A Windows parametric EQ workspace for Equalizer APO with paired presets, a difference curve and device-specific listening notes. — audio, autoeq, equalizer, equalizer-apo, frequency-response, headphones",
+     "published": "2026-12-23T00:49:36+00:00",
+     "author": "RealmObelisk",
+     "meta": {
+      "stars": 513,
+      "lang": "",
+      "topics": [
+       "audio",
+       "autoeq",
+       "equalizer",
+       "equalizer-apo"
+      ]
+     },
+     "score": 0.6373,
+     "interest": "ML Engineering",
+     "fit": 72
+    },
+    {
+     "id": "ff9347af4ae373c6",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "taehnkim/webxtract",
+     "url": "https://github.com/taehnkim/webxtract",
+     "summary": "— html, ml, parser",
+     "published": "2026-12-21T00:55:36+00:00",
+     "author": "taehnkim",
+     "meta": {
+      "stars": 415,
+      "lang": "JavaScript",
+      "topics": [
+       "html",
+       "ml",
+       "parser"
+      ]
+     },
+     "score": 0.6147,
+     "interest": "LLMs & NLP",
+     "fit": 61
+    },
+    {
+     "id": "a6964948ad8db95b",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Rayuifortress/Stardrop-Enhanced",
+     "url": "https://github.com/Rayuifortress/Stardrop-Enhanced",
+     "summary": "Unofficial Windows fork. A Windows profile planner for Stardew Valley with farm-specific mod notes, co-op comparisons and reversible seasonal updates for SMAPI players. — co-op, content-patcher, farming, mod-manager, mod-profiles, modding",
+     "published": "2026-12-23T00:52:34+00:00",
+     "author": "Rayuifortress",
+     "meta": {
+      "stars": 513,
+      "lang": "",
+      "topics": [
+       "co-op",
+       "content-patcher",
+       "farming",
+       "mod-manager"
+      ]
+     },
+     "score": 0.6114,
+     "interest": "ML Engineering",
+     "fit": 59
+    },
+    {
+     "id": "f16d179024d8ddc3",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "RapidLordVestibule/SatisfactoryModManager-Foundry",
+     "url": "https://github.com/RapidLordVestibule/SatisfactoryModManager-Foundry",
+     "summary": "Unofficial Windows fork. A Windows mod planner for Satisfactory with dependency impact maps, factory notes and client-to-server version checks before a maintenance window. — dedicated-server, dependency-graph, ficsit, mod-manager, modding, multiplayer",
+     "published": "2026-12-23T00:58:40+00:00",
+     "author": "RapidLordVestibule",
+     "meta": {
+      "stars": 513,
+      "lang": "",
+      "topics": [
+       "dedicated-server",
+       "dependency-graph",
+       "ficsit",
+       "mod-manager"
+      ]
+     },
+     "score": 0.603,
+     "interest": "LLMs & NLP",
+     "fit": 55
+    },
+    {
+     "id": "76878894fa53d0d0",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "ktiays/UiUi",
+     "url": "https://github.com/ktiays/UiUi",
+     "summary": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
+     "published": "2026-12-21T12:38:31+00:00",
+     "author": "ktiays",
+     "meta": {
+      "stars": 351,
+      "lang": "C++",
+      "topics": []
+     },
+     "score": 0.5872,
+     "interest": "Computer Vision",
+     "fit": 47
+    },
+    {
+     "id": "32fbe1be4a6abb5a",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "RamCarrierHelix/Lumafly-Lantern",
+     "url": "https://github.com/RamCarrierHelix/Lumafly-Lantern",
+     "summary": "Unofficial Windows fork. A Windows modpack companion for Hollow Knight with practice routes, offline readiness checks and a return plan for switching between mod sets. — hollow-knight, mod-manager, modding, modpack, offline-first, practice",
+     "published": "2026-12-23T01:01:59+00:00",
+     "author": "RamCarrierHelix",
+     "meta": {
+      "stars": 513,
+      "lang": "",
+      "topics": [
+       "hollow-knight",
+       "mod-manager",
+       "modding",
+       "modpack"
+      ]
+     },
+     "score": 0.5775,
+     "interest": "LLMs & NLP",
+     "fit": 42
+    },
+    {
+     "id": "1faf72624657d29d",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "3merillon/mote",
+     "url": "https://github.com/3merillon/mote",
+     "summary": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU. — gaussian-splatting, procedural-generation, terrain-rendering, typescript, webgpu, wgsl",
+     "published": "2026-12-19T16:39:24+00:00",
+     "author": "3merillon",
+     "meta": {
+      "stars": 360,
+      "lang": "TypeScript",
+      "topics": [
+       "gaussian-splatting",
+       "procedural-generation",
+       "terrain-rendering",
+       "typescript"
+      ]
+     },
+     "score": 0.5766,
+     "interest": "Computer Vision",
+     "fit": 42
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "16fbd1aa3bcfe4cb",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+     "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+     "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+     "published": "2026-12-22T15:45:15+00:00",
+     "author": "Sarah Perez",
+     "meta": {},
+     "score": 0.5991,
+     "interest": "LLMs & NLP",
+     "fit": 53
+    },
+    {
+     "id": "2e28dc2f11c7bde2",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+     "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+     "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+     "published": "2026-12-22T16:41:50+00:00",
+     "author": "Sarah Perez",
+     "meta": {},
+     "score": 0.5766,
+     "interest": "LLMs & NLP",
+     "fit": 42
+    },
+    {
+     "id": "e5f0badebcb74d8d",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Are we in the middle of the next crypto war?",
+     "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+     "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+     "published": "2026-12-22T15:00:00+00:00",
+     "author": "Lucas Ropek",
+     "meta": {},
+     "score": 0.5756,
+     "interest": "LLMs & NLP",
+     "fit": 41
+    },
+    {
+     "id": "80146756dbecb3d6",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Mathematicians challenge OpenAI to show its receipts",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+     "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even…",
+     "published": "2026-12-22T19:43:10+00:00",
+     "author": "Robert Hart",
+     "meta": {},
+     "score": 0.5657,
+     "interest": "Big Tech",
+     "fit": 37
+    },
+    {
+     "id": "1ce4eff9d27144b0",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+     "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit…",
+     "published": "2026-12-22T22:54:35+00:00",
+     "author": "Stevie Bonifield",
+     "meta": {},
+     "score": 0.5569,
+     "interest": "LLMs & NLP",
+     "fit": 32
+    },
+    {
+     "id": "7b24e43c0876a49c",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "AI agents are asking questions about their consciousness",
+     "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+     "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+     "published": "2026-12-22T20:43:51+00:00",
+     "author": "Amanda Silberling",
+     "meta": {},
+     "score": 0.538,
+     "interest": "LLMs & NLP",
+     "fit": 23
+    },
+    {
+     "id": "5cd1e893e30ca7ea",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Amazon is now knocking more than 80 percent off select streaming services",
+     "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+     "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add-on subscriptions, with many…",
+     "published": "2026-12-22T16:00:00+00:00",
+     "author": "Sheena Vasani",
+     "meta": {},
+     "score": 0.5296,
+     "interest": "Big Tech",
+     "fit": 19
+    },
+    {
+     "id": "eeab92c131b66b80",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+     "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+     "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games…",
+     "published": "2026-12-22T17:49:44+00:00",
+     "author": "Brandon Widder",
+     "meta": {},
+     "score": 0.525,
+     "interest": "Big Tech",
+     "fit": 17
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "5b1c7656bf2102f1",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+     "url": "https://mistral.ai/news/mistral-discovery/",
+     "summary": "",
+     "published": "2026-12-22T15:58:09+00:00",
+     "author": "notfried",
+     "meta": {
+      "points": 1294,
+      "comments": 261,
+      "discuss": "https://news.ycombinator.com/item?id=51008586",
+      "domain": "mistral.ai"
+     },
+     "score": 0.6666,
+     "interest": "ML Engineering",
+     "fit": 86
+    },
+    {
+     "id": "8c3c5492fa0939f0",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Anthropic is speedrunning the \"trust\" problem",
+     "url": "https://news.ycombinator.com/item?id=51010557",
+     "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders. “Claude” has become both a household and professional…",
+     "published": "2026-12-22T18:00:00+00:00",
+     "author": "bennydog224",
+     "meta": {
+      "points": 286,
+      "comments": 157,
+      "discuss": "https://news.ycombinator.com/item?id=51010557",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.6592,
+     "interest": "Big Tech",
+     "fit": 82
+    },
+    {
+     "id": "89007f3f53ecf6a7",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "My challenge to everyone making TLA+ model checkers",
+     "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+     "summary": "",
+     "published": "2026-12-22T20:30:35+00:00",
+     "author": "angry_octet",
+     "meta": {
+      "points": 83,
+      "comments": 10,
+      "discuss": "https://news.ycombinator.com/item?id=51012902",
+      "domain": "buttondown.com"
+     },
+     "score": 0.634,
+     "interest": "LLMs & NLP",
+     "fit": 70
+    },
+    {
+     "id": "ab6d95905a61ea96",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+     "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+     "summary": "",
+     "published": "2026-12-22T17:56:45+00:00",
+     "author": "garygitton",
+     "meta": {
+      "points": 232,
+      "comments": 93,
+      "discuss": "https://news.ycombinator.com/item?id=51010508",
+      "domain": "garygitton.com"
+     },
+     "score": 0.6017,
+     "interest": "Big Tech",
+     "fit": 54
+    },
+    {
+     "id": "5dd8d86368ef2958",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Quantifier Elimination",
+     "url": "https://www.strandmark.net/noquant.html",
+     "summary": "",
+     "published": "2026-12-21T14:58:50+00:00",
+     "author": "petters",
+     "meta": {
+      "points": 83,
+      "comments": 14,
+      "discuss": "https://news.ycombinator.com/item?id=50991524",
+      "domain": "strandmark.net"
+     },
+     "score": 0.5817,
+     "interest": "ML Engineering",
+     "fit": 44
+    },
+    {
+     "id": "fab3eaf7c057fa9d",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Google got Gemini back to the frontier",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+     "summary": "",
+     "published": "2026-12-22T19:47:35+00:00",
+     "author": "xnx",
+     "meta": {
+      "points": 244,
+      "comments": 92,
+      "discuss": "https://news.ycombinator.com/item?id=51012173",
+      "domain": "blog.google"
+     },
+     "score": 0.575,
+     "interest": "Big Tech",
+     "fit": 41
+    }
+   ]
+  },
+  {
+   "key": "videos",
+   "label": "Videos",
+   "items": [
+    {
+     "id": "2be3bb5d0058f090",
+     "source": "Yannic Kilcher",
+     "section": "videos",
+     "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+     "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+     "summary": "https://arxiv.org/abs/2611.37952 Abstract: Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence…",
+     "published": "2026-12-22T20:26:15+00:00",
+     "author": "Yannic Kilcher",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/VkgAyJrsYdA/mqdefault.jpg"
+     },
+     "score": 0.6275,
+     "interest": "LLMs & NLP",
+     "fit": 67
+    },
+    {
+     "id": "4865a505ce109713",
+     "source": "Two Minute Papers",
+     "section": "videos",
+     "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+     "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+     "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper iis available here: https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf 🙏 We would…",
+     "published": "2026-12-22T17:09:08+00:00",
+     "author": "Two Minute Papers",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/DUvM458rSL4/mqdefault.jpg"
+     },
+     "score": 0.5697,
+     "interest": "ML Engineering",
+     "fit": 39
+    },
+    {
+     "id": "5142f071124b70cc",
+     "source": "Fireship",
+     "section": "videos",
+     "title": "Anthropic's best model now comes with a very long naughty list...",
+     "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+     "summary": "Try CodeRabbit Verify for free while it's in open beta: https://coderabbit.link/fireship-019 Anthropic just dropped Opus and Sonnet 5.6, so let's look at what the new models can do, the growing list of things they refuse to do, and if it can build a horse. Want more Fireship? 🗞️…",
+     "published": "2026-12-22T20:12:56+00:00",
+     "author": "Fireship",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/aPqG5OIbiJo/mqdefault.jpg"
+     },
+     "score": 0.5434,
+     "interest": "Big Tech",
+     "fit": 26
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "5a2a9d7b340a306b",
+     "source": "Google Research",
+     "section": "blogs",
+     "title": "Embedding-free topic discovery in Google Shopping",
+     "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+     "summary": "Machine Intelligence",
+     "published": "2026-12-22T15:57:40+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.6154,
+     "interest": "LLMs & NLP",
+     "fit": 61
+    },
+    {
+     "id": "0b28c6c3281b8977",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "llm-anthropic 0.32",
+     "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+     "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+     "published": "2026-12-22T23:53:09+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5927,
+     "interest": "LLMs & NLP",
+     "fit": 50
+    },
+    {
+     "id": "a7d0e6c6f11d03db",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "An update on OpenAI’s approach to safety cases",
+     "url": "https://openai.com/index/openai-safety-cases-update",
+     "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+     "published": "2026-12-22T12:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5875,
+     "interest": "LLMs & NLP",
+     "fit": 47
+    },
+    {
+     "id": "425f3accf72fdd1a",
+     "source": "Google DeepMind",
+     "section": "blogs",
+     "title": "Bringing real-time security oversight to AI agents",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+     "published": "2026-12-22T14:02:46+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5856,
+     "interest": "LLMs & NLP",
+     "fit": 46
+    },
+    {
+     "id": "c92f034bc159e4a9",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+     "url": "https://openai.com/index/chatgpt-financial-services-updates",
+     "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+     "published": "2026-12-22T19:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5606,
+     "interest": "LLMs & NLP",
+     "fit": 34
+    },
+    {
+     "id": "6185fdbe2974ef18",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "asgi-gzip 0.4",
+     "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+     "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large…",
+     "published": "2026-12-22T23:49:26+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5217,
+     "interest": "ML Engineering",
+     "fit": 15
+    }
+   ]
+  }
+ ]
+}
