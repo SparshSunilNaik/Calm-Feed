@@ -1,0 +1,973 @@
+{
+ "id": "2026-12-23-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-24T07:00:00+05:30",
+ "stars": [
+  [
+   332.9,
+   94.0,
+   0.63,
+   0.78
+  ],
+  [
+   732.4,
+   51.1,
+   0.93,
+   0.78
+  ],
+  [
+   179.2,
+   77.5,
+   1.01,
+   0.4
+  ],
+  [
+   -139.4,
+   17.8,
+   0.89,
+   0.38
+  ],
+  [
+   679.4,
+   -39.2,
+   0.55,
+   0.5
+  ],
+  [
+   747.8,
+   75.9,
+   0.58,
+   0.59
+  ],
+  [
+   609.3,
+   -19.4,
+   1.23,
+   0.34
+  ],
+  [
+   -84.0,
+   106.2,
+   1.19,
+   0.71
+  ],
+  [
+   -182.8,
+   70.2,
+   0.6,
+   0.78
+  ],
+  [
+   245.1,
+   76.3,
+   0.56,
+   0.47
+  ],
+  [
+   -86.0,
+   -0.2,
+   0.56,
+   0.39
+  ],
+  [
+   104.7,
+   87.7,
+   1.05,
+   0.3
+  ],
+  [
+   705.9,
+   -46.1,
+   0.64,
+   0.45
+  ],
+  [
+   399.2,
+   101.2,
+   0.59,
+   0.32
+  ],
+  [
+   122.3,
+   103.7,
+   1.14,
+   0.54
+  ],
+  [
+   59.2,
+   -8.7,
+   0.71,
+   0.36
+  ],
+  [
+   463.7,
+   83.4,
+   1.05,
+   0.6
+  ],
+  [
+   -71.3,
+   66.8,
+   0.78,
+   0.25
+  ],
+  [
+   -93.4,
+   67.7,
+   1.25,
+   0.77
+  ],
+  [
+   243.6,
+   44.1,
+   0.58,
+   0.37
+  ],
+  [
+   432.4,
+   -46.5,
+   0.53,
+   0.66
+  ],
+  [
+   288.9,
+   19.3,
+   0.55,
+   0.52
+  ],
+  [
+   338.9,
+   -0.7,
+   0.61,
+   0.65
+  ],
+  [
+   652.9,
+   -21.1,
+   0.89,
+   0.69
+  ],
+  [
+   -90.1,
+   102.9,
+   0.85,
+   0.52
+  ],
+  [
+   19.7,
+   -21.5,
+   0.89,
+   0.69
+  ],
+  [
+   520.3,
+   -26.0,
+   1.27,
+   0.32
+  ],
+  [
+   267.1,
+   95.2,
+   1.0,
+   0.39
+  ],
+  [
+   -77.5,
+   49.5,
+   0.98,
+   0.32
+  ],
+  [
+   523.3,
+   17.7,
+   0.89,
+   0.29
+  ],
+  [
+   351.3,
+   -33.3,
+   1.14,
+   0.61
+  ],
+  [
+   202.8,
+   -21.3,
+   0.84,
+   0.74
+  ],
+  [
+   725.4,
+   -38.1,
+   0.68,
+   0.51
+  ],
+  [
+   418.2,
+   65.7,
+   1.12,
+   0.66
+  ],
+  [
+   786.7,
+   45.9,
+   1.28,
+   0.71
+  ],
+  [
+   253.5,
+   11.6,
+   0.79,
+   0.51
+  ],
+  [
+   104.0,
+   -42.8,
+   1.18,
+   0.48
+  ],
+  [
+   481.5,
+   51.7,
+   0.79,
+   0.3
+  ],
+  [
+   460.0,
+   44.2,
+   1.27,
+   0.57
+  ],
+  [
+   -182.8,
+   -43.4,
+   1.04,
+   0.47
+  ],
+  [
+   -97.6,
+   -19.2,
+   1.25,
+   0.72
+  ],
+  [
+   740.1,
+   -1.5,
+   0.59,
+   0.41
+  ],
+  [
+   398.0,
+   86.8,
+   0.84,
+   0.29
+  ],
+  [
+   277.6,
+   89.3,
+   0.73,
+   0.39
+  ],
+  [
+   663.2,
+   -18.2,
+   0.85,
+   0.56
+  ],
+  [
+   -121.5,
+   74.9,
+   1.29,
+   0.63
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-23T19:49:58.214898+05:30",
+ "weekday": "Wednesday",
+ "date": "23 December 2026",
+ "time": "19:49",
+ "next": "tomorrow at 07:00",
+ "fetched": 769,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (99)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "3f618dd551981770",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Experience-Guided Behavior Adaptation for Large Language Models",
+   "url": "https://arxiv.org/abs/2612.37377",
+   "summary": "Large language models (LLMs) cannot accumulate experience across interactions without parameter updates. Retrieval-augmented generation and memory-based approaches attempt to leverage past interactions but typically rely on semantic similarity alone and ignore whether experiences actually improve…",
+   "published": "2026-12-22T16:13:41+00:00",
+   "author": "Iknoor Singh et al.",
+   "meta": {
+    "cats": [
+     "cs.CL",
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.37377"
+   },
+   "score": 0.7532,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "79e4f548b9c60c40",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Beyond Initial Skills: Contrast-Guided Skill Evolution for Robust Learning in LLM Agents",
+   "url": "https://arxiv.org/abs/2612.36903",
+   "summary": "Large language model (LLM) agents can learn continually by accumulating and updating external procedural skills while keeping their model parameters frozen. Existing approaches typically evolve these skills by revising prior skills based on interaction experiences collected from new tasks. However…",
+   "published": "2026-12-22T12:19:40+00:00",
+   "author": "Yizhong Zhang et al.",
+   "meta": {
+    "cats": [
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.36903"
+   },
+   "score": 0.7314,
+   "interest": "LLMs & NLP",
+   "fit": 93
+  },
+  {
+   "id": "5e9fc312fda66d5f",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "url": "https://news.ycombinator.com/item?id=51020354",
+   "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become…",
+   "published": "2026-12-23T08:57:45+00:00",
+   "author": "fouc",
+   "meta": {
+    "points": 262,
+    "comments": 174,
+    "discuss": "https://news.ycombinator.com/item?id=51020354",
+    "domain": "news.ycombinator.com"
+   },
+   "score": 0.6373,
+   "interest": "LLMs & NLP",
+   "fit": 64
+  },
+  {
+   "id": "0865b1b6622e645b",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Microsoft's 1.4B Buildings",
+   "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+   "summary": "",
+   "published": "2026-12-23T07:44:01+00:00",
+   "author": "marklit",
+   "meta": {
+    "points": 124,
+    "comments": 24,
+    "discuss": "https://news.ycombinator.com/item?id=51019777",
+    "domain": "tech.marksblogg.com"
+   },
+   "score": 0.6257,
+   "interest": "Big Tech",
+   "fit": 61
+  },
+  {
+   "id": "038cc2d3a82381db",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "21ar/open-ui",
+   "url": "https://github.com/21ar/open-ui",
+   "summary": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+   "published": "2026-12-21T06:15:06+00:00",
+   "author": "21ar",
+   "meta": {
+    "stars": 3274,
+    "lang": "Python",
+    "topics": []
+   },
+   "score": 0.6208,
+   "interest": "LLMs & NLP",
+   "fit": 59
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "5ef322b3a4243611",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Know-Surgery: An Agent-Ready Workbench for Knowledge Injection, Editing, and Unlearning in LLMs and VLMs",
+     "url": "https://arxiv.org/abs/2612.36849",
+     "summary": "Deployed large language models (LLMs) and vision-language models (VLMs) require continual and controllable knowledge updates to incorporate new information, correct outdated associations, and reduce the influence of sensitive data. Yet existing toolkits primarily address individual operations…",
+     "published": "2026-12-22T11:44:27+00:00",
+     "author": "Mingxuan Liu et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.36849"
+     },
+     "score": 0.7172,
+     "interest": "LLMs & NLP",
+     "fit": 89
+    },
+    {
+     "id": "64b6249d29e8773f",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Guardrails against herding and oscillation of large language model home energy agents in IoT demand response",
+     "url": "https://arxiv.org/abs/2612.37185",
+     "summary": "Large language model (LLM)-based Internet of Things (IoT) agents can schedule home electricity consumption based on dynamic prices, operating constraints of energy consumption units, and user preferences. However, when many homes use similar LLMs, their IoT agents can exhibit suboptimal behaviors…",
+     "published": "2026-12-22T14:38:35+00:00",
+     "author": "Hanwen Zhang et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.37185"
+     },
+     "score": 0.7104,
+     "interest": "LLMs & NLP",
+     "fit": 87
+    },
+    {
+     "id": "8670b4046825349a",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+     "url": "https://arxiv.org/abs/2612.37124",
+     "summary": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent's current query often…",
+     "published": "2026-12-22T14:09:55+00:00",
+     "author": "Dongxu Yang et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.AI",
+       "cs.IR"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.37124"
+     },
+     "score": 0.7098,
+     "interest": "LLMs & NLP",
+     "fit": 87
+    },
+    {
+     "id": "babfd29259c42e48",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+     "url": "https://arxiv.org/abs/2612.37726",
+     "summary": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and…",
+     "published": "2026-12-22T18:55:53+00:00",
+     "author": "Mona Schirmer et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.37726"
+     },
+     "score": 0.7034,
+     "interest": "LLMs & NLP",
+     "fit": 85
+    },
+    {
+     "id": "6c28b845e3a6a93e",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+     "url": "https://arxiv.org/abs/2612.37651",
+     "summary": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In…",
+     "published": "2026-12-22T18:21:19+00:00",
+     "author": "Yifeng Ding et al.",
+     "meta": {
+      "cats": [
+       "cs.CR",
+       "cs.CL",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.37651"
+     },
+     "score": 0.7033,
+     "interest": "LLMs & NLP",
+     "fit": 85
+    },
+    {
+     "id": "de5ad055a508466f",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Correlation structures in English through the lens of large language models",
+     "url": "https://arxiv.org/abs/2612.37392",
+     "summary": "The conditional entropy of a character given the $N$ characters that precede it is a classical probe of the statistical structure of language, and its dependence on $N$ discriminates among qualitatively different classes of models. We use large language models (LLMs) as instruments to bound this…",
+     "published": "2026-12-22T16:18:14+00:00",
+     "author": "Colin Scheibner et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.37392"
+     },
+     "score": 0.7018,
+     "interest": "LLMs & NLP",
+     "fit": 84
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "e4ee7c58dbef71a4",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "zhu-j-faceonlive/Chotu-TTS",
+     "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+     "summary": "One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices. — browser-tts, edge-ai, javascript, llm, offline, on-device-ai",
+     "published": "2026-12-20T07:33:18+00:00",
+     "author": "zhu-j-faceonlive",
+     "meta": {
+      "stars": 403,
+      "lang": "JavaScript",
+      "topics": [
+       "browser-tts",
+       "edge-ai",
+       "javascript",
+       "llm"
+      ]
+     },
+     "score": 0.6004,
+     "interest": "LLMs & NLP",
+     "fit": 53
+    },
+    {
+     "id": "9397fea672ac0adb",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "GiverDiscriminate/BG3ModManager-Chronicle",
+     "url": "https://github.com/GiverDiscriminate/BG3ModManager-Chronicle",
+     "summary": "Unofficial fork concept. A Windows load-order planner for Baldur’s Gate 3 with campaign snapshots, UUID-aware comparisons and a party checklist for co-op sessions. — baldurs-gate-3, bg3, campaign, larian, load-order, mod-manager",
+     "published": "2026-12-21T19:05:04+00:00",
+     "author": "GiverDiscriminate",
+     "meta": {
+      "stars": 513,
+      "lang": "",
+      "topics": [
+       "baldurs-gate-3",
+       "bg3",
+       "campaign",
+       "larian"
+      ]
+     },
+     "score": 0.5664,
+     "interest": "LLMs & NLP",
+     "fit": 42
+    },
+    {
+     "id": "94fda3f4db448096",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "binkljinokef/hyperframes",
+     "url": "https://github.com/binkljinokef/hyperframes",
+     "summary": "hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline. — ai-video, claude-code, hyperframes, typescript, video-editor",
+     "published": "2026-12-17T03:57:57+00:00",
+     "author": "binkljinokef",
+     "meta": {
+      "stars": 371,
+      "lang": "Python",
+      "topics": [
+       "ai-video",
+       "claude-code",
+       "hyperframes",
+       "typescript"
+      ]
+     },
+     "score": 0.5625,
+     "interest": "Computer Vision",
+     "fit": 41
+    },
+    {
+     "id": "8fbcd45e94dd6df4",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "forwardartisantell/Polling-Pulse",
+     "url": "https://github.com/forwardartisantell/Polling-Pulse",
+     "summary": "Unofficial fork concept. A Windows gamepad timing lab with matched runs, percentile overlays and annotated exports for USB, receiver and Bluetooth comparisons. — bluetooth, controller, csv, directinput, gamepad, input-testing",
+     "published": "2026-12-21T19:05:06+00:00",
+     "author": "forwardartisantell",
+     "meta": {
+      "stars": 513,
+      "lang": "",
+      "topics": [
+       "bluetooth",
+       "controller",
+       "csv",
+       "directinput"
+      ]
+     },
+     "score": 0.5553,
+     "interest": "ML Engineering",
+     "fit": 39
+    },
+    {
+     "id": "ef1d4834b264ca59",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow",
+     "url": "https://github.com/RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow",
+     "summary": "Unofficial Windows fork. A Windows save editor for Cyberpunk 2077 with branching work copies, field-level comparisons and selective review of inventory changes. — backup, cybercat, cyberpunk-2077-mod, diff, inventory, portable",
+     "published": "2026-12-23T00:40:24+00:00",
+     "author": "RadianPenguinBewitch",
+     "meta": {
+      "stars": 514,
+      "lang": "",
+      "topics": [
+       "backup",
+       "cybercat",
+       "cyberpunk-2077-mod",
+       "diff"
+      ]
+     },
+     "score": 0.547,
+     "interest": "LLMs & NLP",
+     "fit": 36
+    },
+    {
+     "id": "43499ab0836245e1",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "PycKamil/skyfall",
+     "url": "https://github.com/PycKamil/skyfall",
+     "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+     "published": "2026-12-19T22:45:06+00:00",
+     "author": "PycKamil",
+     "meta": {
+      "stars": 1037,
+      "lang": "Swift",
+      "topics": []
+     },
+     "score": 0.5457,
+     "interest": "LLMs & NLP",
+     "fit": 36
+    },
+    {
+     "id": "93df50d691a91a28",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "binkljinokef/rea",
+     "url": "https://github.com/binkljinokef/rea",
+     "summary": "rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Windows / macOS support and one-click reverse reports. — agent-skills, claude-code, cli, dsh-plugin, mcp, rea",
+     "published": "2026-12-18T20:07:48+00:00",
+     "author": "binkljinokef",
+     "meta": {
+      "stars": 502,
+      "lang": "Python",
+      "topics": [
+       "agent-skills",
+       "claude-code",
+       "cli",
+       "dsh-plugin"
+      ]
+     },
+     "score": 0.5378,
+     "interest": "LLMs & NLP",
+     "fit": 34
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "33452b2b093fc9b8",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Meta is glasslighting me on smart glasses privacy",
+     "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+     "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the…",
+     "published": "2026-12-23T12:30:00+00:00",
+     "author": "Victoria Song",
+     "meta": {},
+     "score": 0.5796,
+     "interest": "Big Tech",
+     "fit": 46
+    },
+    {
+     "id": "6d2256524605f640",
+     "source": "The Verge",
+     "section": "news",
+     "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+     "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+     "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly clunkers: cheap-feeling, plastic notebooks…",
+     "published": "2026-12-23T13:30:00+00:00",
+     "author": "Antonio G. Di Benedetto",
+     "meta": {},
+     "score": 0.56,
+     "interest": "Big Tech",
+     "fit": 40
+    },
+    {
+     "id": "0fda634ef23659e7",
+     "source": "The Verge",
+     "section": "news",
+     "title": "No human in the loop",
+     "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+     "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current…",
+     "published": "2026-12-23T12:00:00+00:00",
+     "author": "Benjamin Riley",
+     "meta": {},
+     "score": 0.5303,
+     "interest": "Big Tech",
+     "fit": 31
+    },
+    {
+     "id": "aa97b0d95bd5b48a",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+     "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+     "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+     "published": "2026-12-21T21:55:48+00:00",
+     "author": "Julie Bort",
+     "meta": {},
+     "score": 0.5206,
+     "interest": "Big Tech",
+     "fit": 28
+    },
+    {
+     "id": "30d297aff73c4075",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Earendil releases Pi Roam, an open source agentic operating system",
+     "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+     "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+     "published": "2026-12-21T17:00:00+00:00",
+     "author": "Tim Fernholz",
+     "meta": {},
+     "score": 0.5199,
+     "interest": "LLMs & NLP",
+     "fit": 28
+    },
+    {
+     "id": "16b8d3c871add9df",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The year wearables got creepy",
+     "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+     "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding…",
+     "published": "2026-12-23T13:00:00+00:00",
+     "author": "Victoria Song",
+     "meta": {},
+     "score": 0.5192,
+     "interest": "Big Tech",
+     "fit": 28
+    },
+    {
+     "id": "14c729724aa3e5ff",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+     "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+     "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+     "published": "2026-12-22T17:21:13+00:00",
+     "author": "Kirsten Korosec",
+     "meta": {},
+     "score": 0.5066,
+     "interest": "Big Tech",
+     "fit": 24
+    },
+    {
+     "id": "03818e257c72c707",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+     "summary": "Pricing will remain the same for both models.",
+     "published": "2026-12-21T19:30:00+00:00",
+     "author": "Russell Brandom",
+     "meta": {},
+     "score": 0.5053,
+     "interest": "Big Tech",
+     "fit": 24
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "9864cb98c7f5eec8",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "We have Antithesis at home: testing a Raft implementation in Haskell",
+     "url": "https://laurentrdc.xyz/posts/antithesis-at-home.html",
+     "summary": "",
+     "published": "2026-12-22T11:09:18+00:00",
+     "author": "g0xA52A2A",
+     "meta": {
+      "points": 83,
+      "comments": 7,
+      "discuss": "https://news.ycombinator.com/item?id=51004897",
+      "domain": "laurentrdc.xyz"
+     },
+     "score": 0.6026,
+     "interest": "LLMs & NLP",
+     "fit": 54
+    },
+    {
+     "id": "f6f66e1c4fbede3e",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: AI Labs, are there adults in the room?",
+     "url": "https://news.ycombinator.com/item?id=51017485",
+     "summary": "Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc ... but worrying signals keep flashing. I'm not even talking about the constant barrage of massive hacks across the world, but i'm focusing on what…",
+     "published": "2026-12-23T02:26:06+00:00",
+     "author": "guybedo",
+     "meta": {
+      "points": 82,
+      "comments": 108,
+      "discuss": "https://news.ycombinator.com/item?id=51017485",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5987,
+     "interest": "Big Tech",
+     "fit": 52
+    },
+    {
+     "id": "18d8f41a973d9ed5",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The PhD System in Mathematics",
+     "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+     "summary": "",
+     "published": "2026-12-23T09:36:47+00:00",
+     "author": "mathgenius",
+     "meta": {
+      "points": 89,
+      "comments": 48,
+      "discuss": "https://news.ycombinator.com/item?id=51020661",
+      "domain": "xenaproject.wordpress.com"
+     },
+     "score": 0.5897,
+     "interest": "LLMs & NLP",
+     "fit": 50
+    },
+    {
+     "id": "86ffa2eda4076390",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+     "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+     "summary": "",
+     "published": "2026-12-23T06:40:37+00:00",
+     "author": "myhandleisbest",
+     "meta": {
+      "points": 162,
+      "comments": 130,
+      "discuss": "https://news.ycombinator.com/item?id=51019266",
+      "domain": "metr.org"
+     },
+     "score": 0.5766,
+     "interest": "LLMs & NLP",
+     "fit": 46
+    },
+    {
+     "id": "38f215051a010031",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+     "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+     "summary": "",
+     "published": "2026-12-23T04:44:21+00:00",
+     "author": "BOOSTERHIDROGEN",
+     "meta": {
+      "points": 276,
+      "comments": 27,
+      "discuss": "https://news.ycombinator.com/item?id=51018472",
+      "domain": "github.com"
+     },
+     "score": 0.5607,
+     "interest": "ML Engineering",
+     "fit": 41
+    },
+    {
+     "id": "3918f8233c1fa1f3",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Anthropic's Crypto-Notes",
+     "url": "https://github.com/anthropics/crypto-notes",
+     "summary": "",
+     "published": "2026-12-22T19:56:29+00:00",
+     "author": "madars",
+     "meta": {
+      "points": 209,
+      "comments": 84,
+      "discuss": "https://news.ycombinator.com/item?id=51012335",
+      "domain": "github.com"
+     },
+     "score": 0.5578,
+     "interest": "Big Tech",
+     "fit": 40
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "097a38d6f75e55e9",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Opening an OpenAI Office in Canada",
+     "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+     "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+     "published": "2026-12-22T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5389,
+     "interest": "Big Tech",
+     "fit": 34
+    },
+    {
+     "id": "5bc04b8dd0acad22",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+     "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+     "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then…",
+     "published": "2026-12-22T23:58:27+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4921,
+     "interest": "ML Engineering",
+     "fit": 19
+    },
+    {
+     "id": "37f887a826f5daae",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Quoting Boris Cherny",
+     "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+     "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude…",
+     "published": "2026-12-23T10:29:47+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4777,
+     "interest": "LLMs & NLP",
+     "fit": 15
+    }
+   ]
+  }
+ ]
+}
