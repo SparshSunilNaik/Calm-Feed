@@ -1,0 +1,1003 @@
+{
+ "id": "2026-12-24-am",
+ "sun_t": 0.101,
+ "sun_x": 53.1,
+ "sun_y": 85.4,
+ "next_iso": "2026-12-24T19:00:00+05:30",
+ "stars": [
+  [
+   591.2,
+   79.2,
+   1.02,
+   0.7
+  ],
+  [
+   529.8,
+   3.5,
+   0.73,
+   0.63
+  ],
+  [
+   685.8,
+   34.3,
+   0.76,
+   0.68
+  ],
+  [
+   476.4,
+   9.2,
+   1.02,
+   0.45
+  ],
+  [
+   328.8,
+   -30.7,
+   0.79,
+   0.38
+  ],
+  [
+   654.9,
+   50.1,
+   1.16,
+   0.29
+  ],
+  [
+   226.4,
+   -21.5,
+   0.62,
+   0.48
+  ],
+  [
+   626.4,
+   13.4,
+   0.59,
+   0.35
+  ],
+  [
+   429.9,
+   8.9,
+   0.6,
+   0.53
+  ],
+  [
+   3.0,
+   -25.4,
+   0.6,
+   0.38
+  ],
+  [
+   721.4,
+   40.1,
+   0.51,
+   0.54
+  ],
+  [
+   165.0,
+   103.6,
+   0.81,
+   0.28
+  ],
+  [
+   230.4,
+   -56.1,
+   1.0,
+   0.68
+  ],
+  [
+   446.7,
+   60.1,
+   0.73,
+   0.8
+  ],
+  [
+   796.8,
+   44.4,
+   0.91,
+   0.71
+  ],
+  [
+   214.4,
+   -52.4,
+   1.01,
+   0.3
+  ],
+  [
+   233.8,
+   40.6,
+   1.29,
+   0.41
+  ],
+  [
+   235.5,
+   -48.5,
+   0.84,
+   0.77
+  ],
+  [
+   300.3,
+   37.5,
+   1.03,
+   0.59
+  ],
+  [
+   77.9,
+   -13.9,
+   0.58,
+   0.42
+  ],
+  [
+   156.2,
+   53.9,
+   1.25,
+   0.71
+  ],
+  [
+   273.4,
+   12.2,
+   1.09,
+   0.29
+  ],
+  [
+   -123.5,
+   -56.4,
+   1.19,
+   0.46
+  ],
+  [
+   -48.4,
+   86.6,
+   1.16,
+   0.57
+  ],
+  [
+   -80.9,
+   -0.8,
+   0.7,
+   0.25
+  ],
+  [
+   759.3,
+   91.3,
+   0.83,
+   0.55
+  ],
+  [
+   -149.8,
+   96.9,
+   0.78,
+   0.57
+  ],
+  [
+   412.3,
+   61.0,
+   1.18,
+   0.74
+  ],
+  [
+   574.7,
+   48.1,
+   0.99,
+   0.27
+  ],
+  [
+   -154.6,
+   86.2,
+   0.96,
+   0.32
+  ],
+  [
+   593.0,
+   98.7,
+   0.81,
+   0.47
+  ],
+  [
+   670.1,
+   -41.0,
+   0.89,
+   0.79
+  ],
+  [
+   345.0,
+   -19.4,
+   1.21,
+   0.56
+  ],
+  [
+   -108.6,
+   78.9,
+   0.73,
+   0.66
+  ],
+  [
+   629.0,
+   62.7,
+   1.16,
+   0.74
+  ],
+  [
+   446.8,
+   74.8,
+   1.01,
+   0.53
+  ],
+  [
+   -71.4,
+   87.2,
+   0.51,
+   0.33
+  ],
+  [
+   536.8,
+   -34.3,
+   1.16,
+   0.36
+  ],
+  [
+   694.6,
+   70.9,
+   1.18,
+   0.69
+  ],
+  [
+   360.2,
+   40.2,
+   0.93,
+   0.26
+  ],
+  [
+   336.0,
+   -42.3,
+   0.89,
+   0.32
+  ],
+  [
+   259.4,
+   13.0,
+   0.81,
+   0.31
+  ],
+  [
+   516.1,
+   -37.4,
+   1.26,
+   0.78
+  ],
+  [
+   600.8,
+   90.0,
+   0.96,
+   0.5
+  ],
+  [
+   407.1,
+   12.3,
+   1.12,
+   0.33
+  ],
+  [
+   127.8,
+   -7.4,
+   1.08,
+   0.33
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-24T07:13:47.065916+05:30",
+ "weekday": "Thursday",
+ "date": "24 December 2026",
+ "time": "07:13",
+ "next": "today at 19:00",
+ "fetched": 770,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (100)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "84bfd9936dde70e1",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Recursive Label-Driven Retrieval for Multi-Hop Question Answering",
+   "url": "https://arxiv.org/abs/2612.37322",
+   "summary": "Multi-hop question answering requires retrieving and combining evidence that is distributed across multiple documents. Retrieval-augmented generation (RAG) can ground large language models (LLMs) in external evidence, but standard retrieval primarily ranks passages by semantic or lexical similarity…",
+   "published": "2026-12-22T15:40:14+00:00",
+   "author": "Sara Mazaheri et al.",
+   "meta": {
+    "cats": [
+     "cs.CL",
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.37322"
+   },
+   "score": 0.6894,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "5a3f3ce5bc51d033",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
+   "url": "https://arxiv.org/abs/2612.37715",
+   "summary": "Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory. Along multiple trajectories, however, they generate each view independently, and the views are inconsistent in the unobserved regions, those not visible in the input video…",
+   "published": "2026-12-22T18:52:53+00:00",
+   "author": "Gal Fiebelman et al.",
+   "meta": {
+    "cats": [
+     "cs.CV"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.37715"
+   },
+   "score": 0.6842,
+   "interest": "Computer Vision",
+   "fit": 98
+  },
+  {
+   "id": "12db2b14a2c55936",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Inference engineering for decision models",
+   "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+   "summary": "",
+   "published": "2026-12-23T17:15:15+00:00",
+   "author": "philipkiely",
+   "meta": {
+    "points": 100,
+    "comments": 11,
+    "discuss": "https://news.ycombinator.com/item?id=51025904",
+    "domain": "baseten.co"
+   },
+   "score": 0.6766,
+   "interest": "ML Engineering",
+   "fit": 95
+  },
+  {
+   "id": "81ee63456d9a32b1",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "erfanzar/inferrax",
+   "url": "https://github.com/erfanzar/inferrax",
+   "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM — anthropic-api, apple-silicon, inference, llm, metal, mlx",
+   "published": "2026-12-22T23:17:36+00:00",
+   "author": "erfanzar",
+   "meta": {
+    "stars": 371,
+    "lang": "Rust",
+    "topics": [
+     "anthropic-api",
+     "apple-silicon",
+     "inference",
+     "llm"
+    ]
+   },
+   "score": 0.6534,
+   "interest": "ML Engineering",
+   "fit": 86
+  },
+  {
+   "id": "ecf4c030652d9ae7",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Targeted model compression leads to compute multipliers",
+   "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+   "summary": "",
+   "published": "2026-12-23T06:36:28+00:00",
+   "author": "ifiamyourllm",
+   "meta": {
+    "points": 123,
+    "comments": 31,
+    "discuss": "https://news.ycombinator.com/item?id=51019239",
+    "domain": "doubleai.com"
+   },
+   "score": 0.65,
+   "interest": "ML Engineering",
+   "fit": 85
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "5679cbbda94e6b46",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Evolutionary-Potential-Aware Iterative Preference Learning for LLM-Based Automatic Heuristic Design",
+     "url": "https://arxiv.org/abs/2612.37335",
+     "summary": "Automatic Heuristic Design (AHD) uses large language models (LLMs) to construct heuristics for complex optimization problems. Existing LLM adaptation methods largely learn from the immediate performance of generated heuristics, overlooking the longer-term evolutionary potential revealed by their…",
+     "published": "2026-12-22T15:48:24+00:00",
+     "author": "Jiawei Xu et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.37335"
+     },
+     "score": 0.6822,
+     "interest": "LLMs & NLP",
+     "fit": 97
+    },
+    {
+     "id": "0ec8d5e815961db3",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+     "url": "https://arxiv.org/abs/2612.37536",
+     "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present…",
+     "published": "2026-12-22T17:26:59+00:00",
+     "author": "Heng You et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.37536"
+     },
+     "score": 0.6783,
+     "interest": "LLMs & NLP",
+     "fit": 96
+    },
+    {
+     "id": "65bc018c21bd268e",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "HighwayRAG: Compiling Entity-Mediated Walks into a Passage Graph for Millisecond Multi-Hop Retrieval",
+     "url": "https://arxiv.org/abs/2612.36907",
+     "summary": "Multi-hop question answering (QA) requires large language models to combine evidence from multiple passages. Graph-based retrieval-augmented generation (GraphRAG) links passages through entities and retrieves evidence using graph algorithms such as Personalized PageRank (PPR). However, iterative…",
+     "published": "2026-12-22T12:23:01+00:00",
+     "author": "Shuning Tang et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.IR"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.36907"
+     },
+     "score": 0.678,
+     "interest": "LLMs & NLP",
+     "fit": 96
+    },
+    {
+     "id": "d4633ba9818b2a17",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
+     "url": "https://arxiv.org/abs/2612.37194",
+     "summary": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to smaller models. On-policy distillation (OPD) performs well in this setting by feeding a student's…",
+     "published": "2026-12-22T14:41:12+00:00",
+     "author": "Yufei Chen et al.",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.37194"
+     },
+     "score": 0.6746,
+     "interest": "LLMs & NLP",
+     "fit": 94
+    },
+    {
+     "id": "10335beb08fd3e85",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Learning from Partially Corrected Labels: A Framework for Human-in-the-Loop Data Curation with Statistical Guarantees",
+     "url": "https://arxiv.org/abs/2612.37605",
+     "summary": "Large language models rely heavily on high-quality data, making annotation and curation central to their development. As models become more capable, curation is increasingly shifting from labeling from scratch toward reviewing, correcting, or rejecting existing outputs. These workflows naturally…",
+     "published": "2026-12-22T18:00:21+00:00",
+     "author": "Ren Yin et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.HC"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.37605"
+     },
+     "score": 0.6744,
+     "interest": "LLMs & NLP",
+     "fit": 94
+    },
+    {
+     "id": "57b19b25da8699ad",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Diagnosing Target Preservation for Reliable MLLM-Based Referring Video Object Segmentation",
+     "url": "https://arxiv.org/abs/2612.37236",
+     "summary": "Referring video object segmentation requires identifying a language-specified target and preserving its identity throughout a video. However, mean segmentation accuracy alone provides limited insight into system reliability and the sources of failure. In this work, we investigate target…",
+     "published": "2026-12-22T15:05:02+00:00",
+     "author": "Jiyuan Xu et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.37236"
+     },
+     "score": 0.6743,
+     "interest": "Computer Vision",
+     "fit": 94
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "c06a0f1c4df9219f",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "context-dot-dev/slopsans",
+     "url": "https://github.com/context-dot-dev/slopsans",
+     "summary": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+     "published": "2026-12-22T22:20:32+00:00",
+     "author": "context-dot-dev",
+     "meta": {
+      "stars": 439,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.6293,
+     "interest": "ML Engineering",
+     "fit": 77
+    },
+    {
+     "id": "1fbc385ef4c7be42",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "houlong-xiong/Harmonic-Reasoning",
+     "url": "https://github.com/houlong-xiong/Harmonic-Reasoning",
+     "summary": "Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies.",
+     "published": "2026-12-23T07:30:53+00:00",
+     "author": "houlong-xiong",
+     "meta": {
+      "stars": 466,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.6133,
+     "interest": "LLMs & NLP",
+     "fit": 71
+    },
+    {
+     "id": "9939a2c0c49a3e95",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "QazSmartVision-AI/FaceSDK-Windows-Linux",
+     "url": "https://github.com/QazSmartVision-AI/FaceSDK-Windows-Linux",
+     "summary": "Face recognition SDK(CPU/GPU) for Windows and Linux with sample applications in C/C++, C# (.NET), and Web API. Top-ranked in NIST FRTE. Fully offline and on-premises. — biometrics, cpp, csharp, deepfake-detection, dotnet, face-anti-spoofing",
+     "published": "2026-12-18T12:24:15+00:00",
+     "author": "QazSmartVision-AI",
+     "meta": {
+      "stars": 291,
+      "lang": "",
+      "topics": [
+       "biometrics",
+       "cpp",
+       "csharp",
+       "deepfake-detection"
+      ]
+     },
+     "score": 0.6072,
+     "interest": "Computer Vision",
+     "fit": 69
+    },
+    {
+     "id": "b8e843efb5ecd837",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "V3sr/chonk.cpp",
+     "url": "https://github.com/V3sr/chonk.cpp",
+     "summary": "CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference.",
+     "published": "2026-12-18T10:16:36+00:00",
+     "author": "V3sr",
+     "meta": {
+      "stars": 345,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5792,
+     "interest": "ML Engineering",
+     "fit": 59
+    },
+    {
+     "id": "4961d7912fbb808b",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "southforemancrack/Lossless-Scaling-Desktop",
+     "url": "https://github.com/southforemancrack/Lossless-Scaling-Desktop",
+     "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — lossless-scal-download, lossless-scaling-3-dlss4-unl-2026…",
+     "published": "2026-12-23T18:00:47+00:00",
+     "author": "southforemancrack",
+     "meta": {
+      "stars": 746,
+      "lang": "HTML",
+      "topics": [
+       "lossless-scal-download",
+       "lossless-scaling-3-dlss4-unl-2026",
+       "lossless-scaling-git-version",
+       "lossless-scaling-patched"
+      ]
+     },
+     "score": 0.5608,
+     "interest": "Computer Vision",
+     "fit": 52
+    },
+    {
+     "id": "d66af50e9743648b",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "taylorotwell/tables",
+     "url": "https://github.com/taylorotwell/tables",
+     "summary": "A native, minimal macOS spreadsheet app, inspired by Apple Notes.",
+     "published": "2026-12-22T14:21:04+00:00",
+     "author": "taylorotwell",
+     "meta": {
+      "stars": 330,
+      "lang": "Rust",
+      "topics": []
+     },
+     "score": 0.5574,
+     "interest": "LLMs & NLP",
+     "fit": 50
+    },
+    {
+     "id": "4905ddde3710548c",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "QazSmartVision-AI/ALPR-SDK-Android-iOS",
+     "url": "https://github.com/QazSmartVision-AI/ALPR-SDK-Android-iOS",
+     "summary": "Vehicle and License Plate Recognition(ALPR/ANPR) SDK for Android, iOS, Flutter, React-Native, .NET-MAUI, Ionic-Cordova — alpr, alpr-library, alpr-sdk, android, android-sdk, anpr",
+     "published": "2026-12-18T16:46:27+00:00",
+     "author": "QazSmartVision-AI",
+     "meta": {
+      "stars": 293,
+      "lang": "",
+      "topics": [
+       "alpr",
+       "alpr-library",
+       "alpr-sdk",
+       "android"
+      ]
+     },
+     "score": 0.5475,
+     "interest": "Computer Vision",
+     "fit": 47
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "afa0fa85503edb91",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+     "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+     "published": "2026-12-23T18:51:10+00:00",
+     "author": "Tim Fernholz",
+     "meta": {},
+     "score": 0.6133,
+     "interest": "Big Tech",
+     "fit": 71
+    },
+    {
+     "id": "ed95bd94a3d70ed3",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+     "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+     "published": "2026-12-23T16:43:29+00:00",
+     "author": "Sarah Perez",
+     "meta": {},
+     "score": 0.6019,
+     "interest": "ML Engineering",
+     "fit": 67
+    },
+    {
+     "id": "659868e679f14c59",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Tesla delivers its first Cybercab to a private customer",
+     "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+     "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+     "published": "2026-12-23T19:27:01+00:00",
+     "author": "Aisha Malik",
+     "meta": {},
+     "score": 0.5697,
+     "interest": "Big Tech",
+     "fit": 55
+    },
+    {
+     "id": "0951844a51db8b79",
+     "source": "MIT Tech Review",
+     "section": "news",
+     "title": "See the data behind our investigation of deaths at the border",
+     "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+     "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We…",
+     "published": "2026-12-23T17:00:00+00:00",
+     "author": "James O'Donnell",
+     "meta": {},
+     "score": 0.561,
+     "interest": "Big Tech",
+     "fit": 52
+    },
+    {
+     "id": "efd48d71fc108135",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+     "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+     "published": "2026-12-23T22:19:38+00:00",
+     "author": "Amanda Silberling",
+     "meta": {},
+     "score": 0.5501,
+     "interest": "LLMs & NLP",
+     "fit": 48
+    },
+    {
+     "id": "d1716c0ed217d135",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Claude is refusing to do a ton of math now",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+     "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping…",
+     "published": "2026-12-23T15:13:22+00:00",
+     "author": "Robert Hart",
+     "meta": {},
+     "score": 0.5457,
+     "interest": "LLMs & NLP",
+     "fit": 46
+    },
+    {
+     "id": "bc33432253954690",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+     "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal…",
+     "published": "2026-12-23T16:07:21+00:00",
+     "author": "Emma Roth",
+     "meta": {},
+     "score": 0.5402,
+     "interest": "LLMs & NLP",
+     "fit": 44
+    },
+    {
+     "id": "43d8a9670246c850",
+     "source": "The Verge",
+     "section": "news",
+     "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+     "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+     "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections…",
+     "published": "2026-12-23T21:40:44+00:00",
+     "author": "Richard Lawler",
+     "meta": {},
+     "score": 0.5268,
+     "interest": "Big Tech",
+     "fit": 39
+    },
+    {
+     "id": "642904f9ca218c1b",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+     "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+     "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the…",
+     "published": "2026-12-23T21:09:22+00:00",
+     "author": "Andrew J. Hawkins",
+     "meta": {},
+     "score": 0.5136,
+     "interest": "Big Tech",
+     "fit": 34
+    },
+    {
+     "id": "e57f0255c17a9813",
+     "source": "MIT Tech Review",
+     "section": "news",
+     "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+     "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+     "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022…",
+     "published": "2026-12-23T17:00:00+00:00",
+     "author": "Lillian Perlmutter, James O'Donnell",
+     "meta": {},
+     "score": 0.4637,
+     "interest": "Computer Vision",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "1687bec8b9355164",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+     "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+     "summary": "",
+     "published": "2026-12-23T17:46:50+00:00",
+     "author": "hubraumhugo",
+     "meta": {
+      "points": 343,
+      "comments": 163,
+      "discuss": "https://news.ycombinator.com/item?id=51026332",
+      "domain": "adriankrebs.ch"
+     },
+     "score": 0.6398,
+     "interest": "LLMs & NLP",
+     "fit": 81
+    },
+    {
+     "id": "418175d6bd1e8ff3",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "GLM-5.4 Weights Released",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "summary": "",
+     "published": "2026-12-23T14:42:01+00:00",
+     "author": "leumon",
+     "meta": {
+      "points": 334,
+      "comments": 64,
+      "discuss": "https://news.ycombinator.com/item?id=51023701",
+      "domain": "huggingface.co"
+     },
+     "score": 0.6367,
+     "interest": "ML Engineering",
+     "fit": 80
+    },
+    {
+     "id": "3a3225cc82d7a887",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: Books where one page holds what took you years to learn?",
+     "url": "https://news.ycombinator.com/item?id=51028704",
+     "summary": "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure out. It doesn't have…",
+     "published": "2026-12-23T20:49:18+00:00",
+     "author": "yoda7marinated",
+     "meta": {
+      "points": 171,
+      "comments": 184,
+      "discuss": "https://news.ycombinator.com/item?id=51028704",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.6234,
+     "interest": "LLMs & NLP",
+     "fit": 75
+    },
+    {
+     "id": "00f68c63cc0beb1c",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "OpenAI also becomes unusable – what next?",
+     "url": "https://news.ycombinator.com/item?id=51025085",
+     "summary": "I'm maintaining a not-very-used-anymore tool for generating ext2 filesystems. I'd like it to continue to work well for people still interested. Today I was just trying to harden it a bit using Astra. My prompts got rejected and all my…",
+     "published": "2026-12-23T16:17:24+00:00",
+     "author": "bestouff",
+     "meta": {
+      "points": 92,
+      "comments": 91,
+      "discuss": "https://news.ycombinator.com/item?id=51025085",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.6231,
+     "interest": "LLMs & NLP",
+     "fit": 75
+    },
+    {
+     "id": "617ee0370becd6ff",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+     "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+     "summary": "",
+     "published": "2026-12-23T19:56:25+00:00",
+     "author": "rtam07",
+     "meta": {
+      "points": 112,
+      "comments": 61,
+      "discuss": "https://news.ycombinator.com/item?id=51028083",
+      "domain": "e2b.dev"
+     },
+     "score": 0.6076,
+     "interest": "LLMs & NLP",
+     "fit": 69
+    },
+    {
+     "id": "5340be0c37ee8a56",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The great AI freakout is coming",
+     "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+     "summary": "",
+     "published": "2026-12-23T13:24:42+00:00",
+     "author": "DGAP",
+     "meta": {
+      "points": 181,
+      "comments": 305,
+      "discuss": "https://news.ycombinator.com/item?id=51022760",
+      "domain": "fortressofdoors.com"
+     },
+     "score": 0.6029,
+     "interest": "Big Tech",
+     "fit": 67
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "9d2476706587069d",
+     "source": "OpenAI",
+     "section": "blogs",
+     "title": "Animating worlds",
+     "url": "https://openai.com/index/animating-worlds",
+     "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+     "published": "2026-12-23T00:00:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.585,
+     "interest": "Computer Vision",
+     "fit": 61
+    },
+    {
+     "id": "86ecf0a0ad6cdd5e",
+     "source": "Google Research",
+     "section": "blogs",
+     "title": "Transforming raw NMR spectra into precise molecular structures",
+     "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+     "summary": "General Science",
+     "published": "2026-12-23T15:21:10+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5231,
+     "interest": "LLMs & NLP",
+     "fit": 37
+    },
+    {
+     "id": "a8fd98b40349f542",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "datasette-export-database 0.3a3",
+     "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+     "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+     "published": "2026-12-22T23:57:20+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4637,
+     "interest": "ML Engineering",
+     "fit": 15
+    },
+    {
+     "id": "a5002c95f7675ee4",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+     "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free…",
+     "published": "2026-12-21T23:47:39+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4635,
+     "interest": "LLMs & NLP",
+     "fit": 15
+    }
+   ]
+  }
+ ]
+}
