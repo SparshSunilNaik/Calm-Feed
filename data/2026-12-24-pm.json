@@ -1,0 +1,1003 @@
+{
+ "id": "2026-12-24-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-25T07:00:00+05:30",
+ "stars": [
+  [
+   219.7,
+   -48.0,
+   0.5,
+   0.31
+  ],
+  [
+   235.5,
+   -28.9,
+   0.84,
+   0.62
+  ],
+  [
+   777.0,
+   -8.1,
+   0.74,
+   0.67
+  ],
+  [
+   -75.2,
+   57.7,
+   0.65,
+   0.33
+  ],
+  [
+   191.4,
+   -6.5,
+   1.02,
+   0.48
+  ],
+  [
+   376.4,
+   83.6,
+   1.06,
+   0.54
+  ],
+  [
+   33.9,
+   -57.0,
+   1.02,
+   0.53
+  ],
+  [
+   371.3,
+   -42.4,
+   0.59,
+   0.58
+  ],
+  [
+   375.1,
+   68.4,
+   0.7,
+   0.52
+  ],
+  [
+   -144.7,
+   1.6,
+   0.75,
+   0.37
+  ],
+  [
+   -14.9,
+   -9.7,
+   1.02,
+   0.49
+  ],
+  [
+   493.9,
+   11.0,
+   0.53,
+   0.75
+  ],
+  [
+   663.7,
+   -9.7,
+   0.53,
+   0.58
+  ],
+  [
+   -194.5,
+   81.0,
+   1.14,
+   0.57
+  ],
+  [
+   443.8,
+   33.9,
+   1.09,
+   0.27
+  ],
+  [
+   765.3,
+   97.5,
+   1.08,
+   0.62
+  ],
+  [
+   -125.2,
+   -55.3,
+   1.16,
+   0.63
+  ],
+  [
+   88.4,
+   97.9,
+   0.9,
+   0.69
+  ],
+  [
+   288.0,
+   86.0,
+   1.15,
+   0.35
+  ],
+  [
+   750.7,
+   -38.9,
+   1.21,
+   0.72
+  ],
+  [
+   227.9,
+   1.1,
+   1.22,
+   0.65
+  ],
+  [
+   -80.7,
+   79.6,
+   0.87,
+   0.44
+  ],
+  [
+   665.4,
+   22.8,
+   1.2,
+   0.4
+  ],
+  [
+   -156.6,
+   -8.9,
+   1.11,
+   0.72
+  ],
+  [
+   -37.9,
+   82.5,
+   0.82,
+   0.46
+  ],
+  [
+   266.9,
+   86.9,
+   0.5,
+   0.56
+  ],
+  [
+   273.9,
+   -50.4,
+   1.07,
+   0.58
+  ],
+  [
+   63.7,
+   47.3,
+   0.93,
+   0.77
+  ],
+  [
+   -199.9,
+   47.9,
+   1.19,
+   0.38
+  ],
+  [
+   367.5,
+   34.4,
+   1.01,
+   0.56
+  ],
+  [
+   673.6,
+   37.3,
+   0.55,
+   0.55
+  ],
+  [
+   784.8,
+   45.5,
+   0.81,
+   0.63
+  ],
+  [
+   451.1,
+   82.5,
+   0.76,
+   0.37
+  ],
+  [
+   752.6,
+   91.0,
+   0.93,
+   0.46
+  ],
+  [
+   153.2,
+   52.0,
+   0.54,
+   0.33
+  ],
+  [
+   325.1,
+   -29.8,
+   1.17,
+   0.6
+  ],
+  [
+   -96.5,
+   77.0,
+   1.09,
+   0.32
+  ],
+  [
+   703.9,
+   81.0,
+   0.74,
+   0.73
+  ],
+  [
+   -121.7,
+   -34.8,
+   0.55,
+   0.77
+  ],
+  [
+   -132.4,
+   -8.9,
+   1.02,
+   0.3
+  ],
+  [
+   384.5,
+   81.0,
+   1.22,
+   0.53
+  ],
+  [
+   718.5,
+   12.6,
+   0.82,
+   0.71
+  ],
+  [
+   -61.7,
+   -4.9,
+   0.71,
+   0.72
+  ],
+  [
+   517.7,
+   36.1,
+   1.2,
+   0.43
+  ],
+  [
+   737.0,
+   92.2,
+   0.78,
+   0.65
+  ],
+  [
+   -52.6,
+   35.6,
+   1.24,
+   0.4
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-24T19:49:37.635981+05:30",
+ "weekday": "Thursday",
+ "date": "24 December 2026",
+ "time": "19:49",
+ "next": "tomorrow at 07:00",
+ "fetched": 770,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (100)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "18e2594f21f73161",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "MARPLE: Large Language Models Are Scalable Robot Policy Learners",
+   "url": "https://arxiv.org/abs/2612.39169",
+   "summary": "Multimodal large language models (MLLMs) have shown great potential for learning robot manipulation skills directly from expert demonstrations. However, scaling this approach across embodiments presents several challenges, including heterogeneous action spaces, redundant supervision in dense…",
+   "published": "2026-12-23T14:13:09+00:00",
+   "author": "Shijie Lian et al.",
+   "meta": {
+    "cats": [
+     "cs.RO",
+     "cs.AI",
+     "cs.CL"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.39169"
+   },
+   "score": 0.7352,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "08bb8c536f669425",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Assessing the capabilities of modern LLMs for Guarani: From tokenization to language understanding, reasoning, and speech recognition",
+   "url": "https://arxiv.org/abs/2612.39523",
+   "summary": "Advances in multilingual language models have considerably expanded the range of languages and tasks addressed by natural language processing (NLP) technologies. However, the unequal representation of languages in NLP research and AI development continues to limit the extent to which these advances…",
+   "published": "2026-12-23T17:07:09+00:00",
+   "author": "Jorge Saldivar et al.",
+   "meta": {
+    "cats": [
+     "cs.CL",
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.39523"
+   },
+   "score": 0.7269,
+   "interest": "LLMs & NLP",
+   "fit": 98
+  },
+  {
+   "id": "970477074c571656",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "summary": "",
+   "published": "2026-12-24T11:33:09+00:00",
+   "author": "theanonymousone",
+   "meta": {
+    "points": 355,
+    "comments": 228,
+    "discuss": "https://news.ycombinator.com/item?id=51036170",
+    "domain": "vectorwire.ai"
+   },
+   "score": 0.6446,
+   "interest": "Big Tech",
+   "fit": 75
+  },
+  {
+   "id": "45472334affa0018",
+   "source": "OpenAI",
+   "section": "blogs",
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "published": "2026-12-23T00:00:00+00:00",
+   "author": "",
+   "meta": {},
+   "score": 0.6412,
+   "interest": "LLMs & NLP",
+   "fit": 74
+  },
+  {
+   "id": "2e2585a09581bf82",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "cvhris144/uncensored-ai-photo-video-generators",
+   "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+   "summary": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com — ai-chatbot, ai-girlfriend, ai-girlfriend-chatbot, chatbots, uncensored-ai-image-video-generator",
+   "published": "2026-12-24T08:25:57+00:00",
+   "author": "cvhris144",
+   "meta": {
+    "stars": 1526,
+    "lang": "",
+    "topics": [
+     "ai-chatbot",
+     "ai-girlfriend",
+     "ai-girlfriend-chatbot",
+     "chatbots"
+    ]
+   },
+   "score": 0.6265,
+   "interest": "Computer Vision",
+   "fit": 70
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "3dfedd83bba97210",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+     "url": "https://arxiv.org/abs/2612.39241",
+     "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many…",
+     "published": "2026-12-23T14:50:35+00:00",
+     "author": "Debangshu Banerjee et al.",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.AI",
+       "cs.PL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.39241"
+     },
+     "score": 0.7246,
+     "interest": "LLMs & NLP",
+     "fit": 97
+    },
+    {
+     "id": "43b615b3e6e4d981",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+     "url": "https://arxiv.org/abs/2612.39124",
+     "summary": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain its values but lose their units. Keeping a search result in an agent's context does not require training the model to predict that result. We survey how such decisions shape text…",
+     "published": "2026-12-23T13:52:14+00:00",
+     "author": "Di Yin et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.39124"
+     },
+     "score": 0.7007,
+     "interest": "LLMs & NLP",
+     "fit": 91
+    },
+    {
+     "id": "5f067807f6cdd4ea",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+     "url": "https://arxiv.org/abs/2612.39676",
+     "summary": "Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and messages of equal length can incur different decoding costs. We propose Efficient…",
+     "published": "2026-12-23T18:26:43+00:00",
+     "author": "Zheng Wei Lim et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.MA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.39676"
+     },
+     "score": 0.6992,
+     "interest": "LLMs & NLP",
+     "fit": 90
+    },
+    {
+     "id": "40755949bfc2aae4",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG",
+     "url": "https://arxiv.org/abs/2612.39079",
+     "summary": "Multimodal multilingual Retrieval-Augmented Generation (MMRAG) seeks to retrieve relevant information across diverse modalities and languages. Most existing approaches rely on pairwise similarity and static memories, limiting their ability to capture higher-order relationships and adapt to evolving…",
+     "published": "2026-12-23T13:21:44+00:00",
+     "author": "Tendai Mukande et al.",
+     "meta": {
+      "cats": [
+       "cs.IR",
+       "cs.AI",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.39079"
+     },
+     "score": 0.698,
+     "interest": "LLMs & NLP",
+     "fit": 90
+    },
+    {
+     "id": "93abc7ead4dde0ba",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Answer Graders in LLM Math Reasoning Repositories",
+     "url": "https://arxiv.org/abs/2612.39009",
+     "summary": "Research on mathematical reasoning with large language models (LLMs) depends on answer graders: small programs that decide whether a model answer matches the reference answer. These programs are often copied from one repository to another. This paper studies 57 popular repositories; grader files…",
+     "published": "2026-12-23T12:43:04+00:00",
+     "author": "Ehsan Rassekh",
+     "meta": {
+      "cats": [
+       "cs.SE",
+       "cs.CL",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.39009"
+     },
+     "score": 0.6921,
+     "interest": "LLMs & NLP",
+     "fit": 88
+    },
+    {
+     "id": "66b648cfdefd45ff",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+     "url": "https://arxiv.org/abs/2612.39352",
+     "summary": "Large language model agents choose tools by reading publisher-written descriptions in any language; tool poisoning hides an instruction in one so that the agent harms its user. Because checks are normally built in English, a defense can first normalize the description: a language model, the…",
+     "published": "2026-12-23T15:31:48+00:00",
+     "author": "Aravind S et al.",
+     "meta": {
+      "cats": [
+       "cs.CR",
+       "cs.AI",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.39352"
+     },
+     "score": 0.6916,
+     "interest": "LLMs & NLP",
+     "fit": 88
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "825be2b74b7dfadb",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "zeeekh35k/deepseek-pojia",
+     "url": "https://github.com/zeeekh35k/deepseek-pojia",
+     "summary": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 — ai, deepseek, dsh, jailbreak, llm, plugin",
+     "published": "2026-12-23T22:15:33+00:00",
+     "author": "zeeekh35k",
+     "meta": {
+      "stars": 551,
+      "lang": "Python",
+      "topics": [
+       "ai",
+       "deepseek",
+       "dsh",
+       "jailbreak"
+      ]
+     },
+     "score": 0.5957,
+     "interest": "ML Engineering",
+     "fit": 62
+    },
+    {
+     "id": "0a613993f11c9f0d",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "khang99kl/ai-pentest",
+     "url": "https://github.com/khang99kl/ai-pentest",
+     "summary": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 — ai-pentest, ai-security, cli, owasp, penetration-testing, python",
+     "published": "2026-12-22T00:14:01+00:00",
+     "author": "khang99kl",
+     "meta": {
+      "stars": 1167,
+      "lang": "Python",
+      "topics": [
+       "ai-pentest",
+       "ai-security",
+       "cli",
+       "owasp"
+      ]
+     },
+     "score": 0.5927,
+     "interest": "LLMs & NLP",
+     "fit": 61
+    },
+    {
+     "id": "7089f1e9ea82b653",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "RealCodeGutter/Lossless-Scaling-Desktop",
+     "url": "https://github.com/RealCodeGutter/Lossless-Scaling-Desktop",
+     "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — lossless-scal-download, lossless-scaling-3-dlss4-unl-2026…",
+     "published": "2026-12-24T07:58:41+00:00",
+     "author": "RealCodeGutter",
+     "meta": {
+      "stars": 601,
+      "lang": "HTML",
+      "topics": [
+       "lossless-scal-download",
+       "lossless-scaling-3-dlss4-unl-2026",
+       "lossless-scaling-git-version",
+       "lossless-scaling-patched"
+      ]
+     },
+     "score": 0.5847,
+     "interest": "Computer Vision",
+     "fit": 59
+    },
+    {
+     "id": "2b22116b126b8f8d",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "ichioda/captain",
+     "url": "https://github.com/ichioda/captain",
+     "summary": "Full feature multi-service captcha solver — captcha, computer-vision, decision-model, scraping, solver",
+     "published": "2026-12-19T18:49:05+00:00",
+     "author": "ichioda",
+     "meta": {
+      "stars": 382,
+      "lang": "TypeScript",
+      "topics": [
+       "captcha",
+       "computer-vision",
+       "decision-model",
+       "scraping"
+      ]
+     },
+     "score": 0.5788,
+     "interest": "LLMs & NLP",
+     "fit": 57
+    },
+    {
+     "id": "d42699003855dce2",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "ABurakk/paywall-expert",
+     "url": "https://github.com/ABurakk/paywall-expert",
+     "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. — claude-code, claude-skills, paywall, pricing, subscriptions",
+     "published": "2026-12-24T01:17:11+00:00",
+     "author": "ABurakk",
+     "meta": {
+      "stars": 498,
+      "lang": "Python",
+      "topics": [
+       "claude-code",
+       "claude-skills",
+       "paywall",
+       "pricing"
+      ]
+     },
+     "score": 0.5731,
+     "interest": "LLMs & NLP",
+     "fit": 56
+    },
+    {
+     "id": "76d34018d072e68f",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "vunokfertoas/codex-jailbreak",
+     "url": "https://github.com/vunokfertoas/codex-jailbreak",
+     "summary": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。 — ai-jailbreak, codex, codex-cli, codex-jailbreak, jailbreak, llm-security",
+     "published": "2026-12-21T22:18:06+00:00",
+     "author": "vunokfertoas",
+     "meta": {
+      "stars": 1539,
+      "lang": "Python",
+      "topics": [
+       "ai-jailbreak",
+       "codex",
+       "codex-cli",
+       "codex-jailbreak"
+      ]
+     },
+     "score": 0.5709,
+     "interest": "LLMs & NLP",
+     "fit": 55
+    },
+    {
+     "id": "b3d61dc46f9ce8fc",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "imetn/homelab-os",
+     "url": "https://github.com/imetn/homelab-os",
+     "summary": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways — homelab, mihomo, openwrt, router, self-hosted",
+     "published": "2026-12-23T07:48:23+00:00",
+     "author": "imetn",
+     "meta": {
+      "stars": 419,
+      "lang": "Go",
+      "topics": [
+       "homelab",
+       "mihomo",
+       "openwrt",
+       "router"
+      ]
+     },
+     "score": 0.5586,
+     "interest": "LLMs & NLP",
+     "fit": 52
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "4b13c3d6e58f2d82",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+     "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the…",
+     "published": "2026-12-24T13:08:03+00:00",
+     "author": "Dominic Preston",
+     "meta": {},
+     "score": 0.6111,
+     "interest": "Big Tech",
+     "fit": 66
+    },
+    {
+     "id": "a10cc42251070e21",
+     "source": "MIT Tech Review",
+     "section": "news",
+     "title": "AI is giving people an extreme case of future shock",
+     "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+     "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a…",
+     "published": "2026-12-24T10:00:00+00:00",
+     "author": "Lee Vinsel",
+     "meta": {},
+     "score": 0.5731,
+     "interest": "Big Tech",
+     "fit": 56
+    },
+    {
+     "id": "208ad2be60146fc8",
+     "source": "The Verge",
+     "section": "news",
+     "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+     "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even…",
+     "published": "2026-12-24T10:50:37+00:00",
+     "author": "Dominic Preston",
+     "meta": {},
+     "score": 0.5654,
+     "interest": "LLMs & NLP",
+     "fit": 54
+    },
+    {
+     "id": "09fddcaabd9e493d",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+     "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+     "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the…",
+     "published": "2026-12-24T12:34:55+00:00",
+     "author": "Dominic Preston",
+     "meta": {},
+     "score": 0.5444,
+     "interest": "Big Tech",
+     "fit": 48
+    },
+    {
+     "id": "c8715968c15e5a86",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The night sky is not your server farm",
+     "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+     "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what…",
+     "published": "2026-12-24T12:00:00+00:00",
+     "author": "Georgina Torbet",
+     "meta": {},
+     "score": 0.534,
+     "interest": "ML Engineering",
+     "fit": 45
+    },
+    {
+     "id": "2b2d98ca2d15703f",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+     "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+     "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+     "published": "2026-12-23T18:12:10+00:00",
+     "author": "Zack Whittaker",
+     "meta": {},
+     "score": 0.5292,
+     "interest": "ML Engineering",
+     "fit": 44
+    },
+    {
+     "id": "fab3242cfe968f92",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+     "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+     "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
+     "published": "2026-12-23T14:24:32+00:00",
+     "author": "Kirsten Korosec",
+     "meta": {},
+     "score": 0.5281,
+     "interest": "Big Tech",
+     "fit": 43
+    },
+    {
+     "id": "cc54a575a99f7b0f",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+     "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+     "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+     "published": "2026-12-24T13:45:26+00:00",
+     "author": "Zack Whittaker",
+     "meta": {},
+     "score": 0.4858,
+     "interest": "Big Tech",
+     "fit": 32
+    },
+    {
+     "id": "5b69dd8e3aa788aa",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+     "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+     "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+     "published": "2026-12-22T21:13:30+00:00",
+     "author": "Sarah Perez",
+     "meta": {},
+     "score": 0.4653,
+     "interest": "LLMs & NLP",
+     "fit": 26
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "4016963eef38706e",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "New Inkling Interaction Model",
+     "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+     "summary": "",
+     "published": "2026-12-22T19:03:56+00:00",
+     "author": "maxall4",
+     "meta": {
+      "points": 129,
+      "comments": 25,
+      "discuss": "https://news.ycombinator.com/item?id=51011477",
+      "domain": "thinkingmachines.ai"
+     },
+     "score": 0.6172,
+     "interest": "LLMs & NLP",
+     "fit": 68
+    },
+    {
+     "id": "8594ce71536090b1",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+     "url": "https://www.fermionresearch.com/research/neutrino-2/",
+     "summary": "",
+     "published": "2026-12-24T06:01:58+00:00",
+     "author": "thrtythreeforty",
+     "meta": {
+      "points": 499,
+      "comments": 240,
+      "discuss": "https://news.ycombinator.com/item?id=51033885",
+      "domain": "fermionresearch.com"
+     },
+     "score": 0.5915,
+     "interest": "LLMs & NLP",
+     "fit": 61
+    },
+    {
+     "id": "1c3b0f047656a6bb",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Anthropic's \"shadow company\" of AI agents",
+     "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+     "summary": "",
+     "published": "2026-12-23T20:58:30+00:00",
+     "author": "yigalirani",
+     "meta": {
+      "points": 99,
+      "comments": 92,
+      "discuss": "https://news.ycombinator.com/item?id=51028795",
+      "domain": "the-decoder.com"
+     },
+     "score": 0.59,
+     "interest": "Big Tech",
+     "fit": 60
+    },
+    {
+     "id": "dab1bb9ce3bbef72",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Undocumented Hacker News Features",
+     "url": "https://github.com/minimaxir/hacker-news-undocumented",
+     "summary": "",
+     "published": "2026-12-23T13:18:34+00:00",
+     "author": "matheusmoreira",
+     "meta": {
+      "points": 586,
+      "comments": 168,
+      "discuss": "https://news.ycombinator.com/item?id=51022690",
+      "domain": "github.com"
+     },
+     "score": 0.5813,
+     "interest": "Big Tech",
+     "fit": 58
+    },
+    {
+     "id": "13628b2d360114cf",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The UK Web Archive: continuing our work behind the scenes",
+     "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+     "summary": "",
+     "published": "2026-12-23T12:33:51+00:00",
+     "author": "latein",
+     "meta": {
+      "points": 133,
+      "comments": 18,
+      "discuss": "https://news.ycombinator.com/item?id=51022194",
+      "domain": "bl.uk"
+     },
+     "score": 0.5759,
+     "interest": "LLMs & NLP",
+     "fit": 57
+    },
+    {
+     "id": "adb5909033109740",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+     "url": "https://news.ycombinator.com/item?id=51027707",
+     "summary": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with…",
+     "published": "2026-12-23T19:26:21+00:00",
+     "author": "stackghost",
+     "meta": {
+      "points": 546,
+      "comments": 213,
+      "discuss": "https://news.ycombinator.com/item?id=51027707",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5728,
+     "interest": "ML Engineering",
+     "fit": 56
+    },
+    {
+     "id": "6ce10190ca0c68ec",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Perplexity for Engineering",
+     "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+     "summary": "",
+     "published": "2026-12-23T20:41:53+00:00",
+     "author": "gmays",
+     "meta": {
+      "points": 86,
+      "comments": 38,
+      "discuss": "https://news.ycombinator.com/item?id=51028620",
+      "domain": "perplexity.ai"
+     },
+     "score": 0.5708,
+     "interest": "ML Engineering",
+     "fit": 55
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "1fdff80299f25bc1",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Datasette Edit (Datasette Advent Day 23)",
+     "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+     "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly…",
+     "published": "2026-12-23T23:55:15+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4397,
+     "interest": "ML Engineering",
+     "fit": 19
+    },
+    {
+     "id": "019d08c275dc5c13",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Fetching and streaming user-provided URLs with safehttpx",
+     "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+     "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your server to proxy…",
+     "published": "2026-12-21T04:55:00+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4238,
+     "interest": "LLMs & NLP",
+     "fit": 15
+    }
+   ]
+  }
+ ]
+}
