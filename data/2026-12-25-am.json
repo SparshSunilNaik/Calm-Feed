@@ -1,0 +1,977 @@
+{
+ "id": "2026-12-25-am",
+ "sun_t": 0.09,
+ "sun_x": 50.4,
+ "sun_y": 88.9,
+ "next_iso": "2026-12-25T19:00:00+05:30",
+ "stars": [
+  [
+   -123.2,
+   -31.8,
+   0.78,
+   0.38
+  ],
+  [
+   367.9,
+   42.3,
+   0.8,
+   0.43
+  ],
+  [
+   107.5,
+   -3.7,
+   1.18,
+   0.77
+  ],
+  [
+   667.1,
+   9.5,
+   0.54,
+   0.36
+  ],
+  [
+   259.4,
+   40.3,
+   0.56,
+   0.26
+  ],
+  [
+   667.4,
+   39.8,
+   0.55,
+   0.26
+  ],
+  [
+   19.9,
+   6.8,
+   0.97,
+   0.79
+  ],
+  [
+   260.4,
+   92.2,
+   0.95,
+   0.54
+  ],
+  [
+   440.6,
+   -42.8,
+   0.79,
+   0.67
+  ],
+  [
+   192.7,
+   32.1,
+   0.76,
+   0.44
+  ],
+  [
+   -158.7,
+   -22.1,
+   1.25,
+   0.75
+  ],
+  [
+   426.2,
+   -39.5,
+   0.86,
+   0.7
+  ],
+  [
+   749.6,
+   50.5,
+   1.12,
+   0.39
+  ],
+  [
+   35.8,
+   -13.0,
+   1.22,
+   0.27
+  ],
+  [
+   554.2,
+   53.1,
+   0.59,
+   0.68
+  ],
+  [
+   425.1,
+   37.1,
+   0.88,
+   0.27
+  ],
+  [
+   16.7,
+   21.3,
+   0.82,
+   0.64
+  ],
+  [
+   143.1,
+   -38.7,
+   1.15,
+   0.39
+  ],
+  [
+   420.0,
+   -53.1,
+   0.94,
+   0.66
+  ],
+  [
+   180.6,
+   -44.3,
+   1.16,
+   0.73
+  ],
+  [
+   587.3,
+   30.1,
+   1.01,
+   0.44
+  ],
+  [
+   509.8,
+   37.3,
+   1.29,
+   0.7
+  ],
+  [
+   282.0,
+   30.4,
+   0.68,
+   0.7
+  ],
+  [
+   -120.4,
+   104.9,
+   0.52,
+   0.43
+  ],
+  [
+   699.5,
+   103.5,
+   1.13,
+   0.66
+  ],
+  [
+   496.6,
+   -54.0,
+   1.25,
+   0.5
+  ],
+  [
+   712.9,
+   21.3,
+   1.2,
+   0.45
+  ],
+  [
+   -123.5,
+   89.1,
+   1.05,
+   0.31
+  ],
+  [
+   183.0,
+   88.5,
+   0.58,
+   0.52
+  ],
+  [
+   124.1,
+   -0.0,
+   0.58,
+   0.38
+  ],
+  [
+   415.4,
+   -36.9,
+   0.96,
+   0.69
+  ],
+  [
+   578.8,
+   -45.5,
+   0.56,
+   0.69
+  ],
+  [
+   354.6,
+   46.9,
+   0.53,
+   0.63
+  ],
+  [
+   495.3,
+   38.5,
+   1.0,
+   0.41
+  ],
+  [
+   -116.8,
+   -17.3,
+   0.63,
+   0.35
+  ],
+  [
+   411.3,
+   24.2,
+   1.23,
+   0.77
+  ],
+  [
+   276.5,
+   -48.4,
+   1.08,
+   0.63
+  ],
+  [
+   539.4,
+   78.0,
+   0.72,
+   0.47
+  ],
+  [
+   -102.5,
+   -2.4,
+   1.14,
+   0.67
+  ],
+  [
+   401.5,
+   77.8,
+   0.81,
+   0.73
+  ],
+  [
+   271.8,
+   0.6,
+   0.58,
+   0.68
+  ],
+  [
+   698.5,
+   -17.8,
+   1.07,
+   0.41
+  ],
+  [
+   206.6,
+   92.3,
+   0.73,
+   0.78
+  ],
+  [
+   316.1,
+   6.4,
+   0.56,
+   0.43
+  ],
+  [
+   738.6,
+   81.7,
+   0.97,
+   0.26
+  ],
+  [
+   313.0,
+   84.8,
+   0.57,
+   0.6
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-25T07:05:46.730978+05:30",
+ "weekday": "Friday",
+ "date": "25 December 2026",
+ "time": "07:05",
+ "next": "today at 19:00",
+ "fetched": 761,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (91)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "765dbeb254e21410",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
+   "url": "https://arxiv.org/abs/2612.39601",
+   "summary": "Moral judgments of large language models (LLMs) depend on which moral considerations are applied to a scenario, yet prompting methods leave this choice implicit and unlearned. We propose SIEVE (Schema-Informed Evidence Valuation and Exposure), which is a framework for scenario-adaptive selection of…",
+   "published": "2026-12-23T17:45:10+00:00",
+   "author": "San Kim et al.",
+   "meta": {
+    "cats": [
+     "cs.CL",
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.39601"
+   },
+   "score": 0.674,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "aef57f9796dbc4c8",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+   "url": "https://arxiv.org/abs/2612.39464",
+   "summary": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time…",
+   "published": "2026-12-23T16:32:17+00:00",
+   "author": "Sicheng Yang et al.",
+   "meta": {
+    "cats": [
+     "cs.CV"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.39464"
+   },
+   "score": 0.6709,
+   "interest": "Computer Vision",
+   "fit": 99
+  },
+  {
+   "id": "2408461f6dc18802",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "yetone/alma",
+   "url": "https://github.com/yetone/alma",
+   "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "published": "2026-12-24T12:09:19+00:00",
+   "author": "yetone",
+   "meta": {
+    "stars": 1363,
+    "lang": "Go",
+    "topics": []
+   },
+   "score": 0.6351,
+   "interest": "ML Engineering",
+   "fit": 85
+  },
+  {
+   "id": "ecad350e9376aa9c",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "Networkraclippers/AI-Image-Video-Generator",
+   "url": "https://github.com/Networkraclippers/AI-Image-Video-Generator",
+   "summary": "AI-powered image generator for creating adult-oriented digital artwork. - https://top-nsfw-ai.pages.dev/ Customize prompts, explore artistic styles, and bring creative ideas to life. — 9anime, adult-api, ai-art-generator, ai-futa-generator, ai-girfriend-call…",
+   "published": "2026-12-23T18:24:21+00:00",
+   "author": "Networkraclippers",
+   "meta": {
+    "stars": 389,
+    "lang": "",
+    "topics": [
+     "9anime",
+     "adult-api",
+     "ai-art-generator",
+     "ai-futa-generator"
+    ]
+   },
+   "score": 0.6291,
+   "interest": "Computer Vision",
+   "fit": 83
+  },
+  {
+   "id": "5173e583f2837675",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "The IBM mainframe: How it runs and why it survives (2023)",
+   "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+   "summary": "",
+   "published": "2026-12-24T03:58:11+00:00",
+   "author": "abixb",
+   "meta": {
+    "points": 120,
+    "comments": 49,
+    "discuss": "https://news.ycombinator.com/item?id=51032936",
+    "domain": "arstechnica.com"
+   },
+   "score": 0.6236,
+   "interest": "ML Engineering",
+   "fit": 81
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "8584bc45b99e6e66",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+     "url": "https://arxiv.org/abs/2612.39690",
+     "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an…",
+     "published": "2026-12-23T18:30:34+00:00",
+     "author": "Leszek Sliwko",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.39690"
+     },
+     "score": 0.6709,
+     "interest": "LLMs & NLP",
+     "fit": 99
+    },
+    {
+     "id": "65f462334bc64400",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "From Static Compression to Query-Adaptive Representation for Efficient Visual Document Retrieval",
+     "url": "https://arxiv.org/abs/2612.39255",
+     "summary": "Visual document retrieval aims to efficiently identify fine-grained query-relevant evidence from long and visually rich documents. Multi-vector retrieval models are effective at localizing such evidence through fine-grained late interaction, but storing and matching hundreds of vectors per page…",
+     "published": "2026-12-23T14:53:04+00:00",
+     "author": "Ao Zhou et al.",
+     "meta": {
+      "cats": [
+       "cs.IR",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.39255"
+     },
+     "score": 0.6684,
+     "interest": "LLMs & NLP",
+     "fit": 98
+    },
+    {
+     "id": "f15e7c5b38517695",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching",
+     "url": "https://arxiv.org/abs/2612.39026",
+     "summary": "Diffusion transformers enable detailed 3D and video generation, but long token sequences make dense attention a major inference bottleneck. Training-free sparse attention reduces computation by retaining selected interactions, yet existing methods face a tradeoff between selection cost and…",
+     "published": "2026-12-23T12:49:24+00:00",
+     "author": "Hanxiao Sun et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.GR"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.39026"
+     },
+     "score": 0.6669,
+     "interest": "Computer Vision",
+     "fit": 97
+    },
+    {
+     "id": "6ec6f25aa66787b6",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
+     "url": "https://arxiv.org/abs/2612.39410",
+     "summary": "Retrieval-Augmented Generation (RAG) faces a trade-off between preserving multi-document context and controlling inference cost. Short-passage retrieval (100-300 tokens) fragments multi-hop evidence, while LongRAG (~4,000-token chunks) improves recall at the cost of long prompts, high pre-fill…",
+     "published": "2026-12-23T16:04:14+00:00",
+     "author": "Pranav Vinodh",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.39410"
+     },
+     "score": 0.6655,
+     "interest": "LLMs & NLP",
+     "fit": 97
+    },
+    {
+     "id": "ca495ae42b1c5354",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+     "url": "https://arxiv.org/abs/2612.39702",
+     "summary": "How capable are language models at research? We measure how much of existing human research a model can reconstruct on its own, from a single step up to a whole paper. We introduce ResearchTree, which turns a research paper into a tree of self-contained problems, from its main result down to atomic…",
+     "published": "2026-12-23T18:35:56+00:00",
+     "author": "Zechen Zhang et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.39702"
+     },
+     "score": 0.6623,
+     "interest": "LLMs & NLP",
+     "fit": 96
+    },
+    {
+     "id": "e93e695afe4f07a6",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models",
+     "url": "https://arxiv.org/abs/2612.39449",
+     "summary": "Compressing a vision-language model's visual key-value (KV) cache before subsequent questions arrive can discard fine-grained details needed in later turns. BatonKV allocates visual KV along the grouped-query attention (GQA) head dimension: a static binary mask retains every visual position on…",
+     "published": "2026-12-23T16:23:43+00:00",
+     "author": "Xiyao Wang et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.39449"
+     },
+     "score": 0.6614,
+     "interest": "LLMs & NLP",
+     "fit": 95
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "e556b4493da8032d",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+     "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+     "summary": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP orchestration and FDE solutions. 多智能体协作、智能体群聊、AI 插件开发与商业化、企业级…",
+     "published": "2026-12-22T09:24:35+00:00",
+     "author": "xingrui7878-crypto",
+     "meta": {
+      "stars": 849,
+      "lang": "TypeScript",
+      "topics": [
+       "agent-framework",
+       "agent-harness",
+       "agent-orchestration",
+       "agent-skills"
+      ]
+     },
+     "score": 0.6072,
+     "interest": "ML Engineering",
+     "fit": 75
+    },
+    {
+     "id": "65c1eb48734a6bc3",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "nyosegawa/muse-talk",
+     "url": "https://github.com/nyosegawa/muse-talk",
+     "summary": "Muse に頼むだけで、自分のキャラクターと声で話せるスペースができます / Ask Muse, and get a space to talk with a character of your own (English, 日本語, 简体中文, 한국어, Español) — agent-skills, ai-agent, ai-companion, character, japanese, muse",
+     "published": "2026-12-22T10:28:22+00:00",
+     "author": "nyosegawa",
+     "meta": {
+      "stars": 315,
+      "lang": "TypeScript",
+      "topics": [
+       "agent-skills",
+       "ai-agent",
+       "ai-companion",
+       "character"
+      ]
+     },
+     "score": 0.6062,
+     "interest": "LLMs & NLP",
+     "fit": 75
+    },
+    {
+     "id": "65ab9c13f1e7d87b",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "adaptyteam/paywall-expert",
+     "url": "https://github.com/adaptyteam/paywall-expert",
+     "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it. — claude-code, claude-skills, paywall, pricing, subscriptions",
+     "published": "2026-12-24T01:17:11+00:00",
+     "author": "adaptyteam",
+     "meta": {
+      "stars": 1090,
+      "lang": "Python",
+      "topics": [
+       "claude-code",
+       "claude-skills",
+       "paywall",
+       "pricing"
+      ]
+     },
+     "score": 0.597,
+     "interest": "LLMs & NLP",
+     "fit": 71
+    },
+    {
+     "id": "e60147c805a11835",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "xllmApp/ai-model-access-guide",
+     "url": "https://github.com/xllmApp/ai-model-access-guide",
+     "summary": "AI 模型限制与破甲/破限失败排障：提示词无效、模型拒答、上下文截断、artex 受限、API 429。 / AI limits & failed jailbreak guide: refusals, prompts, truncation, artex, API 429.",
+     "published": "2026-12-22T17:52:50+00:00",
+     "author": "xllmApp",
+     "meta": {
+      "stars": 341,
+      "lang": "",
+      "topics": []
+     },
+     "score": 0.5878,
+     "interest": "ML Engineering",
+     "fit": 68
+    },
+    {
+     "id": "79265204ff996038",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "farmerjiang/Cyber-Museum-Zihan-Meng",
+     "url": "https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng",
+     "summary": "赛博博物馆展品——孟子涵",
+     "published": "2026-12-24T12:10:24+00:00",
+     "author": "farmerjiang",
+     "meta": {
+      "stars": 346,
+      "lang": "",
+      "topics": []
+     },
+     "score": 0.5829,
+     "interest": "Computer Vision",
+     "fit": 66
+    },
+    {
+     "id": "9c3ea3ee093eb664",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "graphviceroymodify/Lossless-Scaling-Desktop",
+     "url": "https://github.com/graphviceroymodify/Lossless-Scaling-Desktop",
+     "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — lossless-scal-download, lossless-scaling-3-dlss4-unl-2026…",
+     "published": "2026-12-24T18:50:15+00:00",
+     "author": "graphviceroymodify",
+     "meta": {
+      "stars": 497,
+      "lang": "",
+      "topics": [
+       "lossless-scal-download",
+       "lossless-scaling-3-dlss4-unl-2026",
+       "lossless-scaling-git-version",
+       "lossless-scaling-patched"
+      ]
+     },
+     "score": 0.5716,
+     "interest": "Computer Vision",
+     "fit": 62
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "788bf2a8057ad70c",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Why tech made us feel insane this year",
+     "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+     "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+     "published": "2026-12-24T16:01:28+00:00",
+     "author": "Amanda Silberling",
+     "meta": {},
+     "score": 0.5971,
+     "interest": "Big Tech",
+     "fit": 71
+    },
+    {
+     "id": "e9adb5762f1263f0",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+     "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+     "published": "2026-12-24T22:32:42+00:00",
+     "author": "Amanda Silberling",
+     "meta": {},
+     "score": 0.5926,
+     "interest": "Big Tech",
+     "fit": 70
+    },
+    {
+     "id": "3db15bfa91328134",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+     "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows…",
+     "published": "2026-12-24T18:00:00+00:00",
+     "author": "Dominic Preston",
+     "meta": {},
+     "score": 0.5486,
+     "interest": "Big Tech",
+     "fit": 53
+    },
+    {
+     "id": "65036cb55d36ddae",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Popular to-do app Things now works with ChatGPT and Claude",
+     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+     "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+     "published": "2026-12-24T15:00:00+00:00",
+     "author": "Sarah Perez",
+     "meta": {},
+     "score": 0.5478,
+     "interest": "LLMs & NLP",
+     "fit": 53
+    },
+    {
+     "id": "54ed1d3f77b1a49d",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+     "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+     "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+     "published": "2026-12-24T16:38:02+00:00",
+     "author": "Ram Iyer",
+     "meta": {},
+     "score": 0.5268,
+     "interest": "ML Engineering",
+     "fit": 45
+    },
+    {
+     "id": "3e674bcb1c57892c",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+     "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+     "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra…",
+     "published": "2026-12-24T11:27:03+00:00",
+     "author": "Dominic Preston",
+     "meta": {},
+     "score": 0.5179,
+     "interest": "Big Tech",
+     "fit": 42
+    },
+    {
+     "id": "22fab110da4d8d91",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+     "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+     "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s…",
+     "published": "2026-12-24T15:30:00+00:00",
+     "author": "Sheena Vasani",
+     "meta": {},
+     "score": 0.5126,
+     "interest": "Big Tech",
+     "fit": 40
+    },
+    {
+     "id": "5018d0c81aba6e7c",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+     "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+     "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds…",
+     "published": "2026-12-24T13:00:00+00:00",
+     "author": "Sheena Vasani",
+     "meta": {},
+     "score": 0.4467,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "2c66889da49791e3",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "An Ode to Header Files",
+     "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+     "summary": "",
+     "published": "2026-12-24T18:33:57+00:00",
+     "author": "faresahmed",
+     "meta": {
+      "points": 108,
+      "comments": 72,
+      "discuss": "https://news.ycombinator.com/item?id=51041097",
+      "domain": "blog.reverberate.org"
+     },
+     "score": 0.6139,
+     "interest": "LLMs & NLP",
+     "fit": 78
+    },
+    {
+     "id": "805ca32058f15b9e",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The App Store and the end of software scarcity",
+     "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+     "summary": "",
+     "published": "2026-12-24T17:56:56+00:00",
+     "author": "ingve",
+     "meta": {
+      "points": 80,
+      "comments": 63,
+      "discuss": "https://news.ycombinator.com/item?id=51040683",
+      "domain": "manton.org"
+     },
+     "score": 0.5723,
+     "interest": "Big Tech",
+     "fit": 62
+    },
+    {
+     "id": "ab5b0007e29b7397",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+     "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+     "summary": "",
+     "published": "2026-12-24T15:42:51+00:00",
+     "author": "trollied",
+     "meta": {
+      "points": 407,
+      "comments": 196,
+      "discuss": "https://news.ycombinator.com/item?id=51039008",
+      "domain": "jeffgeerling.com"
+     },
+     "score": 0.5707,
+     "interest": "ML Engineering",
+     "fit": 61
+    },
+    {
+     "id": "9864b7bb0c22c8dc",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+     "url": "https://github.com/erfanzar/inferrex",
+     "summary": "",
+     "published": "2026-12-23T13:43:24+00:00",
+     "author": "erfanzar",
+     "meta": {
+      "points": 333,
+      "comments": 108,
+      "discuss": "https://news.ycombinator.com/item?id=51022963",
+      "domain": "github.com"
+     },
+     "score": 0.5613,
+     "interest": "ML Engineering",
+     "fit": 58
+    },
+    {
+     "id": "d7b2a8416ffc54f3",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Beating optimized CUDA with ordinary Rust",
+     "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+     "summary": "",
+     "published": "2026-12-23T16:29:20+00:00",
+     "author": "solaarphunk",
+     "meta": {
+      "points": 416,
+      "comments": 152,
+      "discuss": "https://news.ycombinator.com/item?id=51025260",
+      "domain": "vectorware.com"
+     },
+     "score": 0.5613,
+     "interest": "ML Engineering",
+     "fit": 58
+    },
+    {
+     "id": "147ded1e3e6f77b6",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Show HN: Say Sans – see how English sounds",
+     "url": "https://adam.am/saysans/",
+     "summary": "",
+     "published": "2026-12-23T20:34:29+00:00",
+     "author": "adammiribyan",
+     "meta": {
+      "points": 158,
+      "comments": 88,
+      "discuss": "https://news.ycombinator.com/item?id=51028540",
+      "domain": "adam.am"
+     },
+     "score": 0.5567,
+     "interest": "LLMs & NLP",
+     "fit": 56
+    },
+    {
+     "id": "4d1113ab7d8e0131",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Open-source AI backers are organizing for a Washington fight",
+     "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+     "summary": "",
+     "published": "2026-12-23T19:17:45+00:00",
+     "author": "jorispeeters",
+     "meta": {
+      "points": 971,
+      "comments": 359,
+      "discuss": "https://news.ycombinator.com/item?id=51027595",
+      "domain": "semafor.com"
+     },
+     "score": 0.556,
+     "interest": "Big Tech",
+     "fit": 56
+    }
+   ]
+  },
+  {
+   "key": "videos",
+   "label": "Videos",
+   "items": [
+    {
+     "id": "ac6c1e8c94dc2b5b",
+     "source": "Two Minute Papers",
+     "section": "videos",
+     "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+     "url": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+     "summary": "",
+     "published": "2026-12-24T19:59:42+00:00",
+     "author": "Two Minute Papers",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/0m_ksWy_J9c/mqdefault.jpg"
+     },
+     "score": 0.6213,
+     "interest": "ML Engineering",
+     "fit": 80
+    },
+    {
+     "id": "6f94922ded64a8e9",
+     "source": "Two Minute Papers",
+     "section": "videos",
+     "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+     "url": "https://www.youtube.com/shorts/sv32lXG0BRQ",
+     "summary": "",
+     "published": "2026-12-24T16:44:59+00:00",
+     "author": "Two Minute Papers",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/sv32lXG0BRQ/mqdefault.jpg"
+     },
+     "score": 0.5571,
+     "interest": "ML Engineering",
+     "fit": 56
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "d73866f2b351f121",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+     "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+     "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration…",
+     "published": "2026-12-24T22:58:15+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4722,
+     "interest": "Big Tech",
+     "fit": 25
+    }
+   ]
+  }
+ ]
+}
