@@ -1,0 +1,873 @@
+{
+ "id": "2026-12-25-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-26T07:00:00+05:30",
+ "stars": [
+  [
+   568.7,
+   -22.0,
+   0.88,
+   0.54
+  ],
+  [
+   395.9,
+   54.9,
+   1.06,
+   0.27
+  ],
+  [
+   -106.4,
+   77.2,
+   0.84,
+   0.5
+  ],
+  [
+   335.3,
+   -54.4,
+   0.64,
+   0.36
+  ],
+  [
+   505.1,
+   4.3,
+   1.04,
+   0.74
+  ],
+  [
+   749.6,
+   38.7,
+   0.84,
+   0.74
+  ],
+  [
+   773.5,
+   103.3,
+   0.94,
+   0.3
+  ],
+  [
+   682.4,
+   78.4,
+   1.11,
+   0.75
+  ],
+  [
+   -42.1,
+   -48.4,
+   0.9,
+   0.41
+  ],
+  [
+   369.6,
+   18.1,
+   1.17,
+   0.77
+  ],
+  [
+   418.4,
+   -33.9,
+   0.78,
+   0.34
+  ],
+  [
+   383.1,
+   88.4,
+   0.9,
+   0.78
+  ],
+  [
+   -59.8,
+   107.1,
+   0.93,
+   0.4
+  ],
+  [
+   675.0,
+   -52.0,
+   0.92,
+   0.58
+  ],
+  [
+   104.3,
+   56.1,
+   0.6,
+   0.44
+  ],
+  [
+   468.1,
+   96.1,
+   0.67,
+   0.49
+  ],
+  [
+   280.4,
+   63.6,
+   0.72,
+   0.63
+  ],
+  [
+   691.9,
+   25.8,
+   0.72,
+   0.4
+  ],
+  [
+   -78.8,
+   -41.2,
+   1.17,
+   0.66
+  ],
+  [
+   609.7,
+   6.3,
+   0.65,
+   0.46
+  ],
+  [
+   68.3,
+   80.5,
+   0.85,
+   0.25
+  ],
+  [
+   -175.2,
+   27.6,
+   0.98,
+   0.63
+  ],
+  [
+   75.4,
+   -33.5,
+   0.9,
+   0.7
+  ],
+  [
+   384.9,
+   21.6,
+   1.0,
+   0.38
+  ],
+  [
+   -105.7,
+   93.4,
+   0.58,
+   0.73
+  ],
+  [
+   514.7,
+   4.2,
+   1.29,
+   0.72
+  ],
+  [
+   -145.7,
+   -22.5,
+   1.06,
+   0.41
+  ],
+  [
+   123.1,
+   -51.0,
+   1.29,
+   0.52
+  ],
+  [
+   -134.2,
+   77.3,
+   0.89,
+   0.43
+  ],
+  [
+   311.2,
+   -44.1,
+   1.29,
+   0.51
+  ],
+  [
+   548.4,
+   -14.9,
+   0.93,
+   0.65
+  ],
+  [
+   157.3,
+   22.7,
+   0.5,
+   0.56
+  ],
+  [
+   486.6,
+   81.0,
+   0.5,
+   0.63
+  ],
+  [
+   289.7,
+   -21.1,
+   1.22,
+   0.36
+  ],
+  [
+   101.6,
+   105.1,
+   0.84,
+   0.34
+  ],
+  [
+   704.3,
+   54.0,
+   1.14,
+   0.8
+  ],
+  [
+   236.6,
+   49.9,
+   0.77,
+   0.69
+  ],
+  [
+   86.3,
+   -19.1,
+   1.14,
+   0.6
+  ],
+  [
+   589.4,
+   -34.2,
+   0.84,
+   0.32
+  ],
+  [
+   731.3,
+   27.2,
+   0.69,
+   0.59
+  ],
+  [
+   413.0,
+   41.1,
+   1.08,
+   0.48
+  ],
+  [
+   -189.0,
+   23.7,
+   1.06,
+   0.78
+  ],
+  [
+   82.7,
+   1.0,
+   0.5,
+   0.43
+  ],
+  [
+   560.4,
+   -27.6,
+   0.99,
+   0.26
+  ],
+  [
+   700.0,
+   31.1,
+   1.26,
+   0.29
+  ],
+  [
+   788.9,
+   -32.6,
+   1.23,
+   0.55
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-25T19:04:33.141848+05:30",
+ "weekday": "Friday",
+ "date": "25 December 2026",
+ "time": "19:04",
+ "next": "tomorrow at 07:00",
+ "fetched": 750,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (80)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "e861c0ddb276c86d",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+   "url": "https://arxiv.org/abs/2612.41332",
+   "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through…",
+   "published": "2026-12-24T17:55:10+00:00",
+   "author": "Yuchi Wang et al.",
+   "meta": {
+    "cats": [
+     "cs.CL",
+     "cs.AI",
+     "cs.CV"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.41332"
+   },
+   "score": 0.7454,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "df396caec4c2ad38",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Exploring Argumentative Knowledge in LLMs through Large-Scale Materialization",
+   "url": "https://arxiv.org/abs/2612.41160",
+   "summary": "Large language models (LLMs) owe much of their success to internalized knowledge whose nature and scope remain poorly understood. This holds in particular for substantive argumentative knowledge - knowledge of arguments and counterarguments on controversial topics. Understanding the extent and…",
+   "published": "2026-12-24T15:51:57+00:00",
+   "author": "Martin Diller et al.",
+   "meta": {
+    "cats": [
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.41160"
+   },
+   "score": 0.744,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "97a7e9c488677d1f",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "Symbolia-Assurance/hybrid-cls-v2",
+   "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+   "summary": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+   "published": "2026-12-25T01:54:16+00:00",
+   "author": "Symbolia-Assurance",
+   "meta": {
+    "stars": 501,
+    "lang": "Python",
+    "topics": []
+   },
+   "score": 0.6063,
+   "interest": "LLMs & NLP",
+   "fit": 62
+  },
+  {
+   "id": "45fd0df9ea22f7b1",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Ombrine – a web browser written from scratch in Go",
+   "url": "https://github.com/ombrine/ombrine",
+   "summary": "",
+   "published": "2026-12-24T22:37:23+00:00",
+   "author": "cde",
+   "meta": {
+    "points": 84,
+    "comments": 67,
+    "discuss": "https://news.ycombinator.com/item?id=51043687",
+    "domain": "github.com"
+   },
+   "score": 0.5822,
+   "interest": "LLMs & NLP",
+   "fit": 55
+  },
+  {
+   "id": "6039f96706e0cd29",
+   "source": "The Verge",
+   "section": "news",
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at…",
+   "published": "2026-12-25T12:00:00+00:00",
+   "author": "Elizabeth Lopatto",
+   "meta": {},
+   "score": 0.5674,
+   "interest": "Big Tech",
+   "fit": 51
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "63da7302b3509528",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Plan Where You Can Predict: Continuous Visual Semantics for Video Generation",
+     "url": "https://arxiv.org/abs/2612.41068",
+     "summary": "Text-to-video diffusion models rely on prompts that often leave scene layout and motion underspecified. We propose Prax, a framework where a multimodal large language model (MLLM) autoregressively predicts continuous visual tokens as direct conditioning for a video diffusion transformer. This…",
+     "published": "2026-12-24T14:43:31+00:00",
+     "author": "Ye Tian et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41068"
+     },
+     "score": 0.7263,
+     "interest": "Computer Vision",
+     "fit": 95
+    },
+    {
+     "id": "670dff4b46f8cbea",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Evolving Agent Expertise from Conversational Feedback",
+     "url": "https://arxiv.org/abs/2612.41207",
+     "summary": "Deployed Large Language Model (LLM) agents accumulate extensive interaction logs in which user feedback implicitly signals where and how the model should improve. Learning from such feedback is difficult because the signal is both weak and mixed. It is weak because it arrives as free-form text with…",
+     "published": "2026-12-24T16:24:24+00:00",
+     "author": "Changyue Wang et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41207"
+     },
+     "score": 0.726,
+     "interest": "LLMs & NLP",
+     "fit": 95
+    },
+    {
+     "id": "06ddbae15fa5828f",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+     "url": "https://arxiv.org/abs/2612.41432",
+     "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped…",
+     "published": "2026-12-24T18:56:31+00:00",
+     "author": "Abdelrahman Elsayed et al.",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.AI",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41432"
+     },
+     "score": 0.712,
+     "interest": "LLMs & NLP",
+     "fit": 91
+    },
+    {
+     "id": "4e647687a6d6366c",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+     "url": "https://arxiv.org/abs/2612.41435",
+     "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of…",
+     "published": "2026-12-24T18:57:07+00:00",
+     "author": "Guanlin Mo et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41435"
+     },
+     "score": 0.7113,
+     "interest": "LLMs & NLP",
+     "fit": 91
+    },
+    {
+     "id": "0433c81d7b4308d1",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+     "url": "https://arxiv.org/abs/2612.41406",
+     "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory…",
+     "published": "2026-12-24T18:43:14+00:00",
+     "author": "Mehmet Iscan",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41406"
+     },
+     "score": 0.7044,
+     "interest": "LLMs & NLP",
+     "fit": 89
+    },
+    {
+     "id": "c6b8ae0575984267",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+     "url": "https://arxiv.org/abs/2612.41457",
+     "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models…",
+     "published": "2026-12-24T18:59:57+00:00",
+     "author": "Shengqiong Wu et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41457"
+     },
+     "score": 0.6998,
+     "interest": "Computer Vision",
+     "fit": 88
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "66bfd17aa7860939",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "OnlyTerp/TerpPilot",
+     "url": "https://github.com/OnlyTerp/TerpPilot",
+     "summary": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you. — ai-agent, chatgpt, claude, computer-use, desktop-automation, llama-cpp",
+     "published": "2026-12-22T22:08:04+00:00",
+     "author": "OnlyTerp",
+     "meta": {
+      "stars": 358,
+      "lang": "Python",
+      "topics": [
+       "ai-agent",
+       "chatgpt",
+       "claude",
+       "computer-use"
+      ]
+     },
+     "score": 0.5627,
+     "interest": "LLMs & NLP",
+     "fit": 50
+    },
+    {
+     "id": "c8184df36dfdd66e",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Meenic/firing-order",
+     "url": "https://github.com/Meenic/firing-order",
+     "summary": "Engines you can drive from your terminal. Every sound is simulated live in C++ — audio, cars, cpp, engine-simulator, engine-sound, physics-simulation",
+     "published": "2026-12-23T17:31:53+00:00",
+     "author": "Meenic",
+     "meta": {
+      "stars": 380,
+      "lang": "C++",
+      "topics": [
+       "audio",
+       "cars",
+       "cpp",
+       "engine-simulator"
+      ]
+     },
+     "score": 0.5451,
+     "interest": "LLMs & NLP",
+     "fit": 45
+    },
+    {
+     "id": "76a8e01cd77392c5",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "cihataykas/talktofit-3d-exercises",
+     "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+     "summary": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+     "published": "2026-12-23T12:08:43+00:00",
+     "author": "cihataykas",
+     "meta": {
+      "stars": 383,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5413,
+     "interest": "LLMs & NLP",
+     "fit": 44
+    },
+    {
+     "id": "761954306c283281",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "storytold/boxcraft",
+     "url": "https://github.com/storytold/boxcraft",
+     "summary": "A Rust virtual machine manager with a Craft interface, guided OS setup and native virtualization.",
+     "published": "2026-12-19T03:41:04+00:00",
+     "author": "storytold",
+     "meta": {
+      "stars": 472,
+      "lang": "Rust",
+      "topics": []
+     },
+     "score": 0.5358,
+     "interest": "ML Engineering",
+     "fit": 43
+    },
+    {
+     "id": "6f5cb720472784a1",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "fursonek/smooth",
+     "url": "https://github.com/fursonek/smooth",
+     "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+     "published": "2026-12-24T22:29:12+00:00",
+     "author": "fursonek",
+     "meta": {
+      "stars": 643,
+      "lang": "Rust",
+      "topics": []
+     },
+     "score": 0.5331,
+     "interest": "LLMs & NLP",
+     "fit": 42
+    },
+    {
+     "id": "885f51c57be00d5e",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "ycwdjb599-hub/ThreadFit",
+     "url": "https://github.com/ycwdjb599-hub/ThreadFit",
+     "summary": "Interactive cloth simulation in C++ and WebAssembly. Try freehand cutting, multilayer clothing, wind and inertia in your browser.",
+     "published": "2026-12-20T05:30:44+00:00",
+     "author": "ycwdjb599-hub",
+     "meta": {
+      "stars": 364,
+      "lang": "C++",
+      "topics": []
+     },
+     "score": 0.5294,
+     "interest": "LLMs & NLP",
+     "fit": 41
+    },
+    {
+     "id": "e062691a8327c20f",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "thom-heinrich/piratecontextprotocol",
+     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+     "summary": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI…",
+     "published": "2026-12-20T12:23:43+00:00",
+     "author": "thom-heinrich",
+     "meta": {
+      "stars": 835,
+      "lang": "Python",
+      "topics": [
+       "agent-to-agent",
+       "ai-agents",
+       "capability-urls",
+       "hypermedia"
+      ]
+     },
+     "score": 0.5212,
+     "interest": "LLMs & NLP",
+     "fit": 39
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "e4b9e49c9edee274",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Volkswagen is the canary in China’s automotive coal mine",
+     "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+     "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a…",
+     "published": "2026-12-25T12:00:00+00:00",
+     "author": "Tim Stevens",
+     "meta": {},
+     "score": 0.5462,
+     "interest": "Big Tech",
+     "fit": 46
+    },
+    {
+     "id": "e8fce4d3c8ab12c7",
+     "source": "The Verge",
+     "section": "news",
+     "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+     "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+     "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a…",
+     "published": "2026-12-25T13:00:00+00:00",
+     "author": "Allison Johnson",
+     "meta": {},
+     "score": 0.5037,
+     "interest": "Big Tech",
+     "fit": 34
+    },
+    {
+     "id": "53b86c9a2b2a34a7",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+     "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+     "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+     "published": "2026-12-24T15:40:17+00:00",
+     "author": "Aisha Malik",
+     "meta": {},
+     "score": 0.4348,
+     "interest": "LLMs & NLP",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "7b447d9f30219ff5",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+     "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+     "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...",
+     "published": "2026-12-24T11:23:22+00:00",
+     "author": "jacquesm",
+     "meta": {
+      "points": 906,
+      "comments": 1105,
+      "discuss": "https://news.ycombinator.com/item?id=51036098",
+      "domain": "reuters.com"
+     },
+     "score": 0.5473,
+     "interest": "Big Tech",
+     "fit": 46
+    },
+    {
+     "id": "bdf1d24918d36f60",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ono-Sendai Model 7",
+     "url": "https://runbeyondreality.com/",
+     "summary": "",
+     "published": "2026-12-23T23:06:06+00:00",
+     "author": "adrianhon",
+     "meta": {
+      "points": 83,
+      "comments": 41,
+      "discuss": "https://news.ycombinator.com/item?id=51030392",
+      "domain": "runbeyondreality.com"
+     },
+     "score": 0.547,
+     "interest": "Computer Vision",
+     "fit": 46
+    },
+    {
+     "id": "883d8217b3f1e51e",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Is technological stagnation behind construction's poor productivity?",
+     "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+     "summary": "",
+     "published": "2026-12-23T14:52:28+00:00",
+     "author": "crescit_eundo",
+     "meta": {
+      "points": 119,
+      "comments": 174,
+      "discuss": "https://news.ycombinator.com/item?id=51023871",
+      "domain": "construction-physics.com"
+     },
+     "score": 0.5442,
+     "interest": "Big Tech",
+     "fit": 45
+    },
+    {
+     "id": "c3d73c5a056f2369",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+     "url": "https://devin.ai/blog/neon-vs-opus",
+     "summary": "",
+     "published": "2026-12-23T23:51:07+00:00",
+     "author": "gmays",
+     "meta": {
+      "points": 549,
+      "comments": 200,
+      "discuss": "https://news.ycombinator.com/item?id=51030851",
+      "domain": "devin.ai"
+     },
+     "score": 0.5408,
+     "interest": "LLMs & NLP",
+     "fit": 44
+    },
+    {
+     "id": "0f1a6cbccbed12d7",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "What's New in Ruby 4.1",
+     "url": "https://nithinbekal.com/posts/ruby-4-1/",
+     "summary": "",
+     "published": "2026-12-25T02:58:54+00:00",
+     "author": "nithinbekal",
+     "meta": {
+      "points": 212,
+      "comments": 79,
+      "discuss": "https://news.ycombinator.com/item?id=51045612",
+      "domain": "nithinbekal.com"
+     },
+     "score": 0.5403,
+     "interest": "LLMs & NLP",
+     "fit": 44
+    },
+    {
+     "id": "bf7cc670a9f19642",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Roc is sans-io",
+     "url": "https://arjunbajaj.com/roc-is-sans-io/",
+     "summary": "",
+     "published": "2026-12-24T20:40:16+00:00",
+     "author": "arjunbajaj",
+     "meta": {
+      "points": 155,
+      "comments": 37,
+      "discuss": "https://news.ycombinator.com/item?id=51042528",
+      "domain": "arjunbajaj.com"
+     },
+     "score": 0.5395,
+     "interest": "ML Engineering",
+     "fit": 44
+    },
+    {
+     "id": "b75f5242de414ac6",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+     "url": "https://news.ycombinator.com/item?id=51039208",
+     "summary": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a…",
+     "published": "2026-12-24T15:58:39+00:00",
+     "author": "tabs_and_coffee",
+     "meta": {
+      "points": 133,
+      "comments": 127,
+      "discuss": "https://news.ycombinator.com/item?id=51039208",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5372,
+     "interest": "ML Engineering",
+     "fit": 43
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "af749505355a0c78",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+     "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+     "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is…",
+     "published": "2026-12-25T11:31:54+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5368,
+     "interest": "ML Engineering",
+     "fit": 43
+    }
+   ]
+  }
+ ]
+}
