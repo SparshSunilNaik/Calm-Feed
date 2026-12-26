@@ -1,0 +1,857 @@
+{
+ "id": "2026-12-26-am",
+ "sun_t": 0.154,
+ "sun_x": 69.9,
+ "sun_y": 69.6,
+ "next_iso": "2026-12-26T19:00:00+05:30",
+ "stars": [
+  [
+   495.2,
+   72.8,
+   1.04,
+   0.56
+  ],
+  [
+   493.4,
+   13.8,
+   1.18,
+   0.44
+  ],
+  [
+   787.4,
+   -50.0,
+   0.69,
+   0.39
+  ],
+  [
+   -189.5,
+   -22.8,
+   1.03,
+   0.64
+  ],
+  [
+   -185.1,
+   55.2,
+   1.09,
+   0.49
+  ],
+  [
+   426.6,
+   -45.6,
+   0.7,
+   0.42
+  ],
+  [
+   767.3,
+   44.0,
+   0.59,
+   0.49
+  ],
+  [
+   226.6,
+   10.0,
+   0.9,
+   0.73
+  ],
+  [
+   415.5,
+   -18.8,
+   0.83,
+   0.45
+  ],
+  [
+   695.5,
+   63.4,
+   0.85,
+   0.62
+  ],
+  [
+   279.7,
+   16.1,
+   1.22,
+   0.46
+  ],
+  [
+   177.0,
+   26.2,
+   1.26,
+   0.49
+  ],
+  [
+   576.6,
+   5.4,
+   0.56,
+   0.34
+  ],
+  [
+   779.6,
+   106.6,
+   0.92,
+   0.75
+  ],
+  [
+   655.2,
+   -49.5,
+   0.62,
+   0.72
+  ],
+  [
+   -151.1,
+   -20.4,
+   1.05,
+   0.59
+  ],
+  [
+   289.2,
+   16.3,
+   0.78,
+   0.29
+  ],
+  [
+   -174.3,
+   -46.1,
+   0.99,
+   0.64
+  ],
+  [
+   765.2,
+   -28.7,
+   0.52,
+   0.69
+  ],
+  [
+   -8.8,
+   -35.2,
+   1.16,
+   0.53
+  ],
+  [
+   609.1,
+   -23.7,
+   1.15,
+   0.53
+  ],
+  [
+   492.1,
+   24.8,
+   1.23,
+   0.37
+  ],
+  [
+   105.0,
+   -51.9,
+   1.23,
+   0.36
+  ],
+  [
+   142.6,
+   84.9,
+   1.12,
+   0.66
+  ],
+  [
+   -96.9,
+   42.8,
+   1.29,
+   0.38
+  ],
+  [
+   655.5,
+   21.2,
+   1.29,
+   0.63
+  ],
+  [
+   -58.0,
+   -18.4,
+   1.08,
+   0.44
+  ],
+  [
+   -116.2,
+   42.2,
+   1.17,
+   0.29
+  ],
+  [
+   786.4,
+   38.7,
+   0.88,
+   0.61
+  ],
+  [
+   746.2,
+   31.1,
+   0.93,
+   0.76
+  ],
+  [
+   527.2,
+   -14.0,
+   0.75,
+   0.42
+  ],
+  [
+   668.2,
+   72.3,
+   1.24,
+   0.3
+  ],
+  [
+   299.0,
+   63.4,
+   0.62,
+   0.43
+  ],
+  [
+   -73.6,
+   96.9,
+   1.2,
+   0.37
+  ],
+  [
+   175.7,
+   -25.7,
+   0.8,
+   0.78
+  ],
+  [
+   -27.6,
+   7.4,
+   1.06,
+   0.55
+  ],
+  [
+   456.9,
+   31.3,
+   0.5,
+   0.38
+  ],
+  [
+   -177.8,
+   52.9,
+   1.29,
+   0.61
+  ],
+  [
+   96.2,
+   -41.9,
+   1.09,
+   0.77
+  ],
+  [
+   649.3,
+   -34.7,
+   0.69,
+   0.67
+  ],
+  [
+   287.3,
+   46.9,
+   1.14,
+   0.66
+  ],
+  [
+   -114.9,
+   35.2,
+   0.89,
+   0.58
+  ],
+  [
+   -170.7,
+   42.9,
+   0.97,
+   0.31
+  ],
+  [
+   408.3,
+   -2.9,
+   1.05,
+   0.57
+  ],
+  [
+   652.8,
+   75.5,
+   0.9,
+   0.8
+  ],
+  [
+   666.1,
+   83.4,
+   1.01,
+   0.48
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-26T07:51:56.998181+05:30",
+ "weekday": "Saturday",
+ "date": "26 December 2026",
+ "time": "07:51",
+ "next": "today at 19:00",
+ "fetched": 742,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (72)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "5cdf527593d18f73",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Higher-Order Confidence Intervals for Large Language Model Evaluation",
+   "url": "https://arxiv.org/abs/2612.40927",
+   "summary": "Large language models (LLMs) are routinely evaluated on fixed benchmarks to understand their capabilities. Since LLM outputs are stochastic, standard errors across repeated runs of the full benchmark are often reported to quantify this variation, but they are costly and their coverage error is not…",
+   "published": "2026-12-24T12:49:23+00:00",
+   "author": "Hongfu Gao et al.",
+   "meta": {
+    "cats": [
+     "cs.LG"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.40927"
+   },
+   "score": 0.6856,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "ac0b55db9e9d792c",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training",
+   "url": "https://arxiv.org/abs/2612.40958",
+   "summary": "Large language models (LLMs) must continually acquire new capabilities during post-training without eroding prior ones. However, current continual learning benchmarks often rely on limited training data and narrow task formulations, leaving the post-training dynamics of complex capabilities poorly…",
+   "published": "2026-12-24T13:17:20+00:00",
+   "author": "Peng Mi et al.",
+   "meta": {
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.40958"
+   },
+   "score": 0.684,
+   "interest": "LLMs & NLP",
+   "fit": 99
+  },
+  {
+   "id": "e3529078d4cc113d",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Inference Cooperative",
+   "url": "https://docs.inference.coop/",
+   "summary": "",
+   "published": "2026-12-25T15:49:54+00:00",
+   "author": "ntnsndr",
+   "meta": {
+    "points": 295,
+    "comments": 111,
+    "discuss": "https://news.ycombinator.com/item?id=51050669",
+    "domain": "docs.inference.coop"
+   },
+   "score": 0.6149,
+   "interest": "ML Engineering",
+   "fit": 78
+  },
+  {
+   "id": "812aff0acbb6024c",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "gwevans/skills",
+   "url": "https://github.com/gwevans/skills",
+   "summary": "Skills for coding agents",
+   "published": "2026-12-22T23:08:52+00:00",
+   "author": "gwevans",
+   "meta": {
+    "stars": 477,
+    "lang": "",
+    "topics": []
+   },
+   "score": 0.607,
+   "interest": "LLMs & NLP",
+   "fit": 76
+  },
+  {
+   "id": "e4854c43c82a3c6e",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "anomalyco/bloodshot",
+   "url": "https://github.com/anomalyco/bloodshot",
+   "summary": "A code-first film studio written in Blood",
+   "published": "2026-12-25T22:13:37+00:00",
+   "author": "anomalyco",
+   "meta": {
+    "stars": 535,
+    "lang": "Objective-C",
+    "topics": []
+   },
+   "score": 0.5986,
+   "interest": "Computer Vision",
+   "fit": 73
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "f0c7a5134718955e",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Efficient Filtering and Selection of Text-to-Image Diffusion Outputs with Conformal Guarantees",
+     "url": "https://arxiv.org/abs/2612.41004",
+     "summary": "Text-to-image (T2I) diffusion and flow models spend substantial computation completing generations that may subsequently be rejected based on their quality. Early quality prediction can reduce this waste, but prediction accuracy alone provides no statistical guarantees on the quality of the…",
+     "published": "2026-12-24T13:54:13+00:00",
+     "author": "Yahav Cohen et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.AI",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41004"
+     },
+     "score": 0.6797,
+     "interest": "Computer Vision",
+     "fit": 98
+    },
+    {
+     "id": "e29b8035e32a65d8",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
+     "url": "https://arxiv.org/abs/2612.40806",
+     "summary": "Even with recent advances in reasoning capabilities, large language models (LLMs) often exhibit greedy behavior when faced with the exploration$\\unicode{x2013}$exploitation (EE) dilemma, prematurely committing to the option with the highest estimated value despite substantial remaining uncertainty…",
+     "published": "2026-12-24T11:23:54+00:00",
+     "author": "Guilong Li et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.40806"
+     },
+     "score": 0.6797,
+     "interest": "LLMs & NLP",
+     "fit": 98
+    },
+    {
+     "id": "740f84380d286ca0",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+     "url": "https://arxiv.org/abs/2612.41368",
+     "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General…",
+     "published": "2026-12-24T18:21:59+00:00",
+     "author": "Yingxin Li et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41368"
+     },
+     "score": 0.6785,
+     "interest": "LLMs & NLP",
+     "fit": 98
+    },
+    {
+     "id": "c186ed57362c64a2",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "FactorLLM1.0 Technical Report",
+     "url": "https://arxiv.org/abs/2612.41077",
+     "summary": "We introduce FactorLLM1.0, an effort to build a high-performing large language model for the specialized task of quantitative factor mining. We construct diverse reasoning-oriented training data from three complementary sources: financial research reports, public factor libraries with operator…",
+     "published": "2026-12-24T14:48:38+00:00",
+     "author": "Yuehan Jin et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41077"
+     },
+     "score": 0.6784,
+     "interest": "LLMs & NLP",
+     "fit": 98
+    },
+    {
+     "id": "1243c67dc8ecb6e7",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+     "url": "https://arxiv.org/abs/2612.41428",
+     "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves…",
+     "published": "2026-12-24T18:55:17+00:00",
+     "author": "Shabnam Hassani et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41428"
+     },
+     "score": 0.6777,
+     "interest": "LLMs & NLP",
+     "fit": 98
+    },
+    {
+     "id": "201d10b136d2ebe9",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+     "url": "https://arxiv.org/abs/2612.40796",
+     "summary": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational…",
+     "published": "2026-12-24T11:18:07+00:00",
+     "author": "Zikang Zhou et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.CV",
+       "cs.RO"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.40796"
+     },
+     "score": 0.6766,
+     "interest": "LLMs & NLP",
+     "fit": 97
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "e315df46e04a6b14",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "danielwh2/dormer",
+     "url": "https://github.com/danielwh2/dormer",
+     "summary": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS. — ai-agents, apple-silicon, avfoundation, blood-lang, browser-automation, macos",
+     "published": "2026-12-23T23:44:10+00:00",
+     "author": "danielwh2",
+     "meta": {
+      "stars": 410,
+      "lang": "Rust",
+      "topics": [
+       "ai-agents",
+       "apple-silicon",
+       "avfoundation",
+       "blood-lang"
+      ]
+     },
+     "score": 0.5983,
+     "interest": "LLMs & NLP",
+     "fit": 73
+    },
+    {
+     "id": "c1cb22069e2073cf",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "bharinosha/deepseek-harness-pojia",
+     "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+     "summary": "DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。 — ai, deepseek-harness, dsh, jailbreak, llm, plugin",
+     "published": "2026-12-23T22:15:44+00:00",
+     "author": "bharinosha",
+     "meta": {
+      "stars": 351,
+      "lang": "Python",
+      "topics": [
+       "ai",
+       "deepseek-harness",
+       "dsh",
+       "jailbreak"
+      ]
+     },
+     "score": 0.5767,
+     "interest": "ML Engineering",
+     "fit": 66
+    },
+    {
+     "id": "8e2434d2707edb1a",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "pingdotgg/t3os",
+     "url": "https://github.com/pingdotgg/t3os",
+     "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful. — ai-agents, autoinstall, claude-code, codex, computer-use, homelab",
+     "published": "2026-12-21T09:14:37+00:00",
+     "author": "pingdotgg",
+     "meta": {
+      "stars": 737,
+      "lang": "Python",
+      "topics": [
+       "ai-agents",
+       "autoinstall",
+       "claude-code",
+       "codex"
+      ]
+     },
+     "score": 0.5698,
+     "interest": "LLMs & NLP",
+     "fit": 64
+    },
+    {
+     "id": "2ca30faca9f9e587",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "garycaogan/gary-hometown-3d",
+     "url": "https://github.com/garycaogan/gary-hometown-3d",
+     "summary": "江南老家：46 秒一镜到底的老屋小院，全是 Blender 渲的；还有一套照着 AI 视频把里面的地方建成三维的做法。场景代码、镜头、调色、声音、导出 glTF 和云渲染指引都在里面 — blender, claude, cloud-rendering, cycles, procedural, python",
+     "published": "2026-12-24T06:06:07+00:00",
+     "author": "garycaogan",
+     "meta": {
+      "stars": 353,
+      "lang": "Python",
+      "topics": [
+       "blender",
+       "claude",
+       "cloud-rendering",
+       "cycles"
+      ]
+     },
+     "score": 0.5662,
+     "interest": "LLMs & NLP",
+     "fit": 63
+    },
+    {
+     "id": "07b0e9fcb8c420f4",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "cyriltovena/leech",
+     "url": "https://github.com/cyriltovena/leech",
+     "summary": "A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches.",
+     "published": "2026-12-23T23:42:40+00:00",
+     "author": "cyriltovena",
+     "meta": {
+      "stars": 370,
+      "lang": "Objective-C",
+      "topics": []
+     },
+     "score": 0.5615,
+     "interest": "LLMs & NLP",
+     "fit": 62
+    },
+    {
+     "id": "cf750cc558363f72",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "truezardfadilah/gta6-vodka-port",
+     "url": "https://github.com/truezardfadilah/gta6-vodka-port",
+     "summary": "Vodka Launcher is a cross-platform PC launcher and modding platform for Grand Theft Auto VI. It provides game installation and launch management, a mod manager with dependency resolution, profiles, version control, resumable downloads, a plugin API, and a…",
+     "published": "2026-12-25T16:54:58+00:00",
+     "author": "truezardfadilah",
+     "meta": {
+      "stars": 490,
+      "lang": "",
+      "topics": [
+       "gta6-console-emulator",
+       "gta6-gta-6-gta6-pc",
+       "gta6-gta-6-pc",
+       "gta6-install"
+      ]
+     },
+     "score": 0.5285,
+     "interest": "ML Engineering",
+     "fit": 51
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "3d153afb50e58c1b",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "2026 was the year AI pace-quitting became a thing",
+     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+     "published": "2026-12-25T23:25:29+00:00",
+     "author": "Rebecca Bellan",
+     "meta": {},
+     "score": 0.5691,
+     "interest": "Big Tech",
+     "fit": 64
+    },
+    {
+     "id": "e9bf74df72956845",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "A look back at the European unicorns of 2026",
+     "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+     "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+     "published": "2026-12-25T23:45:00+00:00",
+     "author": "Anna Heim",
+     "meta": {},
+     "score": 0.4209,
+     "interest": "Big Tech",
+     "fit": 18
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "b673a3b3849ed700",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Evenlab, a new color space",
+     "url": "https://meetevenlab.vercel.app/",
+     "summary": "",
+     "published": "2026-12-25T05:54:30+00:00",
+     "author": "hn-aarvin",
+     "meta": {
+      "points": 122,
+      "comments": 42,
+      "discuss": "https://news.ycombinator.com/item?id=51046539",
+      "domain": "meetevenlab.vercel.app"
+     },
+     "score": 0.5914,
+     "interest": "Computer Vision",
+     "fit": 71
+    },
+    {
+     "id": "ff7f574f1349013d",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The Grug Brained Developer (2022)",
+     "url": "https://grugbrain.dev/",
+     "summary": "",
+     "published": "2026-12-25T13:35:44+00:00",
+     "author": "tosh",
+     "meta": {
+      "points": 581,
+      "comments": 191,
+      "discuss": "https://news.ycombinator.com/item?id=51049398",
+      "domain": "grugbrain.dev"
+     },
+     "score": 0.5844,
+     "interest": "Big Tech",
+     "fit": 69
+    },
+    {
+     "id": "9733a69fd4330323",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Challenging projects every programmer should try (2019)",
+     "url": "https://austinhenley.com/blog/challengingprojects.html",
+     "summary": "",
+     "published": "2026-12-25T18:26:27+00:00",
+     "author": "azhenley",
+     "meta": {
+      "points": 132,
+      "comments": 69,
+      "discuss": "https://news.ycombinator.com/item?id=51052301",
+      "domain": "austinhenley.com"
+     },
+     "score": 0.5761,
+     "interest": "ML Engineering",
+     "fit": 66
+    },
+    {
+     "id": "5559aabe3bc2929b",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+     "url": "https://news.ycombinator.com/item?id=51050528",
+     "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and…",
+     "published": "2026-12-25T15:34:21+00:00",
+     "author": "dmitriisn",
+     "meta": {
+      "points": 260,
+      "comments": 173,
+      "discuss": "https://news.ycombinator.com/item?id=51050528",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5698,
+     "interest": "LLMs & NLP",
+     "fit": 64
+    },
+    {
+     "id": "fb046bf94fdaea49",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "A proposal for a new KDE design system",
+     "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+     "summary": "",
+     "published": "2026-12-25T04:38:21+00:00",
+     "author": "luyu_wu",
+     "meta": {
+      "points": 113,
+      "comments": 67,
+      "discuss": "https://news.ycombinator.com/item?id=51046184",
+      "domain": "thelibre.news"
+     },
+     "score": 0.5641,
+     "interest": "ML Engineering",
+     "fit": 62
+    },
+    {
+     "id": "44f2729b9b7be549",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "I Built a Ruby Compiler",
+     "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+     "summary": "",
+     "published": "2026-12-25T20:05:39+00:00",
+     "author": "azhenley",
+     "meta": {
+      "points": 102,
+      "comments": 57,
+      "discuss": "https://news.ycombinator.com/item?id=51053272",
+      "domain": "mpov.timmorgan.org"
+     },
+     "score": 0.5586,
+     "interest": "ML Engineering",
+     "fit": 61
+    },
+    {
+     "id": "d53769808f9ab9b2",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Freenet 1.0",
+     "url": "https://freenet.org/about/news/freenet-1-0/",
+     "summary": "",
+     "published": "2026-12-25T18:01:56+00:00",
+     "author": "theanonymousone",
+     "meta": {
+      "points": 756,
+      "comments": 254,
+      "discuss": "https://news.ycombinator.com/item?id=51052051",
+      "domain": "freenet.org"
+     },
+     "score": 0.5556,
+     "interest": "LLMs & NLP",
+     "fit": 60
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "24f866ee1a1164ef",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Pelican brass band Christmas carols",
+     "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+     "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+     "published": "2026-12-25T15:45:33+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.411,
+     "interest": "Computer Vision",
+     "fit": 15
+    }
+   ]
+  }
+ ]
+}
