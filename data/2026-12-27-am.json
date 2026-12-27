@@ -1,0 +1,870 @@
+{
+ "id": "2026-12-27-am",
+ "sun_t": 0.125,
+ "sun_x": 59.8,
+ "sun_y": 78.2,
+ "next_iso": "2026-12-27T19:00:00+05:30",
+ "stars": [
+  [
+   662.8,
+   -58.2,
+   0.73,
+   0.25
+  ],
+  [
+   449.4,
+   71.5,
+   1.03,
+   0.73
+  ],
+  [
+   603.3,
+   3.0,
+   1.29,
+   0.77
+  ],
+  [
+   579.1,
+   -18.4,
+   0.51,
+   0.47
+  ],
+  [
+   -98.1,
+   34.3,
+   0.73,
+   0.39
+  ],
+  [
+   416.1,
+   11.7,
+   1.1,
+   0.52
+  ],
+  [
+   768.5,
+   67.9,
+   1.08,
+   0.72
+  ],
+  [
+   359.9,
+   -29.6,
+   1.17,
+   0.43
+  ],
+  [
+   195.8,
+   68.4,
+   0.74,
+   0.46
+  ],
+  [
+   290.3,
+   37.5,
+   0.74,
+   0.59
+  ],
+  [
+   -131.8,
+   52.7,
+   0.82,
+   0.34
+  ],
+  [
+   207.0,
+   41.1,
+   1.11,
+   0.26
+  ],
+  [
+   332.3,
+   -56.5,
+   0.51,
+   0.25
+  ],
+  [
+   717.5,
+   59.2,
+   1.15,
+   0.38
+  ],
+  [
+   240.3,
+   33.3,
+   1.26,
+   0.76
+  ],
+  [
+   532.4,
+   99.5,
+   0.8,
+   0.34
+  ],
+  [
+   -145.2,
+   85.1,
+   1.25,
+   0.32
+  ],
+  [
+   782.2,
+   101.7,
+   1.18,
+   0.77
+  ],
+  [
+   426.9,
+   8.0,
+   1.25,
+   0.6
+  ],
+  [
+   659.2,
+   -8.7,
+   0.74,
+   0.78
+  ],
+  [
+   272.5,
+   58.1,
+   0.61,
+   0.41
+  ],
+  [
+   436.3,
+   57.7,
+   0.65,
+   0.62
+  ],
+  [
+   229.5,
+   -49.8,
+   0.57,
+   0.3
+  ],
+  [
+   11.9,
+   -56.5,
+   1.11,
+   0.69
+  ],
+  [
+   161.8,
+   48.7,
+   1.29,
+   0.36
+  ],
+  [
+   -144.5,
+   -10.5,
+   1.26,
+   0.78
+  ],
+  [
+   643.9,
+   -17.1,
+   0.57,
+   0.48
+  ],
+  [
+   361.4,
+   34.3,
+   0.99,
+   0.52
+  ],
+  [
+   226.5,
+   17.9,
+   1.15,
+   0.59
+  ],
+  [
+   371.2,
+   66.5,
+   1.1,
+   0.8
+  ],
+  [
+   759.3,
+   59.4,
+   0.65,
+   0.41
+  ],
+  [
+   76.4,
+   -41.6,
+   1.19,
+   0.47
+  ],
+  [
+   434.7,
+   50.2,
+   1.0,
+   0.75
+  ],
+  [
+   667.2,
+   45.2,
+   0.59,
+   0.67
+  ],
+  [
+   -189.8,
+   36.6,
+   1.21,
+   0.32
+  ],
+  [
+   567.5,
+   61.6,
+   0.75,
+   0.31
+  ],
+  [
+   -90.9,
+   22.3,
+   0.58,
+   0.49
+  ],
+  [
+   -25.2,
+   -52.7,
+   1.14,
+   0.38
+  ],
+  [
+   187.3,
+   -26.6,
+   1.03,
+   0.6
+  ],
+  [
+   570.3,
+   -33.7,
+   0.57,
+   0.58
+  ],
+  [
+   434.4,
+   -11.1,
+   1.13,
+   0.66
+  ],
+  [
+   739.8,
+   49.0,
+   1.0,
+   0.27
+  ],
+  [
+   730.2,
+   -49.0,
+   0.52,
+   0.36
+  ],
+  [
+   611.5,
+   98.4,
+   1.28,
+   0.37
+  ],
+  [
+   330.0,
+   -38.7,
+   0.69,
+   0.54
+  ],
+  [
+   601.4,
+   -48.7,
+   1.05,
+   0.4
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-27T07:30:22.900455+05:30",
+ "weekday": "Sunday",
+ "date": "27 December 2026",
+ "time": "07:30",
+ "next": "today at 19:00",
+ "fetched": 756,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (86)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "3b6ef9892a955731",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+   "url": "https://github.com/CyberTofue/Superintelligence-1",
+   "summary": "",
+   "published": "2026-12-26T15:29:30+00:00",
+   "author": "Bluestein",
+   "meta": {
+    "points": 220,
+    "comments": 135,
+    "discuss": "https://news.ycombinator.com/item?id=51062125",
+    "domain": "github.com"
+   },
+   "score": 0.6924,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "bb3000496f907b63",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
+   "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+   "summary": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/ —…",
+   "published": "2026-12-26T18:25:56+00:00",
+   "author": "User-fpj",
+   "meta": {
+    "stars": 1018,
+    "lang": "",
+    "topics": [
+     "uncensored-ai-image-video-generator"
+    ]
+   },
+   "score": 0.6751,
+   "interest": "Computer Vision",
+   "fit": 92
+  },
+  {
+   "id": "62f0555d7b3e1e92",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Ask HN: What is with the whole stop reading code posts?",
+   "url": "https://news.ycombinator.com/item?id=51063238",
+   "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has…",
+   "published": "2026-12-26T16:42:17+00:00",
+   "author": "pacarvalho",
+   "meta": {
+    "points": 275,
+    "comments": 272,
+    "discuss": "https://news.ycombinator.com/item?id=51063238",
+    "domain": "news.ycombinator.com"
+   },
+   "score": 0.6517,
+   "interest": "LLMs & NLP",
+   "fit": 82
+  },
+  {
+   "id": "6b6e1ac5d87cf2a5",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "Harish-harrison06/huggingface-tgi",
+   "url": "https://github.com/Harish-harrison06/huggingface-tgi",
+   "summary": "Text Generation Inference is an LLM serving toolkit for deploying models at scale. Supports continuous batching, token streaming and tensor parallelism on Windows. — alternative-to-huggingface-tgi, api-client, bert, gpt-2, huggingface, huggingface-hub",
+   "published": "2026-12-22T22:59:06+00:00",
+   "author": "Harish-harrison06",
+   "meta": {
+    "stars": 422,
+    "lang": "Rust",
+    "topics": [
+     "alternative-to-huggingface-tgi",
+     "api-client",
+     "bert",
+     "gpt-2"
+    ]
+   },
+   "score": 0.6467,
+   "interest": "LLMs & NLP",
+   "fit": 79
+  },
+  {
+   "id": "12a3f7a868d58b63",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Do LLMs Open Negotiations Like Humans? Opening Behavior, Anchoring, and Debiasing",
+   "url": "https://arxiv.org/abs/2612.40817",
+   "summary": "Large language models (LLMs) exhibit anchoring-like effects in negotiation, but do they open negotiations as humans do? And how do reasoning and anchoring warnings affect their behavior? We replicate and extend three published human negotiation experiments using eight LLMs, comprising 10,080…",
+   "published": "2026-12-24T11:32:52+00:00",
+   "author": "Remigiusz Smolinski et al.",
+   "meta": {
+    "cats": [
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.40817"
+   },
+   "score": 0.643,
+   "interest": "LLMs & NLP",
+   "fit": 78
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "99e2afafb2b471e0",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+     "url": "https://arxiv.org/abs/2612.41035",
+     "summary": "In Weight Space Programming, a large language model writes a program that computes a weight update. To assess the potential of this approach for efficient and stable robot learning, we test how well edits transfer across tasks and which skills the robot retains. We study a program that edits one…",
+     "published": "2026-12-24T14:15:06+00:00",
+     "author": "Hankyeol Kim et al.",
+     "meta": {
+      "cats": [
+       "cs.RO",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41035"
+     },
+     "score": 0.6427,
+     "interest": "LLMs & NLP",
+     "fit": 77
+    },
+    {
+     "id": "125f1ed7d60ce278",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+     "url": "https://arxiv.org/abs/2612.41259",
+     "summary": "Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate social simulation does not require reasoning about every individual. We introduce SocietyFold, which…",
+     "published": "2026-12-24T17:04:17+00:00",
+     "author": "Yuqi Chen et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.AI",
+       "cs.SI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41259"
+     },
+     "score": 0.6416,
+     "interest": "LLMs & NLP",
+     "fit": 77
+    },
+    {
+     "id": "c625917d9fe1a862",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "How Transformers Learn the Semantic Structure of Language: Compositionality and Invariants of Internal Representations",
+     "url": "https://arxiv.org/abs/2612.41131",
+     "summary": "We establish conditions under which a causal transformer, trained to predict the next token, reproduces in its computations the hierarchy of semantic operations of a language. The same semantic unit may enter into various patterns of higher order; in the network, this relation corresponds to the…",
+     "published": "2026-12-24T15:32:32+00:00",
+     "author": "Hennadii Kutomanov",
+     "meta": {
+      "cats": [
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41131"
+     },
+     "score": 0.6399,
+     "interest": "LLMs & NLP",
+     "fit": 76
+    },
+    {
+     "id": "d9ec4ac23281f27f",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Mobius: Bridging Mutual Supervision and Compensation between LVLMs and SAMs for Trustworthy Medical Vision-Language Systems",
+     "url": "https://arxiv.org/abs/2612.40858",
+     "summary": "Large Vision-Language Models (LVLMs) and Segment Anything Models (SAMs) show promise in medical AI, yet suffer from modality bias with clinical risks: LVLMs frequently generate fluent but visually ungrounded responses, while SAMs struggle to interact with free-form textual instructions. To address…",
+     "published": "2026-12-24T12:01:39+00:00",
+     "author": "Xiao Song et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.40858"
+     },
+     "score": 0.6398,
+     "interest": "LLMs & NLP",
+     "fit": 76
+    },
+    {
+     "id": "e85a80e6229899a4",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding",
+     "url": "https://arxiv.org/abs/2612.41065",
+     "summary": "Multimodal large language models are now the prevailing approach to video temporal grounding, verbalizing the timestamps of a queried moment in a textual response. Such a response is equally fluent whether its timestamps are accurate or erroneous, providing no calibrated indication of how reliable…",
+     "published": "2026-12-24T14:42:37+00:00",
+     "author": "Ao Li et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41065"
+     },
+     "score": 0.6379,
+     "interest": "LLMs & NLP",
+     "fit": 75
+    },
+    {
+     "id": "f83257e5ce1ab90f",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making",
+     "url": "https://arxiv.org/abs/2612.41022",
+     "summary": "TypeSafe's System-1 model, Jev, matches frontier large language models (LLMs) on System-1 decision tasks at much lower cost and latency. We study LLM2Jev -- how to adapt a pretrained LLM on labeled tasks into a single-pass Jev model to maximize typed decision quality without autoregressive…",
+     "published": "2026-12-24T14:09:50+00:00",
+     "author": "Haobo Fu et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41022"
+     },
+     "score": 0.6373,
+     "interest": "LLMs & NLP",
+     "fit": 75
+    },
+    {
+     "id": "572aaed189d11259",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Nesterov Policy Optimization",
+     "url": "https://arxiv.org/abs/2612.41057",
+     "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing…",
+     "published": "2026-12-24T14:32:00+00:00",
+     "author": "Yuzhong Zhao et al.",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41057"
+     },
+     "score": 0.6368,
+     "interest": "LLMs & NLP",
+     "fit": 75
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "c2e69bd3a2776f4e",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Payne-ramon/prompthub-ai",
+     "url": "https://github.com/Payne-ramon/prompthub-ai",
+     "summary": "Prompthub AI; prompt management workspace for the Windows desktop; reusable prompt library, version history, tagged collections and export templates. AI product and engineering teams. — antropic, cli-tool, llma, nlp, prompthub, prompthub-ai",
+     "published": "2026-12-22T23:31:03+00:00",
+     "author": "Payne-ramon",
+     "meta": {
+      "stars": 421,
+      "lang": "Rust",
+      "topics": [
+       "antropic",
+       "cli-tool",
+       "llma",
+       "nlp"
+      ]
+     },
+     "score": 0.6016,
+     "interest": "LLMs & NLP",
+     "fit": 59
+    },
+    {
+     "id": "baa889e848817f8a",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "laual1994/singlestore-ai",
+     "url": "https://github.com/laual1994/singlestore-ai",
+     "summary": "For data teams building AI apps, Singlestore AI is the platform that unifies vector, relational, and full-text search in one SQL database engine. — avro, ci, connection, db-api, kafka, laravel",
+     "published": "2026-12-22T22:18:58+00:00",
+     "author": "laual1994",
+     "meta": {
+      "stars": 422,
+      "lang": "Rust",
+      "topics": [
+       "avro",
+       "ci",
+       "connection",
+       "db-api"
+      ]
+     },
+     "score": 0.5909,
+     "interest": "ML Engineering",
+     "fit": 54
+    },
+    {
+     "id": "35df2e9e8d026606",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Meera-patterson/github-spark",
+     "url": "https://github.com/Meera-patterson/github-spark",
+     "summary": "Github Spark; instant web app prototyping from natural language prompts; live preview, shareable URLs, one-click deploy. Product teams and indie developers. — bigdata, china, elasticsearch, git, github, github-spark",
+     "published": "2026-12-22T22:58:03+00:00",
+     "author": "Meera-patterson",
+     "meta": {
+      "stars": 420,
+      "lang": "Rust",
+      "topics": [
+       "bigdata",
+       "china",
+       "elasticsearch",
+       "git"
+      ]
+     },
+     "score": 0.5656,
+     "interest": "ML Engineering",
+     "fit": 42
+    },
+    {
+     "id": "030cea47260b429a",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "rysana-os/ftlc",
+     "url": "https://github.com/rysana-os/ftlc",
+     "summary": "FTLC is a C and C++ compiler",
+     "published": "2026-12-25T16:00:50+00:00",
+     "author": "rysana-os",
+     "meta": {
+      "stars": 942,
+      "lang": "C++",
+      "topics": []
+     },
+     "score": 0.5604,
+     "interest": "LLMs & NLP",
+     "fit": 40
+    },
+    {
+     "id": "5d5f023d9d81e5a0",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "GreenCoreFast/gpt-researcher",
+     "url": "https://github.com/GreenCoreFast/gpt-researcher",
+     "summary": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report. — agent, beginner-gpt-researcher, chat-gpt-tutorial, gpt, gpt-3, gpt-4o",
+     "published": "2026-12-22T22:58:16+00:00",
+     "author": "GreenCoreFast",
+     "meta": {
+      "stars": 420,
+      "lang": "Rust",
+      "topics": [
+       "agent",
+       "beginner-gpt-researcher",
+       "chat-gpt-tutorial",
+       "gpt"
+      ]
+     },
+     "score": 0.5582,
+     "interest": "LLMs & NLP",
+     "fit": 39
+    },
+    {
+     "id": "7a8054a4ae5efd2d",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "nugroho-jose/mcp-hub",
+     "url": "https://github.com/nugroho-jose/mcp-hub",
+     "summary": "Mcp Hub is a local desktop app that connects AI clients to Model Context Protocol servers and manages their tools from one window. — agents, codex, cursor, desktop-app, developer-tools, mcp-client",
+     "published": "2026-12-22T23:27:01+00:00",
+     "author": "nugroho-jose",
+     "meta": {
+      "stars": 420,
+      "lang": "Rust",
+      "topics": [
+       "agents",
+       "codex",
+       "cursor",
+       "desktop-app"
+      ]
+     },
+     "score": 0.553,
+     "interest": "ML Engineering",
+     "fit": 37
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "b99e6ec50b92800e",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+     "published": "2026-12-26T15:00:00+00:00",
+     "author": "Julie Bort",
+     "meta": {},
+     "score": 0.6099,
+     "interest": "Big Tech",
+     "fit": 63
+    },
+    {
+     "id": "d6fe3f99a0fca102",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+     "published": "2026-12-26T16:00:00+00:00",
+     "author": "Julie Bort",
+     "meta": {},
+     "score": 0.5983,
+     "interest": "Big Tech",
+     "fit": 57
+    },
+    {
+     "id": "efba66516ff187bd",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+     "published": "2026-12-26T18:25:12+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.5519,
+     "interest": "LLMs & NLP",
+     "fit": 36
+    },
+    {
+     "id": "de21a90e09f3fe1b",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+     "published": "2026-12-26T21:30:32+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.5051,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "19c10bcb03693118",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+     "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+     "summary": "",
+     "published": "2026-12-25T17:35:19+00:00",
+     "author": "saikatsg",
+     "meta": {
+      "points": 80,
+      "comments": 9,
+      "discuss": "https://news.ycombinator.com/item?id=51051727",
+      "domain": "developers.googleblog.com"
+     },
+     "score": 0.647,
+     "interest": "ML Engineering",
+     "fit": 79
+    },
+    {
+     "id": "776d033d8668be39",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: How are you hoping to build a business in the AI era?",
+     "url": "https://news.ycombinator.com/item?id=51063812",
+     "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there?",
+     "published": "2026-12-26T17:23:59+00:00",
+     "author": "shakermaker83",
+     "meta": {
+      "points": 163,
+      "comments": 210,
+      "discuss": "https://news.ycombinator.com/item?id=51063812",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.6039,
+     "interest": "Big Tech",
+     "fit": 60
+    },
+    {
+     "id": "1834577136e15817",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Tell HN: Everyone is building something and no one is using anything",
+     "url": "https://news.ycombinator.com/item?id=51061881",
+     "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that…",
+     "published": "2026-12-26T15:10:46+00:00",
+     "author": "thelamer",
+     "meta": {
+      "points": 1317,
+      "comments": 958,
+      "discuss": "https://news.ycombinator.com/item?id=51061881",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5958,
+     "interest": "Big Tech",
+     "fit": 56
+    },
+    {
+     "id": "4a5d5e71f93283f6",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The bitter lesson of biology: Compute doesn’t always win",
+     "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+     "summary": "",
+     "published": "2026-12-26T14:51:39+00:00",
+     "author": "JohnHammersley",
+     "meta": {
+      "points": 272,
+      "comments": 318,
+      "discuss": "https://news.ycombinator.com/item?id=51061657",
+      "domain": "aaronfeller.substack.com"
+     },
+     "score": 0.5922,
+     "interest": "LLMs & NLP",
+     "fit": 55
+    },
+    {
+     "id": "cf53333a6b8b5cbe",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "summary": "",
+     "published": "2026-12-26T16:19:19+00:00",
+     "author": "ksec",
+     "meta": {
+      "points": 787,
+      "comments": 331,
+      "discuss": "https://news.ycombinator.com/item?id=51062875",
+      "domain": "epoch.ai"
+     },
+     "score": 0.5865,
+     "interest": "Big Tech",
+     "fit": 52
+    },
+    {
+     "id": "aaf8ca8a67c5e813",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "C/C++: Faster Than Light Compiler",
+     "url": "https://rysana.com/ftlc",
+     "summary": "",
+     "published": "2026-12-26T20:23:20+00:00",
+     "author": "magoghm",
+     "meta": {
+      "points": 119,
+      "comments": 82,
+      "discuss": "https://news.ycombinator.com/item?id=51066178",
+      "domain": "rysana.com"
+     },
+     "score": 0.5776,
+     "interest": "ML Engineering",
+     "fit": 48
+    }
+   ]
+  }
+ ]
+}
