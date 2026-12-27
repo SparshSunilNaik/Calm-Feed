@@ -1,0 +1,872 @@
+{
+ "id": "2026-12-27-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-28T07:00:00+05:30",
+ "stars": [
+  [
+   597.0,
+   -22.1,
+   0.82,
+   0.56
+  ],
+  [
+   483.5,
+   -11.1,
+   0.92,
+   0.66
+  ],
+  [
+   -143.3,
+   24.2,
+   0.54,
+   0.35
+  ],
+  [
+   308.0,
+   -3.4,
+   0.69,
+   0.67
+  ],
+  [
+   142.3,
+   67.5,
+   0.93,
+   0.6
+  ],
+  [
+   341.9,
+   -34.2,
+   0.67,
+   0.38
+  ],
+  [
+   89.1,
+   103.2,
+   0.5,
+   0.6
+  ],
+  [
+   337.9,
+   24.9,
+   1.28,
+   0.7
+  ],
+  [
+   158.4,
+   -42.7,
+   0.55,
+   0.56
+  ],
+  [
+   700.7,
+   8.4,
+   1.15,
+   0.41
+  ],
+  [
+   257.0,
+   79.1,
+   1.09,
+   0.41
+  ],
+  [
+   340.9,
+   -44.5,
+   0.88,
+   0.36
+  ],
+  [
+   408.6,
+   -17.4,
+   0.58,
+   0.5
+  ],
+  [
+   481.1,
+   -7.4,
+   1.08,
+   0.42
+  ],
+  [
+   -194.4,
+   -45.3,
+   0.64,
+   0.62
+  ],
+  [
+   99.3,
+   -17.3,
+   1.02,
+   0.66
+  ],
+  [
+   179.7,
+   -1.8,
+   0.58,
+   0.62
+  ],
+  [
+   573.4,
+   -19.6,
+   1.26,
+   0.37
+  ],
+  [
+   397.1,
+   70.7,
+   0.89,
+   0.3
+  ],
+  [
+   36.1,
+   -18.8,
+   0.8,
+   0.63
+  ],
+  [
+   160.6,
+   12.9,
+   1.18,
+   0.71
+  ],
+  [
+   -32.5,
+   93.8,
+   0.85,
+   0.42
+  ],
+  [
+   -21.4,
+   -2.3,
+   0.76,
+   0.34
+  ],
+  [
+   454.9,
+   56.7,
+   0.51,
+   0.27
+  ],
+  [
+   -56.8,
+   -50.9,
+   0.53,
+   0.78
+  ],
+  [
+   39.9,
+   -24.4,
+   1.29,
+   0.5
+  ],
+  [
+   362.6,
+   2.2,
+   0.83,
+   0.37
+  ],
+  [
+   105.3,
+   68.7,
+   0.61,
+   0.57
+  ],
+  [
+   113.1,
+   41.1,
+   0.86,
+   0.58
+  ],
+  [
+   605.1,
+   0.5,
+   0.5,
+   0.66
+  ],
+  [
+   90.6,
+   31.1,
+   0.93,
+   0.56
+  ],
+  [
+   -122.7,
+   60.0,
+   0.73,
+   0.68
+  ],
+  [
+   443.9,
+   45.5,
+   1.18,
+   0.5
+  ],
+  [
+   -48.3,
+   -5.8,
+   0.56,
+   0.46
+  ],
+  [
+   770.8,
+   98.4,
+   0.97,
+   0.57
+  ],
+  [
+   470.2,
+   85.5,
+   1.17,
+   0.74
+  ],
+  [
+   716.0,
+   106.9,
+   1.09,
+   0.26
+  ],
+  [
+   100.1,
+   64.5,
+   0.89,
+   0.27
+  ],
+  [
+   292.4,
+   -42.6,
+   1.17,
+   0.65
+  ],
+  [
+   379.1,
+   56.2,
+   1.22,
+   0.39
+  ],
+  [
+   -77.0,
+   -6.5,
+   0.81,
+   0.73
+  ],
+  [
+   -115.4,
+   49.8,
+   0.96,
+   0.32
+  ],
+  [
+   -130.8,
+   3.3,
+   1.0,
+   0.28
+  ],
+  [
+   89.5,
+   80.2,
+   1.2,
+   0.32
+  ],
+  [
+   -84.2,
+   -20.6,
+   0.65,
+   0.73
+  ],
+  [
+   291.5,
+   -34.3,
+   0.95,
+   0.62
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-27T19:04:34.402949+05:30",
+ "weekday": "Sunday",
+ "date": "27 December 2026",
+ "time": "19:04",
+ "next": "tomorrow at 07:00",
+ "fetched": 752,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (82)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "db442a3df2c9315b",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+   "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+   "summary": "",
+   "published": "2026-12-27T04:36:46+00:00",
+   "author": "JDDunn9",
+   "meta": {
+    "points": 92,
+    "comments": 9,
+    "discuss": "https://news.ycombinator.com/item?id=51070392",
+    "domain": "tianxingwu.github.io"
+   },
+   "score": 0.6556,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "a81e7d51d30ed945",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+   "url": "https://arxiv.org/abs/2612.40984",
+   "summary": "Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion generators shift defect modes, while downstream applications change evaluation rules. Prompt-driven…",
+   "published": "2026-12-24T13:45:31+00:00",
+   "author": "Hongyi Fu et al.",
+   "meta": {
+    "cats": [
+     "cs.AI",
+     "cs.CL"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.40984"
+   },
+   "score": 0.6299,
+   "interest": "Computer Vision",
+   "fit": 87
+  },
+  {
+   "id": "40d8cb2bc9f2c601",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Disease Foundation",
+   "url": "https://arxiv.org/abs/2612.41372",
+   "summary": "Vision-language models (VLMs) for medical imaging are predominantly trained to match images with radiology reports using contrastive learning. However, this objective encourages coarse image-text alignment, while diseases may occupy only a few voxels in a 3D CT scan and a few words in a report. As…",
+   "published": "2026-12-24T18:23:35+00:00",
+   "author": "Pedro R. A. S. Bassi et al.",
+   "meta": {
+    "cats": [
+     "cs.CV"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.41372"
+   },
+   "score": 0.6283,
+   "interest": "Computer Vision",
+   "fit": 86
+  },
+  {
+   "id": "565fe50657c141da",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Dither is a programming language for creative coding",
+   "url": "https://dither-lang.netlify.app/",
+   "summary": "",
+   "published": "2026-12-27T03:57:34+00:00",
+   "author": "droidjj",
+   "meta": {
+    "points": 121,
+    "comments": 27,
+    "discuss": "https://news.ycombinator.com/item?id=51070142",
+    "domain": "dither-lang.netlify.app"
+   },
+   "score": 0.6002,
+   "interest": "LLMs & NLP",
+   "fit": 72
+  },
+  {
+   "id": "809f062728da54bd",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "jia-jeffrey-1997/relab-vsr-s24",
+   "url": "https://github.com/jia-jeffrey-1997/relab-vsr-s24",
+   "summary": "For video editors working with vertical footage, Relab VSR S24 is the Windows tool that upscales and restores low-resolution video to sharper output. — aistats-2018, android, beginner-vsr-s24, clgmobilwebapp, convolutional-neural-networks, craft-plugin",
+   "published": "2026-12-22T23:45:28+00:00",
+   "author": "jia-jeffrey-1997",
+   "meta": {
+    "stars": 445,
+    "lang": "Rust",
+    "topics": [
+     "aistats-2018",
+     "android",
+     "beginner-vsr-s24",
+     "clgmobilwebapp"
+    ]
+   },
+   "score": 0.5732,
+   "interest": "Computer Vision",
+   "fit": 58
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "f124a1931b0e643d",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "EmoLoop: A Looped Vision-Language Model for Emotion Recognition and Understanding",
+     "url": "https://arxiv.org/abs/2612.40991",
+     "summary": "Emotion recognition and understanding require integrating expressions, behaviors, and scene context to interpret subtle, complex affective cues. However, existing emotion vision-language models (VLMs) are constrained by single-pass forward inference, limiting fine-grained perception and deep…",
+     "published": "2026-12-24T13:48:02+00:00",
+     "author": "Zijia Song et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.40991"
+     },
+     "score": 0.6274,
+     "interest": "Computer Vision",
+     "fit": 86
+    },
+    {
+     "id": "e3ad392e6679588e",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation",
+     "url": "https://arxiv.org/abs/2612.41358",
+     "summary": "3D scene segmentation aims to assign consistent instance labels to each element of a 3D representation, enabling applications like scene editing. Recent approaches built on 3D Gaussian Splatting (3DGS) achieve this by augmenting each Gaussian with a learnable feature vector. Since obtaining…",
+     "published": "2026-12-24T18:11:28+00:00",
+     "author": "Gilhan Park et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41358"
+     },
+     "score": 0.6271,
+     "interest": "Computer Vision",
+     "fit": 86
+    },
+    {
+     "id": "4e561961f4eb2f92",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+     "url": "https://arxiv.org/abs/2612.41456",
+     "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only…",
+     "published": "2026-12-24T18:59:56+00:00",
+     "author": "Yiran Guan et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41456"
+     },
+     "score": 0.6253,
+     "interest": "Computer Vision",
+     "fit": 85
+    },
+    {
+     "id": "ac8cf06a412ec835",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
+     "url": "https://arxiv.org/abs/2612.41075",
+     "summary": "Assistants built on large language model agents keep a long-term memory of what users tell them and keep rewriting it into summaries, entity indexes and inferred conclusions. When a user asks the assistant to delete an entry, the request is honoured only if the deleted fact can no longer be…",
+     "published": "2026-12-24T14:47:52+00:00",
+     "author": "Zhimei Chen et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.CR"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41075"
+     },
+     "score": 0.6252,
+     "interest": "LLMs & NLP",
+     "fit": 85
+    },
+    {
+     "id": "aec9666b359ea5b2",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "cinnamon: A Python Library for Declaring, Checking, and Reusing Configuration Spaces in Machine Learning",
+     "url": "https://arxiv.org/abs/2612.41309",
+     "summary": "A machine learning study compares many configurations of an experiment, and may build on the models and data loaders of other projects. In Python configuration libraries, however, a configuration typically describes a single run. An invalid combination of parameter values may thus be detected only…",
+     "published": "2026-12-24T17:38:00+00:00",
+     "author": "Federico Ruggeri",
+     "meta": {
+      "cats": [
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41309"
+     },
+     "score": 0.6234,
+     "interest": "ML Engineering",
+     "fit": 84
+    },
+    {
+     "id": "32dff3ae18783c76",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Strongly Language-Centric Causal World Models",
+     "url": "https://arxiv.org/abs/2612.41447",
+     "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions…",
+     "published": "2026-12-24T18:59:21+00:00",
+     "author": "Shengqu Cai et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.41447"
+     },
+     "score": 0.6228,
+     "interest": "LLMs & NLP",
+     "fit": 83
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "d6d5c494528b94cc",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "putramartins6/opencode-ai",
+     "url": "https://github.com/putramartins6/opencode-ai",
+     "summary": "Opencode AI; terminal-based AI coding agent for Windows desktop; multi-model routing, repo-aware edits and scripted task automation. Developers and DevOps teams. — agent, antigravity, cli, cursor, deepseek, desktop-app",
+     "published": "2026-12-22T23:48:38+00:00",
+     "author": "putramartins6",
+     "meta": {
+      "stars": 443,
+      "lang": "Rust",
+      "topics": [
+       "agent",
+       "antigravity",
+       "cli",
+       "cursor"
+      ]
+     },
+     "score": 0.5668,
+     "interest": "LLMs & NLP",
+     "fit": 55
+    },
+    {
+     "id": "93023fa2f726d47d",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "andrewtdiz/anime-pilot",
+     "url": "https://github.com/andrewtdiz/anime-pilot",
+     "summary": "An anime character built from code in Clay Engine",
+     "published": "2026-12-26T03:51:49+00:00",
+     "author": "andrewtdiz",
+     "meta": {
+      "stars": 493,
+      "lang": "TypeScript",
+      "topics": []
+     },
+     "score": 0.5588,
+     "interest": "LLMs & NLP",
+     "fit": 51
+    },
+    {
+     "id": "47c807bd8dd8aebb",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "ashhart/HKV",
+     "url": "https://github.com/ashhart/HKV",
+     "summary": "HorizonKV",
+     "published": "2026-12-26T01:12:21+00:00",
+     "author": "ashhart",
+     "meta": {
+      "stars": 573,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5586,
+     "interest": "ML Engineering",
+     "fit": 51
+    },
+    {
+     "id": "9fb72fe136919849",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Amina3266/ray-serve",
+     "url": "https://github.com/Amina3266/ray-serve",
+     "summary": "Ray Serve; scalable model serving library for Python; composable deployment graphs, autoscaling replicas and request batching. ML platform and backend teams. — android, beginner-ray-serve, gfw, linux, macos, proxy",
+     "published": "2026-12-22T23:34:26+00:00",
+     "author": "Amina3266",
+     "meta": {
+      "stars": 442,
+      "lang": "Rust",
+      "topics": [
+       "android",
+       "beginner-ray-serve",
+       "gfw",
+       "linux"
+      ]
+     },
+     "score": 0.5511,
+     "interest": "ML Engineering",
+     "fit": 47
+    },
+    {
+     "id": "b55515e24265f61c",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "cscsearching/ai-api-price-calculator",
+     "url": "https://github.com/cscsearching/ai-api-price-calculator",
+     "summary": "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比便宜中转站的实际费用。附中转站检测记录表与每月实测报告。 — ai-api, api-price-comparison, api-pricing, api-proxy, api-ranking, api-relay",
+     "published": "2026-12-22T17:31:02+00:00",
+     "author": "cscsearching",
+     "meta": {
+      "stars": 473,
+      "lang": "JavaScript",
+      "topics": [
+       "ai-api",
+       "api-price-comparison",
+       "api-pricing",
+       "api-proxy"
+      ]
+     },
+     "score": 0.5492,
+     "interest": "LLMs & NLP",
+     "fit": 46
+    },
+    {
+     "id": "48602c849158f6ae",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "everettjf/PocketNT",
+     "url": "https://github.com/everettjf/PocketNT",
+     "summary": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT. — android, arm64, compatibility-layer, nt-kernel, windows-on-arm",
+     "published": "2026-12-26T01:02:34+00:00",
+     "author": "everettjf",
+     "meta": {
+      "stars": 1011,
+      "lang": "C++",
+      "topics": [
+       "android",
+       "arm64",
+       "compatibility-layer",
+       "nt-kernel"
+      ]
+     },
+     "score": 0.5465,
+     "interest": "LLMs & NLP",
+     "fit": 45
+    },
+    {
+     "id": "3469701297a20e8f",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Het-Bhavsar/loop0",
+     "url": "https://github.com/Het-Bhavsar/loop0",
+     "summary": "An open wrist band with no screen: pulse light, ECG, motion and skin temperature, with your raw data. Boards, case, firmware and SDK. — easyeda, ecg, health-data, heart-rate-variability, open-source-hardware, ppg",
+     "published": "2026-12-24T21:01:54+00:00",
+     "author": "Het-Bhavsar",
+     "meta": {
+      "stars": 543,
+      "lang": "Dart",
+      "topics": [
+       "easyeda",
+       "ecg",
+       "health-data",
+       "heart-rate-variability"
+      ]
+     },
+     "score": 0.5347,
+     "interest": "Big Tech",
+     "fit": 39
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "49b1822b4a9d2bc0",
+     "source": "The Verge",
+     "section": "news",
+     "title": "How China’s EVs became an existential threat to the US",
+     "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+     "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the…",
+     "published": "2026-12-27T12:00:00+00:00",
+     "author": "Andrew J. Hawkins",
+     "meta": {},
+     "score": 0.5214,
+     "interest": "Big Tech",
+     "fit": 32
+    },
+    {
+     "id": "a41c0bc2d16cd4b9",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "It’s a tough time for influencers",
+     "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+     "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+     "published": "2026-12-26T20:56:38+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.4872,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "37e1ca69f1178db6",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Moonotype: A font that runs Lua",
+     "url": "https://moonotype.jross.dev/",
+     "summary": "",
+     "published": "2026-12-26T08:22:22+00:00",
+     "author": "namjh",
+     "meta": {
+      "points": 104,
+      "comments": 17,
+      "discuss": "https://news.ycombinator.com/item?id=51058779",
+      "domain": "moonotype.jross.dev"
+     },
+     "score": 0.5953,
+     "interest": "LLMs & NLP",
+     "fit": 70
+    },
+    {
+     "id": "fffcb6366aa8d03b",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+     "url": "https://eprint.iacr.org/2026/3595",
+     "summary": "",
+     "published": "2026-12-27T11:10:56+00:00",
+     "author": "quantumauditlab",
+     "meta": {
+      "points": 151,
+      "comments": 38,
+      "discuss": "https://news.ycombinator.com/item?id=51072633",
+      "domain": "eprint.iacr.org"
+     },
+     "score": 0.5646,
+     "interest": "LLMs & NLP",
+     "fit": 54
+    },
+    {
+     "id": "7982068bfce21794",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Bookworm is a 3D PDF reader",
+     "url": "https://github.com/resarytrew/bookworm",
+     "summary": "",
+     "published": "2026-12-26T06:32:15+00:00",
+     "author": "resarytrew",
+     "meta": {
+      "points": 100,
+      "comments": 34,
+      "discuss": "https://news.ycombinator.com/item?id=51058093",
+      "domain": "github.com"
+     },
+     "score": 0.5607,
+     "interest": "LLMs & NLP",
+     "fit": 52
+    },
+    {
+     "id": "5aac327ef18d2962",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+     "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+     "summary": "",
+     "published": "2026-12-26T20:01:22+00:00",
+     "author": "ndr",
+     "meta": {
+      "points": 401,
+      "comments": 30,
+      "discuss": "https://news.ycombinator.com/item?id=51065904",
+      "domain": "media.mit.edu"
+     },
+     "score": 0.5576,
+     "interest": "Computer Vision",
+     "fit": 51
+    },
+    {
+     "id": "f43f64893a4c4e20",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+     "url": "https://github.com/bazelbuild/bazel/issues/32824",
+     "summary": "",
+     "published": "2026-12-25T19:02:26+00:00",
+     "author": "ejboy",
+     "meta": {
+      "points": 189,
+      "comments": 46,
+      "discuss": "https://news.ycombinator.com/item?id=51052680",
+      "domain": "github.com"
+     },
+     "score": 0.5549,
+     "interest": "ML Engineering",
+     "fit": 49
+    },
+    {
+     "id": "74612e9a2e4c9274",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+     "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+     "summary": "",
+     "published": "2026-12-26T21:18:28+00:00",
+     "author": "dguard",
+     "meta": {
+      "points": 181,
+      "comments": 42,
+      "discuss": "https://news.ycombinator.com/item?id=51066798",
+      "domain": "lesswrong.com"
+     },
+     "score": 0.5438,
+     "interest": "Computer Vision",
+     "fit": 44
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "3b5d908fd649e111",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Endings and Beginnings",
+     "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+     "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices…",
+     "published": "2026-12-27T11:54:04+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5606,
+     "interest": "LLMs & NLP",
+     "fit": 52
+    },
+    {
+     "id": "a8558527419ec1ff",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+     "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+     "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a…",
+     "published": "2026-12-27T10:05:56+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5312,
+     "interest": "Big Tech",
+     "fit": 37
+    }
+   ]
+  }
+ ]
+}
