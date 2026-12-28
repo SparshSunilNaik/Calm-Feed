@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en" data-slot="pm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Monday evening · Calm Feed</title>
+<meta name="description" content="A calm, twice-daily tech edition, ranked by a small model on an old phone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap">
+<link rel="stylesheet" href="../static/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 24 A13 13 0 0 1 29 24' fill='none' stroke='%238A3F6C' stroke-width='2.5'/%3E%3Ccircle cx='9' cy='14' r='4' fill='%238A3F6C'/%3E%3C/svg%3E">
+<script>
+  // Theme: follows the edition (morning = light, evening = dark) unless the reader picked one.
+  (function () {
+    var t = localStorage.getItem("cf-theme");
+    var slot = document.documentElement.dataset.slot;
+    document.documentElement.dataset.theme = t || (slot === "pm" ? "dusk" : "dawn");
+    document.documentElement.classList.add("js");
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the edition</a>
+<header class="bar">
+  <a class="brand" href="../index.html">Calm Feed</a>
+  <nav class="bar-links" aria-label="Site">
+    <a href="../archive.html">Past editions</a>
+    <button class="theme" type="button" aria-label="Switch light or dark">
+      <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 14 A7 7 0 0 1 17 14" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="1" y1="14" x2="19" y2="14" stroke="currentColor" stroke-width="1.6"/><circle class="theme-dot" cx="6" cy="9" r="2.4" fill="currentColor"/></svg>
+      <span class="theme-label">Dusk</span>
+    </button>
+  </nav>
+</header>
+<header class="mast" data-sun="0.97">
+  <svg class="horizon" viewBox="0 0 600 130" role="img" aria-label="Sun position at 19:27">
+    <defs>
+      <radialGradient id="sky-glow" cx="558.8" cy="108.2" r="440" gradientUnits="userSpaceOnUse">
+        <stop offset="0" class="glow-0"/>
+        <stop offset="0.35" class="glow-1"/>
+        <stop offset="1" class="glow-2"/>
+      </radialGradient>
+    </defs>
+    <rect class="sky" x="-1400" y="-400" width="3400" height="518" fill="url(#sky-glow)"/>
+<g class="stars"><circle cx="403.4" cy="-12.3" r="1.28" opacity="0.69"/><circle cx="440.1" cy="-48.5" r="0.8" opacity="0.51"/><circle cx="136.1" cy="66.7" r="1.13" opacity="0.43"/><circle cx="321.5" cy="57.2" r="0.58" opacity="0.45"/><circle cx="658.9" cy="63.6" r="0.6" opacity="0.61"/><circle cx="339.2" cy="16.0" r="1.08" opacity="0.74"/><circle cx="311.2" cy="70.0" r="0.97" opacity="0.28"/><circle cx="288.1" cy="84.3" r="1.13" opacity="0.3"/><circle cx="170.0" cy="36.6" r="0.95" opacity="0.65"/><circle cx="134.5" cy="26.3" r="0.7" opacity="0.42"/><circle cx="269.1" cy="-20.0" r="1.16" opacity="0.58"/><circle cx="283.2" cy="-41.9" r="0.66" opacity="0.35"/><circle cx="246.4" cy="17.0" r="0.87" opacity="0.78"/><circle cx="60.5" cy="-35.6" r="0.73" opacity="0.76"/><circle cx="297.4" cy="22.9" r="0.9" opacity="0.37"/><circle cx="535.5" cy="-21.4" r="1.19" opacity="0.48"/><circle cx="771.9" cy="-55.5" r="0.86" opacity="0.29"/><circle cx="523.8" cy="25.9" r="1.23" opacity="0.48"/><circle cx="350.2" cy="8.2" r="1.11" opacity="0.55"/><circle cx="394.4" cy="-38.3" r="0.75" opacity="0.59"/><circle cx="-73.4" cy="42.5" r="1.29" opacity="0.42"/><circle cx="-101.4" cy="6.3" r="1.02" opacity="0.58"/><circle cx="529.4" cy="-44.7" r="1.12" opacity="0.29"/><circle cx="222.3" cy="-57.0" r="0.75" opacity="0.57"/><circle cx="725.2" cy="-5.1" r="1.17" opacity="0.34"/><circle cx="740.5" cy="37.2" r="1.22" opacity="0.57"/><circle cx="593.0" cy="-6.8" r="1.16" opacity="0.31"/><circle cx="415.9" cy="36.1" r="1.17" opacity="0.6"/><circle cx="638.6" cy="80.3" r="1.18" opacity="0.79"/><circle cx="241.2" cy="9.1" r="0.63" opacity="0.52"/><circle cx="11.6" cy="20.1" r="0.92" opacity="0.52"/><circle cx="689.2" cy="60.4" r="0.62" opacity="0.55"/><circle cx="497.1" cy="-37.1" r="0.7" opacity="0.6"/><circle cx="335.5" cy="-6.8" r="1.01" opacity="0.73"/><circle cx="99.1" cy="-54.2" r="0.96" opacity="0.51"/><circle cx="758.5" cy="-46.8" r="1.26" opacity="0.38"/><circle cx="282.2" cy="25.6" r="0.69" opacity="0.45"/><circle cx="13.6" cy="5.3" r="0.57" opacity="0.29"/><circle cx="-4.5" cy="70.0" r="1.28" opacity="0.37"/><circle cx="656.8" cy="-9.3" r="1.25" opacity="0.72"/><circle cx="318.1" cy="91.6" r="0.57" opacity="0.57"/><circle cx="142.7" cy="-40.9" r="1.05" opacity="0.49"/><circle cx="189.2" cy="-17.0" r="1.06" opacity="0.36"/><circle cx="99.9" cy="7.2" r="1.19" opacity="0.54"/><circle cx="4.8" cy="40.8" r="1.11" opacity="0.32"/><circle cx="268.9" cy="-58.9" r="0.96" opacity="0.41"/></g>    <path class="arc-sky" d="M40 118 A260 104 0 0 1 560 118" pathLength="1"/>
+    <path class="arc-run" d="M40 118 A260 104 0 0 1 558.8 108.2" pathLength="1"/>
+    <line class="ground" x1="0" y1="118" x2="600" y2="118"/>
+    <circle class="sun-glow" cx="558.8" cy="108.2" r="22"/>
+    <circle class="sun" cx="558.8" cy="108.2" r="9"/>
+  </svg>
+  <h1 class="headline">Monday evening</h1>
+  <p class="dek">28 December 2026. 25 picks from 746 new items, ranked at 19:27 by a small model on an old phone.</p>
+  <div class="status-line">
+    <p class="progress" aria-live="polite"><span class="progress-n">0</span> of 25 read</p>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="rail" aria-label="Sections">
+    <ul>
+      <li><a href="#top">Top picks <span class="count">5</span></a></li>
+      <li><a href="#repos">Repos <span class="count">7</span></a></li>
+      <li><a href="#news">News <span class="count">7</span></a></li>
+      <li><a href="#hn">Hacker News <span class="count">6</span></a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="edition" data-edition="2026-12-28-pm">
+    <section id="top" class="section section-top" aria-labelledby="h-top">
+      <h2 id="h-top">Top picks</h2>
+      <ol class="items items-top">
+<li class="item lead" data-id="1e195fc89ae60382">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/" rel="noopener">Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual</a></h3>
+    <div class="item-meta">
+      <span class="src">todsacerdoti</span>
+        <span class="m-extra">jbkempf.com</span>
+        <span>87 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=51076992" rel="noopener">19 comments</a>
+<span class="m-age">18h ago</span>      <span class="fit" title="Match score 0.65">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 100%"></span></span>
+        <span class="fit-label">For Computer Vision</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="81e71028d806272e">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/oy-ai/konyok" rel="noopener">oy-ai/konyok</a></h3>
+<p class="item-sum">Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP. — ai, apple-silicon, continuous-batching, cubecl, gguf, gpu</p>    <div class="item-meta">
+      <span class="src">oy-ai</span>
+        <span>564 stars</span>
+<span class="m-extra">Rust</span>      <span class="fit" title="Match score 0.63">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 94%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="8a542b6affdab255">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.andyrdt.com/posts/joining-thinking-machines" rel="noopener">Joining Thinking Machines</a></h3>
+    <div class="item-meta">
+      <span class="src">gwgundersen</span>
+        <span class="m-extra">andyrdt.com</span>
+        <span>102 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=51084032" rel="noopener">33 comments</a>
+<span class="m-age">5h ago</span>      <span class="fit" title="Match score 0.63">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 91%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="783659d3cc196af5">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win" rel="noopener">The AI race to where?</a></h3>
+<p class="item-sum">Whatever it is we&#39;re trying to achieve with AI, it feels like we&#39;re not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span class="m-age">1h ago</span>      <span class="fit" title="Match score 0.60">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 76%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="0b197a857e2bc281">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/" rel="noopener">2026 was the year that AI changed security forever</a></h3>
+<p class="item-sum">The good, the bad, and the hype of AI&#39;s role in today&#39;s security regimens.</p>    <div class="item-meta">
+      <span class="src">Ars Technica</span>
+<span class="m-age">just now</span>      <span class="fit" title="Match score 0.58">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 69%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ol>
+    </section>
+
+    <section id="repos" class="section" aria-labelledby="h-repos">
+      <h2 id="h-repos">Repos</h2>
+      <ul class="items">
+<li class="item" data-id="3dab4124b7a40ece">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/LiteLoaderCC/LiteloaderCC" rel="noopener">LiteLoaderCC/LiteloaderCC</a></h3>
+<p class="item-sum">轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯</p>    <div class="item-meta">
+      <span class="src">LiteLoaderCC</span>
+        <span>2.1k stars</span>
+<span class="m-extra">JavaScript</span>      <span class="fit" title="Match score 0.56">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 55%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="25ce27b0a0d6b6b1">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/geliatikah/robrun" rel="noopener">geliatikah/robrun</a></h3>
+<p class="item-sum">Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms. — rob-run-cheat-overlay</p>    <div class="item-meta">
+      <span class="src">geliatikah</span>
+        <span>988 stars</span>
+<span class="m-extra">CSS</span>      <span class="fit" title="Match score 0.56">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 55%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="32f38a1bc26700e7">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/sherwinvishesh/bungee" rel="noopener">sherwinvishesh/bungee</a></h3>
+<p class="item-sum">The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back. — accessibility, ai-agent, ai-agents, anthropic, automation, claude-code</p>    <div class="item-meta">
+      <span class="src">sherwinvishesh</span>
+        <span>536 stars</span>
+<span class="m-extra">TypeScript</span>      <span class="fit" title="Match score 0.55">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 54%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="0f01352732a2bf8c">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/hawerjamon/gpt-pojia" rel="noopener">hawerjamon/gpt-pojia</a></h3>
+<p class="item-sum">GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 — ai, gpt, jailbreak, llm, prompt, prompt-engineering</p>    <div class="item-meta">
+      <span class="src">hawerjamon</span>
+        <span>583 stars</span>
+<span class="m-extra">Python</span>      <span class="fit" title="Match score 0.53">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 42%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="97841ede87b1e455">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/samyin999/busy-clawd" rel="noopener">samyin999/busy-clawd</a></h3>
+<p class="item-sum">A small Clawd on Claude Code&#39;s message box who acts out what Claude is doing</p>    <div class="item-meta">
+      <span class="src">samyin999</span>
+        <span>617 stars</span>
+<span class="m-extra">TypeScript</span>      <span class="fit" title="Match score 0.52">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 40%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="ec68bc2f085d9466">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/zidhuship/silvex" rel="noopener">zidhuship/silvex</a></h3>
+<p class="item-sum">A game launcher for Apple Silicon. — gaming, launcher, macbook, porting</p>    <div class="item-meta">
+      <span class="src">zidhuship</span>
+        <span>678 stars</span>
+<span class="m-extra">Swift</span>      <span class="fit" title="Match score 0.52">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 36%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="839d0ed6f880439a">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://github.com/Fenix46/kstuff-ng-14.xx" rel="noopener">Fenix46/kstuff-ng-14.xx</a></h3>
+<p class="item-sum">PS5 14.xx kstuff-ng (history from mja00/kstuff-ng feat/14.00-no-tf)</p>    <div class="item-meta">
+      <span class="src">Fenix46</span>
+        <span>548 stars</span>
+<span class="m-extra">C</span>      <span class="fit" title="Match score 0.50">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 31%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+<button type="button" class="more" aria-controls="repos">Show 4 more</button>    </section>
+    <section id="news" class="section" aria-labelledby="h-news">
+      <h2 id="h-news">News</h2>
+      <ul class="items">
+<li class="item" data-id="cff41fc835e2066c">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/tech/1062023/pangram-ai-writing-2026" rel="noopener">The year AI broke our faith in the written world</a></h3>
+<p class="item-sum">AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you&#39;ve never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span class="m-age">1h ago</span>      <span class="fit" title="Match score 0.57">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 63%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="bf87f6cb0607dbfb">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/tech/1059189/google-pixel-tag-review" rel="noopener">The Pixel Tag is almost the best Android tracker around</a></h3>
+<p class="item-sum">Google has always been late to smart trackers. It didn&#39;t launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span class="m-age">1h ago</span>      <span class="fit" title="Match score 0.55">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 53%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="7354ee6467f84972">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/" rel="noopener">Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</a></h3>
+<p class="item-sum">A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.&#34;</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span class="m-age">15h ago</span>      <span class="fit" title="Match score 0.53">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 45%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="2708e4382788ccab">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents" rel="noopener">I’m ready to hand my inbox over to AI</a></h3>
+<p class="item-sum">I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I&#39;m signed right back up. Managing an inbox is a chore that&#39;s rarely worth the effort. But I think the time is…</p>    <div class="item-meta">
+      <span class="src">The Verge</span>
+<span class="m-age">just now</span>      <span class="fit" title="Match score 0.51">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 33%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="28b68a3867c594e0">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/" rel="noopener">Vodafone says cyberattack affected ‘limited information about some customers’</a></h3>
+<p class="item-sum">Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.&#34;</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span class="m-age">20h ago</span>      <span class="fit" title="Match score 0.49">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 22%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="a62573980c270c6b">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/" rel="noopener">Tired of doomscrolling? Try these apps instead</a></h3>
+<p class="item-sum">It&#39;s hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span class="m-age">15h ago</span>      <span class="fit" title="Match score 0.47">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 16%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="37d7b9c73070ab48">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/" rel="noopener">Elizabeth Holmes has a new legal team</a></h3>
+<p class="item-sum">Elizabeth Holmes’ longtime law firm says it&#39;s withdrawing as the Theranos founder’s legal counsel.</p>    <div class="item-meta">
+      <span class="src">TechCrunch</span>
+<span class="m-age">17h ago</span>      <span class="fit" title="Match score 0.47">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 15%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+<button type="button" class="more" aria-controls="news">Show 4 more</button>    </section>
+    <section id="hn" class="section" aria-labelledby="h-hn">
+      <h2 id="h-hn">Hacker News</h2>
+      <ul class="items">
+<li class="item" data-id="72b8513224074e8e">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/" rel="noopener">AI in 2050: Three obsessions and a utopia</a></h3>
+    <div class="item-meta">
+      <span class="src">andsoitis</span>
+        <span class="m-extra">royalsociety.org</span>
+        <span>158 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=51079804" rel="noopener">108 comments</a>
+<span class="m-age">13h ago</span>      <span class="fit" title="Match score 0.62">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 86%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="cc5b989daf12c5bc">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://echo.ls/smb1-ace/" rel="noopener">Running neural nets in Super Mario Bros. via arbitrary code execution</a></h3>
+    <div class="item-meta">
+      <span class="src">maplet</span>
+        <span class="m-extra">echo.ls</span>
+        <span>99 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=51079811" rel="noopener">30 comments</a>
+<span class="m-age">13h ago</span>      <span class="fit" title="Match score 0.62">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 85%"></span></span>
+        <span class="fit-label">For ML Engineering</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="7e32d8d6e7104b5f">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://news.ycombinator.com/item?id=51083345" rel="noopener">I&#39;m Exhausted</a></h3>
+<p class="item-sum">I&#39;ll most likely end this post by blaming everything on AI, but I know very well that isn&#39;t the case. Yes, a huge change is happening. I&#39;ve been working in software for 15 years, and some habits need to change. The way we do our work is…</p>    <div class="item-meta">
+      <span class="src">eayurt</span>
+        <span class="m-extra">news.ycombinator.com</span>
+        <span>1.3k points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=51083345" rel="noopener">485 comments</a>
+<span class="m-age">6h ago</span>      <span class="fit" title="Match score 0.61">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 84%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="1246803ee50e8bf6">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://twitter.com/addyosmani/status/2137276318526148657" rel="noopener">Anthropic engineer confirms putting a trojan in Claude Desktop</a></h3>
+    <div class="item-meta">
+      <span class="src">stefan_</span>
+        <span class="m-extra">twitter.com</span>
+        <span>1.9k points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=51080837" rel="noopener">528 comments</a>
+<span class="m-age">11h ago</span>      <span class="fit" title="Match score 0.57">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 61%"></span></span>
+        <span class="fit-label">For Big Tech</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="a81f878572473a7a">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.nethack.org/common/index.html" rel="noopener">NetHack 5.0.1</a></h3>
+    <div class="item-meta">
+      <span class="src">paraiuspau</span>
+        <span class="m-extra">nethack.org</span>
+        <span>82 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=51084462" rel="noopener">17 comments</a>
+<span class="m-age">4h ago</span>      <span class="fit" title="Match score 0.56">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 58%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+<li class="item" data-id="94b01ded0a1dc786">
+  <div class="item-body">
+    <h3 class="item-title"><a href="https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/" rel="noopener">Writing Leads to Thinking</a></h3>
+    <div class="item-meta">
+      <span class="src">pavel_lishin</span>
+        <span class="m-extra">historians.org</span>
+        <span>553 points</span>
+        <a class="discuss" href="https://news.ycombinator.com/item?id=51081074" rel="noopener">125 comments</a>
+<span class="m-age">10h ago</span>      <span class="fit" title="Match score 0.55">
+        <span class="fit-bar" aria-hidden="true"><span style="width: 51%"></span></span>
+        <span class="fit-label">For LLMs &amp; NLP</span>
+      </span>
+    </div>
+  </div>
+  <span class="read-mark" aria-hidden="true"></span>
+</li>
+      </ul>
+<button type="button" class="more" aria-controls="hn">Show 3 more</button>    </section>
+
+    <footer class="end">
+      <svg class="sunset" viewBox="0 0 120 40" aria-hidden="true">
+        <defs><clipPath id="above"><rect x="0" y="0" width="120" height="30"/></clipPath></defs>
+        <circle class="sunset-glow" cx="60" cy="34" r="22" clip-path="url(#above)"/>
+        <circle class="sunset-sun" cx="60" cy="34" r="9" clip-path="url(#above)"/>
+        <line x1="0" y1="30" x2="120" y2="30"/>
+        <line x1="22" y1="35" x2="98" y2="35" class="faint"/>
+        <line x1="40" y1="39" x2="80" y2="39" class="faint"/>
+      </svg>
+      <p class="end-line">That’s everything for this evening.</p>
+      <p class="end-next">The next edition arrives tomorrow at 07:00.</p>
+      <div class="end-actions">
+        <button type="button" class="mark-all">Mark all as read</button>
+        <a href="../archive.html">Browse past editions</a>
+      </div>
+      <nav class="pager" aria-label="Editions">
+<a rel="prev" href="../e/2026-12-28-am.html">Previous: Monday morning</a>      </nav>
+      <p class="colophon">Ranked with bge-small-en-v1.5-q8_0 running on a Samsung A71. Sources:
+arxiv, github, hackernews, youtube, blogs, news.      </p>
+    </footer>
+  </main>
+</div>
+<script src="../static/app.js" defer></script>
+</body>
+</html>

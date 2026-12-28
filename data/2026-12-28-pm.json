@@ -1,0 +1,767 @@
+{
+ "id": "2026-12-28-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-29T07:00:00+05:30",
+ "stars": [
+  [
+   403.4,
+   -12.3,
+   1.28,
+   0.69
+  ],
+  [
+   440.1,
+   -48.5,
+   0.8,
+   0.51
+  ],
+  [
+   136.1,
+   66.7,
+   1.13,
+   0.43
+  ],
+  [
+   321.5,
+   57.2,
+   0.58,
+   0.45
+  ],
+  [
+   658.9,
+   63.6,
+   0.6,
+   0.61
+  ],
+  [
+   339.2,
+   16.0,
+   1.08,
+   0.74
+  ],
+  [
+   311.2,
+   70.0,
+   0.97,
+   0.28
+  ],
+  [
+   288.1,
+   84.3,
+   1.13,
+   0.3
+  ],
+  [
+   170.0,
+   36.6,
+   0.95,
+   0.65
+  ],
+  [
+   134.5,
+   26.3,
+   0.7,
+   0.42
+  ],
+  [
+   269.1,
+   -20.0,
+   1.16,
+   0.58
+  ],
+  [
+   283.2,
+   -41.9,
+   0.66,
+   0.35
+  ],
+  [
+   246.4,
+   17.0,
+   0.87,
+   0.78
+  ],
+  [
+   60.5,
+   -35.6,
+   0.73,
+   0.76
+  ],
+  [
+   297.4,
+   22.9,
+   0.9,
+   0.37
+  ],
+  [
+   535.5,
+   -21.4,
+   1.19,
+   0.48
+  ],
+  [
+   771.9,
+   -55.5,
+   0.86,
+   0.29
+  ],
+  [
+   523.8,
+   25.9,
+   1.23,
+   0.48
+  ],
+  [
+   350.2,
+   8.2,
+   1.11,
+   0.55
+  ],
+  [
+   394.4,
+   -38.3,
+   0.75,
+   0.59
+  ],
+  [
+   -73.4,
+   42.5,
+   1.29,
+   0.42
+  ],
+  [
+   -101.4,
+   6.3,
+   1.02,
+   0.58
+  ],
+  [
+   529.4,
+   -44.7,
+   1.12,
+   0.29
+  ],
+  [
+   222.3,
+   -57.0,
+   0.75,
+   0.57
+  ],
+  [
+   725.2,
+   -5.1,
+   1.17,
+   0.34
+  ],
+  [
+   740.5,
+   37.2,
+   1.22,
+   0.57
+  ],
+  [
+   593.0,
+   -6.8,
+   1.16,
+   0.31
+  ],
+  [
+   415.9,
+   36.1,
+   1.17,
+   0.6
+  ],
+  [
+   638.6,
+   80.3,
+   1.18,
+   0.79
+  ],
+  [
+   241.2,
+   9.1,
+   0.63,
+   0.52
+  ],
+  [
+   11.6,
+   20.1,
+   0.92,
+   0.52
+  ],
+  [
+   689.2,
+   60.4,
+   0.62,
+   0.55
+  ],
+  [
+   497.1,
+   -37.1,
+   0.7,
+   0.6
+  ],
+  [
+   335.5,
+   -6.8,
+   1.01,
+   0.73
+  ],
+  [
+   99.1,
+   -54.2,
+   0.96,
+   0.51
+  ],
+  [
+   758.5,
+   -46.8,
+   1.26,
+   0.38
+  ],
+  [
+   282.2,
+   25.6,
+   0.69,
+   0.45
+  ],
+  [
+   13.6,
+   5.3,
+   0.57,
+   0.29
+  ],
+  [
+   -4.5,
+   70.0,
+   1.28,
+   0.37
+  ],
+  [
+   656.8,
+   -9.3,
+   1.25,
+   0.72
+  ],
+  [
+   318.1,
+   91.6,
+   0.57,
+   0.57
+  ],
+  [
+   142.7,
+   -40.9,
+   1.05,
+   0.49
+  ],
+  [
+   189.2,
+   -17.0,
+   1.06,
+   0.36
+  ],
+  [
+   99.9,
+   7.2,
+   1.19,
+   0.54
+  ],
+  [
+   4.8,
+   40.8,
+   1.11,
+   0.32
+  ],
+  [
+   268.9,
+   -58.9,
+   0.96,
+   0.41
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-28T19:27:33.849760+05:30",
+ "weekday": "Monday",
+ "date": "28 December 2026",
+ "time": "19:27",
+ "next": "tomorrow at 07:00",
+ "fetched": 746,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (76)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "1e195fc89ae60382",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+   "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+   "summary": "",
+   "published": "2026-12-27T19:02:55+00:00",
+   "author": "todsacerdoti",
+   "meta": {
+    "points": 87,
+    "comments": 19,
+    "discuss": "https://news.ycombinator.com/item?id=51076992",
+    "domain": "jbkempf.com"
+   },
+   "score": 0.6474,
+   "interest": "Computer Vision",
+   "fit": 100
+  },
+  {
+   "id": "81e71028d806272e",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "oy-ai/konyok",
+   "url": "https://github.com/oy-ai/konyok",
+   "summary": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP. — ai, apple-silicon, continuous-batching, cubecl, gguf, gpu",
+   "published": "2026-12-22T11:17:45+00:00",
+   "author": "oy-ai",
+   "meta": {
+    "stars": 564,
+    "lang": "Rust",
+    "topics": [
+     "ai",
+     "apple-silicon",
+     "continuous-batching",
+     "cubecl"
+    ]
+   },
+   "score": 0.6349,
+   "interest": "ML Engineering",
+   "fit": 94
+  },
+  {
+   "id": "8a542b6affdab255",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Joining Thinking Machines",
+   "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+   "summary": "",
+   "published": "2026-12-28T08:42:48+00:00",
+   "author": "gwgundersen",
+   "meta": {
+    "points": 102,
+    "comments": 33,
+    "discuss": "https://news.ycombinator.com/item?id=51084032",
+    "domain": "andyrdt.com"
+   },
+   "score": 0.6292,
+   "interest": "LLMs & NLP",
+   "fit": 91
+  },
+  {
+   "id": "783659d3cc196af5",
+   "source": "The Verge",
+   "section": "news",
+   "title": "The AI race to where?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to…",
+   "published": "2026-12-28T12:00:00+00:00",
+   "author": "Robert Hart",
+   "meta": {},
+   "score": 0.5969,
+   "interest": "ML Engineering",
+   "fit": 76
+  },
+  {
+   "id": "0b197a857e2bc281",
+   "source": "Ars Technica",
+   "section": "news",
+   "title": "2026 was the year that AI changed security forever",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+   "published": "2026-12-28T13:00:38+00:00",
+   "author": "Dan Goodin",
+   "meta": {},
+   "score": 0.5839,
+   "interest": "Big Tech",
+   "fit": 69
+  }
+ ],
+ "sections": [
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "3dab4124b7a40ece",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "LiteLoaderCC/LiteloaderCC",
+     "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+     "summary": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+     "published": "2026-12-23T04:35:10+00:00",
+     "author": "LiteLoaderCC",
+     "meta": {
+      "stars": 2119,
+      "lang": "JavaScript",
+      "topics": []
+     },
+     "score": 0.555,
+     "interest": "LLMs & NLP",
+     "fit": 55
+    },
+    {
+     "id": "25ce27b0a0d6b6b1",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "geliatikah/robrun",
+     "url": "https://github.com/geliatikah/robrun",
+     "summary": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms. — rob-run-cheat-overlay",
+     "published": "2026-12-23T18:23:32+00:00",
+     "author": "geliatikah",
+     "meta": {
+      "stars": 988,
+      "lang": "CSS",
+      "topics": [
+       "rob-run-cheat-overlay"
+      ]
+     },
+     "score": 0.555,
+     "interest": "LLMs & NLP",
+     "fit": 55
+    },
+    {
+     "id": "32f38a1bc26700e7",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "sherwinvishesh/bungee",
+     "url": "https://github.com/sherwinvishesh/bungee",
+     "summary": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back. — accessibility, ai-agent, ai-agents, anthropic, automation, claude-code",
+     "published": "2026-12-23T04:07:08+00:00",
+     "author": "sherwinvishesh",
+     "meta": {
+      "stars": 536,
+      "lang": "TypeScript",
+      "topics": [
+       "accessibility",
+       "ai-agent",
+       "ai-agents",
+       "anthropic"
+      ]
+     },
+     "score": 0.5533,
+     "interest": "ML Engineering",
+     "fit": 54
+    },
+    {
+     "id": "0f01352732a2bf8c",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "hawerjamon/gpt-pojia",
+     "url": "https://github.com/hawerjamon/gpt-pojia",
+     "summary": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 — ai, gpt, jailbreak, llm, prompt, prompt-engineering",
+     "published": "2026-12-23T22:16:27+00:00",
+     "author": "hawerjamon",
+     "meta": {
+      "stars": 583,
+      "lang": "Python",
+      "topics": [
+       "ai",
+       "gpt",
+       "jailbreak",
+       "llm"
+      ]
+     },
+     "score": 0.5278,
+     "interest": "LLMs & NLP",
+     "fit": 42
+    },
+    {
+     "id": "97841ede87b1e455",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "samyin999/busy-clawd",
+     "url": "https://github.com/samyin999/busy-clawd",
+     "summary": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
+     "published": "2026-12-25T17:10:03+00:00",
+     "author": "samyin999",
+     "meta": {
+      "stars": 617,
+      "lang": "TypeScript",
+      "topics": []
+     },
+     "score": 0.5245,
+     "interest": "LLMs & NLP",
+     "fit": 40
+    },
+    {
+     "id": "ec68bc2f085d9466",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "zidhuship/silvex",
+     "url": "https://github.com/zidhuship/silvex",
+     "summary": "A game launcher for Apple Silicon. — gaming, launcher, macbook, porting",
+     "published": "2026-12-23T07:20:41+00:00",
+     "author": "zidhuship",
+     "meta": {
+      "stars": 678,
+      "lang": "Swift",
+      "topics": [
+       "gaming",
+       "launcher",
+       "macbook",
+       "porting"
+      ]
+     },
+     "score": 0.5158,
+     "interest": "ML Engineering",
+     "fit": 36
+    },
+    {
+     "id": "839d0ed6f880439a",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Fenix46/kstuff-ng-14.xx",
+     "url": "https://github.com/Fenix46/kstuff-ng-14.xx",
+     "summary": "PS5 14.xx kstuff-ng (history from mja00/kstuff-ng feat/14.00-no-tf)",
+     "published": "2026-12-22T12:26:36+00:00",
+     "author": "Fenix46",
+     "meta": {
+      "stars": 548,
+      "lang": "C",
+      "topics": []
+     },
+     "score": 0.5047,
+     "interest": "LLMs & NLP",
+     "fit": 31
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "cff41fc835e2066c",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The year AI broke our faith in the written world",
+     "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+     "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being…",
+     "published": "2026-12-28T12:30:00+00:00",
+     "author": "Gaby Del Valle",
+     "meta": {},
+     "score": 0.5708,
+     "interest": "LLMs & NLP",
+     "fit": 63
+    },
+    {
+     "id": "bf87f6cb0607dbfb",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The Pixel Tag is almost the best Android tracker around",
+     "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+     "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware…",
+     "published": "2026-12-28T12:00:00+00:00",
+     "author": "Dominic Preston",
+     "meta": {},
+     "score": 0.5499,
+     "interest": "Big Tech",
+     "fit": 53
+    },
+    {
+     "id": "7354ee6467f84972",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+     "published": "2026-12-27T22:15:00+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.5337,
+     "interest": "Big Tech",
+     "fit": 45
+    },
+    {
+     "id": "2708e4382788ccab",
+     "source": "The Verge",
+     "section": "news",
+     "title": "I’m ready to hand my inbox over to AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+     "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is…",
+     "published": "2026-12-28T13:00:00+00:00",
+     "author": "Allison Johnson",
+     "meta": {},
+     "score": 0.5089,
+     "interest": "Big Tech",
+     "fit": 33
+    },
+    {
+     "id": "28b68a3867c594e0",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+     "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+     "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+     "published": "2026-12-27T17:18:49+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.4868,
+     "interest": "Big Tech",
+     "fit": 22
+    },
+    {
+     "id": "a62573980c270c6b",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Tired of doomscrolling? Try these apps instead",
+     "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+     "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+     "published": "2026-12-27T22:00:00+00:00",
+     "author": "Aisha Malik",
+     "meta": {},
+     "score": 0.4732,
+     "interest": "LLMs & NLP",
+     "fit": 16
+    },
+    {
+     "id": "37d7b9c73070ab48",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Elizabeth Holmes has a new legal team",
+     "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+     "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+     "published": "2026-12-27T20:46:37+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.4719,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "72b8513224074e8e",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "AI in 2050: Three obsessions and a utopia",
+     "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+     "summary": "",
+     "published": "2026-12-28T00:19:36+00:00",
+     "author": "andsoitis",
+     "meta": {
+      "points": 158,
+      "comments": 108,
+      "discuss": "https://news.ycombinator.com/item?id=51079804",
+      "domain": "royalsociety.org"
+     },
+     "score": 0.6182,
+     "interest": "LLMs & NLP",
+     "fit": 86
+    },
+    {
+     "id": "cc5b989daf12c5bc",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+     "url": "https://echo.ls/smb1-ace/",
+     "summary": "",
+     "published": "2026-12-28T00:21:13+00:00",
+     "author": "maplet",
+     "meta": {
+      "points": 99,
+      "comments": 30,
+      "discuss": "https://news.ycombinator.com/item?id=51079811",
+      "domain": "echo.ls"
+     },
+     "score": 0.6166,
+     "interest": "ML Engineering",
+     "fit": 85
+    },
+    {
+     "id": "7e32d8d6e7104b5f",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "I'm Exhausted",
+     "url": "https://news.ycombinator.com/item?id=51083345",
+     "summary": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is…",
+     "published": "2026-12-28T07:38:47+00:00",
+     "author": "eayurt",
+     "meta": {
+      "points": 1293,
+      "comments": 485,
+      "discuss": "https://news.ycombinator.com/item?id=51083345",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.614,
+     "interest": "LLMs & NLP",
+     "fit": 84
+    },
+    {
+     "id": "1246803ee50e8bf6",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+     "summary": "",
+     "published": "2026-12-28T02:32:15+00:00",
+     "author": "stefan_",
+     "meta": {
+      "points": 1868,
+      "comments": 528,
+      "discuss": "https://news.ycombinator.com/item?id=51080837",
+      "domain": "twitter.com"
+     },
+     "score": 0.5677,
+     "interest": "Big Tech",
+     "fit": 61
+    },
+    {
+     "id": "a81f878572473a7a",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "NetHack 5.0.1",
+     "url": "https://www.nethack.org/common/index.html",
+     "summary": "",
+     "published": "2026-12-28T09:21:31+00:00",
+     "author": "paraiuspau",
+     "meta": {
+      "points": 82,
+      "comments": 17,
+      "discuss": "https://news.ycombinator.com/item?id=51084462",
+      "domain": "nethack.org"
+     },
+     "score": 0.5616,
+     "interest": "LLMs & NLP",
+     "fit": 58
+    },
+    {
+     "id": "94b01ded0a1dc786",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Writing Leads to Thinking",
+     "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+     "summary": "",
+     "published": "2026-12-28T02:59:06+00:00",
+     "author": "pavel_lishin",
+     "meta": {
+      "points": 553,
+      "comments": 125,
+      "discuss": "https://news.ycombinator.com/item?id=51081074",
+      "domain": "historians.org"
+     },
+     "score": 0.546,
+     "interest": "LLMs & NLP",
+     "fit": 51
+    }
+   ]
+  }
+ ]
+}
