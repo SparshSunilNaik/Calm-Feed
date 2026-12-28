@@ -1,0 +1,764 @@
+{
+ "id": "2026-12-28-am",
+ "sun_t": 0.094,
+ "sun_x": 51.4,
+ "sun_y": 87.6,
+ "next_iso": "2026-12-28T19:00:00+05:30",
+ "stars": [
+  [
+   353.5,
+   -24.0,
+   0.95,
+   0.43
+  ],
+  [
+   160.5,
+   60.9,
+   0.63,
+   0.66
+  ],
+  [
+   738.1,
+   5.3,
+   1.22,
+   0.65
+  ],
+  [
+   703.2,
+   88.7,
+   0.74,
+   0.27
+  ],
+  [
+   379.6,
+   24.8,
+   1.09,
+   0.3
+  ],
+  [
+   777.3,
+   31.0,
+   0.67,
+   0.69
+  ],
+  [
+   -187.2,
+   72.7,
+   0.96,
+   0.29
+  ],
+  [
+   449.1,
+   40.2,
+   0.58,
+   0.27
+  ],
+  [
+   -17.2,
+   -19.2,
+   0.53,
+   0.4
+  ],
+  [
+   674.5,
+   -18.1,
+   0.97,
+   0.37
+  ],
+  [
+   667.0,
+   88.7,
+   1.21,
+   0.43
+  ],
+  [
+   696.7,
+   91.6,
+   0.57,
+   0.48
+  ],
+  [
+   796.6,
+   -22.7,
+   1.03,
+   0.39
+  ],
+  [
+   52.5,
+   14.5,
+   0.9,
+   0.73
+  ],
+  [
+   244.6,
+   39.2,
+   0.96,
+   0.44
+  ],
+  [
+   -164.0,
+   45.2,
+   0.53,
+   0.71
+  ],
+  [
+   786.3,
+   25.9,
+   0.76,
+   0.39
+  ],
+  [
+   81.3,
+   -14.9,
+   1.03,
+   0.8
+  ],
+  [
+   -12.9,
+   38.2,
+   0.71,
+   0.41
+  ],
+  [
+   -176.2,
+   -55.9,
+   0.8,
+   0.44
+  ],
+  [
+   -19.9,
+   -23.3,
+   1.18,
+   0.53
+  ],
+  [
+   393.0,
+   27.2,
+   1.27,
+   0.37
+  ],
+  [
+   257.4,
+   54.8,
+   0.92,
+   0.31
+  ],
+  [
+   -181.9,
+   25.9,
+   1.17,
+   0.74
+  ],
+  [
+   -60.5,
+   -28.7,
+   1.17,
+   0.31
+  ],
+  [
+   191.0,
+   0.3,
+   0.96,
+   0.5
+  ],
+  [
+   583.9,
+   88.1,
+   0.98,
+   0.53
+  ],
+  [
+   758.4,
+   -29.2,
+   0.85,
+   0.64
+  ],
+  [
+   617.3,
+   73.5,
+   0.51,
+   0.3
+  ],
+  [
+   798.7,
+   5.1,
+   1.19,
+   0.55
+  ],
+  [
+   421.8,
+   -45.0,
+   0.98,
+   0.69
+  ],
+  [
+   150.1,
+   46.3,
+   1.2,
+   0.78
+  ],
+  [
+   705.3,
+   16.8,
+   1.09,
+   0.28
+  ],
+  [
+   221.0,
+   -46.1,
+   1.2,
+   0.73
+  ],
+  [
+   595.1,
+   -33.7,
+   0.96,
+   0.3
+  ],
+  [
+   774.1,
+   -49.1,
+   0.6,
+   0.56
+  ],
+  [
+   200.4,
+   -8.1,
+   0.58,
+   0.39
+  ],
+  [
+   715.2,
+   104.5,
+   1.29,
+   0.57
+  ],
+  [
+   275.4,
+   -12.1,
+   1.12,
+   0.29
+  ],
+  [
+   511.1,
+   -41.5,
+   1.11,
+   0.45
+  ],
+  [
+   329.1,
+   24.7,
+   0.7,
+   0.57
+  ],
+  [
+   383.9,
+   -45.4,
+   0.83,
+   0.66
+  ],
+  [
+   720.1,
+   28.6,
+   1.06,
+   0.49
+  ],
+  [
+   60.5,
+   8.9,
+   0.58,
+   0.4
+  ],
+  [
+   109.2,
+   29.3,
+   0.52,
+   0.72
+  ],
+  [
+   355.0,
+   -52.5,
+   0.51,
+   0.78
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-28T07:08:56.168498+05:30",
+ "weekday": "Monday",
+ "date": "28 December 2026",
+ "time": "07:08",
+ "next": "today at 19:00",
+ "fetched": 736,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (66)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "bd167ae47a103bfa",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "summary": "",
+   "published": "2026-12-27T04:46:00+00:00",
+   "author": "peter_d_sherman",
+   "meta": {
+    "points": 143,
+    "comments": 69,
+    "discuss": "https://news.ycombinator.com/item?id=51070459",
+    "domain": "intel.com"
+   },
+   "score": 0.6641,
+   "interest": "ML Engineering",
+   "fit": 100
+  },
+  {
+   "id": "d7ddf41fd9f3f853",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "summary": "",
+   "published": "2026-12-27T16:51:00+00:00",
+   "author": "matthewmatthew",
+   "meta": {
+    "points": 460,
+    "comments": 86,
+    "discuss": "https://news.ycombinator.com/item?id=51075712",
+    "domain": "chunkofcoal.com"
+   },
+   "score": 0.6298,
+   "interest": "ML Engineering",
+   "fit": 86
+  },
+  {
+   "id": "3751635e5f3ea652",
+   "source": "TechCrunch",
+   "section": "news",
+   "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "published": "2026-12-27T16:00:00+00:00",
+   "author": "Julie Bort",
+   "meta": {},
+   "score": 0.6033,
+   "interest": "Big Tech",
+   "fit": 75
+  },
+  {
+   "id": "90326e6c6c398f8d",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "AgentlyLabs/OpenFactory",
+   "url": "https://github.com/AgentlyLabs/OpenFactory",
+   "summary": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions. — agents-md, claude-code, codex, coding-agents…",
+   "published": "2026-12-24T15:28:49+00:00",
+   "author": "AgentlyLabs",
+   "meta": {
+    "stars": 559,
+    "lang": "JavaScript",
+    "topics": [
+     "agents-md",
+     "claude-code",
+     "codex",
+     "coding-agents"
+    ]
+   },
+   "score": 0.6012,
+   "interest": "LLMs & NLP",
+   "fit": 74
+  },
+  {
+   "id": "ec82c6f9f30babca",
+   "source": "TechCrunch",
+   "section": "news",
+   "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "published": "2026-12-27T15:00:00+00:00",
+   "author": "Julie Bort",
+   "meta": {},
+   "score": 0.5914,
+   "interest": "Big Tech",
+   "fit": 70
+  }
+ ],
+ "sections": [
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "26874dacfd3a9dc7",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Ping-2o/lara-f2",
+     "url": "https://github.com/Ping-2o/lara-f2",
+     "summary": "lara customization toolbox ported to the ANE kernel R/W exploit.",
+     "published": "2026-12-26T03:44:53+00:00",
+     "author": "Ping-2o",
+     "meta": {
+      "stars": 500,
+      "lang": "Objective-C",
+      "topics": []
+     },
+     "score": 0.5648,
+     "interest": "ML Engineering",
+     "fit": 59
+    },
+    {
+     "id": "4cae0c40fc82aee3",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "canaone-ca/canada-one",
+     "url": "https://github.com/canaone-ca/canada-one",
+     "summary": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services. — accessibility, canada, city-guide, classifieds, english-language, local-news",
+     "published": "2026-12-24T10:10:00+00:00",
+     "author": "canaone-ca",
+     "meta": {
+      "stars": 1069,
+      "lang": "JavaScript",
+      "topics": [
+       "accessibility",
+       "canada",
+       "city-guide",
+       "classifieds"
+      ]
+     },
+     "score": 0.5398,
+     "interest": "LLMs & NLP",
+     "fit": 49
+    },
+    {
+     "id": "98b341fc25306ba5",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "realMatthewhsu/folkbench-mcp",
+     "url": "https://github.com/realMatthewhsu/folkbench-mcp",
+     "summary": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。 — agent-skills, ai-api, api-pricing, api-relay…",
+     "published": "2026-12-22T10:16:06+00:00",
+     "author": "realMatthewhsu",
+     "meta": {
+      "stars": 492,
+      "lang": "TypeScript",
+      "topics": [
+       "agent-skills",
+       "ai-api",
+       "api-pricing",
+       "api-relay"
+      ]
+     },
+     "score": 0.5365,
+     "interest": "LLMs & NLP",
+     "fit": 48
+    },
+    {
+     "id": "86c4972195ad0673",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "georgetech4764/dmg-audio-limitless",
+     "url": "https://github.com/georgetech4764/dmg-audio-limitless",
+     "summary": "Shapes transients, saturation and true-peak limiting across multiband channels in the Windows audio plug-in Limitless by DMG Audio. — android, audio, audio-effect, audio-engine, audio-mixing, beginner-dmg-audio",
+     "published": "2026-12-22T22:53:10+00:00",
+     "author": "georgetech4764",
+     "meta": {
+      "stars": 444,
+      "lang": "Rust",
+      "topics": [
+       "android",
+       "audio",
+       "audio-effect",
+       "audio-engine"
+      ]
+     },
+     "score": 0.5241,
+     "interest": "ML Engineering",
+     "fit": 43
+    },
+    {
+     "id": "498a732c504dfb53",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "geliatikah/solara",
+     "url": "https://github.com/geliatikah/solara",
+     "summary": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms. — solara-executor-26, solara-executor-lua",
+     "published": "2026-12-23T18:23:32+00:00",
+     "author": "geliatikah",
+     "meta": {
+      "stars": 733,
+      "lang": "CSS",
+      "topics": [
+       "solara-executor-26",
+       "solara-executor-lua"
+      ]
+     },
+     "score": 0.5231,
+     "interest": "LLMs & NLP",
+     "fit": 42
+    },
+    {
+     "id": "989575edd8699d24",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "mun0zsean/u-he-presswerk",
+     "url": "https://github.com/mun0zsean/u-he-presswerk",
+     "summary": "u-he Presswerk is the German developer's dynamics processor for Windows mix engineers, with dual-mode compression and built-in saturation for bus and mastering work. — alternative-to-he-presswerk, crud, guide-setup-he-presswerk, he-beginners, he-config…",
+     "published": "2026-12-22T23:46:35+00:00",
+     "author": "mun0zsean",
+     "meta": {
+      "stars": 444,
+      "lang": "Rust",
+      "topics": [
+       "alternative-to-he-presswerk",
+       "crud",
+       "guide-setup-he-presswerk",
+       "he-beginners"
+      ]
+     },
+     "score": 0.5218,
+     "interest": "ML Engineering",
+     "fit": 42
+    },
+    {
+     "id": "ac90a30b8dd2c915",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "devzeroo/PacketTriage",
+     "url": "https://github.com/devzeroo/PacketTriage",
+     "summary": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, topology and before/after comparison. Runs entirely in your…",
+     "published": "2026-12-23T17:13:21+00:00",
+     "author": "devzeroo",
+     "meta": {
+      "stars": 630,
+      "lang": "JavaScript",
+      "topics": [
+       "dfir",
+       "dfir-platform",
+       "dfir-tools",
+       "network-analysis"
+      ]
+     },
+     "score": 0.5207,
+     "interest": "ML Engineering",
+     "fit": 41
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "c18e3d3b655ffe2c",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Asia-Pacific ends 2026 on high cyber alert",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+     "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+     "published": "2026-12-27T17:00:00+00:00",
+     "author": "Kate Park",
+     "meta": {},
+     "score": 0.5773,
+     "interest": "Big Tech",
+     "fit": 64
+    },
+    {
+     "id": "64a3d26e520d067f",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+     "published": "2026-12-27T19:32:22+00:00",
+     "author": "Anthony Ha",
+     "meta": {},
+     "score": 0.5595,
+     "interest": "Big Tech",
+     "fit": 57
+    },
+    {
+     "id": "73c93e9b6dd49fd0",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+     "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+     "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
+     "published": "2026-12-27T14:00:00+00:00",
+     "author": "Cameron Faulkner",
+     "meta": {},
+     "score": 0.457,
+     "interest": "Computer Vision",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "7e3110aaa71e1338",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Model_Citizens: 40th Chaos Communication Congress",
+     "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+     "summary": "",
+     "published": "2026-12-27T15:05:27+00:00",
+     "author": "sebastian_z",
+     "meta": {
+      "points": 223,
+      "comments": 100,
+      "discuss": "https://news.ycombinator.com/item?id=51074580",
+      "domain": "events.ccc.de"
+     },
+     "score": 0.6175,
+     "interest": "LLMs & NLP",
+     "fit": 81
+    },
+    {
+     "id": "00bfbb84312f8cb8",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+     "url": "https://tinyapps.org/",
+     "summary": "",
+     "published": "2026-12-27T13:45:12+00:00",
+     "author": "_mpn_",
+     "meta": {
+      "points": 328,
+      "comments": 66,
+      "discuss": "https://news.ycombinator.com/item?id=51073734",
+      "domain": "tinyapps.org"
+     },
+     "score": 0.6172,
+     "interest": "LLMs & NLP",
+     "fit": 81
+    },
+    {
+     "id": "c1cd6e19e4def2b9",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Things AI won't do in 2027",
+     "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+     "summary": "",
+     "published": "2026-12-27T19:18:59+00:00",
+     "author": "jaynetics",
+     "meta": {
+      "points": 101,
+      "comments": 95,
+      "discuss": "https://news.ycombinator.com/item?id=51077159",
+      "domain": "arnoldkling.substack.com"
+     },
+     "score": 0.5765,
+     "interest": "Big Tech",
+     "fit": 64
+    },
+    {
+     "id": "165584b6f27c8434",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+     "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+     "summary": "",
+     "published": "2026-12-27T16:16:26+00:00",
+     "author": "freelaptops",
+     "meta": {
+      "points": 80,
+      "comments": 10,
+      "discuss": "https://news.ycombinator.com/item?id=51075346",
+      "domain": "media.ccc.de"
+     },
+     "score": 0.5749,
+     "interest": "LLMs & NLP",
+     "fit": 63
+    },
+    {
+     "id": "133519964fc9384b",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+     "url": "https://news.ycombinator.com/item?id=51073273",
+     "summary": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken…",
+     "published": "2026-12-27T12:48:39+00:00",
+     "author": "joddystreet",
+     "meta": {
+      "points": 370,
+      "comments": 379,
+      "discuss": "https://news.ycombinator.com/item?id=51073273",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5719,
+     "interest": "Computer Vision",
+     "fit": 62
+    },
+    {
+     "id": "b3f7e94dff8f87f0",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "AI debt insurance cost surges to record level",
+     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+     "summary": "",
+     "published": "2026-12-27T19:28:49+00:00",
+     "author": "cs702",
+     "meta": {
+      "points": 176,
+      "comments": 108,
+      "discuss": "https://news.ycombinator.com/item?id=51077249",
+      "domain": "ft.com"
+     },
+     "score": 0.5602,
+     "interest": "Big Tech",
+     "fit": 57
+    }
+   ]
+  },
+  {
+   "key": "videos",
+   "label": "Videos",
+   "items": [
+    {
+     "id": "51e0d92cb5079cf8",
+     "source": "Yannic Kilcher",
+     "section": "videos",
+     "title": "Traditional X-Mas Stream",
+     "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
+     "summary": "Letsgooo",
+     "published": "2026-12-27T16:58:34+00:00",
+     "author": "Yannic Kilcher",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/lLYHbagSFko/mqdefault.jpg"
+     },
+     "score": 0.4745,
+     "interest": "Big Tech",
+     "fit": 22
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "1c7fc239d8a21dfe",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Publishing Git repos with a static site generator",
+     "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+     "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static…",
+     "published": "2026-12-27T12:25:25+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4911,
+     "interest": "ML Engineering",
+     "fit": 29
+    }
+   ]
+  }
+ ]
+}
