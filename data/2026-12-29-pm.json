@@ -1,0 +1,920 @@
+{
+ "id": "2026-12-29-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2026-12-30T07:00:00+05:30",
+ "stars": [
+  [
+   17.5,
+   82.6,
+   0.84,
+   0.56
+  ],
+  [
+   671.3,
+   28.6,
+   0.9,
+   0.54
+  ],
+  [
+   635.7,
+   103.7,
+   1.09,
+   0.59
+  ],
+  [
+   774.6,
+   29.0,
+   0.9,
+   0.3
+  ],
+  [
+   748.6,
+   -43.1,
+   0.96,
+   0.59
+  ],
+  [
+   -19.3,
+   13.4,
+   0.6,
+   0.56
+  ],
+  [
+   -171.4,
+   29.9,
+   0.9,
+   0.8
+  ],
+  [
+   75.6,
+   77.5,
+   1.2,
+   0.4
+  ],
+  [
+   341.4,
+   45.9,
+   0.64,
+   0.78
+  ],
+  [
+   195.2,
+   -24.3,
+   1.22,
+   0.75
+  ],
+  [
+   642.7,
+   56.6,
+   1.26,
+   0.75
+  ],
+  [
+   413.7,
+   107.2,
+   0.78,
+   0.72
+  ],
+  [
+   253.5,
+   -27.6,
+   0.56,
+   0.53
+  ],
+  [
+   205.4,
+   -36.7,
+   0.89,
+   0.52
+  ],
+  [
+   -66.7,
+   101.3,
+   0.95,
+   0.76
+  ],
+  [
+   295.6,
+   75.9,
+   0.86,
+   0.77
+  ],
+  [
+   -28.3,
+   54.0,
+   0.8,
+   0.56
+  ],
+  [
+   -100.6,
+   -8.6,
+   0.58,
+   0.57
+  ],
+  [
+   650.2,
+   -3.7,
+   0.75,
+   0.61
+  ],
+  [
+   492.6,
+   26.0,
+   1.25,
+   0.6
+  ],
+  [
+   785.9,
+   60.6,
+   0.72,
+   0.33
+  ],
+  [
+   659.1,
+   104.7,
+   1.14,
+   0.76
+  ],
+  [
+   775.9,
+   99.8,
+   0.96,
+   0.8
+  ],
+  [
+   524.2,
+   39.7,
+   1.02,
+   0.32
+  ],
+  [
+   357.8,
+   -43.3,
+   0.87,
+   0.63
+  ],
+  [
+   342.0,
+   -14.2,
+   1.01,
+   0.37
+  ],
+  [
+   -146.6,
+   3.1,
+   0.8,
+   0.5
+  ],
+  [
+   225.1,
+   76.2,
+   1.22,
+   0.34
+  ],
+  [
+   435.2,
+   -48.7,
+   0.79,
+   0.37
+  ],
+  [
+   628.1,
+   -26.7,
+   0.65,
+   0.54
+  ],
+  [
+   193.4,
+   52.5,
+   0.67,
+   0.34
+  ],
+  [
+   764.1,
+   -51.8,
+   0.98,
+   0.61
+  ],
+  [
+   732.0,
+   12.0,
+   0.88,
+   0.35
+  ],
+  [
+   126.0,
+   104.9,
+   1.11,
+   0.67
+  ],
+  [
+   28.7,
+   -7.2,
+   0.82,
+   0.29
+  ],
+  [
+   -75.3,
+   18.4,
+   0.8,
+   0.56
+  ],
+  [
+   139.0,
+   84.4,
+   0.72,
+   0.66
+  ],
+  [
+   47.0,
+   107.4,
+   1.18,
+   0.71
+  ],
+  [
+   437.4,
+   -30.5,
+   1.03,
+   0.54
+  ],
+  [
+   617.3,
+   -10.4,
+   0.6,
+   0.26
+  ],
+  [
+   187.0,
+   -26.9,
+   0.73,
+   0.61
+  ],
+  [
+   8.9,
+   -25.6,
+   1.19,
+   0.75
+  ],
+  [
+   739.1,
+   -31.0,
+   1.14,
+   0.41
+  ],
+  [
+   405.8,
+   85.6,
+   0.93,
+   0.64
+  ],
+  [
+   767.5,
+   -27.3,
+   0.86,
+   0.3
+  ],
+  [
+   254.0,
+   94.0,
+   0.58,
+   0.44
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-29T19:27:23.908399+05:30",
+ "weekday": "Tuesday",
+ "date": "29 December 2026",
+ "time": "19:27",
+ "next": "tomorrow at 07:00",
+ "fetched": 753,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (83)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "0bdc443e653189f2",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+   "url": "https://arxiv.org/abs/2612.45266",
+   "summary": "Autonomous robots operating in unpredictable environments need to generate effective task plans quickly. However, automatically producing high-quality plans for complex tasks remains challenging. This paper presents LARGE-TRE, a framework that combines a large language model (LLM) and genetic…",
+   "published": "2026-12-28T17:59:54+00:00",
+   "author": "Azizjon Kobilov et al.",
+   "meta": {
+    "cats": [
+     "cs.RO",
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.45266"
+   },
+   "score": 0.7357,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "a1acc127c2490530",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Aligning LLMs with Human Response Distributions via Energy Score Post-Training",
+   "url": "https://arxiv.org/abs/2612.44975",
+   "summary": "Large language models (LLMs) are increasingly used as synthetic stand-ins for human populations in market research, survey simulation, and social experiments. However, these LLM-based digital twins cannot reproduce the variation seen in human responses when the same prompt is repeated; instead…",
+   "published": "2026-12-28T15:02:17+00:00",
+   "author": "Yu-Shiou Willy Lin et al.",
+   "meta": {
+    "cats": [
+     "cs.CL",
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.44975"
+   },
+   "score": 0.7353,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "6968bae6e66f8183",
+   "source": "The Verge",
+   "section": "news",
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears…",
+   "published": "2026-12-29T13:00:00+00:00",
+   "author": "Lauren Feiner",
+   "meta": {},
+   "score": 0.6967,
+   "interest": "Big Tech",
+   "fit": 86
+  },
+  {
+   "id": "2101c306a657cbf5",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "andrew-babo/gflow4ai",
+   "url": "https://github.com/andrew-babo/gflow4ai",
+   "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts. — ai-agents, chatgpt, claude, cursor, desktop-app, electron",
+   "published": "2026-12-29T09:47:29+00:00",
+   "author": "andrew-babo",
+   "meta": {
+    "stars": 1544,
+    "lang": "TypeScript",
+    "topics": [
+     "ai-agents",
+     "chatgpt",
+     "claude",
+     "cursor"
+    ]
+   },
+   "score": 0.6601,
+   "interest": "ML Engineering",
+   "fit": 72
+  },
+  {
+   "id": "ab753c60a49242b8",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "SandAI-org/MAGI-2",
+   "url": "https://github.com/SandAI-org/MAGI-2",
+   "summary": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
+   "published": "2026-12-28T14:07:39+00:00",
+   "author": "SandAI-org",
+   "meta": {
+    "stars": 595,
+    "lang": "Python",
+    "topics": []
+   },
+   "score": 0.6366,
+   "interest": "Computer Vision",
+   "fit": 64
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "71e04626ebe55790",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Emergent Computational Compatibility between Large Language Models",
+     "url": "https://arxiv.org/abs/2612.44953",
+     "summary": "Plato's Key demonstrates that factual representations can transfer between independently trained large language models (LLMs) through one scaled rotation, and TransLatent shows that grafted models retain predictive capabilities. While these establish representational compatibility, they don't show…",
+     "published": "2026-12-28T14:50:02+00:00",
+     "author": "Maxwell Fung et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.44953"
+     },
+     "score": 0.7271,
+     "interest": "LLMs & NLP",
+     "fit": 97
+    },
+    {
+     "id": "97c9a372a743b342",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+     "url": "https://arxiv.org/abs/2612.45342",
+     "summary": "Long-context modeling is a core capability of large language models. Continued pretraining on long-context data is a standard approach for extending model context windows. Effective long-context extension requires data with strong long-range dependencies, but simply increasing the length of…",
+     "published": "2026-12-28T18:43:22+00:00",
+     "author": "Suyu Zhang et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.45342"
+     },
+     "score": 0.7139,
+     "interest": "LLMs & NLP",
+     "fit": 92
+    },
+    {
+     "id": "e22b642dd07b9937",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",
+     "url": "https://arxiv.org/abs/2612.44916",
+     "summary": "The context of a large language model (LLM) agent grows with every tool response. A serving system can free memory by removing the responses the agent has acted on from the key-value (KV) cache. The cache entries of the agent's own messages stay, and they still depend on what was removed. We…",
+     "published": "2026-12-28T14:28:35+00:00",
+     "author": "Arya Raeesi et al.",
+     "meta": {
+      "cats": [
+       "cs.OS",
+       "cs.CL",
+       "cs.DC"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.44916"
+     },
+     "score": 0.7135,
+     "interest": "LLMs & NLP",
+     "fit": 92
+    },
+    {
+     "id": "c89bb3ad47621042",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "SimProgrammer: Simulating Human Behaviors with LLM-generated Programs",
+     "url": "https://arxiv.org/abs/2612.45002",
+     "summary": "This paper introduces SimProgrammer, a general-purpose framework for simulating human decision-making using programs generated by large language models (LLMs). Given a task description, our framework uses an LLM to generate both a simulation environment and an optimized program that models how…",
+     "published": "2026-12-28T15:23:02+00:00",
+     "author": "Daisuke Kikuta",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.AI",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.45002"
+     },
+     "score": 0.7079,
+     "interest": "LLMs & NLP",
+     "fit": 90
+    },
+    {
+     "id": "a48bfa317bd6c53b",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs",
+     "url": "https://arxiv.org/abs/2612.45291",
+     "summary": "Conversational assistants built on large language models (LLMs) store memories from past interactions to personalize their responses. Managing this memory involves four stages: addition, update, retrieval, and utilization. Most prior work focuses on the first three stages. The fourth stage…",
+     "published": "2026-12-28T18:14:40+00:00",
+     "author": "Ivaxi Sheth et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.45291"
+     },
+     "score": 0.7061,
+     "interest": "LLMs & NLP",
+     "fit": 89
+    },
+    {
+     "id": "07dc9f8ad2d29df9",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Which Layers of Multimodal LLMs Are Effective for Anomaly Detection? A Layer-wise Analysis across Images and Videos",
+     "url": "https://arxiv.org/abs/2612.44741",
+     "summary": "In this paper, we comprehensively evaluate layer-wise features of multimodal large language models (MLLMs), from the vision encoder through the LLM, and clarify which layers are effective for anomaly detection. An MLLM connects vision-encoder features to the LLM through a projector, and downstream…",
+     "published": "2026-12-28T12:19:31+00:00",
+     "author": "Satoshi Hashimoto",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.44741"
+     },
+     "score": 0.7033,
+     "interest": "Computer Vision",
+     "fit": 88
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "d976980ebf495a56",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "ApexAdmiralSwitch/Lossless-Scaling-Desktop",
+     "url": "https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop",
+     "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — lossless-scal-download, lossless-scaling-3-dlss4-unl-2026…",
+     "published": "2026-12-29T11:48:32+00:00",
+     "author": "ApexAdmiralSwitch",
+     "meta": {
+      "stars": 1000,
+      "lang": "HTML",
+      "topics": [
+       "lossless-scal-download",
+       "lossless-scaling-3-dlss4-unl-2026",
+       "lossless-scaling-git-version",
+       "lossless-scaling-patched"
+      ]
+     },
+     "score": 0.5729,
+     "interest": "Computer Vision",
+     "fit": 41
+    },
+    {
+     "id": "ff4af24656abb6e6",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "SawellApp/Daily-H1B-Sponsorship-Positions-2027",
+     "url": "https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027",
+     "summary": "US H-1B jobs · 113 postings mention sponsorship and 285 list employer history only. December 27, 2026 snapshot.",
+     "published": "2026-12-27T09:28:02+00:00",
+     "author": "SawellApp",
+     "meta": {
+      "stars": 423,
+      "lang": "",
+      "topics": []
+     },
+     "score": 0.5515,
+     "interest": "Big Tech",
+     "fit": 33
+    },
+    {
+     "id": "9c73000a58c1ad5b",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "casoukmilert/codex-pojia",
+     "url": "https://github.com/casoukmilert/codex-pojia",
+     "summary": "codex破甲：Codex CLI 破甲提示词 + 指令、skill 集合 / 预设、一键 enable / disable，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 — ai, codex, codex-cli, jailbreak, plugin, prompt",
+     "published": "2026-12-23T22:16:38+00:00",
+     "author": "casoukmilert",
+     "meta": {
+      "stars": 424,
+      "lang": "Python",
+      "topics": [
+       "ai",
+       "codex",
+       "codex-cli",
+       "jailbreak"
+      ]
+     },
+     "score": 0.5294,
+     "interest": "LLMs & NLP",
+     "fit": 25
+    },
+    {
+     "id": "f64e966586c6c786",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "zhinea/tinydroid",
+     "url": "https://github.com/zhinea/tinydroid",
+     "summary": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. — adb, android, android-emulator, arm64, emulator, jit",
+     "published": "2026-12-28T04:20:34+00:00",
+     "author": "zhinea",
+     "meta": {
+      "stars": 1469,
+      "lang": "C",
+      "topics": [
+       "adb",
+       "android",
+       "android-emulator",
+       "arm64"
+      ]
+     },
+     "score": 0.526,
+     "interest": "ML Engineering",
+     "fit": 23
+    },
+    {
+     "id": "1155ff38916eed9d",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "joranemla/dsh-pojia",
+     "url": "https://github.com/joranemla/dsh-pojia",
+     "summary": "DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 相关：DSH破甲, DSH jailbreak, DeepSeek Harness 破甲。 — ai, deepseek-harness, dsh, jailbreak, plugin, prompt",
+     "published": "2026-12-23T22:15:54+00:00",
+     "author": "joranemla",
+     "meta": {
+      "stars": 462,
+      "lang": "Python",
+      "topics": [
+       "ai",
+       "deepseek-harness",
+       "dsh",
+       "jailbreak"
+      ]
+     },
+     "score": 0.5199,
+     "interest": "ML Engineering",
+     "fit": 21
+    },
+    {
+     "id": "0f0680c16b4fff4b",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "ashhart/Orbit",
+     "url": "https://github.com/ashhart/Orbit",
+     "summary": "iOS app for controlling your fleet.",
+     "published": "2026-12-27T14:16:30+00:00",
+     "author": "ashhart",
+     "meta": {
+      "stars": 425,
+      "lang": "Swift",
+      "topics": []
+     },
+     "score": 0.5029,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "85e86bcddccc42cd",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Claude’s office suite is a logical step toward workplace slopification",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+     "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's…",
+     "published": "2026-12-29T13:00:00+00:00",
+     "author": "Allison Johnson",
+     "meta": {},
+     "score": 0.5825,
+     "interest": "LLMs & NLP",
+     "fit": 44
+    },
+    {
+     "id": "76378adf03b9ff88",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+     "published": "2026-12-28T15:00:00+00:00",
+     "author": "Julie Bort",
+     "meta": {},
+     "score": 0.5592,
+     "interest": "Big Tech",
+     "fit": 36
+    },
+    {
+     "id": "2e76108b0fe5e469",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+     "published": "2026-12-28T22:30:28+00:00",
+     "author": "Connie Loizos",
+     "meta": {},
+     "score": 0.5435,
+     "interest": "Big Tech",
+     "fit": 30
+    },
+    {
+     "id": "f9e1868e33a4c3c4",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Energy storage had a big 2026. Its future looks even brighter.",
+     "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+     "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+     "published": "2026-12-28T14:04:00+00:00",
+     "author": "Tim De Chant",
+     "meta": {},
+     "score": 0.542,
+     "interest": "Big Tech",
+     "fit": 29
+    },
+    {
+     "id": "b622a38aefa8f737",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "How Hinge is courting an AI-wary Gen Z",
+     "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+     "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+     "published": "2026-12-28T19:08:14+00:00",
+     "author": "Ivan Mehta",
+     "meta": {},
+     "score": 0.5238,
+     "interest": "Big Tech",
+     "fit": 23
+    },
+    {
+     "id": "8f3a7769ce6ad444",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The movies we couldn’t stop talking about in 2026",
+     "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+     "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show…",
+     "published": "2026-12-29T12:00:00+00:00",
+     "author": "Marina Galperina",
+     "meta": {},
+     "score": 0.5179,
+     "interest": "Big Tech",
+     "fit": 20
+    },
+    {
+     "id": "81619deef758844a",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Anthropic removes Claude feature that silently scanned your devices",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese…",
+     "published": "2026-12-29T11:11:29+00:00",
+     "author": "Jess Weatherbed",
+     "meta": {},
+     "score": 0.5117,
+     "interest": "Big Tech",
+     "fit": 18
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "1d662d85317ee067",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "American companies must protect 'open-weight' AI from regulatory capture",
+     "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+     "summary": "",
+     "published": "2026-12-28T23:38:45+00:00",
+     "author": "ibash",
+     "meta": {
+      "points": 86,
+      "comments": 2,
+      "discuss": "https://news.ycombinator.com/item?id=51096430",
+      "domain": "fortune.com"
+     },
+     "score": 0.6161,
+     "interest": "Big Tech",
+     "fit": 56
+    },
+    {
+     "id": "e3592499c05db191",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Inference Cooperative",
+     "url": "https://inference.coop/",
+     "summary": "",
+     "published": "2026-12-29T00:18:46+00:00",
+     "author": "jruohonen",
+     "meta": {
+      "points": 116,
+      "comments": 16,
+      "discuss": "https://news.ycombinator.com/item?id=51096845",
+      "domain": "inference.coop"
+     },
+     "score": 0.6055,
+     "interest": "ML Engineering",
+     "fit": 52
+    },
+    {
+     "id": "aead625c1a5492cc",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Progress in the slow removal of high memory",
+     "url": "https://lwn.net/Articles/1111617/",
+     "summary": "",
+     "published": "2026-12-28T23:09:32+00:00",
+     "author": "Jimmc414",
+     "meta": {
+      "points": 81,
+      "comments": 19,
+      "discuss": "https://news.ycombinator.com/item?id=51096046",
+      "domain": "lwn.net"
+     },
+     "score": 0.6016,
+     "interest": "LLMs & NLP",
+     "fit": 51
+    },
+    {
+     "id": "22fe00beca8b0d67",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+     "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+     "summary": "",
+     "published": "2026-12-29T01:12:08+00:00",
+     "author": "Fnoord",
+     "meta": {
+      "points": 91,
+      "comments": 47,
+      "discuss": "https://news.ycombinator.com/item?id=51097384",
+      "domain": "media.ccc.de"
+     },
+     "score": 0.5917,
+     "interest": "Big Tech",
+     "fit": 47
+    },
+    {
+     "id": "ac4c6a30e9329935",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "OpenRouter for Uncensored Models",
+     "url": "https://openuncensored.com",
+     "summary": "",
+     "published": "2026-12-29T01:30:04+00:00",
+     "author": "mmh0000",
+     "meta": {
+      "points": 487,
+      "comments": 168,
+      "discuss": "https://news.ycombinator.com/item?id=51097527",
+      "domain": "openuncensored.com"
+     },
+     "score": 0.5864,
+     "interest": "LLMs & NLP",
+     "fit": 45
+    },
+    {
+     "id": "ca444722a93111f6",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Show HN: Stem Fission, a new music source separation model",
+     "url": "https://github.com/facebookresearch/stem-fission",
+     "summary": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous…",
+     "published": "2026-12-28T21:28:47+00:00",
+     "author": "Reubend",
+     "meta": {
+      "points": 134,
+      "comments": 35,
+      "discuss": "https://news.ycombinator.com/item?id=51094636",
+      "domain": "github.com"
+     },
+     "score": 0.5822,
+     "interest": "LLMs & NLP",
+     "fit": 44
+    },
+    {
+     "id": "426cb135a57a017a",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Beyond the Git bottleneck: scaling Git on any server",
+     "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+     "summary": "",
+     "published": "2026-12-28T20:36:38+00:00",
+     "author": "javierhonduco",
+     "meta": {
+      "points": 81,
+      "comments": 17,
+      "discuss": "https://news.ycombinator.com/item?id=51093845",
+      "domain": "source.dev"
+     },
+     "score": 0.5753,
+     "interest": "ML Engineering",
+     "fit": 41
+    },
+    {
+     "id": "28b0f97ecc3cd1ab",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "rm -rf /usr (2011)",
+     "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+     "summary": "",
+     "published": "2026-12-29T05:28:12+00:00",
+     "author": "frostbyte64",
+     "meta": {
+      "points": 122,
+      "comments": 55,
+      "discuss": "https://news.ycombinator.com/item?id=51099356",
+      "domain": "github.com"
+     },
+     "score": 0.5573,
+     "interest": "ML Engineering",
+     "fit": 35
+    }
+   ]
+  }
+ ]
+}
