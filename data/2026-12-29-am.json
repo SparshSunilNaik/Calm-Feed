@@ -1,0 +1,771 @@
+{
+ "id": "2026-12-29-am",
+ "sun_t": 0.161,
+ "sun_x": 72.6,
+ "sun_y": 67.6,
+ "next_iso": "2026-12-29T19:00:00+05:30",
+ "stars": [
+  [
+   578.3,
+   -14.2,
+   0.51,
+   0.56
+  ],
+  [
+   565.2,
+   14.3,
+   0.91,
+   0.78
+  ],
+  [
+   578.8,
+   29.7,
+   0.58,
+   0.6
+  ],
+  [
+   677.2,
+   -51.4,
+   0.68,
+   0.51
+  ],
+  [
+   142.2,
+   81.4,
+   0.98,
+   0.4
+  ],
+  [
+   286.2,
+   86.0,
+   1.1,
+   0.39
+  ],
+  [
+   198.0,
+   92.6,
+   1.03,
+   0.41
+  ],
+  [
+   600.5,
+   44.3,
+   0.56,
+   0.39
+  ],
+  [
+   13.8,
+   5.2,
+   0.52,
+   0.59
+  ],
+  [
+   540.4,
+   -40.7,
+   1.27,
+   0.73
+  ],
+  [
+   548.8,
+   47.4,
+   0.85,
+   0.26
+  ],
+  [
+   220.2,
+   -5.6,
+   0.53,
+   0.74
+  ],
+  [
+   125.3,
+   -22.1,
+   0.59,
+   0.36
+  ],
+  [
+   455.4,
+   -51.0,
+   1.13,
+   0.59
+  ],
+  [
+   790.1,
+   100.3,
+   1.29,
+   0.65
+  ],
+  [
+   263.5,
+   94.5,
+   1.03,
+   0.51
+  ],
+  [
+   319.1,
+   84.4,
+   1.12,
+   0.41
+  ],
+  [
+   693.9,
+   69.1,
+   0.92,
+   0.29
+  ],
+  [
+   -59.0,
+   -31.8,
+   1.16,
+   0.78
+  ],
+  [
+   430.5,
+   7.6,
+   0.98,
+   0.55
+  ],
+  [
+   -76.1,
+   4.0,
+   1.18,
+   0.32
+  ],
+  [
+   155.3,
+   -50.3,
+   0.56,
+   0.78
+  ],
+  [
+   -167.6,
+   60.4,
+   1.28,
+   0.74
+  ],
+  [
+   772.1,
+   30.5,
+   1.0,
+   0.69
+  ],
+  [
+   219.3,
+   21.7,
+   1.2,
+   0.66
+  ],
+  [
+   239.7,
+   -2.2,
+   0.98,
+   0.6
+  ],
+  [
+   135.7,
+   -56.7,
+   0.95,
+   0.47
+  ],
+  [
+   -155.4,
+   50.6,
+   0.56,
+   0.73
+  ],
+  [
+   359.2,
+   73.6,
+   0.82,
+   0.34
+  ],
+  [
+   566.4,
+   11.5,
+   0.54,
+   0.49
+  ],
+  [
+   -120.3,
+   91.1,
+   0.89,
+   0.46
+  ],
+  [
+   661.1,
+   19.7,
+   0.58,
+   0.7
+  ],
+  [
+   86.4,
+   -34.3,
+   0.79,
+   0.52
+  ],
+  [
+   -54.7,
+   21.2,
+   1.15,
+   0.8
+  ],
+  [
+   458.2,
+   15.5,
+   1.17,
+   0.62
+  ],
+  [
+   775.4,
+   34.7,
+   1.11,
+   0.34
+  ],
+  [
+   462.2,
+   8.2,
+   1.15,
+   0.66
+  ],
+  [
+   730.6,
+   25.0,
+   0.53,
+   0.4
+  ],
+  [
+   104.4,
+   -54.8,
+   0.93,
+   0.46
+  ],
+  [
+   267.7,
+   33.6,
+   1.04,
+   0.46
+  ],
+  [
+   564.4,
+   -11.5,
+   0.59,
+   0.44
+  ],
+  [
+   -84.3,
+   -26.4,
+   0.98,
+   0.63
+  ],
+  [
+   -194.0,
+   -15.3,
+   1.25,
+   0.66
+  ],
+  [
+   -25.9,
+   82.6,
+   1.12,
+   0.28
+  ],
+  [
+   201.5,
+   -34.7,
+   0.75,
+   0.63
+  ],
+  [
+   127.4,
+   -16.9,
+   1.27,
+   0.7
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-29T07:56:21.862682+05:30",
+ "weekday": "Tuesday",
+ "date": "29 December 2026",
+ "time": "07:56",
+ "next": "today at 19:00",
+ "fetched": 748,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (78)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "53e1a03fc6d1b7e8",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "farrashaykar/not-just-x",
+   "url": "https://github.com/farrashaykar/not-just-x",
+   "summary": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required. — agent-skills, ai-writing, anti-slop, chinese, claude-code-plugin, claude-skills",
+   "published": "2026-12-28T07:09:24+00:00",
+   "author": "farrashaykar",
+   "meta": {
+    "stars": 637,
+    "lang": "JavaScript",
+    "topics": [
+     "agent-skills",
+     "ai-writing",
+     "anti-slop",
+     "chinese"
+    ]
+   },
+   "score": 0.6421,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "f9ca08b9e8bfee0c",
+   "source": "TechCrunch",
+   "section": "news",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "published": "2026-12-28T20:33:01+00:00",
+   "author": "Rebecca Bellan",
+   "meta": {},
+   "score": 0.6409,
+   "interest": "Big Tech",
+   "fit": 99
+  },
+  {
+   "id": "22d78a351120ed7b",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Tell HN: I am still not convinced",
+   "url": "https://news.ycombinator.com/item?id=51092820",
+   "summary": "I still don't think AI code output is that great. I don't think that humans can reason about all the code LLMs output. And I don't think that not knowing your codebase in any strong capacity is a sustainable solution for any business. I…",
+   "published": "2026-12-28T19:28:44+00:00",
+   "author": "Whazzzup",
+   "meta": {
+    "points": 260,
+    "comments": 220,
+    "discuss": "https://news.ycombinator.com/item?id=51092820",
+    "domain": "news.ycombinator.com"
+   },
+   "score": 0.6396,
+   "interest": "LLMs & NLP",
+   "fit": 99
+  },
+  {
+   "id": "f5251a2c4dccb40c",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "summary": "",
+   "published": "2026-12-28T19:51:59+00:00",
+   "author": "airhangerf15",
+   "meta": {
+    "points": 299,
+    "comments": 168,
+    "discuss": "https://news.ycombinator.com/item?id=51093131",
+    "domain": "fredgao.com"
+   },
+   "score": 0.6226,
+   "interest": "ML Engineering",
+   "fit": 91
+  },
+  {
+   "id": "5de115168928d4ae",
+   "source": "TechCrunch",
+   "section": "news",
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "published": "2026-12-28T21:27:00+00:00",
+   "author": "Aditya Mehta",
+   "meta": {},
+   "score": 0.6131,
+   "interest": "LLMs & NLP",
+   "fit": 87
+  }
+ ],
+ "sections": [
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "5158988a25bd7196",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "AliSharjeell/BUADive",
+     "url": "https://github.com/AliSharjeell/BUADive",
+     "summary": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task — ai-agent, computer-use, computer-vision, desktop-automation, local-first, rust",
+     "published": "2026-12-25T15:26:17+00:00",
+     "author": "AliSharjeell",
+     "meta": {
+      "stars": 637,
+      "lang": "Rust",
+      "topics": [
+       "ai-agent",
+       "computer-use",
+       "computer-vision",
+       "desktop-automation"
+      ]
+     },
+     "score": 0.5776,
+     "interest": "LLMs & NLP",
+     "fit": 70
+    },
+    {
+     "id": "7f3f1f552cb6c657",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "aimrdy/dotta-experiments",
+     "url": "https://github.com/aimrdy/dotta-experiments",
+     "summary": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js. — claude-code, claude-skill, pixel-art, threejs, webgpu",
+     "published": "2026-12-24T06:10:45+00:00",
+     "author": "aimrdy",
+     "meta": {
+      "stars": 419,
+      "lang": "JavaScript",
+      "topics": [
+       "claude-code",
+       "claude-skill",
+       "pixel-art",
+       "threejs"
+      ]
+     },
+     "score": 0.5759,
+     "interest": "Computer Vision",
+     "fit": 70
+    },
+    {
+     "id": "f5ec7b1ce8016b5d",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Albert-Weasker/awesome-geo-benchmarks",
+     "url": "https://github.com/Albert-Weasker/awesome-geo-benchmarks",
+     "summary": "NiubiGEO Open AI Visibility Benchmark Dataset (2026): 75 SaaS & AI brands, 2,092 ChatGPT/Perplexity answers, 14,473 cited URLs (JSON/CSV) + Open-Source & Commercial GEO Tools Comparison. — aeo, ai-search, ai-visibility, benchmarks, chatgpt-seo, dataset",
+     "published": "2026-12-23T08:49:07+00:00",
+     "author": "Albert-Weasker",
+     "meta": {
+      "stars": 415,
+      "lang": "",
+      "topics": [
+       "aeo",
+       "ai-search",
+       "ai-visibility",
+       "benchmarks"
+      ]
+     },
+     "score": 0.5637,
+     "interest": "ML Engineering",
+     "fit": 64
+    },
+    {
+     "id": "9d91fe3447b25384",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "atharvamhaske/viral-hook-launch",
+     "url": "https://github.com/atharvamhaske/viral-hook-launch",
+     "summary": "Agent skill: one website link in, a 7-second launch video out. Reads your logo, colour, fonts and screenshots. See films made with it at viralhooklaunch.lol — agent-skills, claude-code, launch-video, motion-graphics, remotion",
+     "published": "2026-12-23T12:31:26+00:00",
+     "author": "atharvamhaske",
+     "meta": {
+      "stars": 404,
+      "lang": "TypeScript",
+      "topics": [
+       "agent-skills",
+       "claude-code",
+       "launch-video",
+       "motion-graphics"
+      ]
+     },
+     "score": 0.551,
+     "interest": "LLMs & NLP",
+     "fit": 58
+    },
+    {
+     "id": "69de1b13663a8d09",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Motionsites-AI/cinematic-scroll",
+     "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+     "summary": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites. — agent-skill, cinematic, claude-code…",
+     "published": "2026-12-25T04:56:32+00:00",
+     "author": "Motionsites-AI",
+     "meta": {
+      "stars": 456,
+      "lang": "JavaScript",
+      "topics": [
+       "agent-skill",
+       "cinematic",
+       "claude-code",
+       "claude-skill"
+      ]
+     },
+     "score": 0.5497,
+     "interest": "LLMs & NLP",
+     "fit": 58
+    },
+    {
+     "id": "e8092a42b2d49f30",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Lavenderbytreat/Lossless-Scaling-Desktop",
+     "url": "https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop",
+     "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — lossless-scal-download, lossless-scaling-3-dlss4-unl-2026…",
+     "published": "2026-12-28T16:09:11+00:00",
+     "author": "Lavenderbytreat",
+     "meta": {
+      "stars": 1043,
+      "lang": "HTML",
+      "topics": [
+       "lossless-scal-download",
+       "lossless-scaling-3-dlss4-unl-2026",
+       "lossless-scaling-git-version",
+       "lossless-scaling-patched"
+      ]
+     },
+     "score": 0.5466,
+     "interest": "Computer Vision",
+     "fit": 56
+    },
+    {
+     "id": "da306713896a5df6",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "doristeam/lossless-scaling",
+     "url": "https://github.com/doristeam/lossless-scaling",
+     "summary": "Upscales and frame-generates games and videos in real time on Windows with Lossless Scaling. — lossless-scal-download, lossless-scaling-3-dlss4-unl-2026, lossless-scaling-git-version, lossless-scaling-patched",
+     "published": "2026-12-23T09:42:42+00:00",
+     "author": "doristeam",
+     "meta": {
+      "stars": 472,
+      "lang": "Rust",
+      "topics": [
+       "lossless-scal-download",
+       "lossless-scaling-3-dlss4-unl-2026",
+       "lossless-scaling-git-version",
+       "lossless-scaling-patched"
+      ]
+     },
+     "score": 0.5357,
+     "interest": "Computer Vision",
+     "fit": 51
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "b5e9d9b35159e67f",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+     "published": "2026-12-28T16:00:00+00:00",
+     "author": "Julie Bort",
+     "meta": {},
+     "score": 0.608,
+     "interest": "Big Tech",
+     "fit": 84
+    },
+    {
+     "id": "a02e94480405d92e",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Megaspeed now faces criminal charges in Singapore",
+     "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+     "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+     "published": "2026-12-28T21:24:37+00:00",
+     "author": "Connie Loizos",
+     "meta": {},
+     "score": 0.5922,
+     "interest": "Big Tech",
+     "fit": 77
+    },
+    {
+     "id": "20064c11ed478dae",
+     "source": "The Verge",
+     "section": "news",
+     "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+     "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+     "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational…",
+     "published": "2026-12-28T14:00:00+00:00",
+     "author": "Jennifer Pattison Tuohy",
+     "meta": {},
+     "score": 0.5731,
+     "interest": "Big Tech",
+     "fit": 68
+    },
+    {
+     "id": "7d2a84aa402de15c",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do…",
+     "published": "2026-12-28T15:13:10+00:00",
+     "author": "Emma Roth",
+     "meta": {},
+     "score": 0.5623,
+     "interest": "Big Tech",
+     "fit": 63
+    },
+    {
+     "id": "e412265d5eb9cc4e",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+     "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+     "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some…",
+     "published": "2026-12-28T15:46:39+00:00",
+     "author": "Stevie Bonifield",
+     "meta": {},
+     "score": 0.488,
+     "interest": "Big Tech",
+     "fit": 29
+    },
+    {
+     "id": "6e163bd08d8bb508",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+     "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+     "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off)…",
+     "published": "2026-12-28T17:16:06+00:00",
+     "author": "Sheena Vasani",
+     "meta": {},
+     "score": 0.4568,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "d3dae9fb6754731b",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "What will enter the public domain in 2027?",
+     "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+     "summary": "",
+     "published": "2026-12-28T19:39:32+00:00",
+     "author": "ChrisArchitect",
+     "meta": {
+      "points": 306,
+      "comments": 95,
+      "discuss": "https://news.ycombinator.com/item?id=51092981",
+      "domain": "publicdomainreview.org"
+     },
+     "score": 0.6076,
+     "interest": "Big Tech",
+     "fit": 84
+    },
+    {
+     "id": "4731e1c38d888919",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "SomebodyGPT – Humans Replace AI",
+     "url": "https://somebodygpt.com/",
+     "summary": "",
+     "published": "2026-12-28T12:39:41+00:00",
+     "author": "djbonka",
+     "meta": {
+      "points": 383,
+      "comments": 176,
+      "discuss": "https://news.ycombinator.com/item?id=51086663",
+      "domain": "somebodygpt.com"
+     },
+     "score": 0.607,
+     "interest": "ML Engineering",
+     "fit": 84
+    },
+    {
+     "id": "71abd427774e0172",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "OpenSSH 10.7",
+     "url": "https://www.openssh.org/releasenotes.html",
+     "summary": "",
+     "published": "2026-12-28T13:41:43+00:00",
+     "author": "hellcow",
+     "meta": {
+      "points": 522,
+      "comments": 141,
+      "discuss": "https://news.ycombinator.com/item?id=51087429",
+      "domain": "openssh.org"
+     },
+     "score": 0.5424,
+     "interest": "ML Engineering",
+     "fit": 54
+    },
+    {
+     "id": "4d48da13e167d7b6",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "FastAPI now supports MCP (powered by FastMCP)",
+     "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+     "summary": "",
+     "published": "2026-12-28T12:43:26+00:00",
+     "author": "tiangolo",
+     "meta": {
+      "points": 199,
+      "comments": 45,
+      "discuss": "https://news.ycombinator.com/item?id=51086720",
+      "domain": "fastapi.tiangolo.com"
+     },
+     "score": 0.5411,
+     "interest": "ML Engineering",
+     "fit": 54
+    },
+    {
+     "id": "d1369d6ffca76a11",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Anthropic is stealing researchers' work and banning their accounts?",
+     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+     "summary": "",
+     "published": "2026-12-28T12:36:17+00:00",
+     "author": "helsinkiandrew",
+     "meta": {
+      "points": 1850,
+      "comments": 540,
+      "discuss": "https://news.ycombinator.com/item?id=51086611",
+      "domain": "twitter.com"
+     },
+     "score": 0.5334,
+     "interest": "Big Tech",
+     "fit": 50
+    },
+    {
+     "id": "b74d7b2fb72aef83",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+     "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+     "summary": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th...",
+     "published": "2026-12-28T13:07:00+00:00",
+     "author": "ersinesen",
+     "meta": {
+      "points": 283,
+      "comments": 66,
+      "discuss": "https://news.ycombinator.com/item?id=51086990",
+      "domain": "events.ccc.de"
+     },
+     "score": 0.5325,
+     "interest": "LLMs & NLP",
+     "fit": 50
+    }
+   ]
+  }
+ ]
+}
