@@ -1,0 +1,973 @@
+{
+ "id": "2026-12-30-am",
+ "sun_t": 0.09,
+ "sun_x": 50.4,
+ "sun_y": 88.9,
+ "next_iso": "2026-12-30T19:00:00+05:30",
+ "stars": [
+  [
+   -124.8,
+   103.8,
+   1.09,
+   0.38
+  ],
+  [
+   518.2,
+   54.5,
+   1.01,
+   0.78
+  ],
+  [
+   206.2,
+   89.2,
+   0.76,
+   0.55
+  ],
+  [
+   6.3,
+   -6.6,
+   0.78,
+   0.59
+  ],
+  [
+   317.6,
+   -28.1,
+   0.89,
+   0.61
+  ],
+  [
+   680.2,
+   45.6,
+   1.07,
+   0.41
+  ],
+  [
+   601.6,
+   2.8,
+   1.15,
+   0.28
+  ],
+  [
+   381.4,
+   55.1,
+   0.75,
+   0.4
+  ],
+  [
+   754.4,
+   40.1,
+   1.06,
+   0.32
+  ],
+  [
+   -130.1,
+   89.6,
+   0.82,
+   0.72
+  ],
+  [
+   523.9,
+   81.0,
+   0.76,
+   0.56
+  ],
+  [
+   -25.7,
+   64.0,
+   1.14,
+   0.46
+  ],
+  [
+   252.5,
+   85.1,
+   0.68,
+   0.36
+  ],
+  [
+   485.1,
+   66.3,
+   1.3,
+   0.3
+  ],
+  [
+   324.8,
+   -56.5,
+   0.78,
+   0.63
+  ],
+  [
+   -174.7,
+   62.3,
+   0.85,
+   0.58
+  ],
+  [
+   666.9,
+   25.6,
+   0.65,
+   0.59
+  ],
+  [
+   489.7,
+   -27.6,
+   0.9,
+   0.48
+  ],
+  [
+   340.2,
+   7.7,
+   0.61,
+   0.35
+  ],
+  [
+   753.3,
+   -18.0,
+   0.83,
+   0.56
+  ],
+  [
+   337.2,
+   74.9,
+   0.7,
+   0.33
+  ],
+  [
+   430.8,
+   65.0,
+   0.96,
+   0.79
+  ],
+  [
+   662.7,
+   87.2,
+   0.77,
+   0.71
+  ],
+  [
+   -154.3,
+   88.1,
+   1.23,
+   0.51
+  ],
+  [
+   -43.3,
+   54.7,
+   0.83,
+   0.52
+  ],
+  [
+   593.6,
+   34.9,
+   1.18,
+   0.53
+  ],
+  [
+   -35.7,
+   -57.0,
+   0.66,
+   0.34
+  ],
+  [
+   232.9,
+   -1.8,
+   1.29,
+   0.69
+  ],
+  [
+   590.2,
+   33.7,
+   0.77,
+   0.4
+  ],
+  [
+   408.8,
+   18.7,
+   0.57,
+   0.59
+  ],
+  [
+   251.2,
+   103.3,
+   0.59,
+   0.79
+  ],
+  [
+   712.5,
+   74.7,
+   0.57,
+   0.58
+  ],
+  [
+   140.4,
+   29.6,
+   1.08,
+   0.67
+  ],
+  [
+   361.4,
+   62.0,
+   0.59,
+   0.31
+  ],
+  [
+   686.7,
+   42.1,
+   0.59,
+   0.31
+  ],
+  [
+   370.9,
+   5.6,
+   1.05,
+   0.31
+  ],
+  [
+   620.9,
+   77.9,
+   0.85,
+   0.58
+  ],
+  [
+   -78.7,
+   -55.1,
+   0.91,
+   0.32
+  ],
+  [
+   401.7,
+   56.1,
+   0.51,
+   0.32
+  ],
+  [
+   576.5,
+   19.5,
+   0.56,
+   0.65
+  ],
+  [
+   518.1,
+   -18.2,
+   0.86,
+   0.3
+  ],
+  [
+   80.1,
+   12.7,
+   0.66,
+   0.59
+  ],
+  [
+   -119.4,
+   17.7,
+   1.3,
+   0.29
+  ],
+  [
+   38.7,
+   -13.0,
+   1.25,
+   0.37
+  ],
+  [
+   295.3,
+   -12.5,
+   0.56,
+   0.59
+  ],
+  [
+   173.8,
+   77.0,
+   1.26,
+   0.5
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-30T07:05:02.080798+05:30",
+ "weekday": "Wednesday",
+ "date": "30 December 2026",
+ "time": "07:05",
+ "next": "today at 19:00",
+ "fetched": 770,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (100)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "50a82cc10f1e413b",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Small, quirky, needy: building language models from scratch [video]",
+   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "summary": "",
+   "published": "2026-12-29T16:30:26+00:00",
+   "author": "freelaptops",
+   "meta": {
+    "points": 239,
+    "comments": 26,
+    "discuss": "https://news.ycombinator.com/item?id=51106023",
+    "domain": "media.ccc.de"
+   },
+   "score": 0.7058,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "1e9673f13ad28995",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments",
+   "url": "https://arxiv.org/abs/2612.45209",
+   "summary": "Agent frameworks let large language models (LLMs) write, select and execute code, so a probabilistic component performs work that regulated settings require to be reproducible and validated. Weproposeanarchitectureinwhichthemodelneverperformsregulateddeterministic work: it proposes a plan of…",
+   "published": "2026-12-28T17:36:06+00:00",
+   "author": "Gopi Balasingam",
+   "meta": {
+    "cats": [
+     "cs.SE",
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.45209"
+   },
+   "score": 0.69,
+   "interest": "LLMs & NLP",
+   "fit": 94
+  },
+  {
+   "id": "0bc79eb387919127",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "SIQ2-Long: Evaluating Evidence Retrieval for Long-Horizon Social Reasoning",
+   "url": "https://arxiv.org/abs/2612.45089",
+   "summary": "Vision-language models (VLMs) have made significant progress in social reasoning, with open-source models exceeding 70% accuracy on Social-IQ 2.0. Yet these benchmarks offer models a considerable advantage: they are told, implicitly, where to look. In realistic social interactions, the evidence…",
+   "published": "2026-12-28T16:15:24+00:00",
+   "author": "Tom Cohen et al.",
+   "meta": {
+    "cats": [
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.45089"
+   },
+   "score": 0.6888,
+   "interest": "LLMs & NLP",
+   "fit": 94
+  },
+  {
+   "id": "3a38e34afeeeded7",
+   "source": "TechCrunch",
+   "section": "news",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "published": "2026-12-29T16:05:00+00:00",
+   "author": "Marina Temkin",
+   "meta": {},
+   "score": 0.6871,
+   "interest": "Big Tech",
+   "fit": 93
+  },
+  {
+   "id": "33e746e1966cb4cb",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "alesha-pro/Tundra",
+   "url": "https://github.com/alesha-pro/Tundra",
+   "summary": "Ampere-first LLM inference engine. — ampere, cuda, gguf, inference, llm, local-ai",
+   "published": "2026-12-26T08:00:49+00:00",
+   "author": "alesha-pro",
+   "meta": {
+    "stars": 392,
+    "lang": "C++",
+    "topics": [
+     "ampere",
+     "cuda",
+     "gguf",
+     "inference"
+    ]
+   },
+   "score": 0.6614,
+   "interest": "LLMs & NLP",
+   "fit": 84
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "bea84bade4ecd08e",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation",
+     "url": "https://arxiv.org/abs/2612.44844",
+     "summary": "Large language model agents must plan, use tools, and adapt to feedback to complete tasks over long horizons. Professional translation is a natural example of such a task, as translators must keep related documents consistent through successive revisions. Yet conventional machine translation…",
+     "published": "2026-12-28T13:37:39+00:00",
+     "author": "Minghao Wu et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.44844"
+     },
+     "score": 0.6832,
+     "interest": "LLMs & NLP",
+     "fit": 92
+    },
+    {
+     "id": "3d15ac0292432a38",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+     "url": "https://arxiv.org/abs/2612.45385",
+     "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a…",
+     "published": "2026-12-28T18:59:05+00:00",
+     "author": "Woomin Song et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.45385"
+     },
+     "score": 0.6828,
+     "interest": "LLMs & NLP",
+     "fit": 92
+    },
+    {
+     "id": "169d9002f42cc7de",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
+     "url": "https://arxiv.org/abs/2612.45210",
+     "summary": "Large language models (LLMs) are often less accurate on factual questions outside English. We examine whether inference-time reasoning narrows this gap using IndicQuest-v2, a parallel benchmark of 3,471 questions in English and 19 Indic languages. We evaluate 18 models spanning open-weight and…",
+     "published": "2026-12-28T17:36:06+00:00",
+     "author": "Raviraj Joshi",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.45210"
+     },
+     "score": 0.6827,
+     "interest": "LLMs & NLP",
+     "fit": 92
+    },
+    {
+     "id": "affd66c9a67bac2c",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Decorum: Rule Evolution in Multi-Agent Forums",
+     "url": "https://arxiv.org/abs/2612.45269",
+     "summary": "Recent work has found that teams of LLM agents can far outperform single agents at a wide range of tasks, yet it remains unclear what is the optimal way to organize these teams of agents. Automated multi-agent system design aims to resolve such challenges by searching over possible organizational…",
+     "published": "2026-12-28T18:00:38+00:00",
+     "author": "Anthony Baez et al.",
+     "meta": {
+      "cats": [
+       "cs.MA",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.45269"
+     },
+     "score": 0.6804,
+     "interest": "LLMs & NLP",
+     "fit": 91
+    },
+    {
+     "id": "d2c38ec805083109",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Efficient Serving of LLM Agents on MoE Models",
+     "url": "https://arxiv.org/abs/2612.44757",
+     "summary": "With the widespread adoption of LLM agents, cloud inference engines increasingly serve agentic workflows on Mixture-of-Experts (MoE) models. However, since prior work addresses agentic workflows and MoE serving optimization separately, serving systems typically handle their bottleneck of expert…",
+     "published": "2026-12-28T12:28:51+00:00",
+     "author": "Jungwoo Kim et al.",
+     "meta": {
+      "cats": [
+       "cs.DC",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.44757"
+     },
+     "score": 0.6773,
+     "interest": "LLMs & NLP",
+     "fit": 90
+    },
+    {
+     "id": "83ed577eb2d1fd4d",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+     "url": "https://arxiv.org/abs/2612.45349",
+     "summary": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes this structure…",
+     "published": "2026-12-28T18:46:47+00:00",
+     "author": "Li Weigang et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.45349"
+     },
+     "score": 0.6746,
+     "interest": "LLMs & NLP",
+     "fit": 89
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "ba4ca837d77171bc",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "FogTsuchikage/Lossless-Scaling-Desktop",
+     "url": "https://github.com/FogTsuchikage/Lossless-Scaling-Desktop",
+     "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — lossless-scal-download, lossless-scaling-3-dlss4-unl-2026…",
+     "published": "2026-12-29T21:05:14+00:00",
+     "author": "FogTsuchikage",
+     "meta": {
+      "stars": 1108,
+      "lang": "HTML",
+      "topics": [
+       "lossless-scal-download",
+       "lossless-scaling-3-dlss4-unl-2026",
+       "lossless-scaling-git-version",
+       "lossless-scaling-patched"
+      ]
+     },
+     "score": 0.5899,
+     "interest": "Computer Vision",
+     "fit": 59
+    },
+    {
+     "id": "e442706ef4b9f3e3",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "SenmuuuuW/dsh-Grind",
+     "url": "https://github.com/SenmuuuuW/dsh-Grind",
+     "summary": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。 — ai-tutor, deepseek-harness, dsh, dsh-plugin, education, feynman-technique",
+     "published": "2026-12-25T02:58:40+00:00",
+     "author": "SenmuuuuW",
+     "meta": {
+      "stars": 400,
+      "lang": "TypeScript",
+      "topics": [
+       "ai-tutor",
+       "deepseek-harness",
+       "dsh",
+       "dsh-plugin"
+      ]
+     },
+     "score": 0.5835,
+     "interest": "ML Engineering",
+     "fit": 57
+    },
+    {
+     "id": "5063217c457956ff",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "RysanaOS/FTLC",
+     "url": "https://github.com/RysanaOS/FTLC",
+     "summary": "A lightweight C/C++ subset compiler targeting WebAssembly, featuring constant folding, a CLI and an interactive browser playground.",
+     "published": "2026-12-26T12:26:00+00:00",
+     "author": "RysanaOS",
+     "meta": {
+      "stars": 356,
+      "lang": "JavaScript",
+      "topics": []
+     },
+     "score": 0.5784,
+     "interest": "LLMs & NLP",
+     "fit": 55
+    },
+    {
+     "id": "0960459ad2777497",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "constantterm/gln",
+     "url": "https://github.com/constantterm/gln",
+     "summary": "",
+     "published": "2026-12-29T06:10:22+00:00",
+     "author": "constantterm",
+     "meta": {
+      "stars": 1429,
+      "lang": "Lean",
+      "topics": []
+     },
+     "score": 0.5784,
+     "interest": "LLMs & NLP",
+     "fit": 55
+    },
+    {
+     "id": "28581b4f56e89fe1",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "abedelez/assemblium",
+     "url": "https://github.com/abedelez/assemblium",
+     "summary": "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM & WebGPU AVX2 JIT — Linux, Windows & macOS. —…",
+     "published": "2026-12-27T20:51:02+00:00",
+     "author": "abedelez",
+     "meta": {
+      "stars": 406,
+      "lang": "Assembly",
+      "topics": [
+       "assembly",
+       "browser-engine",
+       "headless-browser",
+       "http3"
+      ]
+     },
+     "score": 0.5774,
+     "interest": "LLMs & NLP",
+     "fit": 55
+    },
+    {
+     "id": "51a2a5b23595d204",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "jotage0410/genealogia-brasil",
+     "url": "https://github.com/jotage0410/genealogia-brasil",
+     "summary": "Métodos, listas de arquivos e ajuda para pesquisar a história da sua família no Brasil. Mande o link no Claude e converse. Cresce com quem usa e contribui. — arquivos-publicos, brasil, brazil, claude, claude-code, family-history",
+     "published": "2026-12-26T20:44:35+00:00",
+     "author": "jotage0410",
+     "meta": {
+      "stars": 443,
+      "lang": "Python",
+      "topics": [
+       "arquivos-publicos",
+       "brasil",
+       "brazil",
+       "claude"
+      ]
+     },
+     "score": 0.5769,
+     "interest": "LLMs & NLP",
+     "fit": 55
+    },
+    {
+     "id": "1a777d3d4f014c9f",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "anomalyco/switchblade",
+     "url": "https://github.com/anomalyco/switchblade",
+     "summary": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood. — clipboard-manager, desktop-search, launcher, linux, macos, webassembly",
+     "published": "2026-12-28T21:47:40+00:00",
+     "author": "anomalyco",
+     "meta": {
+      "stars": 561,
+      "lang": "C",
+      "topics": [
+       "clipboard-manager",
+       "desktop-search",
+       "launcher",
+       "linux"
+      ]
+     },
+     "score": 0.5614,
+     "interest": "LLMs & NLP",
+     "fit": 49
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "fddc3d62cbe8d97c",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+     "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+     "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+     "published": "2026-12-29T23:23:56+00:00",
+     "author": "Zack Whittaker",
+     "meta": {},
+     "score": 0.6388,
+     "interest": "Big Tech",
+     "fit": 76
+    },
+    {
+     "id": "8a62e1af8ad4bd40",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+     "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+     "published": "2026-12-29T15:00:00+00:00",
+     "author": "Julie Bort",
+     "meta": {},
+     "score": 0.6157,
+     "interest": "Big Tech",
+     "fit": 68
+    },
+    {
+     "id": "70b1a8700531c9e7",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+     "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+     "published": "2026-12-30T00:02:26+00:00",
+     "author": "Connie Loizos",
+     "meta": {},
+     "score": 0.6153,
+     "interest": "Big Tech",
+     "fit": 68
+    },
+    {
+     "id": "bdce16de6ccc7037",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper…",
+     "published": "2026-12-29T22:44:41+00:00",
+     "author": "Richard Lawler",
+     "meta": {},
+     "score": 0.5823,
+     "interest": "Big Tech",
+     "fit": 57
+    },
+    {
+     "id": "93f2e576ce5ba4d1",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+     "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+     "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it…",
+     "published": "2026-12-29T23:24:45+00:00",
+     "author": "Justine Calma",
+     "meta": {},
+     "score": 0.5693,
+     "interest": "Big Tech",
+     "fit": 52
+    },
+    {
+     "id": "e5828b63f232bb1d",
+     "source": "The Verge",
+     "section": "news",
+     "title": "PlayStation has been training AI on your personal data for months",
+     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+     "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom…",
+     "published": "2026-12-29T13:57:14+00:00",
+     "author": "Jess Weatherbed",
+     "meta": {},
+     "score": 0.5511,
+     "interest": "ML Engineering",
+     "fit": 46
+    },
+    {
+     "id": "9bebf3341f58f0bb",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+     "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+     "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design…",
+     "published": "2026-12-29T16:04:50+00:00",
+     "author": "Stevie Bonifield",
+     "meta": {},
+     "score": 0.5101,
+     "interest": "Big Tech",
+     "fit": 31
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "1b5e65f23f694ad5",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+     "url": "https://kantiai.com/",
+     "summary": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB…",
+     "published": "2026-12-29T14:34:56+00:00",
+     "author": "saretup",
+     "meta": {
+      "points": 214,
+      "comments": 77,
+      "discuss": "https://news.ycombinator.com/item?id=51104266",
+      "domain": "kantiai.com"
+     },
+     "score": 0.6497,
+     "interest": "LLMs & NLP",
+     "fit": 80
+    },
+    {
+     "id": "d327142ed028fdf1",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: Best short but information dense books?",
+     "url": "https://news.ycombinator.com/item?id=51109767",
+     "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any…",
+     "published": "2026-12-29T20:50:58+00:00",
+     "author": "ex-aws-dude",
+     "meta": {
+      "points": 283,
+      "comments": 229,
+      "discuss": "https://news.ycombinator.com/item?id=51109767",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.6447,
+     "interest": "LLMs & NLP",
+     "fit": 79
+    },
+    {
+     "id": "423a61260e641234",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+     "url": "https://iamtechartist.com/medical-imaging/",
+     "summary": "",
+     "published": "2026-12-28T10:18:12+00:00",
+     "author": "Diraan",
+     "meta": {
+      "points": 134,
+      "comments": 53,
+      "discuss": "https://news.ycombinator.com/item?id=51085018",
+      "domain": "iamtechartist.com"
+     },
+     "score": 0.5939,
+     "interest": "Computer Vision",
+     "fit": 61
+    },
+    {
+     "id": "91a3ca593658cbf1",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: What's your optimistic take on software engineering going forward?",
+     "url": "https://news.ycombinator.com/item?id=51088098",
+     "summary": "There's no shortage of doomerismm about software engineering as a profession and given recent advances in AI, it's easy to imagine the most negative scenario of the job being automated away. However there's also probably a more optimistic…",
+     "published": "2026-12-28T14:30:45+00:00",
+     "author": "entropicboot",
+     "meta": {
+      "points": 87,
+      "comments": 170,
+      "discuss": "https://news.ycombinator.com/item?id=51088098",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5931,
+     "interest": "ML Engineering",
+     "fit": 60
+    },
+    {
+     "id": "775d19f1b0a28123",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "EWM – Emacs Wayland Manager",
+     "url": "https://codeberg.org/ezemtsov/ewm",
+     "summary": "",
+     "published": "2026-12-29T05:16:12+00:00",
+     "author": "long____cat",
+     "meta": {
+      "points": 103,
+      "comments": 10,
+      "discuss": "https://news.ycombinator.com/item?id=51099258",
+      "domain": "codeberg.org"
+     },
+     "score": 0.5812,
+     "interest": "LLMs & NLP",
+     "fit": 56
+    },
+    {
+     "id": "7e173f99e3f6a629",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The great de-skilling of tech workers",
+     "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+     "summary": "",
+     "published": "2026-12-29T18:35:58+00:00",
+     "author": "jpmcb",
+     "meta": {
+      "points": 161,
+      "comments": 190,
+      "discuss": "https://news.ycombinator.com/item?id=51107861",
+      "domain": "johncodes.com"
+     },
+     "score": 0.558,
+     "interest": "Big Tech",
+     "fit": 48
+    },
+    {
+     "id": "af1e3024514580e6",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Why Anthropic is a bad company",
+     "url": "https://osano.ai/words/anthropic-is-evil",
+     "summary": "",
+     "published": "2026-12-29T18:35:08+00:00",
+     "author": "arlogilbert",
+     "meta": {
+      "points": 624,
+      "comments": 278,
+      "discuss": "https://news.ycombinator.com/item?id=51107845",
+      "domain": "osano.ai"
+     },
+     "score": 0.5525,
+     "interest": "Big Tech",
+     "fit": 46
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "7caa7d349964b921",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Jarvis",
+     "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+     "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+     "published": "2026-12-30T01:28:11+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5897,
+     "interest": "Big Tech",
+     "fit": 59
+    },
+    {
+     "id": "f71c166917a124d7",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Quoting Amos Wenger",
+     "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+     "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a…",
+     "published": "2026-12-30T01:19:23+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5343,
+     "interest": "LLMs & NLP",
+     "fit": 40
+    },
+    {
+     "id": "5de0ad4cef8718a9",
+     "source": "Google DeepMind",
+     "section": "blogs",
+     "title": "Dedicated cryptanalysis safeguards for Gemini",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "summary": "",
+     "published": "2026-12-27T14:50:31+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.464,
+     "interest": "ML Engineering",
+     "fit": 15
+    }
+   ]
+  }
+ ]
+}
