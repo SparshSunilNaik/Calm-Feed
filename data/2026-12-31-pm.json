@@ -1,0 +1,927 @@
+{
+ "id": "2026-12-31-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2027-01-01T07:00:00+05:30",
+ "stars": [
+  [
+   202.0,
+   -23.9,
+   1.25,
+   0.63
+  ],
+  [
+   185.7,
+   -35.3,
+   1.21,
+   0.73
+  ],
+  [
+   -144.2,
+   7.3,
+   0.74,
+   0.57
+  ],
+  [
+   400.4,
+   70.5,
+   1.06,
+   0.41
+  ],
+  [
+   713.2,
+   -36.6,
+   0.63,
+   0.66
+  ],
+  [
+   279.7,
+   -4.9,
+   0.65,
+   0.28
+  ],
+  [
+   160.3,
+   64.8,
+   0.91,
+   0.42
+  ],
+  [
+   699.4,
+   13.9,
+   1.21,
+   0.4
+  ],
+  [
+   569.0,
+   0.7,
+   0.64,
+   0.66
+  ],
+  [
+   53.6,
+   17.5,
+   0.79,
+   0.38
+  ],
+  [
+   445.4,
+   -47.4,
+   1.06,
+   0.46
+  ],
+  [
+   -90.6,
+   -18.6,
+   1.15,
+   0.61
+  ],
+  [
+   142.1,
+   63.8,
+   1.13,
+   0.34
+  ],
+  [
+   53.5,
+   -56.5,
+   1.14,
+   0.4
+  ],
+  [
+   228.0,
+   -31.8,
+   1.24,
+   0.35
+  ],
+  [
+   -15.5,
+   -48.5,
+   0.89,
+   0.69
+  ],
+  [
+   10.7,
+   48.4,
+   0.61,
+   0.63
+  ],
+  [
+   264.1,
+   62.1,
+   0.72,
+   0.6
+  ],
+  [
+   576.6,
+   -22.9,
+   1.07,
+   0.67
+  ],
+  [
+   -91.2,
+   76.8,
+   1.29,
+   0.7
+  ],
+  [
+   634.7,
+   -43.6,
+   1.0,
+   0.78
+  ],
+  [
+   706.2,
+   97.9,
+   1.0,
+   0.29
+  ],
+  [
+   675.7,
+   91.4,
+   1.29,
+   0.56
+  ],
+  [
+   413.1,
+   47.5,
+   0.96,
+   0.28
+  ],
+  [
+   -80.6,
+   35.8,
+   0.81,
+   0.35
+  ],
+  [
+   652.3,
+   76.7,
+   0.57,
+   0.61
+  ],
+  [
+   -152.6,
+   15.7,
+   0.9,
+   0.29
+  ],
+  [
+   48.6,
+   -7.5,
+   0.72,
+   0.52
+  ],
+  [
+   401.5,
+   -28.8,
+   0.76,
+   0.75
+  ],
+  [
+   205.5,
+   -23.6,
+   0.8,
+   0.55
+  ],
+  [
+   473.0,
+   80.6,
+   0.94,
+   0.69
+  ],
+  [
+   182.2,
+   -47.1,
+   1.26,
+   0.67
+  ],
+  [
+   -58.8,
+   28.5,
+   0.78,
+   0.49
+  ],
+  [
+   749.1,
+   49.6,
+   1.26,
+   0.64
+  ],
+  [
+   150.7,
+   -26.7,
+   1.08,
+   0.7
+  ],
+  [
+   369.7,
+   -1.9,
+   0.72,
+   0.74
+  ],
+  [
+   92.8,
+   74.3,
+   1.15,
+   0.48
+  ],
+  [
+   -89.8,
+   22.4,
+   0.98,
+   0.44
+  ],
+  [
+   -115.9,
+   -34.6,
+   0.85,
+   0.3
+  ],
+  [
+   776.8,
+   54.8,
+   1.13,
+   0.77
+  ],
+  [
+   328.7,
+   -19.3,
+   1.09,
+   0.54
+  ],
+  [
+   247.1,
+   106.4,
+   0.65,
+   0.47
+  ],
+  [
+   707.2,
+   28.0,
+   0.79,
+   0.31
+  ],
+  [
+   751.9,
+   37.6,
+   1.07,
+   0.28
+  ],
+  [
+   128.0,
+   86.4,
+   0.99,
+   0.75
+  ],
+  [
+   -166.8,
+   33.9,
+   0.88,
+   0.31
+  ]
+ ],
+ "slot": "pm",
+ "created": "2026-12-31T19:18:34.477327+05:30",
+ "weekday": "Thursday",
+ "date": "31 December 2026",
+ "time": "19:18",
+ "next": "tomorrow at 07:00",
+ "fetched": 762,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (92)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "5840150bb6138506",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency",
+   "url": "https://arxiv.org/abs/2612.48404",
+   "summary": "Pretrained large language models (LLMs) offer new opportunities for industrial generative retrieval by generating semantic identifiers (SIDs) directly from user context. However, adapting them to production systems presents three challenges: acquiring domain knowledge and recommendation…",
+   "published": "2026-12-30T13:07:31+00:00",
+   "author": "Zida Liang et al.",
+   "meta": {
+    "cats": [
+     "cs.IR",
+     "cs.AI",
+     "cs.CL"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.48404"
+   },
+   "score": 0.7537,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "93e73e31aace3eea",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Can LLMs Really Reason on Large Graphs? Capabilities, Bottlenecks, and Limits",
+   "url": "https://arxiv.org/abs/2612.48564",
+   "summary": "Large language models (LLMs) have been demonstrated to solve many graph problems on small-scale inputs, yet accuracy drops rapidly as graphs grow. Existing LLM-based systems sidestep this barrier with external tools or multi-agent workflows, leaving open where reasoning fails inside the model…",
+   "published": "2026-12-30T14:48:27+00:00",
+   "author": "Rongzheng Wang et al.",
+   "meta": {
+    "cats": [
+     "cs.CL"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.48564"
+   },
+   "score": 0.7436,
+   "interest": "LLMs & NLP",
+   "fit": 97
+  },
+  {
+   "id": "53c7addedf578acc",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "toyxyz/Anime-Character-AI-Guide",
+   "url": "https://github.com/toyxyz/Anime-Character-AI-Guide",
+   "summary": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.",
+   "published": "2026-12-30T08:02:13+00:00",
+   "author": "toyxyz",
+   "meta": {
+    "stars": 471,
+    "lang": "HTML",
+    "topics": []
+   },
+   "score": 0.6698,
+   "interest": "Computer Vision",
+   "fit": 78
+  },
+  {
+   "id": "071e9c9d43d1162e",
+   "source": "Sebastian Raschka",
+   "section": "blogs",
+   "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+   "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+   "summary": "A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027",
+   "published": "2026-12-31T12:06:14+00:00",
+   "author": "Sebastian Raschka, PhD",
+   "meta": {},
+   "score": 0.6442,
+   "interest": "LLMs & NLP",
+   "fit": 71
+  },
+  {
+   "id": "e2a794b0ae0e608a",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+   "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+   "summary": "",
+   "published": "2026-12-31T07:49:12+00:00",
+   "author": "_ZeD_",
+   "meta": {
+    "points": 121,
+    "comments": 33,
+    "discuss": "https://news.ycombinator.com/item?id=51129807",
+    "domain": "f-droid.org"
+   },
+   "score": 0.6111,
+   "interest": "Big Tech",
+   "fit": 62
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "cea061245abfa659",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Binary Attention: Towards Computationally Efficient Large Language Models",
+     "url": "https://arxiv.org/abs/2612.48556",
+     "summary": "Self-attention is the core mechanism of the Transformer architecture, upon which most modern Large Language Models (LLMs) are built. However, standard self-attention exhibits high time and memory complexity, particularly for long input sequences. Pairwise dot-product computations between Query and…",
+     "published": "2026-12-30T14:42:33+00:00",
+     "author": "Vibhuti Kumari",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.48556"
+     },
+     "score": 0.729,
+     "interest": "LLMs & NLP",
+     "fit": 93
+    },
+    {
+     "id": "89730a92753e62fe",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+     "url": "https://arxiv.org/abs/2612.49083",
+     "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding…",
+     "published": "2026-12-30T18:41:28+00:00",
+     "author": "Anikait Singh et al.",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.AI",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.49083"
+     },
+     "score": 0.7255,
+     "interest": "LLMs & NLP",
+     "fit": 93
+    },
+    {
+     "id": "0c71ccc6ac30e200",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
+     "url": "https://arxiv.org/abs/2612.48956",
+     "summary": "Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language. We apply it to the behaviour of an agent and ask whether the resulting model can control the agent. The data originate from a synthetic…",
+     "published": "2026-12-30T17:42:54+00:00",
+     "author": "Piotr Bednarski et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.48956"
+     },
+     "score": 0.7168,
+     "interest": "LLMs & NLP",
+     "fit": 90
+    },
+    {
+     "id": "56eed4b697488604",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
+     "url": "https://arxiv.org/abs/2612.48971",
+     "summary": "Short answers have traditionally been marked manually, which is slow and varies between markers. Large language models (LLMs) are increasingly used to automate this task, yet their agreement with human markers is rarely compared with the agreement between human markers, adjusted for trivial answers…",
+     "published": "2026-12-30T17:51:07+00:00",
+     "author": "K. M. S. S. Kumarasingha et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.CL",
+       "cs.CY"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.48971"
+     },
+     "score": 0.7148,
+     "interest": "LLMs & NLP",
+     "fit": 90
+    },
+    {
+     "id": "6353da1e73a34f5f",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation",
+     "url": "https://arxiv.org/abs/2612.49062",
+     "summary": "Large language models (LLMs) can exhibit undesirable behaviors during long-form generation, yet it remains difficult to audit how behavior-associated signals unfold over the response. Most existing evaluations for undesirable behavior operate at the output level and provide limited evidence about…",
+     "published": "2026-12-30T18:36:41+00:00",
+     "author": "Xuemin Yu et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.49062"
+     },
+     "score": 0.7,
+     "interest": "LLMs & NLP",
+     "fit": 86
+    },
+    {
+     "id": "41a0c5bae77220ac",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "\"No Errors Found\": Review Verdicts Shift the Threshold at Which Large Language Models Flag Medical Errors",
+     "url": "https://arxiv.org/abs/2612.48673",
+     "summary": "Large language models (LLMs) are proposed as a second check for errors in clinical notes, and health systems that keep patient data on site need open-weight models. Benchmarks omit the author, signature and review status that accompany a note in deployment. In a controlled experiment, only an…",
+     "published": "2026-12-30T15:37:47+00:00",
+     "author": "Nahid Hossain et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.48673"
+     },
+     "score": 0.6934,
+     "interest": "LLMs & NLP",
+     "fit": 84
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "3d6654fdf80c33ab",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "34306/jinsb",
+     "url": "https://github.com/34306/jinsb",
+     "summary": "a random injection tool for sb and apps",
+     "published": "2026-12-30T14:23:02+00:00",
+     "author": "34306",
+     "meta": {
+      "stars": 740,
+      "lang": "Assembly",
+      "topics": []
+     },
+     "score": 0.6093,
+     "interest": "ML Engineering",
+     "fit": 62
+    },
+    {
+     "id": "4711bdb62a7bf272",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "luisMDev/game-mechanics-skill",
+     "url": "https://github.com/luisMDev/game-mechanics-skill",
+     "summary": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa",
+     "published": "2026-12-30T01:21:27+00:00",
+     "author": "luisMDev",
+     "meta": {
+      "stars": 567,
+      "lang": "",
+      "topics": []
+     },
+     "score": 0.597,
+     "interest": "LLMs & NLP",
+     "fit": 58
+    },
+    {
+     "id": "f25edc941b45d38a",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "shibten/SOLBE",
+     "url": "https://github.com/shibten/SOLBE",
+     "summary": "Film simulation and single-photo lens bokeh for iPhone",
+     "published": "2026-12-30T10:46:28+00:00",
+     "author": "shibten",
+     "meta": {
+      "stars": 547,
+      "lang": "Swift",
+      "topics": []
+     },
+     "score": 0.5936,
+     "interest": "Computer Vision",
+     "fit": 57
+    },
+    {
+     "id": "13498b7dd6b2dbb3",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Zefan-Cai/LastKV",
+     "url": "https://github.com/Zefan-Cai/LastKV",
+     "summary": "",
+     "published": "2026-12-30T04:50:30+00:00",
+     "author": "Zefan-Cai",
+     "meta": {
+      "stars": 490,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5758,
+     "interest": "Computer Vision",
+     "fit": 53
+    },
+    {
+     "id": "0d3dfb30cfd948d7",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "paipiange2/easygame",
+     "url": "https://github.com/paipiange2/easygame",
+     "summary": "拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms — agent-skill, ai-agent, bilibili, claude-code, codex, douyin",
+     "published": "2026-12-26T06:02:46+00:00",
+     "author": "paipiange2",
+     "meta": {
+      "stars": 563,
+      "lang": "JavaScript",
+      "topics": [
+       "agent-skill",
+       "ai-agent",
+       "bilibili",
+       "claude-code"
+      ]
+     },
+     "score": 0.5317,
+     "interest": "ML Engineering",
+     "fit": 41
+    },
+    {
+     "id": "8e914ba705bb07b2",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "kklemon/gpucc",
+     "url": "https://github.com/kklemon/gpucc",
+     "summary": "An experimental fully GPU-based C compiler",
+     "published": "2026-12-25T22:15:27+00:00",
+     "author": "kklemon",
+     "meta": {
+      "stars": 1090,
+      "lang": "Cuda",
+      "topics": []
+     },
+     "score": 0.529,
+     "interest": "ML Engineering",
+     "fit": 40
+    },
+    {
+     "id": "b6beda30b28aaa7b",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "thumanggors/cancut",
+     "url": "https://github.com/thumanggors/cancut",
+     "summary": "Editor video open source untuk Windows dan Android, tanpa watermark | Free video editor in Rust — android, bahasa-indonesia, egui, ffmpeg, indonesia, open-source",
+     "published": "2026-12-28T04:40:20+00:00",
+     "author": "thumanggors",
+     "meta": {
+      "stars": 577,
+      "lang": "Rust",
+      "topics": [
+       "android",
+       "bahasa-indonesia",
+       "egui",
+       "ffmpeg"
+      ]
+     },
+     "score": 0.5257,
+     "interest": "Computer Vision",
+     "fit": 39
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "f6f7c3d05fb03700",
+     "source": "The Verge",
+     "section": "news",
+     "title": "2026: a year in art on The Verge",
+     "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+     "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed…",
+     "published": "2026-12-31T13:00:00+00:00",
+     "author": "Verge Staff",
+     "meta": {},
+     "score": 0.6101,
+     "interest": "Big Tech",
+     "fit": 62
+    },
+    {
+     "id": "9c932e059f4651af",
+     "source": "The Verge",
+     "section": "news",
+     "title": "2026’s biggest power play",
+     "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+     "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion…",
+     "published": "2026-12-31T12:00:00+00:00",
+     "author": "Justine Calma",
+     "meta": {},
+     "score": 0.5992,
+     "interest": "Big Tech",
+     "fit": 59
+    },
+    {
+     "id": "edd2e1ca9e7550ef",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+     "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+     "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of…",
+     "published": "2026-12-31T12:00:00+00:00",
+     "author": "Lawrence Ulrich",
+     "meta": {},
+     "score": 0.4785,
+     "interest": "Big Tech",
+     "fit": 27
+    },
+    {
+     "id": "4c17c0ad0a1903c6",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Is Kalshi stacked against the little guy?",
+     "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+     "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+     "published": "2026-12-30T18:49:46+00:00",
+     "author": "Connie Loizos",
+     "meta": {},
+     "score": 0.4608,
+     "interest": "Big Tech",
+     "fit": 22
+    },
+    {
+     "id": "60adb93c7727803a",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Why nuclear startups are supersizing their small modular reactors",
+     "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+     "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+     "published": "2026-12-29T16:17:00+00:00",
+     "author": "Tim De Chant",
+     "meta": {},
+     "score": 0.452,
+     "interest": "Big Tech",
+     "fit": 20
+    },
+    {
+     "id": "696492a05eafec45",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+     "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+     "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+     "published": "2026-12-30T15:43:18+00:00",
+     "author": "Aisha Malik",
+     "meta": {},
+     "score": 0.4366,
+     "interest": "Big Tech",
+     "fit": 16
+    },
+    {
+     "id": "219e4676f6969ea6",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+     "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+     "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay…",
+     "published": "2026-12-30T15:23:46+00:00",
+     "author": "Emma Roth",
+     "meta": {},
+     "score": 0.4343,
+     "interest": "LLMs & NLP",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "7449d4221d01926b",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+     "url": "https://github.com/sunmodza/picgrep",
+     "summary": "",
+     "published": "2026-12-31T07:55:34+00:00",
+     "author": "sunmodza",
+     "meta": {
+      "points": 97,
+      "comments": 18,
+      "discuss": "https://news.ycombinator.com/item?id=51129845",
+      "domain": "github.com"
+     },
+     "score": 0.5942,
+     "interest": "Computer Vision",
+     "fit": 58
+    },
+    {
+     "id": "f28e4bd71a1faad2",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Cryptography's Main-Character-Syndrome Problem",
+     "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+     "summary": "",
+     "published": "2026-12-30T21:55:29+00:00",
+     "author": "upofadown",
+     "meta": {
+      "points": 168,
+      "comments": 111,
+      "discuss": "https://news.ycombinator.com/item?id=51125003",
+      "domain": "metzdowd.com"
+     },
+     "score": 0.5463,
+     "interest": "LLMs & NLP",
+     "fit": 45
+    },
+    {
+     "id": "ded3989c7a6f80c3",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "How Postgres Gets Developed",
+     "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+     "summary": "",
+     "published": "2026-12-29T20:16:18+00:00",
+     "author": "craigkerstiens",
+     "meta": {
+      "points": 83,
+      "comments": 18,
+      "discuss": "https://news.ycombinator.com/item?id=51109285",
+      "domain": "snowflake.com"
+     },
+     "score": 0.5375,
+     "interest": "ML Engineering",
+     "fit": 42
+    },
+    {
+     "id": "b9d608ed0963f822",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+     "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+     "summary": "",
+     "published": "2026-12-31T09:16:33+00:00",
+     "author": "vrganj",
+     "meta": {
+      "points": 295,
+      "comments": 291,
+      "discuss": "https://news.ycombinator.com/item?id=51130327",
+      "domain": "tamilguardian.com"
+     },
+     "score": 0.5354,
+     "interest": "ML Engineering",
+     "fit": 42
+    },
+    {
+     "id": "90898ab25bdfd220",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Terminal Graphics Kit",
+     "url": "https://www.tgk.dev/",
+     "summary": "",
+     "published": "2026-12-30T19:51:05+00:00",
+     "author": "Rezo",
+     "meta": {
+      "points": 199,
+      "comments": 113,
+      "discuss": "https://news.ycombinator.com/item?id=51123381",
+      "domain": "tgk.dev"
+     },
+     "score": 0.5347,
+     "interest": "Computer Vision",
+     "fit": 42
+    },
+    {
+     "id": "80121a3b7fb2410b",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+     "url": "https://github.com/xorvoid/sectorc",
+     "summary": "",
+     "published": "2026-12-29T14:48:19+00:00",
+     "author": "gidellav",
+     "meta": {
+      "points": 103,
+      "comments": 9,
+      "discuss": "https://news.ycombinator.com/item?id=51104448",
+      "domain": "github.com"
+     },
+     "score": 0.5327,
+     "interest": "ML Engineering",
+     "fit": 41
+    },
+    {
+     "id": "4df35450a268d838",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+     "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+     "summary": "",
+     "published": "2026-12-31T01:14:32+00:00",
+     "author": "devy",
+     "meta": {
+      "points": 560,
+      "comments": 137,
+      "discuss": "https://news.ycombinator.com/item?id=51127182",
+      "domain": "reddit.com"
+     },
+     "score": 0.5309,
+     "interest": "Big Tech",
+     "fit": 41
+    }
+   ]
+  },
+  {
+   "key": "videos",
+   "label": "Videos",
+   "items": [
+    {
+     "id": "37f79a173b6aa37f",
+     "source": "Two Minute Papers",
+     "section": "videos",
+     "title": "What Is Claude AI Doing On Your Computer?",
+     "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+     "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude…",
+     "published": "2026-12-31T10:15:08+00:00",
+     "author": "Two Minute Papers",
+     "meta": {
+      "thumb": "https://i.ytimg.com/vi/wcggb08BiX4/mqdefault.jpg"
+     },
+     "score": 0.5494,
+     "interest": "ML Engineering",
+     "fit": 46
+    }
+   ]
+  }
+ ]
+}
