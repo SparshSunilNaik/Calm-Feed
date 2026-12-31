@@ -1,0 +1,917 @@
+{
+ "id": "2026-12-31-am",
+ "sun_t": 0.083,
+ "sun_x": 48.9,
+ "sun_y": 91.1,
+ "next_iso": "2026-12-31T19:00:00+05:30",
+ "stars": [
+  [
+   618.4,
+   75.4,
+   0.76,
+   0.52
+  ],
+  [
+   587.6,
+   53.8,
+   1.29,
+   0.62
+  ],
+  [
+   353.7,
+   68.6,
+   0.89,
+   0.79
+  ],
+  [
+   643.8,
+   -3.0,
+   1.05,
+   0.49
+  ],
+  [
+   254.4,
+   -30.5,
+   0.59,
+   0.58
+  ],
+  [
+   550.2,
+   -58.5,
+   0.62,
+   0.7
+  ],
+  [
+   358.6,
+   -59.1,
+   0.98,
+   0.78
+  ],
+  [
+   411.3,
+   7.9,
+   0.57,
+   0.59
+  ],
+  [
+   530.1,
+   51.1,
+   1.22,
+   0.76
+  ],
+  [
+   341.7,
+   58.2,
+   0.86,
+   0.36
+  ],
+  [
+   555.3,
+   2.0,
+   0.6,
+   0.44
+  ],
+  [
+   -108.3,
+   -44.3,
+   1.25,
+   0.62
+  ],
+  [
+   600.8,
+   5.1,
+   1.09,
+   0.41
+  ],
+  [
+   -55.0,
+   21.9,
+   0.55,
+   0.37
+  ],
+  [
+   47.1,
+   -3.3,
+   1.04,
+   0.73
+  ],
+  [
+   -120.3,
+   106.2,
+   0.78,
+   0.5
+  ],
+  [
+   228.4,
+   -11.3,
+   0.85,
+   0.68
+  ],
+  [
+   439.4,
+   21.4,
+   1.02,
+   0.44
+  ],
+  [
+   260.8,
+   -59.7,
+   0.85,
+   0.6
+  ],
+  [
+   609.9,
+   53.3,
+   0.66,
+   0.37
+  ],
+  [
+   237.9,
+   36.2,
+   0.56,
+   0.38
+  ],
+  [
+   37.9,
+   -44.6,
+   0.68,
+   0.49
+  ],
+  [
+   -128.6,
+   -58.5,
+   0.89,
+   0.64
+  ],
+  [
+   748.3,
+   104.5,
+   0.79,
+   0.7
+  ],
+  [
+   519.6,
+   -58.6,
+   0.79,
+   0.79
+  ],
+  [
+   54.7,
+   0.9,
+   0.78,
+   0.4
+  ],
+  [
+   429.7,
+   -1.0,
+   0.55,
+   0.79
+  ],
+  [
+   225.3,
+   -46.9,
+   0.85,
+   0.57
+  ],
+  [
+   138.8,
+   4.0,
+   0.88,
+   0.46
+  ],
+  [
+   -1.0,
+   -49.6,
+   0.8,
+   0.54
+  ],
+  [
+   190.0,
+   104.4,
+   1.26,
+   0.27
+  ],
+  [
+   -125.9,
+   -15.1,
+   0.59,
+   0.74
+  ],
+  [
+   -78.2,
+   87.3,
+   1.05,
+   0.77
+  ],
+  [
+   437.1,
+   87.9,
+   0.72,
+   0.37
+  ],
+  [
+   415.6,
+   -60.0,
+   1.13,
+   0.57
+  ],
+  [
+   717.6,
+   -50.4,
+   1.23,
+   0.6
+  ],
+  [
+   613.9,
+   -37.2,
+   0.55,
+   0.7
+  ],
+  [
+   -19.4,
+   19.9,
+   1.22,
+   0.74
+  ],
+  [
+   193.2,
+   -53.3,
+   0.94,
+   0.7
+  ],
+  [
+   -185.4,
+   49.4,
+   0.53,
+   0.72
+  ],
+  [
+   524.7,
+   73.9,
+   0.53,
+   0.66
+  ],
+  [
+   353.5,
+   92.8,
+   1.16,
+   0.36
+  ],
+  [
+   -121.4,
+   14.3,
+   0.77,
+   0.43
+  ],
+  [
+   644.5,
+   66.8,
+   0.63,
+   0.54
+  ],
+  [
+   340.3,
+   6.9,
+   0.71,
+   0.8
+  ],
+  [
+   -146.9,
+   -15.1,
+   1.07,
+   0.44
+  ]
+ ],
+ "slot": "am",
+ "created": "2026-12-31T07:00:50.698800+05:30",
+ "weekday": "Thursday",
+ "date": "31 December 2026",
+ "time": "07:00",
+ "next": "today at 19:00",
+ "fetched": 764,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (94)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "974b23339a4f8e29",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Step-Opt++: Evolutionary Data Synthesis and Solver-Verified Learning for LLM-Based Optimization Modeling",
+   "url": "https://arxiv.org/abs/2612.46786",
+   "summary": "Large Language Models have been increasingly applied to automated optimization modeling in Operations Research. However, three challenges limit their reliability on complex tasks: 1) existing training corpora are dominated by structurally simple formulations and offer limited exposure to problems…",
+   "published": "2026-12-29T15:20:21+00:00",
+   "author": "Junran Pan et al.",
+   "meta": {
+    "cats": [
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.46786"
+   },
+   "score": 0.6903,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "f470c12d88721366",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "summary": "",
+   "published": "2026-12-30T16:38:29+00:00",
+   "author": "jonathanhuang",
+   "meta": {
+    "points": 727,
+    "comments": 162,
+    "discuss": "https://news.ycombinator.com/item?id=51120884",
+    "domain": "jonathanlhuang.com"
+   },
+   "score": 0.6898,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "0f35a80dc4105c7e",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "The Canonical Subspace Hypothesis: A Persistent Low-Rank Geometry for LLM Generation",
+   "url": "https://arxiv.org/abs/2612.46713",
+   "summary": "Large language models predict the next token from vocabularies exceeding \\(10^5\\) tokens, suggesting an extremely high-dimensional output space. Yet it remains unclear whether their predictive distributions exploit this enormous space, or instead vary within a much smaller structure as context…",
+   "published": "2026-12-29T14:39:51+00:00",
+   "author": "Firas Laakom et al.",
+   "meta": {
+    "cats": [
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.46713"
+   },
+   "score": 0.6886,
+   "interest": "LLMs & NLP",
+   "fit": 99
+  },
+  {
+   "id": "c239367fc117d267",
+   "source": "GitHub",
+   "section": "repos",
+   "title": "DeadInternetStudios/wet-pixels",
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot. — 2d-graphics, agent-skills, ai-agents, aseprite, claude-code, codex",
+   "published": "2026-12-30T17:21:59+00:00",
+   "author": "DeadInternetStudios",
+   "meta": {
+    "stars": 2010,
+    "lang": "Python",
+    "topics": [
+     "2d-graphics",
+     "agent-skills",
+     "ai-agents",
+     "aseprite"
+    ]
+   },
+   "score": 0.6851,
+   "interest": "Computer Vision",
+   "fit": 98
+  },
+  {
+   "id": "9830e4187c8428fe",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+   "url": "https://arxiv.org/abs/2612.40127",
+   "summary": "",
+   "published": "2026-12-30T22:34:47+00:00",
+   "author": "stinger",
+   "meta": {
+    "points": 94,
+    "comments": 27,
+    "discuss": "https://news.ycombinator.com/item?id=51125566",
+    "domain": "arxiv.org"
+   },
+   "score": 0.6533,
+   "interest": "LLMs & NLP",
+   "fit": 85
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "ea5d7508703de085",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
+     "url": "https://arxiv.org/abs/2612.46670",
+     "summary": "A world model-based web agent enhances its action policy by anticipating action-induced webpage state changes. Recent large language model (LLM)-based world models adopt autoregressive generation to forecast webpage variations, incurring heavy per-action latency that limits multi-candidate…",
+     "published": "2026-12-29T14:22:38+00:00",
+     "author": "Jiayuan Zhang et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.46670"
+     },
+     "score": 0.6871,
+     "interest": "LLMs & NLP",
+     "fit": 99
+    },
+    {
+     "id": "63900ef2491a666d",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "A Deep Dive into Privileged Critics for Agentic RL",
+     "url": "https://arxiv.org/abs/2612.46772",
+     "summary": "Large language model (LLM) agents need accurate value estimates for effective and sample-efficient reinforcement learning (RL) on long-horizon tasks. Proximal Policy Optimization (PPO) relies on a critic to estimate expected returns and guide policy updates. With only a terminal reward, the critic…",
+     "published": "2026-12-29T15:11:17+00:00",
+     "author": "Xintong Zhang et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.46772"
+     },
+     "score": 0.6851,
+     "interest": "LLMs & NLP",
+     "fit": 98
+    },
+    {
+     "id": "ff429bcbf32130e2",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+     "url": "https://arxiv.org/abs/2612.46746",
+     "summary": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every…",
+     "published": "2026-12-29T14:58:07+00:00",
+     "author": "Zhiyi Hong et al.",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.46746"
+     },
+     "score": 0.684,
+     "interest": "LLMs & NLP",
+     "fit": 97
+    },
+    {
+     "id": "51fdccdf7058dfdc",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+     "url": "https://arxiv.org/abs/2612.46785",
+     "summary": "Multi-agent LLM workflows-spanning autonomous software engineering (OpenCode, Claude Code, Pi Agent, ChatDev), repository localization (RepoQA), multi-hop reasoning (AutoGen, Society-of-Mind), deep web research (GPT-Researcher), and collaborative evaluation (ChatEval, CAMEL)-execute as directed…",
+     "published": "2026-12-29T15:20:04+00:00",
+     "author": "Yang Liu et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.SE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.46785"
+     },
+     "score": 0.6834,
+     "interest": "LLMs & NLP",
+     "fit": 97
+    },
+    {
+     "id": "7fd2841d822e54d2",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
+     "url": "https://arxiv.org/abs/2612.47046",
+     "summary": "Dynamic benchmarking is an essential research direction in the evaluation of large language models (LLMs) to avoid data contamination. Although existing works have proposed LLM-based methods for dynamic benchmarking, a unified paradigm for performance comparison among different LLMs remains…",
+     "published": "2026-12-29T17:53:27+00:00",
+     "author": "Pei Ke et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.47046"
+     },
+     "score": 0.6821,
+     "interest": "LLMs & NLP",
+     "fit": 97
+    },
+    {
+     "id": "81f774c04ac0fcda",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "TopoBound: From Pixel Proximity to Path Topology for Vision-Language Reasoning on Dense Maps",
+     "url": "https://arxiv.org/abs/2612.46826",
+     "summary": "Parsing network connectivity and planning valid routes from dense 2D urban maps inherently suffers from a misalignment between 2D pixel proximity and 1D path topology. Although recent vision-language models (VLMs) incorporate local zooming, external tools, or reinforcement learning (RL)…",
+     "published": "2026-12-29T15:43:47+00:00",
+     "author": "Yixuan Wang et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.46826"
+     },
+     "score": 0.6801,
+     "interest": "Computer Vision",
+     "fit": 96
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "a4e436dd09b90db0",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "xraymemory/shrooms.md",
+     "url": "https://github.com/xraymemory/shrooms.md",
+     "summary": "LOG IN, TURN ON, FREAK OUT — agent-skills, ai-agents, claude-code, prompts, soul-md",
+     "published": "2026-12-30T15:46:02+00:00",
+     "author": "xraymemory",
+     "meta": {
+      "stars": 464,
+      "lang": "",
+      "topics": [
+       "agent-skills",
+       "ai-agents",
+       "claude-code",
+       "prompts"
+      ]
+     },
+     "score": 0.634,
+     "interest": "LLMs & NLP",
+     "fit": 77
+    },
+    {
+     "id": "ed6d5067dd4ce2c1",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Spynovastaple/Lossless-Scaling-Desktop",
+     "url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
+     "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms — lossless-scal-download, lossless-scaling-3-dlss4-unl-2026…",
+     "published": "2026-12-30T18:40:25+00:00",
+     "author": "Spynovastaple",
+     "meta": {
+      "stars": 1154,
+      "lang": "HTML",
+      "topics": [
+       "lossless-scal-download",
+       "lossless-scaling-3-dlss4-unl-2026",
+       "lossless-scaling-git-version",
+       "lossless-scaling-patched"
+      ]
+     },
+     "score": 0.5721,
+     "interest": "Computer Vision",
+     "fit": 51
+    },
+    {
+     "id": "99feb85c17f1ae8c",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "mino-minomushi/NatuPy",
+     "url": "https://github.com/mino-minomushi/NatuPy",
+     "summary": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+     "published": "2026-12-29T07:20:14+00:00",
+     "author": "mino-minomushi",
+     "meta": {
+      "stars": 538,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5694,
+     "interest": "Computer Vision",
+     "fit": 50
+    },
+    {
+     "id": "6096a1d90544206e",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "anomalyco/bleed",
+     "url": "https://github.com/anomalyco/bleed",
+     "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account. — blood, design-tool, graphics-editor, local-first, mcp, photo-editor",
+     "published": "2026-12-29T14:47:44+00:00",
+     "author": "anomalyco",
+     "meta": {
+      "stars": 431,
+      "lang": "",
+      "topics": [
+       "blood",
+       "design-tool",
+       "graphics-editor",
+       "local-first"
+      ]
+     },
+     "score": 0.562,
+     "interest": "Computer Vision",
+     "fit": 47
+    },
+    {
+     "id": "77274fe466fa27d5",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "canraenn9/solis",
+     "url": "https://github.com/canraenn9/solis",
+     "summary": "A customizable taskbar for Windows 11. 100+ widgets, 32 themes, 11 languages. No account, no data collection.",
+     "published": "2026-12-25T07:46:19+00:00",
+     "author": "canraenn9",
+     "meta": {
+      "stars": 420,
+      "lang": "Rust",
+      "topics": []
+     },
+     "score": 0.56,
+     "interest": "LLMs & NLP",
+     "fit": 46
+    },
+    {
+     "id": "b328747f5b255572",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Lenfaa/SayHand",
+     "url": "https://github.com/Lenfaa/SayHand",
+     "summary": "Voice control for the Windows desktop with a vision model",
+     "published": "2026-12-25T16:20:19+00:00",
+     "author": "Lenfaa",
+     "meta": {
+      "stars": 425,
+      "lang": "Rust",
+      "topics": []
+     },
+     "score": 0.5565,
+     "interest": "Computer Vision",
+     "fit": 45
+    },
+    {
+     "id": "14bea1c18b17ef30",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "AffPapa/Kaban",
+     "url": "https://github.com/AffPapa/Kaban",
+     "summary": "Kaban для macOS — браузер на Swift и WebKit с отдельными профилями, документами, таблицами, заметками и почтой. English guide included. — appkit, browser, browser-profiles, imap, macos, notes",
+     "published": "2026-12-30T10:28:40+00:00",
+     "author": "AffPapa",
+     "meta": {
+      "stars": 755,
+      "lang": "Swift",
+      "topics": [
+       "appkit",
+       "browser",
+       "browser-profiles",
+       "imap"
+      ]
+     },
+     "score": 0.5494,
+     "interest": "Computer Vision",
+     "fit": 42
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "ec89d9bfd85c5859",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+     "published": "2026-12-30T15:00:00+00:00",
+     "author": "Julie Bort",
+     "meta": {},
+     "score": 0.5988,
+     "interest": "Big Tech",
+     "fit": 62
+    },
+    {
+     "id": "3b9e6caa97bb195d",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the…",
+     "published": "2026-12-30T14:28:47+00:00",
+     "author": "Jess Weatherbed",
+     "meta": {},
+     "score": 0.5549,
+     "interest": "ML Engineering",
+     "fit": 44
+    },
+    {
+     "id": "f0a796d8cebde0a1",
+     "source": "The Verge",
+     "section": "news",
+     "title": "Trump signs ban on prediction market gambling involving war and death",
+     "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+     "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on…",
+     "published": "2026-12-30T18:25:25+00:00",
+     "author": "Richard Lawler",
+     "meta": {},
+     "score": 0.5447,
+     "interest": "Big Tech",
+     "fit": 40
+    },
+    {
+     "id": "0c3e23c8b6ab2026",
+     "source": "The Verge",
+     "section": "news",
+     "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+     "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+     "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I…",
+     "published": "2026-12-30T14:00:00+00:00",
+     "author": "Sheena Vasani",
+     "meta": {},
+     "score": 0.5094,
+     "interest": "Computer Vision",
+     "fit": 26
+    },
+    {
+     "id": "14efdaa2c449fa9d",
+     "source": "The Verge",
+     "section": "news",
+     "title": "The EPA won’t pull the plug on its online archive just yet",
+     "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+     "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups…",
+     "published": "2026-12-30T22:59:07+00:00",
+     "author": "Justine Calma",
+     "meta": {},
+     "score": 0.5091,
+     "interest": "Big Tech",
+     "fit": 25
+    },
+    {
+     "id": "46a5a2e8641c5114",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Geothermal promises to start reshaping the grid in 2027",
+     "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+     "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+     "published": "2026-12-30T16:45:00+00:00",
+     "author": "Tim De Chant",
+     "meta": {},
+     "score": 0.5087,
+     "interest": "Big Tech",
+     "fit": 25
+    },
+    {
+     "id": "7d56f1778ca336a2",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "The worst hacks, breaches, and cyberattacks of 2026",
+     "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+     "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+     "published": "2026-12-30T17:05:00+00:00",
+     "author": "Zack Whittaker",
+     "meta": {},
+     "score": 0.4903,
+     "interest": "Big Tech",
+     "fit": 18
+    },
+    {
+     "id": "3754e8a054fe31f1",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "How to get the AI pop-ups in your Google Docs to go away",
+     "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+     "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+     "published": "2026-12-30T15:27:00+00:00",
+     "author": "Amanda Silberling",
+     "meta": {},
+     "score": 0.4837,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "3056c215df0a20c0",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "SpaceX used Anthropic AI to train Grok",
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+     "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
+     "published": "2026-12-30T18:09:34+00:00",
+     "author": "mraniki",
+     "meta": {
+      "points": 449,
+      "comments": 382,
+      "discuss": "https://news.ycombinator.com/item?id=51121955",
+      "domain": "nytimes.com"
+     },
+     "score": 0.6357,
+     "interest": "ML Engineering",
+     "fit": 78
+    },
+    {
+     "id": "31c3cf906a47db79",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+     "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+     "summary": "",
+     "published": "2026-12-30T13:37:33+00:00",
+     "author": "ryan-c",
+     "meta": {
+      "points": 178,
+      "comments": 52,
+      "discuss": "https://news.ycombinator.com/item?id=51118740",
+      "domain": "media.ccc.de"
+     },
+     "score": 0.625,
+     "interest": "LLMs & NLP",
+     "fit": 73
+    },
+    {
+     "id": "f8e2f5080cbb2e62",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Claude 5.6 now bans genealogical research?",
+     "url": "https://imgur.com/a/3YQon9a",
+     "summary": "One area where AI agents have showed huge promise is in genealogy - specifically for investigating parental lineage and health traits. I've been playing around with these to investigate my ancestors and learn more about my heritage. To no…",
+     "published": "2026-12-30T19:13:52+00:00",
+     "author": "bennydog224",
+     "meta": {
+      "points": 113,
+      "comments": 88,
+      "discuss": "https://news.ycombinator.com/item?id=51122825",
+      "domain": "imgur.com"
+     },
+     "score": 0.6236,
+     "interest": "LLMs & NLP",
+     "fit": 73
+    },
+    {
+     "id": "7855b00fa7d481db",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Debunking the cats vs. snakes response time myth",
+     "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+     "summary": "",
+     "published": "2026-12-30T14:28:52+00:00",
+     "author": "pombo",
+     "meta": {
+      "points": 106,
+      "comments": 78,
+      "discuss": "https://news.ycombinator.com/item?id=51119282",
+      "domain": "reptilis.net"
+     },
+     "score": 0.5732,
+     "interest": "LLMs & NLP",
+     "fit": 52
+    },
+    {
+     "id": "26aca586fab1526b",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "NIST – Cryptographic Algorithm Transitions",
+     "url": "https://csrc.nist.gov/projects/crypto-transitions",
+     "summary": "",
+     "published": "2026-12-30T22:47:32+00:00",
+     "author": "jacobedawson",
+     "meta": {
+      "points": 257,
+      "comments": 102,
+      "discuss": "https://news.ycombinator.com/item?id=51125724",
+      "domain": "csrc.nist.gov"
+     },
+     "score": 0.5695,
+     "interest": "LLMs & NLP",
+     "fit": 50
+    },
+    {
+     "id": "3593a9bc2817fba1",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Surging electricity investment is transforming life in the global south",
+     "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+     "summary": "https://unwall.app/www.economist.com/business/2026/12/29/sur...",
+     "published": "2026-12-30T07:44:12+00:00",
+     "author": "andsoitis",
+     "meta": {
+      "points": 110,
+      "comments": 155,
+      "discuss": "https://news.ycombinator.com/item?id=51115743",
+      "domain": "economist.com"
+     },
+     "score": 0.5606,
+     "interest": "Big Tech",
+     "fit": 47
+    }
+   ]
+  }
+ ]
+}
