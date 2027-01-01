@@ -1,0 +1,884 @@
+{
+ "id": "2027-01-01-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2027-01-02T07:00:00+05:30",
+ "stars": [
+  [
+   512.8,
+   -7.6,
+   0.72,
+   0.4
+  ],
+  [
+   359.7,
+   9.7,
+   0.82,
+   0.55
+  ],
+  [
+   468.6,
+   -51.8,
+   0.7,
+   0.45
+  ],
+  [
+   488.1,
+   107.7,
+   1.16,
+   0.68
+  ],
+  [
+   37.3,
+   -39.0,
+   0.6,
+   0.67
+  ],
+  [
+   615.8,
+   -6.6,
+   1.07,
+   0.74
+  ],
+  [
+   -135.7,
+   83.2,
+   0.92,
+   0.76
+  ],
+  [
+   355.1,
+   -28.5,
+   0.85,
+   0.72
+  ],
+  [
+   639.6,
+   51.2,
+   0.87,
+   0.3
+  ],
+  [
+   703.9,
+   -57.3,
+   1.3,
+   0.62
+  ],
+  [
+   -63.4,
+   48.8,
+   0.67,
+   0.53
+  ],
+  [
+   641.5,
+   96.8,
+   1.12,
+   0.54
+  ],
+  [
+   550.4,
+   16.5,
+   0.62,
+   0.77
+  ],
+  [
+   302.7,
+   14.3,
+   0.59,
+   0.77
+  ],
+  [
+   289.0,
+   8.8,
+   0.52,
+   0.31
+  ],
+  [
+   362.6,
+   -32.7,
+   0.84,
+   0.31
+  ],
+  [
+   -24.0,
+   -59.7,
+   0.98,
+   0.74
+  ],
+  [
+   228.6,
+   -36.3,
+   0.92,
+   0.79
+  ],
+  [
+   382.1,
+   40.9,
+   0.8,
+   0.79
+  ],
+  [
+   265.9,
+   26.9,
+   1.12,
+   0.5
+  ],
+  [
+   -112.8,
+   102.3,
+   0.67,
+   0.63
+  ],
+  [
+   160.4,
+   48.3,
+   0.68,
+   0.38
+  ],
+  [
+   143.8,
+   15.0,
+   0.85,
+   0.52
+  ],
+  [
+   238.3,
+   -34.7,
+   0.89,
+   0.44
+  ],
+  [
+   495.7,
+   0.6,
+   1.19,
+   0.48
+  ],
+  [
+   -163.1,
+   -13.1,
+   1.21,
+   0.76
+  ],
+  [
+   490.5,
+   1.6,
+   0.76,
+   0.68
+  ],
+  [
+   133.6,
+   30.0,
+   0.96,
+   0.33
+  ],
+  [
+   -198.1,
+   6.3,
+   1.29,
+   0.51
+  ],
+  [
+   418.4,
+   78.0,
+   0.96,
+   0.62
+  ],
+  [
+   395.1,
+   100.5,
+   0.52,
+   0.37
+  ],
+  [
+   389.8,
+   74.8,
+   0.82,
+   0.62
+  ],
+  [
+   82.2,
+   81.5,
+   1.07,
+   0.37
+  ],
+  [
+   287.7,
+   -37.8,
+   1.08,
+   0.35
+  ],
+  [
+   146.0,
+   88.3,
+   0.89,
+   0.35
+  ],
+  [
+   377.7,
+   -27.5,
+   0.84,
+   0.45
+  ],
+  [
+   537.5,
+   8.0,
+   0.69,
+   0.3
+  ],
+  [
+   255.1,
+   83.9,
+   0.62,
+   0.77
+  ],
+  [
+   617.2,
+   21.0,
+   0.74,
+   0.53
+  ],
+  [
+   377.9,
+   -45.6,
+   1.02,
+   0.69
+  ],
+  [
+   643.8,
+   41.5,
+   0.81,
+   0.62
+  ],
+  [
+   116.2,
+   75.4,
+   0.56,
+   0.68
+  ],
+  [
+   -15.9,
+   20.2,
+   1.0,
+   0.37
+  ],
+  [
+   -105.7,
+   24.2,
+   1.23,
+   0.34
+  ],
+  [
+   718.0,
+   81.3,
+   1.25,
+   0.7
+  ],
+  [
+   504.4,
+   35.3,
+   0.56,
+   0.34
+  ]
+ ],
+ "slot": "pm",
+ "created": "2027-01-01T19:42:21.924464+05:30",
+ "weekday": "Friday",
+ "date": "1 January 2027",
+ "time": "19:42",
+ "next": "tomorrow at 07:00",
+ "fetched": 768,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (98)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "d23c62f983f47626",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Ontology World Models",
+   "url": "https://arxiv.org/abs/2612.50332",
+   "summary": "Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an explicit, unified representation of the world in which they operate. Existing approaches expose…",
+   "published": "2026-12-31T12:04:20+00:00",
+   "author": "Jingyuan Wang et al.",
+   "meta": {
+    "cats": [
+     "cs.AI"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.50332"
+   },
+   "score": 0.7645,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "4c97d2e542b7f589",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks",
+   "url": "https://arxiv.org/abs/2612.50677",
+   "summary": "Large language model (LLM)-based agentic workflows for autonomous scientific discovery hold enormous potential for accelerating science, but produce solutions that are difficult for scientists to verify or reason over. Multiobjective Pareto learning offers a potential solution: an agent that…",
+   "published": "2026-12-31T15:16:52+00:00",
+   "author": "Satanu Ghosh et al.",
+   "meta": {
+    "cats": [
+     "cs.LG",
+     "cs.AI",
+     "cs.CL"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.50677"
+   },
+   "score": 0.7184,
+   "interest": "LLMs & NLP",
+   "fit": 89
+  },
+  {
+   "id": "dd395ae0b6913076",
+   "source": "The Verge",
+   "section": "news",
+   "title": "Meet the new tech laws of 2027",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for…",
+   "published": "2027-01-01T13:00:00+00:00",
+   "author": "Hayden Field",
+   "meta": {},
+   "score": 0.6312,
+   "interest": "Big Tech",
+   "fit": 69
+  },
+  {
+   "id": "c4d29dcf38d2181b",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "AI isn't out of control. Its CEOs are",
+   "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+   "summary": "",
+   "published": "2027-01-01T01:20:18+00:00",
+   "author": "HotGarbage",
+   "meta": {
+    "points": 180,
+    "comments": 44,
+    "discuss": "https://news.ycombinator.com/item?id=51141318",
+    "domain": "broligarchy.substack.com"
+   },
+   "score": 0.6255,
+   "interest": "Big Tech",
+   "fit": 67
+  },
+  {
+   "id": "5bf412e76eb86a27",
+   "source": "The Verge",
+   "section": "news",
+   "title": "What to expect at CES 2027",
+   "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+   "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the…",
+   "published": "2027-01-01T13:00:00+00:00",
+   "author": "Dominic Preston",
+   "meta": {},
+   "score": 0.6081,
+   "interest": "Big Tech",
+   "fit": 63
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "ffbdd15f33ab319b",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+     "url": "https://arxiv.org/abs/2612.51117",
+     "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which…",
+     "published": "2026-12-31T18:41:19+00:00",
+     "author": "Zixiang Xu et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.AI",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.51117"
+     },
+     "score": 0.7046,
+     "interest": "LLMs & NLP",
+     "fit": 86
+    },
+    {
+     "id": "0aeb9104b38caedb",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+     "url": "https://arxiv.org/abs/2612.51000",
+     "summary": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index…",
+     "published": "2026-12-31T17:52:14+00:00",
+     "author": "Haoran Luo et al.",
+     "meta": {
+      "cats": [
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.51000"
+     },
+     "score": 0.7034,
+     "interest": "LLMs & NLP",
+     "fit": 86
+    },
+    {
+     "id": "3796729cf415028b",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer",
+     "url": "https://arxiv.org/abs/2612.50896",
+     "summary": "Incorporating LLM-driven agents into software can increase its flexibility---but the innumerable interaction trajectories made possible in open-ended human-agent interactions are difficult for interaction designers to anticipate and constrain. We investigate LLM-mediated open-endedness, and how…",
+     "published": "2026-12-31T16:58:00+00:00",
+     "author": "Shm Garanganao Almeda et al.",
+     "meta": {
+      "cats": [
+       "cs.HC",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.50896"
+     },
+     "score": 0.7033,
+     "interest": "LLMs & NLP",
+     "fit": 86
+    },
+    {
+     "id": "70b4489b19b477c7",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+     "url": "https://arxiv.org/abs/2612.51184",
+     "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use…",
+     "published": "2026-12-31T18:57:20+00:00",
+     "author": "Samarth Raina et al.",
+     "meta": {
+      "cats": [
+       "cs.AI",
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.51184"
+     },
+     "score": 0.6986,
+     "interest": "LLMs & NLP",
+     "fit": 85
+    },
+    {
+     "id": "c50967f261548f50",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+     "url": "https://arxiv.org/abs/2612.51004",
+     "summary": "Language agents use world models to anticipate the consequences of actions, plan, and learn policies. It remains unclear how reliably predictive fidelity guides model selection. We classify 126 studies by world model construction, utilization, and application domain. We examine prediction metrics…",
+     "published": "2026-12-31T17:53:49+00:00",
+     "author": "Tusher Bhomik et al.",
+     "meta": {
+      "cats": [
+       "cs.CL",
+       "cs.AI",
+       "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.51004"
+     },
+     "score": 0.697,
+     "interest": "LLMs & NLP",
+     "fit": 84
+    },
+    {
+     "id": "bfb7bae51a163b4e",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "The Universal Alphabet: LLMs' Solution to Multilinguality",
+     "url": "https://arxiv.org/abs/2612.50743",
+     "summary": "Large Language Models (LLMs) have, as they have grown larger, come to perform well across many languages. The best current LLMs perform very well on a wide variety of multilingual benchmarks, but we do not know how they manage to cope with these varied languages, with all their varied structures…",
+     "published": "2026-12-31T15:47:22+00:00",
+     "author": "Aadi Palnitkar",
+     "meta": {
+      "cats": [
+       "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.50743"
+     },
+     "score": 0.6945,
+     "interest": "LLMs & NLP",
+     "fit": 84
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "24fb483f75163bd4",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "tuzuminami/symplect3d",
+     "url": "https://github.com/tuzuminami/symplect3d",
+     "summary": "CUDA-independent procedural 3D physics and photoreal CGI rendering engine in Rust (portable CPU + vendor-neutral wgpu), with AI-first architecture and documentation.",
+     "published": "2026-12-27T01:39:36+00:00",
+     "author": "tuzuminami",
+     "meta": {
+      "stars": 457,
+      "lang": "Rust",
+      "topics": []
+     },
+     "score": 0.5441,
+     "interest": "Computer Vision",
+     "fit": 48
+    },
+    {
+     "id": "13f3b73eeab14a30",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "yasirnoori/unslop-dashboard",
+     "url": "https://github.com/yasirnoori/unslop-dashboard",
+     "summary": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+     "published": "2026-12-31T07:01:02+00:00",
+     "author": "yasirnoori",
+     "meta": {
+      "stars": 674,
+      "lang": "CSS",
+      "topics": []
+     },
+     "score": 0.5424,
+     "interest": "LLMs & NLP",
+     "fit": 48
+    },
+    {
+     "id": "fe1b175201727cae",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "fuzionix/muse-os",
+     "url": "https://github.com/fuzionix/muse-os",
+     "summary": "A desktop-style Muse Space with files, terminal, editor, previews, and live system status. — ai-agent, build-guide, dashboard, file-manager, monaco-editor, muse",
+     "published": "2026-12-27T06:31:12+00:00",
+     "author": "fuzionix",
+     "meta": {
+      "stars": 483,
+      "lang": "",
+      "topics": [
+       "ai-agent",
+       "build-guide",
+       "dashboard",
+       "file-manager"
+      ]
+     },
+     "score": 0.5311,
+     "interest": "LLMs & NLP",
+     "fit": 45
+    },
+    {
+     "id": "3e757065c5111ef5",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "codeknightrivet/GTA-6-KytyPS5-GTA6-GTAVI",
+     "url": "https://github.com/codeknightrivet/GTA-6-KytyPS5-GTA6-GTAVI",
+     "summary": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5 — grand-theft-auto, grand-theft-auto-v, grandtheftauto, grandtheftauto5, gta-5-enhanced-mod-menu-portable, gta-6-build",
+     "published": "2027-01-01T13:28:37+00:00",
+     "author": "codeknightrivet",
+     "meta": {
+      "stars": 614,
+      "lang": "",
+      "topics": [
+       "grand-theft-auto",
+       "grand-theft-auto-v",
+       "grandtheftauto",
+       "grandtheftauto5"
+      ]
+     },
+     "score": 0.5274,
+     "interest": "ML Engineering",
+     "fit": 44
+    },
+    {
+     "id": "57ac4eb933d68758",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "iagoesteevezz/toysRust",
+     "url": "https://github.com/iagoesteevezz/toysRust",
+     "summary": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process. — color-picker, command-palette, fancyzones, keyboard-remapping, launcher, lightweight",
+     "published": "2026-12-27T13:01:40+00:00",
+     "author": "iagoesteevezz",
+     "meta": {
+      "stars": 596,
+      "lang": "Rust",
+      "topics": [
+       "color-picker",
+       "command-palette",
+       "fancyzones",
+       "keyboard-remapping"
+      ]
+     },
+     "score": 0.5179,
+     "interest": "LLMs & NLP",
+     "fit": 42
+    },
+    {
+     "id": "1c4b72ea97a8ae85",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Accio-org/SkyCUA",
+     "url": "https://github.com/Accio-org/SkyCUA",
+     "summary": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
+     "published": "2026-12-30T15:14:54+00:00",
+     "author": "Accio-org",
+     "meta": {
+      "stars": 593,
+      "lang": "Python",
+      "topics": []
+     },
+     "score": 0.5146,
+     "interest": "Big Tech",
+     "fit": 41
+    },
+    {
+     "id": "8560bb7bb9f9c6fc",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "LayoutXML/Umber-Finch-check",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check",
+     "summary": "Check whether Umber Finch, Glistening Summit or Sift ran in Claude Desktop on your computer — anthropic, anthropic-claude, check, claude, data, finch",
+     "published": "2026-12-28T20:20:34+00:00",
+     "author": "LayoutXML",
+     "meta": {
+      "stars": 568,
+      "lang": "Python",
+      "topics": [
+       "anthropic",
+       "anthropic-claude",
+       "check",
+       "claude"
+      ]
+     },
+     "score": 0.5105,
+     "interest": "LLMs & NLP",
+     "fit": 40
+    },
+    {
+     "id": "80aedf6bc02db061",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "traefik49/rustcht",
+     "url": "https://github.com/traefik49/rustcht",
+     "summary": "Free RUST PC ESP, Aimbot, Radar, NO Recoil & More! — rust-treasures, rusthack",
+     "published": "2026-12-26T20:46:02+00:00",
+     "author": "traefik49",
+     "meta": {
+      "stars": 619,
+      "lang": "CSS",
+      "topics": [
+       "rust-treasures",
+       "rusthack"
+      ]
+     },
+     "score": 0.4905,
+     "interest": "ML Engineering",
+     "fit": 36
+    }
+   ]
+  },
+  {
+   "key": "news",
+   "label": "News",
+   "items": [
+    {
+     "id": "9cac8695d130237a",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+     "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+     "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+     "published": "2026-12-31T16:00:00+00:00",
+     "author": "Jagmeet Singh",
+     "meta": {},
+     "score": 0.5226,
+     "interest": "Big Tech",
+     "fit": 43
+    },
+    {
+     "id": "14164df77cad4a05",
+     "source": "TechCrunch",
+     "section": "news",
+     "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+     "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+     "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+     "published": "2026-12-31T18:13:23+00:00",
+     "author": "Connie Loizos",
+     "meta": {},
+     "score": 0.4017,
+     "interest": "Big Tech",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "373cf879a32f3e4e",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+     "url": "https://thelastshelf.org/",
+     "summary": "",
+     "published": "2026-12-31T19:19:02+00:00",
+     "author": "rzk",
+     "meta": {
+      "points": 759,
+      "comments": 168,
+      "discuss": "https://news.ycombinator.com/item?id=51137492",
+      "domain": "thelastshelf.org"
+     },
+     "score": 0.5881,
+     "interest": "LLMs & NLP",
+     "fit": 59
+    },
+    {
+     "id": "caac890bf51c8511",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The $25B Eigenvector (2006) [pdf]",
+     "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+     "summary": "",
+     "published": "2027-01-01T00:33:49+00:00",
+     "author": "jxmorris12",
+     "meta": {
+      "points": 100,
+      "comments": 35,
+      "discuss": "https://news.ycombinator.com/item?id=51140829",
+      "domain": "rose-hulman.edu"
+     },
+     "score": 0.5809,
+     "interest": "Computer Vision",
+     "fit": 57
+    },
+    {
+     "id": "f9386d7dc402988b",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Open Problems in History",
+     "url": "https://historyproblems.com/about",
+     "summary": "The list is at https://historyproblems.com/",
+     "published": "2026-12-31T22:28:34+00:00",
+     "author": "whythismatters",
+     "meta": {
+      "points": 193,
+      "comments": 52,
+      "discuss": "https://news.ycombinator.com/item?id=51139625",
+      "domain": "historyproblems.com"
+     },
+     "score": 0.5671,
+     "interest": "LLMs & NLP",
+     "fit": 54
+    },
+    {
+     "id": "3dc842f973c87ebb",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Tell HN: Today I have some hope about programming",
+     "url": "https://news.ycombinator.com/item?id=51142125",
+     "summary": "today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision. i went into some of my code to see for myself a bunch of complicated mechanisms that…",
+     "published": "2027-01-01T02:45:08+00:00",
+     "author": "hashmap",
+     "meta": {
+      "points": 143,
+      "comments": 70,
+      "discuss": "https://news.ycombinator.com/item?id=51142125",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5631,
+     "interest": "LLMs & NLP",
+     "fit": 53
+    },
+    {
+     "id": "609de5addb837780",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Espix: A small Unix-like operating system for the ESP32",
+     "url": "https://github.com/RoanBrand/espix",
+     "summary": "",
+     "published": "2026-12-31T05:17:39+00:00",
+     "author": "sohkamyung",
+     "meta": {
+      "points": 106,
+      "comments": 23,
+      "discuss": "https://news.ycombinator.com/item?id=51128948",
+      "domain": "github.com"
+     },
+     "score": 0.5598,
+     "interest": "LLMs & NLP",
+     "fit": 52
+    },
+    {
+     "id": "8e2f42f6c3401f56",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+     "url": "https://news.ycombinator.com/item?id=51140488",
+     "summary": "Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that…",
+     "published": "2026-12-31T23:58:38+00:00",
+     "author": "george_max",
+     "meta": {
+      "points": 145,
+      "comments": 129,
+      "discuss": "https://news.ycombinator.com/item?id=51140488",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.549,
+     "interest": "Big Tech",
+     "fit": 50
+    },
+    {
+     "id": "d76f0173b5bf3e7e",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+     "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+     "summary": "Related ongoing thread: Claude Sift Beacon Evidence - https://news.ycombinator.com/item?id=51134890",
+     "published": "2027-01-01T02:25:31+00:00",
+     "author": "frabjoused",
+     "meta": {
+      "points": 98,
+      "comments": 5,
+      "discuss": "https://news.ycombinator.com/item?id=51141937",
+      "domain": "support.claude.com"
+     },
+     "score": 0.5467,
+     "interest": "ML Engineering",
+     "fit": 49
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "782b99ab2cb4ee39",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "Quoting Ben Collins",
+     "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+     "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It…",
+     "published": "2027-01-01T01:39:12+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.4537,
+     "interest": "Big Tech",
+     "fit": 27
+    }
+   ]
+  }
+ ]
+}
