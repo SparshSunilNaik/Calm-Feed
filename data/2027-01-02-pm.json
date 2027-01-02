@@ -1,0 +1,842 @@
+{
+ "id": "2027-01-02-pm",
+ "sun_t": 0.97,
+ "sun_x": 558.8,
+ "sun_y": 108.2,
+ "next_iso": "2027-01-03T07:00:00+05:30",
+ "stars": [
+  [
+   723.7,
+   -13.2,
+   1.11,
+   0.51
+  ],
+  [
+   653.8,
+   -4.6,
+   0.68,
+   0.64
+  ],
+  [
+   321.2,
+   -29.3,
+   0.58,
+   0.73
+  ],
+  [
+   777.9,
+   75.9,
+   0.86,
+   0.59
+  ],
+  [
+   165.7,
+   62.3,
+   0.65,
+   0.57
+  ],
+  [
+   789.9,
+   9.1,
+   1.08,
+   0.61
+  ],
+  [
+   137.6,
+   71.5,
+   1.03,
+   0.76
+  ],
+  [
+   -179.1,
+   76.7,
+   0.96,
+   0.79
+  ],
+  [
+   -173.1,
+   -46.9,
+   0.57,
+   0.41
+  ],
+  [
+   637.0,
+   -16.8,
+   0.78,
+   0.76
+  ],
+  [
+   -99.2,
+   32.9,
+   0.91,
+   0.59
+  ],
+  [
+   706.3,
+   -56.5,
+   0.78,
+   0.55
+  ],
+  [
+   -170.9,
+   45.5,
+   0.7,
+   0.62
+  ],
+  [
+   432.9,
+   65.1,
+   0.8,
+   0.6
+  ],
+  [
+   -146.5,
+   62.4,
+   1.24,
+   0.32
+  ],
+  [
+   371.6,
+   -21.6,
+   1.12,
+   0.55
+  ],
+  [
+   -22.4,
+   -34.4,
+   1.24,
+   0.28
+  ],
+  [
+   -79.8,
+   44.3,
+   0.95,
+   0.6
+  ],
+  [
+   -157.4,
+   -11.4,
+   1.11,
+   0.79
+  ],
+  [
+   389.0,
+   -59.3,
+   0.55,
+   0.57
+  ],
+  [
+   586.7,
+   -29.7,
+   1.22,
+   0.79
+  ],
+  [
+   399.1,
+   66.6,
+   0.79,
+   0.28
+  ],
+  [
+   321.5,
+   65.4,
+   0.57,
+   0.36
+  ],
+  [
+   -60.4,
+   -31.2,
+   0.79,
+   0.3
+  ],
+  [
+   798.0,
+   98.7,
+   1.21,
+   0.43
+  ],
+  [
+   160.2,
+   -33.2,
+   0.76,
+   0.78
+  ],
+  [
+   72.3,
+   57.7,
+   1.18,
+   0.43
+  ],
+  [
+   590.7,
+   13.0,
+   1.13,
+   0.45
+  ],
+  [
+   303.6,
+   85.7,
+   0.82,
+   0.68
+  ],
+  [
+   -77.0,
+   14.5,
+   1.27,
+   0.66
+  ],
+  [
+   654.1,
+   40.7,
+   0.81,
+   0.72
+  ],
+  [
+   175.2,
+   -8.8,
+   1.03,
+   0.45
+  ],
+  [
+   -33.3,
+   -12.4,
+   0.7,
+   0.42
+  ],
+  [
+   -193.2,
+   -45.7,
+   1.18,
+   0.67
+  ],
+  [
+   143.1,
+   -20.6,
+   1.16,
+   0.6
+  ],
+  [
+   409.7,
+   2.8,
+   1.09,
+   0.72
+  ],
+  [
+   708.9,
+   -12.1,
+   0.78,
+   0.79
+  ],
+  [
+   145.4,
+   36.8,
+   1.02,
+   0.49
+  ],
+  [
+   354.6,
+   7.4,
+   0.63,
+   0.52
+  ],
+  [
+   218.1,
+   49.8,
+   1.26,
+   0.76
+  ],
+  [
+   102.3,
+   83.0,
+   0.98,
+   0.28
+  ],
+  [
+   304.2,
+   60.8,
+   1.2,
+   0.32
+  ],
+  [
+   -6.9,
+   38.2,
+   0.87,
+   0.44
+  ],
+  [
+   -33.9,
+   -6.4,
+   1.12,
+   0.26
+  ],
+  [
+   -20.6,
+   12.1,
+   1.16,
+   0.35
+  ],
+  [
+   468.8,
+   -34.7,
+   1.16,
+   0.41
+  ]
+ ],
+ "slot": "pm",
+ "created": "2027-01-02T20:04:50.684936+05:30",
+ "weekday": "Saturday",
+ "date": "2 January 2027",
+ "time": "20:04",
+ "next": "tomorrow at 07:00",
+ "fetched": 756,
+ "ranker": "llamacpp:bge-small-en-v1.5-q8_0",
+ "status": {
+  "arxiv": "ok (200)",
+  "github": "ok (60)",
+  "hackernews": "ok (86)",
+  "youtube": "ok (90)",
+  "blogs": "ok (260)",
+  "news": "ok (60)"
+ },
+ "top": [
+  {
+   "id": "6b0dddd6668f5c5f",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models",
+   "url": "https://arxiv.org/abs/2612.50633",
+   "summary": "Existing conversational memory architectures rely heavily on strong LLMs for history rewriting, retrieval planning, and exact reasoning. This dependence creates a sharp mismatch when one smaller local model must handle both memory construction and question answering. Across ten settings spanning…",
+   "published": "2026-12-31T14:58:05+00:00",
+   "author": "Beichen Huang et al.",
+   "meta": {
+    "cats": [
+     "cs.CL",
+     "cs.AI",
+     "cs.IR"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.50633"
+   },
+   "score": 0.6518,
+   "interest": "LLMs & NLP",
+   "fit": 100
+  },
+  {
+   "id": "22fb77d4f837d71e",
+   "source": "arXiv",
+   "section": "papers",
+   "title": "Words as Prototypes: Learning, Localizing, and Explaining Named Visual Concepts",
+   "url": "https://arxiv.org/abs/2612.50315",
+   "summary": "No existing family of interpretable vision models combines three properties, namely localizing its evidence, explaining in words, and accepting any text as a query. Prototype networks point to the image regions behind a decision, but their prototypes are unnamed. Concept bottlenecks explain in…",
+   "published": "2026-12-31T11:57:20+00:00",
+   "author": "Andrzej Bedychaj et al.",
+   "meta": {
+    "cats": [
+     "cs.LG",
+     "cs.CV"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.50315"
+   },
+   "score": 0.6512,
+   "interest": "Computer Vision",
+   "fit": 100
+  },
+  {
+   "id": "38e0aada94c1c9e6",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Blood language: More sweat and tears than proper benchmarking",
+   "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+   "summary": "",
+   "published": "2027-01-02T05:49:21+00:00",
+   "author": "ai_critic",
+   "meta": {
+    "points": 502,
+    "comments": 188,
+    "discuss": "https://news.ycombinator.com/item?id=51156787",
+    "domain": "gist.github.com"
+   },
+   "score": 0.6083,
+   "interest": "LLMs & NLP",
+   "fit": 75
+  },
+  {
+   "id": "4bf9925a86e4beec",
+   "source": "Hacker News",
+   "section": "hn",
+   "title": "Outperforming Rust's HashMap with 300 Lines of C",
+   "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+   "summary": "",
+   "published": "2027-01-01T23:40:58+00:00",
+   "author": "fredric-cover",
+   "meta": {
+    "points": 84,
+    "comments": 49,
+    "discuss": "https://news.ycombinator.com/item?id=51153896",
+    "domain": "fredric-cover.me"
+   },
+   "score": 0.6042,
+   "interest": "LLMs & NLP",
+   "fit": 72
+  },
+  {
+   "id": "69888e4e9bc16df8",
+   "source": "Sebastian Raschka",
+   "section": "blogs",
+   "title": "My AI Predictions for 2027",
+   "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+   "summary": "Happy New Year!",
+   "published": "2027-01-02T05:12:57+00:00",
+   "author": "Sebastian Raschka, PhD",
+   "meta": {},
+   "score": 0.5812,
+   "interest": "Big Tech",
+   "fit": 59
+  }
+ ],
+ "sections": [
+  {
+   "key": "papers",
+   "label": "Papers",
+   "items": [
+    {
+     "id": "2ed1924c09244809",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "SLIDE: Semantic Layout Information Decodability and Evolution in Vision-Language Models for Document Understanding",
+     "url": "https://arxiv.org/abs/2612.51009",
+     "summary": "Despite the growing capabilities of Vision-Language Models (VLMs) in document understanding, how they internally represent document layout remains poorly understood. We investigate the layer-wise decodability of geometric and logical layout information across all core modules of three VLMs using…",
+     "published": "2026-12-31T17:56:47+00:00",
+     "author": "Rayane Bencharef et al.",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.51009"
+     },
+     "score": 0.6511,
+     "interest": "LLMs & NLP",
+     "fit": 100
+    },
+    {
+     "id": "7c0822ef6407df65",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "From Pixels to Features: Rethinking Visual Compression for Multimodal Embeddings",
+     "url": "https://arxiv.org/abs/2612.50987",
+     "summary": "Multimodal embedding models encode images, text, and documents into a shared space, but long visual sequences impose substantial encoding costs. Pruning methods that require attention maps, class tokens, or a paired retrieval query restrict compression to particular architectures or input…",
+     "published": "2026-12-31T17:46:29+00:00",
+     "author": "Hongli Wen et al.",
+     "meta": {
+      "cats": [
+       "cs.CV",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.50987"
+     },
+     "score": 0.6509,
+     "interest": "Computer Vision",
+     "fit": 100
+    },
+    {
+     "id": "5080d60b341225fd",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+     "url": "https://arxiv.org/abs/2612.51130",
+     "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable…",
+     "published": "2026-12-31T18:45:25+00:00",
+     "author": "Oliver Zahn",
+     "meta": {
+      "cats": [
+       "cs.LG",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.51130"
+     },
+     "score": 0.6496,
+     "interest": "LLMs & NLP",
+     "fit": 99
+    },
+    {
+     "id": "0e93f7ee842530bb",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Towards Explainable and Generative AI for Fetal Ultrasound Image Analysis",
+     "url": "https://arxiv.org/abs/2612.50884",
+     "summary": "Artificial intelligence (AI) has transformed medical imaging and is becoming the standard for fetal ultrasound image preprocessing and analysis. However, responsible clinical deployment remains challenging due to concerns about transparency, bias, and robustness. This thesis adopts a human-centered…",
+     "published": "2026-12-31T16:54:19+00:00",
+     "author": "Paraskevas Pegios",
+     "meta": {
+      "cats": [
+       "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.50884"
+     },
+     "score": 0.6477,
+     "interest": "Computer Vision",
+     "fit": 98
+    },
+    {
+     "id": "30e31037737d5f8b",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
+     "url": "https://arxiv.org/abs/2612.50728",
+     "summary": "End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Operation Builder with the TSS framework, decoupling LLM planning from execution via a human-readable behavior tree. Because earlier…",
+     "published": "2026-12-31T15:43:03+00:00",
+     "author": "Yoshihiro Sato et al.",
+     "meta": {
+      "cats": [
+       "cs.RO",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.50728"
+     },
+     "score": 0.6452,
+     "interest": "LLMs & NLP",
+     "fit": 96
+    },
+    {
+     "id": "ababc98f4ef80013",
+     "source": "arXiv",
+     "section": "papers",
+     "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+     "url": "https://arxiv.org/abs/2612.50913",
+     "summary": "LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible actions warrant human approval. Approval alone does not ensure meaningful oversight: users often see…",
+     "published": "2026-12-31T17:06:29+00:00",
+     "author": "Gaole He et al.",
+     "meta": {
+      "cats": [
+       "cs.HC",
+       "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2612.50913"
+     },
+     "score": 0.6407,
+     "interest": "LLMs & NLP",
+     "fit": 94
+    }
+   ]
+  },
+  {
+   "key": "repos",
+   "label": "Repos",
+   "items": [
+    {
+     "id": "faea7071427cf608",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "adramelech-labs/not-just-x",
+     "url": "https://github.com/adramelech-labs/not-just-x",
+     "summary": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required. — agent-skills, ai-writing, anti-slop, chinese…",
+     "published": "2026-12-28T07:09:24+00:00",
+     "author": "adramelech-labs",
+     "meta": {
+      "stars": 1213,
+      "lang": "JavaScript",
+      "topics": [
+       "agent-skills",
+       "ai-writing",
+       "anti-slop",
+       "chinese"
+      ]
+     },
+     "score": 0.5767,
+     "interest": "LLMs & NLP",
+     "fit": 56
+    },
+    {
+     "id": "e852b9167bb016d8",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+     "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+     "summary": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack — ai-agents, awesome, awesome-list, claude-code, developer-tools, free-ai-api",
+     "published": "2027-01-01T09:25:23+00:00",
+     "author": "7shdcd77cb-ship-it",
+     "meta": {
+      "stars": 681,
+      "lang": "Python",
+      "topics": [
+       "ai-agents",
+       "awesome",
+       "awesome-list",
+       "claude-code"
+      ]
+     },
+     "score": 0.5699,
+     "interest": "LLMs & NLP",
+     "fit": 52
+    },
+    {
+     "id": "01479f200488ad17",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "chayanforyou/OpenScanner",
+     "url": "https://github.com/chayanforyou/OpenScanner",
+     "summary": "A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads. — android, compose-multiplatform, document-scanner, ios, kotlin, kotlin-multiplatform",
+     "published": "2026-12-31T10:15:46+00:00",
+     "author": "chayanforyou",
+     "meta": {
+      "stars": 1536,
+      "lang": "Kotlin",
+      "topics": [
+       "android",
+       "compose-multiplatform",
+       "document-scanner",
+       "ios"
+      ]
+     },
+     "score": 0.5423,
+     "interest": "LLMs & NLP",
+     "fit": 36
+    },
+    {
+     "id": "ad8a1b01423254e9",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "veyzzdevv/veyzzdevv",
+     "url": "https://github.com/veyzzdevv/veyzzdevv",
+     "summary": "",
+     "published": "2026-12-28T22:10:49+00:00",
+     "author": "veyzzdevv",
+     "meta": {
+      "stars": 521,
+      "lang": "",
+      "topics": []
+     },
+     "score": 0.5292,
+     "interest": "ML Engineering",
+     "fit": 29
+    },
+    {
+     "id": "bd6db9ba32c68e16",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "harshabuddala/bloodytube",
+     "url": "https://github.com/harshabuddala/bloodytube",
+     "summary": "YouTube and YouTube Music in one small, fast app for Mac, Android and Linux. Written in Blood. — android, blood-lang, linux, macos, music-player, open-source",
+     "published": "2026-12-31T06:25:34+00:00",
+     "author": "harshabuddala",
+     "meta": {
+      "stars": 955,
+      "lang": "Kotlin",
+      "topics": [
+       "android",
+       "blood-lang",
+       "linux",
+       "macos"
+      ]
+     },
+     "score": 0.5231,
+     "interest": "LLMs & NLP",
+     "fit": 25
+    },
+    {
+     "id": "66b4280231f8938c",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "Khizarshah01/cloche",
+     "url": "https://github.com/Khizarshah01/cloche",
+     "summary": "Your whole menu bar, under glass. A free Mac app. — mac-app, macos, menu-bar, swift, swiftui",
+     "published": "2027-01-01T19:05:15+00:00",
+     "author": "Khizarshah01",
+     "meta": {
+      "stars": 583,
+      "lang": "Swift",
+      "topics": [
+       "mac-app",
+       "macos",
+       "menu-bar",
+       "swift"
+      ]
+     },
+     "score": 0.5218,
+     "interest": "LLMs & NLP",
+     "fit": 24
+    },
+    {
+     "id": "fb321f6bac5e2c61",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "ogentoai/bloodstat",
+     "url": "https://github.com/ogentoai/bloodstat",
+     "summary": "The PostHog alternative that is one program and a 2 MB download. Keep your PostHog SDK, change 2 lines. Written in Blood. — analytics, blood-lang, error-tracking, feature-flags, posthog, product-analytics",
+     "published": "2026-12-31T01:14:06+00:00",
+     "author": "ogentoai",
+     "meta": {
+      "stars": 480,
+      "lang": "JavaScript",
+      "topics": [
+       "analytics",
+       "blood-lang",
+       "error-tracking",
+       "feature-flags"
+      ]
+     },
+     "score": 0.5096,
+     "interest": "LLMs & NLP",
+     "fit": 17
+    },
+    {
+     "id": "1f2d3083de08c850",
+     "source": "GitHub",
+     "section": "repos",
+     "title": "achimala/superdream",
+     "url": "https://github.com/achimala/superdream",
+     "summary": "An iOS emulator that gives classic games modern graphics.",
+     "published": "2027-01-01T05:02:37+00:00",
+     "author": "achimala",
+     "meta": {
+      "stars": 1105,
+      "lang": "Swift",
+      "topics": []
+     },
+     "score": 0.5058,
+     "interest": "Computer Vision",
+     "fit": 15
+    }
+   ]
+  },
+  {
+   "key": "hn",
+   "label": "Hacker News",
+   "items": [
+    {
+     "id": "ee296931d7507f89",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
+     "url": "https://opengamemaster.com/",
+     "summary": "",
+     "published": "2027-01-01T01:22:38+00:00",
+     "author": "illegalbyte2",
+     "meta": {
+      "points": 80,
+      "comments": 64,
+      "discuss": "https://news.ycombinator.com/item?id=51141341",
+      "domain": "opengamemaster.com"
+     },
+     "score": 0.5897,
+     "interest": "ML Engineering",
+     "fit": 64
+    },
+    {
+     "id": "1d0fe8770f52a994",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Crusader Kings III and AI Use",
+     "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+     "summary": "",
+     "published": "2027-01-01T16:24:32+00:00",
+     "author": "atom058",
+     "meta": {
+      "points": 118,
+      "comments": 156,
+      "discuss": "https://news.ycombinator.com/item?id=51148392",
+      "domain": "forum.paradoxplaza.com"
+     },
+     "score": 0.5816,
+     "interest": "ML Engineering",
+     "fit": 59
+    },
+    {
+     "id": "4a7db4e52fb923a3",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "The frustrations of Show HN in the AI age",
+     "url": "https://timjansen.id/p/feed/post/21",
+     "summary": "",
+     "published": "2027-01-01T15:42:20+00:00",
+     "author": "tjansen",
+     "meta": {
+      "points": 430,
+      "comments": 250,
+      "discuss": "https://news.ycombinator.com/item?id=51147905",
+      "domain": "timjansen.id"
+     },
+     "score": 0.5768,
+     "interest": "LLMs & NLP",
+     "fit": 56
+    },
+    {
+     "id": "0e52b525b6d421e0",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+     "url": "https://font.subf.dev/?v=8",
+     "summary": "",
+     "published": "2027-01-02T08:15:53+00:00",
+     "author": "gpessia",
+     "meta": {
+      "points": 162,
+      "comments": 49,
+      "discuss": "https://news.ycombinator.com/item?id=51157653",
+      "domain": "font.subf.dev"
+     },
+     "score": 0.5757,
+     "interest": "LLMs & NLP",
+     "fit": 56
+    },
+    {
+     "id": "962eba36737eeca6",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+     "url": "https://news.ycombinator.com/item?id=51150910",
+     "summary": "I run a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain. On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on clientHold, removing…",
+     "published": "2027-01-01T19:22:16+00:00",
+     "author": "fishsander",
+     "meta": {
+      "points": 107,
+      "comments": 79,
+      "discuss": "https://news.ycombinator.com/item?id=51150910",
+      "domain": "news.ycombinator.com"
+     },
+     "score": 0.5514,
+     "interest": "Big Tech",
+     "fit": 42
+    },
+    {
+     "id": "2da711f70451342d",
+     "source": "Hacker News",
+     "section": "hn",
+     "title": "Chongqing on Cyberpunk 35mm",
+     "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+     "summary": "",
+     "published": "2027-01-01T16:32:13+00:00",
+     "author": "zdw",
+     "meta": {
+      "points": 232,
+      "comments": 66,
+      "discuss": "https://news.ycombinator.com/item?id=51148479",
+      "domain": "shellzine.net"
+     },
+     "score": 0.55,
+     "interest": "Computer Vision",
+     "fit": 41
+    }
+   ]
+  },
+  {
+   "key": "blogs",
+   "label": "Writing",
+   "items": [
+    {
+     "id": "cca249801b97c553",
+     "source": "Simon Willison",
+     "section": "blogs",
+     "title": "No more trivial problems",
+     "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+     "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by…",
+     "published": "2027-01-02T09:01:52+00:00",
+     "author": "",
+     "meta": {},
+     "score": 0.5388,
+     "interest": "LLMs & NLP",
+     "fit": 34
+    }
+   ]
+  }
+ ]
+}
